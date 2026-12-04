@@ -29,7 +29,8 @@ export function computeUpstreamAlgoHashes(upstreamRoot) {
     if (!fs.existsSync(full)) {
       throw new Error(`Missing upstream algorithm file: ${full}`);
     }
-    const content = fs.readFileSync(full);
+    // Git may check out these UTF-8 sources with CRLF on Windows.
+    const content = fs.readFileSync(full, 'utf8').replaceAll('\r\n', '\n');
     hashes[relPath] = crypto.createHash('sha256').update(content).digest('hex');
   }
   return hashes;
