@@ -40,6 +40,8 @@ jobs:
           cache: gradle
 
       - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
 
       - name: Build and test the desktop library on Linux
         if: runner.os == 'Linux'
