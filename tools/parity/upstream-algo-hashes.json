@@ -1,0 +1,8 @@
+{
+  "files": {
+    "packages/core/src/color.js": "fde0176b12cbec46dd501c5ab349f6285605d97b25c7688f0a0a9bee79bed8e7",
+    "packages/core/src/duotone.js": "f0a53ecb793110c33bcdf0ff8ef029675f805faec3d65ac9fbee646e1eea684c",
+    "packages/core/src/line.js": "0f33bdfbd00af10f64a3b149ace3e3e986da7e40cd44ecb04fadc3b8456a4d59",
+    "packages/core/src/line-motion.js": "831786c0efecdf8f0fa00d5d5e8ccdf586481349360df3c00640d9bc580f0bbc"
+  }
+}

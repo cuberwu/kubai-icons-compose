@@ -1,0 +1,10 @@
+{
+  "name": "kubai-icons-sync",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api:snapshot": "node src/public-api.mjs",
+    "gates:evaluate": "node src/evaluate-gates.mjs",
+    "verify:a23": "node src/verify-a23-gates.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "kubai-icons-converter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "convert": "node src/cli.mjs",
+    "convert:duotone": "node src/cli.mjs --style duotone",
+    "test:sanitize": "node src/svg-sanitize.test.mjs",
+    "test:failure": "node src/converter-failure.test.mjs"
+  }
+}
