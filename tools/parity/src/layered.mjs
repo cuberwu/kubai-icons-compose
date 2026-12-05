@@ -14,7 +14,7 @@
 //        asserts zero discontinuity jump on reversal, exact landing on static target pose, and
 //        reports exact max deviation vs upstream's live `runtime.js` `animate()`.
 
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import fs from 'node:fs';
 import net from 'node:net';
 import os from 'node:os';
@@ -110,7 +110,25 @@ export function resolveLayeredPathLength(svg) {
   });
 }
 
-const WIN_TEXT_FONT_OPTS = (() => {
+const rendererEnv = process.platform === 'linux'
+  ? { ...process.env, FONTCONFIG_FILE: fileURLToPath(new URL('../fonts-linux.conf', import.meta.url)) }
+  : process.env;
+
+function resolveTextFonts() {
+  if (process.platform === 'linux') {
+    const family = 'Noto Sans CJK SC';
+    const fontFiles = ['Regular', 'Bold'].map((style) => {
+      const match = execFileSync('fc-match', ['-f', '%{family[0]}\n%{style[0]}\n%{file}', `${family}:style=${style}`], {
+        env: rendererEnv, encoding: 'utf8',
+      });
+      const [matchedFamily, matchedStyle, file] = match.split('\n');
+      if (matchedFamily !== family || matchedStyle !== style || !fs.existsSync(file)) {
+        throw new Error(`Layered parity requires ${family} ${style}. On Ubuntu, install fonts-noto-cjk.`);
+      }
+      return file;
+    });
+    return { loadSystemFonts: false, fontFiles, defaultFontFamily: family, sansSerifFamily: family };
+  }
   if (process.platform !== 'win32') return { loadSystemFonts: true };
   const winDir = process.env.WINDIR || process.env.SystemRoot || 'C:\\Windows';
   const candidates = [
@@ -127,7 +145,7 @@ const WIN_TEXT_FONT_OPTS = (() => {
     };
   }
   return { loadSystemFonts: true };
-})();
+}
 
 function rasterizeSvgToRgba(svg, size) {
   const hasText = svg.includes('<text');
@@ -135,7 +153,7 @@ function rasterizeSvgToRgba(svg, size) {
     fitTo: { mode: 'width', value: size },
     background: 'rgba(0, 0, 0, 0)',
     shapeRendering: 2,
-    font: hasText ? WIN_TEXT_FONT_OPTS : { loadSystemFonts: false },
+    font: hasText ? workerData.textFonts : { loadSystemFonts: false },
   });
   const rendered = resvg.render();
   return Buffer.from(rendered.pixels);
@@ -898,7 +916,7 @@ async function streamFromDesktopRenderer(repoRoot, mode, requestPath, onFrame) {
   ];
   const args = isWin ? ['/c', gradleScript, ...gradleArgs] : gradleArgs;
 
-  const child = spawn(cmd, args, { cwd: repoRoot, stdio: 'inherit' });
+  const child = spawn(cmd, args, { cwd: repoRoot, stdio: 'inherit', env: rendererEnv });
   const exitCode = await new Promise((resolve, reject) => {
     child.on('error', reject);
     child.on('close', resolve);
@@ -1067,7 +1085,7 @@ export async function runLayeredParity(opts) {
     + `maxShapeError=${a13.maxShapeError} (<= ${SHAPE_TOL}), maxOpacityError=${a13.maxOpacityError} (<= ${OPACITY_TOL})`,
   );
 
-  const pool = new WorkerPool(workerCount, { upstreamRoot, mode: 'layered' });
+  const pool = new WorkerPool(workerCount, { upstreamRoot, mode: 'layered', textFonts: resolveTextFonts() });
 
   try {
     // =======================================================================

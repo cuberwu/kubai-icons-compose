@@ -72,6 +72,12 @@ jobs:
       - name: Verify parity fault detection (A22)
         run: node tools/parity/src/verify-a22-fault.mjs
 
+      - name: Install fonts for Linux layered parity
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fontconfig fonts-noto-cjk
+
       - name: Run fidelity parity checks (A8–A15, A18, A26)
         shell: bash
         run: |
