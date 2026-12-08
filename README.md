@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 [![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20Desktop%20%7C%20iOS-blue)](#platforms)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**5,345 animated vector icons** ported from [`kubai-icons`](https://github.com/kubai087/kubai-icons) (`0.21.0`) for **Compose Multiplatform**, rendered natively on Compose `Canvas` across Android, Desktop JVM, and iOS.
+**5,345 animated vector icons** ported from [`kubai-icons`](https://github.com/kubai087/kubai-icons) (`0.22.0`) for **Compose Multiplatform**, rendered natively on Compose `Canvas` across Android, Desktop JVM, and iOS.
 
 > [!NOTE]
 > **Unofficial Community Port** — This library is an independent community port of [`kubai-icons`](https://github.com/kubai087/kubai-icons) and is not affiliated with or endorsed by Kubai. Per upstream licensing, the **Kubai** and **Lumno** names and logos are not covered by the MIT License and remain the property of their respective owners.
@@ -39,14 +39,14 @@ For Android apps using this release, set `minSdk` to at least 23 and `compileSdk
 
 ## Installation
 
-All modules are published to **Maven Central** under the same version (`0.21.0`). Add only the style packages you use — each style package exposes `kubai-icons-core` transitively via `api`.
+All modules are published to **Maven Central** under the same version (`0.22.0`). Add only the style packages you use — each style package exposes `kubai-icons-core` transitively via `api`.
 
 | Artifact | Coordinates | Contents |
 |---|---|---|
-| Core runtime | `io.github.cuberwu:kubai-icons-core:0.21.0` | `KubaiIcon`, motion & color engines, `Canvas` renderers (included transitively by style packs) |
-| Layered pack | `io.github.cuberwu:kubai-icons-layered:0.21.0` | 3,105 layered icons (`io.github.cuberwu.kubai.icons.layered`) |
-| Duotone pack | `io.github.cuberwu:kubai-icons-duotone:0.21.0` | 802 duotone icons (`io.github.cuberwu.kubai.icons.duotone`) |
-| Line pack | `io.github.cuberwu:kubai-icons-line:0.21.0` | 1,438 line icons (`io.github.cuberwu.kubai.icons.line`) |
+| Core runtime | `io.github.cuberwu:kubai-icons-core:0.22.0` | `KubaiIcon`, motion & color engines, `Canvas` renderers (included transitively by style packs) |
+| Layered pack | `io.github.cuberwu:kubai-icons-layered:0.22.0` | 3,105 layered icons (`io.github.cuberwu.kubai.icons.layered`) |
+| Duotone pack | `io.github.cuberwu:kubai-icons-duotone:0.22.0` | 802 duotone icons (`io.github.cuberwu.kubai.icons.duotone`) |
+| Line pack | `io.github.cuberwu:kubai-icons-line:0.22.0` | 1,438 line icons (`io.github.cuberwu.kubai.icons.line`) |
 
 ### Gradle (Kotlin DSL)
 
@@ -55,11 +55,11 @@ All modules are published to **Maven Central** under the same version (`0.21.0`)
 kotlin {
     sourceSets {
         commonMain.dependencies {
-            implementation("io.github.cuberwu:kubai-icons-core:0.21.0")
+            implementation("io.github.cuberwu:kubai-icons-core:0.22.0")
             // Add only the styles you need:
-            implementation("io.github.cuberwu:kubai-icons-layered:0.21.0")
-            implementation("io.github.cuberwu:kubai-icons-duotone:0.21.0")
-            implementation("io.github.cuberwu:kubai-icons-line:0.21.0")
+            implementation("io.github.cuberwu:kubai-icons-layered:0.22.0")
+            implementation("io.github.cuberwu:kubai-icons-duotone:0.22.0")
+            implementation("io.github.cuberwu:kubai-icons-line:0.22.0")
         }
     }
 }
@@ -71,7 +71,7 @@ For Android-only projects, add the same coordinates inside `dependencies { ... }
 
 ```toml
 [versions]
-kubai-icons = "0.21.0"
+kubai-icons = "0.22.0"
 
 [libraries]
 kubai-icons-core = { module = "io.github.cuberwu:kubai-icons-core", version.ref = "kubai-icons" }
@@ -458,7 +458,7 @@ Run or build the sample app locally:
 
 ## Versioning & Compatibility
 
-- All four artifacts (`kubai-icons-core`, `-layered`, `-duotone`, `-line`) always ship with the **same version number**, tracking upstream `kubai-icons` (currently `0.21.0`).
+- All four artifacts (`kubai-icons-core`, `-layered`, `-duotone`, `-line`) always ship with the **same version number**, tracking upstream `kubai-icons` (currently `0.22.0`).
 - Icon property names mirror upstream strictly without legacy compatibility aliases.
 - **Compatible updates**: New icons and visual refinements to existing icons.
 - **Breaking updates**: Upstream icon renames/removals or public API signature changes.

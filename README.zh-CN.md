@@ -7,7 +7,7 @@
 [![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20Desktop%20%7C%20iOS-blue)](#支持平台)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-面向 **Compose Multiplatform** 的动态矢量图标库，完整移植自 [`kubai-icons`](https://github.com/kubai087/kubai-icons)（`0.21.0`），内置 **5,345 个动态矢量图标**，基于 Compose `Canvas` 原生渲染，支持 Android、Desktop JVM 与 iOS。
+面向 **Compose Multiplatform** 的动态矢量图标库，完整移植自 [`kubai-icons`](https://github.com/kubai087/kubai-icons)（`0.22.0`），内置 **5,345 个动态矢量图标**，基于 Compose `Canvas` 原生渲染，支持 Android、Desktop JVM 与 iOS。
 
 > [!NOTE]
 > **非官方社区移植声明** — 本库是上游 [`kubai-icons`](https://github.com/kubai087/kubai-icons) 的非官方社区移植版本，与 Kubai 官方无隶属或背书关系。根据上游许可说明，**Kubai** 与 **Lumno** 的名称和标志不在 MIT 许可范围内，归其各自权利人所有。
@@ -39,14 +39,14 @@ Android 应用接入此版本时，`minSdk` 至少设为 23，`compileSdk` 至�
 
 ## 安装
 
-四个模块统一以相同版本号（当前 `0.21.0`）发布至 **Maven Central**。按需引入所需风格的数据包即可——每个风格数据包均通过 `api` 传递暴露 `kubai-icons-core`。
+四个模块统一以相同版本号（当前 `0.22.0`）发布至 **Maven Central**。按需引入所需风格的数据包即可——每个风格数据包均通过 `api` 传递暴露 `kubai-icons-core`。
 
 | 模块 | Maven 坐标 | 说明 |
 |---|---|---|
-| 核心运行时 | `io.github.cuberwu:kubai-icons-core:0.21.0` | `KubaiIcon` 组件、着色与动画引擎、`Canvas` 渲染器（风格包已传递依赖） |
-| 分层风格包 | `io.github.cuberwu:kubai-icons-layered:0.21.0` | 3,105 个分层图标（`io.github.cuberwu.kubai.icons.layered`） |
-| 双色风格包 | `io.github.cuberwu:kubai-icons-duotone:0.21.0` | 802 个双色图标（`io.github.cuberwu.kubai.icons.duotone`） |
-| 线条风格包 | `io.github.cuberwu:kubai-icons-line:0.21.0` | 1,438 个线条图标（`io.github.cuberwu.kubai.icons.line`） |
+| 核心运行时 | `io.github.cuberwu:kubai-icons-core:0.22.0` | `KubaiIcon` 组件、着色与动画引擎、`Canvas` 渲染器（风格包已传递依赖） |
+| 分层风格包 | `io.github.cuberwu:kubai-icons-layered:0.22.0` | 3,105 个分层图标（`io.github.cuberwu.kubai.icons.layered`） |
+| 双色风格包 | `io.github.cuberwu:kubai-icons-duotone:0.22.0` | 802 个双色图标（`io.github.cuberwu.kubai.icons.duotone`） |
+| 线条风格包 | `io.github.cuberwu:kubai-icons-line:0.22.0` | 1,438 个线条图标（`io.github.cuberwu.kubai.icons.line`） |
 
 ### Gradle（Kotlin DSL）
 
@@ -55,11 +55,11 @@ Android 应用接入此版本时，`minSdk` 至少设为 23，`compileSdk` 至�
 kotlin {
     sourceSets {
         commonMain.dependencies {
-            implementation("io.github.cuberwu:kubai-icons-core:0.21.0")
+            implementation("io.github.cuberwu:kubai-icons-core:0.22.0")
             // 按需引入使用到的风格数据包：
-            implementation("io.github.cuberwu:kubai-icons-layered:0.21.0")
-            implementation("io.github.cuberwu:kubai-icons-duotone:0.21.0")
-            implementation("io.github.cuberwu:kubai-icons-line:0.21.0")
+            implementation("io.github.cuberwu:kubai-icons-layered:0.22.0")
+            implementation("io.github.cuberwu:kubai-icons-duotone:0.22.0")
+            implementation("io.github.cuberwu:kubai-icons-line:0.22.0")
         }
     }
 }
@@ -71,7 +71,7 @@ kotlin {
 
 ```toml
 [versions]
-kubai-icons = "0.21.0"
+kubai-icons = "0.22.0"
 
 [libraries]
 kubai-icons-core = { module = "io.github.cuberwu:kubai-icons-core", version.ref = "kubai-icons" }
@@ -458,7 +458,7 @@ fun searchLineIcons(query: String) =
 
 ## 版本策略与兼容性
 
-- 四个库模块（`kubai-icons-core`、`-layered`、`-duotone`、`-line`）始终以**同一版本号**发布，版本号跟随上游 `kubai-icons`（当前 `0.21.0`）。
+- 四个库模块（`kubai-icons-core`、`-layered`、`-duotone`、`-line`）始终以**同一版本号**发布，版本号跟随上游 `kubai-icons`（当前 `0.22.0`）。
 - 图标属性名严格对齐上游，不保留已更名图标的历史别名。
 - **兼容更新**：上游新增图标、或同名图标的视觉与细节优化。
 - **破坏性更新**：上游图标更名/删除，或公开 API 签名变更。

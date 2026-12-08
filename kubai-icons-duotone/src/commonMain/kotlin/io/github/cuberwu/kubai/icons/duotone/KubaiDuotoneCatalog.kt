@@ -8,7 +8,7 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 
 /**
- * Tree-shakeable full catalog of all 802 duotone Kubai icons.
+ * Tree-shakeable full catalog of all 808 duotone Kubai icons.
  *
  * Unused unless referenced explicitly under `@OptIn(KubaiFullCatalogApi::class)`.
  */
@@ -16,10 +16,10 @@ import io.github.cuberwu.kubai.icons.KubaiIconStyle
 object KubaiDuotoneCatalog : KubaiIconCatalog {
     override val style: KubaiIconStyle = KubaiIconStyle.DUOTONE
 
-    override val size: Int = 802
+    override val size: Int = 808
 
     override val entries: List<KubaiCatalogEntry> by lazy {
-        val list = ArrayList<KubaiCatalogEntry>(802)
+        val list = ArrayList<KubaiCatalogEntry>(808)
         addEntriesChunk0(list)
         addEntriesChunk1(list)
         addEntriesChunk2(list)
@@ -28,15 +28,15 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
     }
 
     override operator fun get(index: Int): KubaiIconData {
-        if (index < 0 || index >= 802) {
-            throw IndexOutOfBoundsException("Index $index out of bounds for size 802")
+        if (index < 0 || index >= 808) {
+            throw IndexOutOfBoundsException("Index $index out of bounds for size 808")
         }
         return when (index ushr 8) {
             0 -> getChunk0(index)
             1 -> getChunk1(index)
             2 -> getChunk2(index)
             3 -> getChunk3(index)
-            else -> throw IndexOutOfBoundsException("Index $index out of bounds for size 802")
+            else -> throw IndexOutOfBoundsException("Index $index out of bounds for size 808")
         }
     }
 
@@ -260,6 +260,7 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("corner-down-right", "CornerDownRight"))
         out.add(KubaiCatalogEntry("corner-up-left", "CornerUpLeft"))
         out.add(KubaiCatalogEntry("cpu", "Cpu"))
+        out.add(KubaiCatalogEntry("cream-jar", "CreamJar"))
         out.add(KubaiCatalogEntry("credit-card", "CreditCard"))
         out.add(KubaiCatalogEntry("crop", "Crop"))
         out.add(KubaiCatalogEntry("crosshair", "Crosshair"))
@@ -312,10 +313,10 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("file", "File"))
         out.add(KubaiCatalogEntry("file-archive", "FileArchive"))
         out.add(KubaiCatalogEntry("file-audio", "FileAudio"))
-        out.add(KubaiCatalogEntry("file-chart", "FileChart"))
     }
 
     private fun addEntriesChunk1(out: MutableList<KubaiCatalogEntry>) {
+        out.add(KubaiCatalogEntry("file-chart", "FileChart"))
         out.add(KubaiCatalogEntry("file-check", "FileCheck", "file"))
         out.add(KubaiCatalogEntry("file-code", "FileCode"))
         out.add(KubaiCatalogEntry("file-diff", "FileDiff"))
@@ -466,6 +467,7 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("lightbulb", "Lightbulb"))
         out.add(KubaiCatalogEntry("lighthouse", "Lighthouse"))
         out.add(KubaiCatalogEntry("link", "Link"))
+        out.add(KubaiCatalogEntry("lipstick", "Lipstick"))
         out.add(KubaiCatalogEntry("list", "List"))
         out.add(KubaiCatalogEntry("list-checks", "ListChecks"))
         out.add(KubaiCatalogEntry("list-ordered", "ListOrdered"))
@@ -509,6 +511,7 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("microwave", "Microwave"))
         out.add(KubaiCatalogEntry("milk", "Milk"))
         out.add(KubaiCatalogEntry("minimize", "Minimize"))
+        out.add(KubaiCatalogEntry("mirror", "Mirror"))
         out.add(KubaiCatalogEntry("modem", "Modem"))
         out.add(KubaiCatalogEntry("monitor", "Monitor"))
         out.add(KubaiCatalogEntry("monitor-check", "MonitorCheck", "monitor"))
@@ -531,6 +534,7 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("music-library", "MusicLibrary"))
         out.add(KubaiCatalogEntry("music-player", "MusicPlayer"))
         out.add(KubaiCatalogEntry("nail", "Nail"))
+        out.add(KubaiCatalogEntry("nail-polish", "NailPolish"))
         out.add(KubaiCatalogEntry("navigation", "Navigation"))
         out.add(KubaiCatalogEntry("network", "Network"))
         out.add(KubaiCatalogEntry("newspaper", "Newspaper"))
@@ -566,15 +570,16 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("pen-tool", "PenTool"))
         out.add(KubaiCatalogEntry("pencil", "Pencil"))
         out.add(KubaiCatalogEntry("percent", "Percent"))
+        out.add(KubaiCatalogEntry("perfume", "Perfume"))
         out.add(KubaiCatalogEntry("person-standing", "PersonStanding"))
+    }
+
+    private fun addEntriesChunk2(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("phone", "Phone"))
         out.add(KubaiCatalogEntry("phone-call", "PhoneCall"))
         out.add(KubaiCatalogEntry("phone-incoming", "PhoneIncoming"))
         out.add(KubaiCatalogEntry("phone-off", "PhoneOff", "phone"))
         out.add(KubaiCatalogEntry("phone-outgoing", "PhoneOutgoing"))
-    }
-
-    private fun addEntriesChunk2(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("phone-vibrate", "PhoneVibrate"))
         out.add(KubaiCatalogEntry("photo-frame", "PhotoFrame"))
         out.add(KubaiCatalogEntry("pi", "Pi"))
@@ -630,6 +635,7 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("reply", "Reply"))
         out.add(KubaiCatalogEntry("retro-computer", "RetroComputer"))
         out.add(KubaiCatalogEntry("rewind", "Rewind"))
+        out.add(KubaiCatalogEntry("ring-light", "RingLight"))
         out.add(KubaiCatalogEntry("road", "Road"))
         out.add(KubaiCatalogEntry("rocket", "Rocket"))
         out.add(KubaiCatalogEntry("rolling-pin", "RollingPin"))
@@ -825,15 +831,15 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("users-round", "UsersRound"))
         out.add(KubaiCatalogEntry("utensils", "Utensils"))
         out.add(KubaiCatalogEntry("van", "Van"))
+    }
+
+    private fun addEntriesChunk3(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("variable", "Variable"))
         out.add(KubaiCatalogEntry("vault", "Vault"))
         out.add(KubaiCatalogEntry("video", "Video"))
         out.add(KubaiCatalogEntry("video-call", "VideoCall"))
         out.add(KubaiCatalogEntry("video-library", "VideoLibrary"))
         out.add(KubaiCatalogEntry("video-off", "VideoOff", "video"))
-    }
-
-    private fun addEntriesChunk3(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("vinyl", "Vinyl"))
         out.add(KubaiCatalogEntry("volcano", "Volcano"))
         out.add(KubaiCatalogEntry("volume", "Volume"))
@@ -1074,617 +1080,623 @@ object KubaiDuotoneCatalog : KubaiIconCatalog {
         200 -> CornerDownRight
         201 -> CornerUpLeft
         202 -> Cpu
-        203 -> CreditCard
-        204 -> Crop
-        205 -> Crosshair
-        206 -> Crown
-        207 -> CrtMonitor
-        208 -> Cube
-        209 -> CupSoda
-        210 -> CurrencyDollar
-        211 -> CurrencyYuan
-        212 -> Cursor
-        213 -> Database
-        214 -> DatabasePlus
-        215 -> Delete
-        216 -> DeskLamp
-        217 -> Desktop
-        218 -> Detective
-        219 -> DialPad
-        220 -> Dice
-        221 -> Directions
-        222 -> Disc
-        223 -> Dock
-        224 -> Dog
-        225 -> Donut
-        226 -> Door
-        227 -> DoorOpen
-        228 -> Doorbell
-        229 -> Download
-        230 -> DrawingTablet
-        231 -> Drill
-        232 -> Drone
-        233 -> Droplet
-        234 -> Droplets
-        235 -> Drum
-        236 -> Dumbbell
-        237 -> EReader
-        238 -> Earbuds
-        239 -> Egg
-        240 -> Eject
-        241 -> Equalizer
-        242 -> Eraser
-        243 -> EthernetPort
-        244 -> EvCharger
-        245 -> Expand
-        246 -> ExternalLink
-        247 -> Eye
-        248 -> EyeOff
-        249 -> Factory
-        250 -> Fan
-        251 -> FastForward
-        252 -> File
-        253 -> FileArchive
-        254 -> FileAudio
-        255 -> FileChart
+        203 -> CreamJar
+        204 -> CreditCard
+        205 -> Crop
+        206 -> Crosshair
+        207 -> Crown
+        208 -> CrtMonitor
+        209 -> Cube
+        210 -> CupSoda
+        211 -> CurrencyDollar
+        212 -> CurrencyYuan
+        213 -> Cursor
+        214 -> Database
+        215 -> DatabasePlus
+        216 -> Delete
+        217 -> DeskLamp
+        218 -> Desktop
+        219 -> Detective
+        220 -> DialPad
+        221 -> Dice
+        222 -> Directions
+        223 -> Disc
+        224 -> Dock
+        225 -> Dog
+        226 -> Donut
+        227 -> Door
+        228 -> DoorOpen
+        229 -> Doorbell
+        230 -> Download
+        231 -> DrawingTablet
+        232 -> Drill
+        233 -> Drone
+        234 -> Droplet
+        235 -> Droplets
+        236 -> Drum
+        237 -> Dumbbell
+        238 -> EReader
+        239 -> Earbuds
+        240 -> Egg
+        241 -> Eject
+        242 -> Equalizer
+        243 -> Eraser
+        244 -> EthernetPort
+        245 -> EvCharger
+        246 -> Expand
+        247 -> ExternalLink
+        248 -> Eye
+        249 -> EyeOff
+        250 -> Factory
+        251 -> Fan
+        252 -> FastForward
+        253 -> File
+        254 -> FileArchive
+        255 -> FileAudio
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk1(index: Int): KubaiIconData = when (index) {
-        256 -> FileCheck
-        257 -> FileCode
-        258 -> FileDiff
-        259 -> FileDown
-        260 -> FileImage
-        261 -> FileLock
-        262 -> FileMinus
-        263 -> FilePlus
-        264 -> FileSearch
-        265 -> FileSpreadsheet
-        266 -> FileText
-        267 -> FileUp
-        268 -> FileVideo
-        269 -> FileWarning
-        270 -> FileX
-        271 -> Files
-        272 -> FilingCabinet
-        273 -> Film
-        274 -> FilmReel
-        275 -> Filter
-        276 -> Fingerprint
-        277 -> FireHydrant
-        278 -> FireTruck
-        279 -> Fireplace
-        280 -> FirstAid
-        281 -> Fish
-        282 -> FitnessBand
-        283 -> Flag
-        284 -> FlagTriangle
-        285 -> Flame
-        286 -> Flashlight
-        287 -> Flask
-        288 -> FlipPhone
-        289 -> FloorLamp
-        290 -> Flower
-        291 -> FlowerTulip
-        292 -> Focus
-        293 -> Folder
-        294 -> FolderCheck
-        295 -> FolderLock
-        296 -> FolderOpen
-        297 -> FolderPlus
-        298 -> FolderSearch
-        299 -> FolderX
-        300 -> Folders
-        301 -> Forklift
-        302 -> Forward
-        303 -> Fridge
-        304 -> Fries
-        305 -> Frown
-        306 -> Fuel
-        307 -> Fullscreen
-        308 -> GalleryView
-        309 -> GameConsole
-        310 -> Gamepad
-        311 -> Garage
-        312 -> GasCan
-        313 -> GasStation
-        314 -> Gauge
-        315 -> Gem
-        316 -> Ghost
-        317 -> Gift
-        318 -> GitBranch
-        319 -> GitCommit
-        320 -> GitCompare
-        321 -> GitFork
-        322 -> GitMerge
-        323 -> GitPullRequest
-        324 -> GlassWater
-        325 -> Glasses
-        326 -> Globe
-        327 -> GolfFlag
-        328 -> GraduationCap
-        329 -> Grape
-        330 -> GraphicsCard
-        331 -> Grid
-        332 -> Grid3x3
-        333 -> Guitar
-        334 -> HairDryer
-        335 -> Hammer
-        336 -> Handbag
-        337 -> HandheldConsole
-        338 -> Hanger
-        339 -> HardDrive
-        340 -> HardDriveDownload
-        341 -> HardHat
-        342 -> Hash
-        343 -> Heading
-        344 -> Heading1
-        345 -> Headphones
-        346 -> Headset
-        347 -> Heart
-        348 -> HeartCircle
-        349 -> HeartPulse
-        350 -> Heatmap
-        351 -> Helicopter
-        352 -> Highlighter
-        353 -> HikingBoot
-        354 -> History
-        355 -> Home
-        356 -> Hospital
-        357 -> HospitalBed
-        358 -> HospitalCross
-        359 -> HotAirBalloon
-        360 -> Hotel
-        361 -> Hourglass
-        362 -> IceCream
-        363 -> IcePop
-        364 -> IdBadge
-        365 -> IdCard
-        366 -> Igloo
-        367 -> Image
-        368 -> ImageOff
-        369 -> ImagePlus
-        370 -> ImageSparkle
-        371 -> Images
-        372 -> Inbox
-        373 -> InboxArrowDown
-        374 -> Indent
-        375 -> Info
-        376 -> Inspect
-        377 -> Invoice
-        378 -> Iron
-        379 -> Italic
-        380 -> Joystick
-        381 -> Jukebox
-        382 -> Kanban
-        383 -> Kettle
-        384 -> Kettlebell
-        385 -> Key
-        386 -> KeyCard
-        387 -> Keyboard
-        388 -> Ladder
-        389 -> Lamp
-        390 -> Landmark
-        391 -> Lantern
-        392 -> Laptop
-        393 -> Laugh
-        394 -> Layers
-        395 -> LayoutDashboard
-        396 -> LayoutGrid
-        397 -> LayoutList
-        398 -> LayoutTemplate
-        399 -> Leaf
-        400 -> Library
-        401 -> Lifebuoy
-        402 -> LightSwitch
-        403 -> Lightbulb
-        404 -> Lighthouse
-        405 -> Link
-        406 -> List
-        407 -> ListChecks
-        408 -> ListOrdered
-        409 -> ListTodo
-        410 -> Live
-        411 -> Loader
-        412 -> LocationArrow
-        413 -> Lock
-        414 -> LockKeyhole
-        415 -> LockKeyholeOpen
-        416 -> LockOpen
-        417 -> LogIn
-        418 -> LogOut
-        419 -> Luggage
-        420 -> Magnet
-        421 -> Mail
-        422 -> MailCheck
-        423 -> MailPlus
-        424 -> Mailbox
-        425 -> Mails
-        426 -> Map
-        427 -> MapPin
-        428 -> MapPinCheck
-        429 -> MapPinPlus
-        430 -> MapPinned
-        431 -> Maximize
-        432 -> Medal
-        433 -> Megaphone
-        434 -> MegaphoneOff
-        435 -> Meh
-        436 -> MemoryStick
-        437 -> Menu
-        438 -> MessageCircle
-        439 -> MessageCircleHeart
-        440 -> MessageSquare
-        441 -> MessageSquarePlus
-        442 -> MessagesSquare
-        443 -> Metronome
-        444 -> Mic
-        445 -> MicVocal
-        446 -> Microwave
-        447 -> Milk
-        448 -> Minimize
-        449 -> Modem
-        450 -> Monitor
-        451 -> MonitorCheck
-        452 -> MonitorPlay
-        453 -> MonitorSmartphone
-        454 -> Moon
-        455 -> MoonStar
-        456 -> MoreHorizontal
-        457 -> Motorcycle
-        458 -> Mountain
-        459 -> Mouse
-        460 -> MousePointerClick
-        461 -> Move
-        462 -> Muffin
-        463 -> Mug
-        464 -> Museum
-        465 -> Mushroom
-        466 -> Music
-        467 -> Music2
-        468 -> MusicLibrary
-        469 -> MusicPlayer
-        470 -> Nail
-        471 -> Navigation
-        472 -> Network
-        473 -> Newspaper
-        474 -> Nfc
-        475 -> Noodles
-        476 -> Notebook
-        477 -> NotebookPen
-        478 -> Notepad
-        479 -> NutBolt
-        480 -> OctagonAlert
-        481 -> OctagonX
-        482 -> OfficeChair
-        483 -> Orbit
-        484 -> Outdent
-        485 -> Oven
-        486 -> Package
-        487 -> PaintBucket
-        488 -> PaintRoller
-        489 -> Paintbrush
-        490 -> Pancake
-        491 -> PanelBottom
-        492 -> PanelLeftClose
-        493 -> PanelRight
-        494 -> PaperShredder
-        495 -> Parking
-        496 -> PartyPopper
-        497 -> Passkey
-        498 -> Passport
-        499 -> Password
-        500 -> Pause
-        501 -> Paw
-        502 -> Pen
-        503 -> PenTool
-        504 -> Pencil
-        505 -> Percent
-        506 -> PersonStanding
-        507 -> Phone
-        508 -> PhoneCall
-        509 -> PhoneIncoming
-        510 -> PhoneOff
-        511 -> PhoneOutgoing
+        256 -> FileChart
+        257 -> FileCheck
+        258 -> FileCode
+        259 -> FileDiff
+        260 -> FileDown
+        261 -> FileImage
+        262 -> FileLock
+        263 -> FileMinus
+        264 -> FilePlus
+        265 -> FileSearch
+        266 -> FileSpreadsheet
+        267 -> FileText
+        268 -> FileUp
+        269 -> FileVideo
+        270 -> FileWarning
+        271 -> FileX
+        272 -> Files
+        273 -> FilingCabinet
+        274 -> Film
+        275 -> FilmReel
+        276 -> Filter
+        277 -> Fingerprint
+        278 -> FireHydrant
+        279 -> FireTruck
+        280 -> Fireplace
+        281 -> FirstAid
+        282 -> Fish
+        283 -> FitnessBand
+        284 -> Flag
+        285 -> FlagTriangle
+        286 -> Flame
+        287 -> Flashlight
+        288 -> Flask
+        289 -> FlipPhone
+        290 -> FloorLamp
+        291 -> Flower
+        292 -> FlowerTulip
+        293 -> Focus
+        294 -> Folder
+        295 -> FolderCheck
+        296 -> FolderLock
+        297 -> FolderOpen
+        298 -> FolderPlus
+        299 -> FolderSearch
+        300 -> FolderX
+        301 -> Folders
+        302 -> Forklift
+        303 -> Forward
+        304 -> Fridge
+        305 -> Fries
+        306 -> Frown
+        307 -> Fuel
+        308 -> Fullscreen
+        309 -> GalleryView
+        310 -> GameConsole
+        311 -> Gamepad
+        312 -> Garage
+        313 -> GasCan
+        314 -> GasStation
+        315 -> Gauge
+        316 -> Gem
+        317 -> Ghost
+        318 -> Gift
+        319 -> GitBranch
+        320 -> GitCommit
+        321 -> GitCompare
+        322 -> GitFork
+        323 -> GitMerge
+        324 -> GitPullRequest
+        325 -> GlassWater
+        326 -> Glasses
+        327 -> Globe
+        328 -> GolfFlag
+        329 -> GraduationCap
+        330 -> Grape
+        331 -> GraphicsCard
+        332 -> Grid
+        333 -> Grid3x3
+        334 -> Guitar
+        335 -> HairDryer
+        336 -> Hammer
+        337 -> Handbag
+        338 -> HandheldConsole
+        339 -> Hanger
+        340 -> HardDrive
+        341 -> HardDriveDownload
+        342 -> HardHat
+        343 -> Hash
+        344 -> Heading
+        345 -> Heading1
+        346 -> Headphones
+        347 -> Headset
+        348 -> Heart
+        349 -> HeartCircle
+        350 -> HeartPulse
+        351 -> Heatmap
+        352 -> Helicopter
+        353 -> Highlighter
+        354 -> HikingBoot
+        355 -> History
+        356 -> Home
+        357 -> Hospital
+        358 -> HospitalBed
+        359 -> HospitalCross
+        360 -> HotAirBalloon
+        361 -> Hotel
+        362 -> Hourglass
+        363 -> IceCream
+        364 -> IcePop
+        365 -> IdBadge
+        366 -> IdCard
+        367 -> Igloo
+        368 -> Image
+        369 -> ImageOff
+        370 -> ImagePlus
+        371 -> ImageSparkle
+        372 -> Images
+        373 -> Inbox
+        374 -> InboxArrowDown
+        375 -> Indent
+        376 -> Info
+        377 -> Inspect
+        378 -> Invoice
+        379 -> Iron
+        380 -> Italic
+        381 -> Joystick
+        382 -> Jukebox
+        383 -> Kanban
+        384 -> Kettle
+        385 -> Kettlebell
+        386 -> Key
+        387 -> KeyCard
+        388 -> Keyboard
+        389 -> Ladder
+        390 -> Lamp
+        391 -> Landmark
+        392 -> Lantern
+        393 -> Laptop
+        394 -> Laugh
+        395 -> Layers
+        396 -> LayoutDashboard
+        397 -> LayoutGrid
+        398 -> LayoutList
+        399 -> LayoutTemplate
+        400 -> Leaf
+        401 -> Library
+        402 -> Lifebuoy
+        403 -> LightSwitch
+        404 -> Lightbulb
+        405 -> Lighthouse
+        406 -> Link
+        407 -> Lipstick
+        408 -> List
+        409 -> ListChecks
+        410 -> ListOrdered
+        411 -> ListTodo
+        412 -> Live
+        413 -> Loader
+        414 -> LocationArrow
+        415 -> Lock
+        416 -> LockKeyhole
+        417 -> LockKeyholeOpen
+        418 -> LockOpen
+        419 -> LogIn
+        420 -> LogOut
+        421 -> Luggage
+        422 -> Magnet
+        423 -> Mail
+        424 -> MailCheck
+        425 -> MailPlus
+        426 -> Mailbox
+        427 -> Mails
+        428 -> Map
+        429 -> MapPin
+        430 -> MapPinCheck
+        431 -> MapPinPlus
+        432 -> MapPinned
+        433 -> Maximize
+        434 -> Medal
+        435 -> Megaphone
+        436 -> MegaphoneOff
+        437 -> Meh
+        438 -> MemoryStick
+        439 -> Menu
+        440 -> MessageCircle
+        441 -> MessageCircleHeart
+        442 -> MessageSquare
+        443 -> MessageSquarePlus
+        444 -> MessagesSquare
+        445 -> Metronome
+        446 -> Mic
+        447 -> MicVocal
+        448 -> Microwave
+        449 -> Milk
+        450 -> Minimize
+        451 -> Mirror
+        452 -> Modem
+        453 -> Monitor
+        454 -> MonitorCheck
+        455 -> MonitorPlay
+        456 -> MonitorSmartphone
+        457 -> Moon
+        458 -> MoonStar
+        459 -> MoreHorizontal
+        460 -> Motorcycle
+        461 -> Mountain
+        462 -> Mouse
+        463 -> MousePointerClick
+        464 -> Move
+        465 -> Muffin
+        466 -> Mug
+        467 -> Museum
+        468 -> Mushroom
+        469 -> Music
+        470 -> Music2
+        471 -> MusicLibrary
+        472 -> MusicPlayer
+        473 -> Nail
+        474 -> NailPolish
+        475 -> Navigation
+        476 -> Network
+        477 -> Newspaper
+        478 -> Nfc
+        479 -> Noodles
+        480 -> Notebook
+        481 -> NotebookPen
+        482 -> Notepad
+        483 -> NutBolt
+        484 -> OctagonAlert
+        485 -> OctagonX
+        486 -> OfficeChair
+        487 -> Orbit
+        488 -> Outdent
+        489 -> Oven
+        490 -> Package
+        491 -> PaintBucket
+        492 -> PaintRoller
+        493 -> Paintbrush
+        494 -> Pancake
+        495 -> PanelBottom
+        496 -> PanelLeftClose
+        497 -> PanelRight
+        498 -> PaperShredder
+        499 -> Parking
+        500 -> PartyPopper
+        501 -> Passkey
+        502 -> Passport
+        503 -> Password
+        504 -> Pause
+        505 -> Paw
+        506 -> Pen
+        507 -> PenTool
+        508 -> Pencil
+        509 -> Percent
+        510 -> Perfume
+        511 -> PersonStanding
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk2(index: Int): KubaiIconData = when (index) {
-        512 -> PhoneVibrate
-        513 -> PhotoFrame
-        514 -> Pi
-        515 -> Piano
-        516 -> PictureInPicture
-        517 -> PiggyBank
-        518 -> Pilcrow
-        519 -> Pill
-        520 -> Pills
-        521 -> Pin
-        522 -> Pipette
-        523 -> Pizza
-        524 -> Plane
-        525 -> PlaneLanding
-        526 -> PlaneTakeoff
-        527 -> Planet
-        528 -> Plant
-        529 -> Play
-        530 -> PlayPause
-        531 -> PlayingCards
-        532 -> Playlist
-        533 -> Plug
-        534 -> PlusSquare
-        535 -> Podcast
-        536 -> Podium
-        537 -> Polaroid
-        538 -> PoliceCar
-        539 -> Popcorn
-        540 -> Power
-        541 -> PowerBank
-        542 -> Presentation
-        543 -> Printer
-        544 -> Printer3d
-        545 -> Projector
-        546 -> ProjectorScreen
-        547 -> Puzzle
-        548 -> Pyramid
-        549 -> QrCode
-        550 -> Quote
-        551 -> Rabbit
-        552 -> Radar
-        553 -> Radiation
-        554 -> Radio
-        555 -> RadioTower
-        556 -> Rainbow
-        557 -> Receipt
-        558 -> Redo
-        559 -> Regex
-        560 -> Remote
-        561 -> RemoveFormatting
-        562 -> Repeat
-        563 -> Repeat1
-        564 -> Reply
-        565 -> RetroComputer
-        566 -> Rewind
-        567 -> Road
-        568 -> Rocket
-        569 -> RollingPin
-        570 -> RotaryPhone
-        571 -> RotateCcw
-        572 -> RotateCw
-        573 -> Route
-        574 -> Router
-        575 -> Rows
-        576 -> Rss
-        577 -> Ruler
-        578 -> Sailboat
-        579 -> Salad
-        580 -> SaltShaker
-        581 -> Save
-        582 -> Saw
-        583 -> Scale
-        584 -> ScanBarcode
-        585 -> ScanFace
-        586 -> ScanQr
-        587 -> ScanText
-        588 -> Scanner
-        589 -> School
-        590 -> SchoolBell
-        591 -> Scissors
-        592 -> Scooter
-        593 -> ScreenShare
-        594 -> Screwdriver
-        595 -> Scroll
-        596 -> SdCard
-        597 -> Search
-        598 -> SearchSparkle
-        599 -> Send
-        600 -> SendHorizontal
-        601 -> Server
-        602 -> ServerRack
-        603 -> Settings
-        604 -> Shapes
-        605 -> Share
-        606 -> Share2
-        607 -> Shield
-        608 -> ShieldAlert
-        609 -> ShieldOff
-        610 -> ShieldPlus
-        611 -> ShieldUser
-        612 -> ShieldX
-        613 -> Ship
-        614 -> ShipWheel
-        615 -> Shirt
-        616 -> ShoppingBag
-        617 -> ShoppingCart
-        618 -> ShoppingCartCheck
-        619 -> ShoppingCartPlus
-        620 -> Shortcut
-        621 -> Shovel
-        622 -> Shower
-        623 -> Shuffle
-        624 -> Sidebar
-        625 -> Sigma
-        626 -> Signal
-        627 -> Signature
-        628 -> Signpost
-        629 -> SimCard
-        630 -> Siren
-        631 -> Sitemap
-        632 -> Skateboard
-        633 -> SkipBack
-        634 -> SkipForward
-        635 -> Sliders
-        636 -> SlidersVertical
-        637 -> Slideshow
-        638 -> SmartBulb
-        639 -> Smartphone
-        640 -> SmartphoneCharging
-        641 -> Smile
-        642 -> Snowflake
-        643 -> Snowman
-        644 -> Soap
-        645 -> SoccerBall
-        646 -> Socket
-        647 -> Sofa
-        648 -> Sort
-        649 -> Soup
-        650 -> Sparkle
-        651 -> Sparkles
-        652 -> Spatula
-        653 -> Speaker
-        654 -> SpellCheck
-        655 -> SpiritLevel
-        656 -> SplitView
-        657 -> SprayCan
-        658 -> Sprout
-        659 -> SquareArrowDown
-        660 -> SquareArrowLeft
-        661 -> SquareArrowRight
-        662 -> SquareArrowUp
-        663 -> SquareArrowUpRight
-        664 -> SquareDot
-        665 -> SquareMinus
-        666 -> SquarePen
-        667 -> SquarePlay
-        668 -> SquareX
-        669 -> StandingDesk
-        670 -> Star
-        671 -> StarCircle
-        672 -> StarHalf
-        673 -> SteeringWheel
-        674 -> Stethoscope
-        675 -> Sticker
-        676 -> StickyNote
-        677 -> StickyNotes
-        678 -> Stop
-        679 -> Stopwatch
-        680 -> Store
-        681 -> Strawberry
-        682 -> StreetLamp
-        683 -> Strikethrough
-        684 -> Stylus
-        685 -> Submarine
-        686 -> Subtitles
-        687 -> Subway
-        688 -> Sun
-        689 -> Sunrise
-        690 -> Sunset
-        691 -> Superscript
-        692 -> Sync
-        693 -> Syringe
-        694 -> Table
-        695 -> TableOfContents
-        696 -> Tablet
-        697 -> TabletSmartphone
-        698 -> Tag
-        699 -> Tags
-        700 -> TapeMeasure
-        701 -> Target
-        702 -> Taxi
-        703 -> Telescope
-        704 -> TennisBall
-        705 -> Tent
-        706 -> Terminal
-        707 -> TestTube
-        708 -> TestTubes
-        709 -> TextCursor
-        710 -> TextQuote
-        711 -> TextSize
-        712 -> Thermometer
-        713 -> Thermos
-        714 -> Ticket
-        715 -> Tickets
-        716 -> Timer
-        717 -> TimerOff
-        718 -> Toaster
-        719 -> Toggle
-        720 -> Toilet
-        721 -> TollBooth
-        722 -> Toolbox
-        723 -> Toothbrush
-        724 -> Tornado
-        725 -> ToyRobot
-        726 -> Tractor
-        727 -> TrafficCone
-        728 -> TrafficLight
-        729 -> Trailer
-        730 -> Train
-        731 -> Tram
-        732 -> Trash
-        733 -> Tree
-        734 -> TreePine
-        735 -> Trees
-        736 -> TrendingDown
-        737 -> TrendingUp
-        738 -> TriangleAlert
-        739 -> TriangleRuler
-        740 -> Trophy
-        741 -> Truck
-        742 -> Turntable
-        743 -> Tv
-        744 -> Type
-        745 -> Typewriter
-        746 -> Ufo
-        747 -> Umbrella
-        748 -> Underline
-        749 -> Undo
-        750 -> Unlink
-        751 -> Upload
-        752 -> Usb
-        753 -> User
-        754 -> UserCheck
-        755 -> UserGroup
-        756 -> UserMinus
-        757 -> UserRound
-        758 -> Users
-        759 -> UsersRound
-        760 -> Utensils
-        761 -> Van
-        762 -> Variable
-        763 -> Vault
-        764 -> Video
-        765 -> VideoCall
-        766 -> VideoLibrary
-        767 -> VideoOff
+        512 -> Phone
+        513 -> PhoneCall
+        514 -> PhoneIncoming
+        515 -> PhoneOff
+        516 -> PhoneOutgoing
+        517 -> PhoneVibrate
+        518 -> PhotoFrame
+        519 -> Pi
+        520 -> Piano
+        521 -> PictureInPicture
+        522 -> PiggyBank
+        523 -> Pilcrow
+        524 -> Pill
+        525 -> Pills
+        526 -> Pin
+        527 -> Pipette
+        528 -> Pizza
+        529 -> Plane
+        530 -> PlaneLanding
+        531 -> PlaneTakeoff
+        532 -> Planet
+        533 -> Plant
+        534 -> Play
+        535 -> PlayPause
+        536 -> PlayingCards
+        537 -> Playlist
+        538 -> Plug
+        539 -> PlusSquare
+        540 -> Podcast
+        541 -> Podium
+        542 -> Polaroid
+        543 -> PoliceCar
+        544 -> Popcorn
+        545 -> Power
+        546 -> PowerBank
+        547 -> Presentation
+        548 -> Printer
+        549 -> Printer3d
+        550 -> Projector
+        551 -> ProjectorScreen
+        552 -> Puzzle
+        553 -> Pyramid
+        554 -> QrCode
+        555 -> Quote
+        556 -> Rabbit
+        557 -> Radar
+        558 -> Radiation
+        559 -> Radio
+        560 -> RadioTower
+        561 -> Rainbow
+        562 -> Receipt
+        563 -> Redo
+        564 -> Regex
+        565 -> Remote
+        566 -> RemoveFormatting
+        567 -> Repeat
+        568 -> Repeat1
+        569 -> Reply
+        570 -> RetroComputer
+        571 -> Rewind
+        572 -> RingLight
+        573 -> Road
+        574 -> Rocket
+        575 -> RollingPin
+        576 -> RotaryPhone
+        577 -> RotateCcw
+        578 -> RotateCw
+        579 -> Route
+        580 -> Router
+        581 -> Rows
+        582 -> Rss
+        583 -> Ruler
+        584 -> Sailboat
+        585 -> Salad
+        586 -> SaltShaker
+        587 -> Save
+        588 -> Saw
+        589 -> Scale
+        590 -> ScanBarcode
+        591 -> ScanFace
+        592 -> ScanQr
+        593 -> ScanText
+        594 -> Scanner
+        595 -> School
+        596 -> SchoolBell
+        597 -> Scissors
+        598 -> Scooter
+        599 -> ScreenShare
+        600 -> Screwdriver
+        601 -> Scroll
+        602 -> SdCard
+        603 -> Search
+        604 -> SearchSparkle
+        605 -> Send
+        606 -> SendHorizontal
+        607 -> Server
+        608 -> ServerRack
+        609 -> Settings
+        610 -> Shapes
+        611 -> Share
+        612 -> Share2
+        613 -> Shield
+        614 -> ShieldAlert
+        615 -> ShieldOff
+        616 -> ShieldPlus
+        617 -> ShieldUser
+        618 -> ShieldX
+        619 -> Ship
+        620 -> ShipWheel
+        621 -> Shirt
+        622 -> ShoppingBag
+        623 -> ShoppingCart
+        624 -> ShoppingCartCheck
+        625 -> ShoppingCartPlus
+        626 -> Shortcut
+        627 -> Shovel
+        628 -> Shower
+        629 -> Shuffle
+        630 -> Sidebar
+        631 -> Sigma
+        632 -> Signal
+        633 -> Signature
+        634 -> Signpost
+        635 -> SimCard
+        636 -> Siren
+        637 -> Sitemap
+        638 -> Skateboard
+        639 -> SkipBack
+        640 -> SkipForward
+        641 -> Sliders
+        642 -> SlidersVertical
+        643 -> Slideshow
+        644 -> SmartBulb
+        645 -> Smartphone
+        646 -> SmartphoneCharging
+        647 -> Smile
+        648 -> Snowflake
+        649 -> Snowman
+        650 -> Soap
+        651 -> SoccerBall
+        652 -> Socket
+        653 -> Sofa
+        654 -> Sort
+        655 -> Soup
+        656 -> Sparkle
+        657 -> Sparkles
+        658 -> Spatula
+        659 -> Speaker
+        660 -> SpellCheck
+        661 -> SpiritLevel
+        662 -> SplitView
+        663 -> SprayCan
+        664 -> Sprout
+        665 -> SquareArrowDown
+        666 -> SquareArrowLeft
+        667 -> SquareArrowRight
+        668 -> SquareArrowUp
+        669 -> SquareArrowUpRight
+        670 -> SquareDot
+        671 -> SquareMinus
+        672 -> SquarePen
+        673 -> SquarePlay
+        674 -> SquareX
+        675 -> StandingDesk
+        676 -> Star
+        677 -> StarCircle
+        678 -> StarHalf
+        679 -> SteeringWheel
+        680 -> Stethoscope
+        681 -> Sticker
+        682 -> StickyNote
+        683 -> StickyNotes
+        684 -> Stop
+        685 -> Stopwatch
+        686 -> Store
+        687 -> Strawberry
+        688 -> StreetLamp
+        689 -> Strikethrough
+        690 -> Stylus
+        691 -> Submarine
+        692 -> Subtitles
+        693 -> Subway
+        694 -> Sun
+        695 -> Sunrise
+        696 -> Sunset
+        697 -> Superscript
+        698 -> Sync
+        699 -> Syringe
+        700 -> Table
+        701 -> TableOfContents
+        702 -> Tablet
+        703 -> TabletSmartphone
+        704 -> Tag
+        705 -> Tags
+        706 -> TapeMeasure
+        707 -> Target
+        708 -> Taxi
+        709 -> Telescope
+        710 -> TennisBall
+        711 -> Tent
+        712 -> Terminal
+        713 -> TestTube
+        714 -> TestTubes
+        715 -> TextCursor
+        716 -> TextQuote
+        717 -> TextSize
+        718 -> Thermometer
+        719 -> Thermos
+        720 -> Ticket
+        721 -> Tickets
+        722 -> Timer
+        723 -> TimerOff
+        724 -> Toaster
+        725 -> Toggle
+        726 -> Toilet
+        727 -> TollBooth
+        728 -> Toolbox
+        729 -> Toothbrush
+        730 -> Tornado
+        731 -> ToyRobot
+        732 -> Tractor
+        733 -> TrafficCone
+        734 -> TrafficLight
+        735 -> Trailer
+        736 -> Train
+        737 -> Tram
+        738 -> Trash
+        739 -> Tree
+        740 -> TreePine
+        741 -> Trees
+        742 -> TrendingDown
+        743 -> TrendingUp
+        744 -> TriangleAlert
+        745 -> TriangleRuler
+        746 -> Trophy
+        747 -> Truck
+        748 -> Turntable
+        749 -> Tv
+        750 -> Type
+        751 -> Typewriter
+        752 -> Ufo
+        753 -> Umbrella
+        754 -> Underline
+        755 -> Undo
+        756 -> Unlink
+        757 -> Upload
+        758 -> Usb
+        759 -> User
+        760 -> UserCheck
+        761 -> UserGroup
+        762 -> UserMinus
+        763 -> UserRound
+        764 -> Users
+        765 -> UsersRound
+        766 -> Utensils
+        767 -> Van
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk3(index: Int): KubaiIconData = when (index) {
-        768 -> Vinyl
-        769 -> Volcano
-        770 -> Volume
-        771 -> Volume1
-        772 -> VolumeX
-        773 -> Vote
-        774 -> VrHeadset
-        775 -> WalkieTalkie
-        776 -> Wallet
-        777 -> Wand
-        778 -> Wardrobe
-        779 -> Warehouse
-        780 -> WashingMachine
-        781 -> Watch
-        782 -> Waves
-        783 -> Waypoints
-        784 -> Webcam
-        785 -> WeightScale
-        786 -> Wheelchair
-        787 -> Whiteboard
-        788 -> Wifi
-        789 -> WifiOff
-        790 -> Wind
-        791 -> WindTurbine
-        792 -> WindowFrame
-        793 -> Wine
-        794 -> WirelessCharger
-        795 -> Workflow
-        796 -> WrapText
-        797 -> Wrench
-        798 -> Wristwatch
-        799 -> Zap
-        800 -> ZoomIn
-        801 -> ZoomOut
+        768 -> Variable
+        769 -> Vault
+        770 -> Video
+        771 -> VideoCall
+        772 -> VideoLibrary
+        773 -> VideoOff
+        774 -> Vinyl
+        775 -> Volcano
+        776 -> Volume
+        777 -> Volume1
+        778 -> VolumeX
+        779 -> Vote
+        780 -> VrHeadset
+        781 -> WalkieTalkie
+        782 -> Wallet
+        783 -> Wand
+        784 -> Wardrobe
+        785 -> Warehouse
+        786 -> WashingMachine
+        787 -> Watch
+        788 -> Waves
+        789 -> Waypoints
+        790 -> Webcam
+        791 -> WeightScale
+        792 -> Wheelchair
+        793 -> Whiteboard
+        794 -> Wifi
+        795 -> WifiOff
+        796 -> Wind
+        797 -> WindTurbine
+        798 -> WindowFrame
+        799 -> Wine
+        800 -> WirelessCharger
+        801 -> Workflow
+        802 -> WrapText
+        803 -> Wrench
+        804 -> Wristwatch
+        805 -> Zap
+        806 -> ZoomIn
+        807 -> ZoomOut
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 }
