@@ -17,7 +17,10 @@ concurrency:
 jobs:
   # Decides from the changed files how much of the suite below has to run.
   plan:
-    if: github.event.deleted != true
+    # The sync workflow verifies its own branch gate by gate before opening the pull
+    # request, so a run here would repeat that work — and, coming from the bot, it would
+    # only sit waiting for a maintainer's approval.
+    if: github.event.deleted != true && !startsWith(github.head_ref || '', 'sync/upstream-')
     name: Plan
     runs-on: ubuntu-latest
     permissions:

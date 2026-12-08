@@ -198,6 +198,7 @@ jobs:
 
           if [ "${{ steps.gates.outputs.auto_merge }}" = "true" ]; then
             gh pr merge "$PR_URL" --squash --match-head-commit "$(git rev-parse HEAD)"
+            git push origin --delete "$BRANCH" || echo "Branch $BRANCH already removed"
             # A merge made with GITHUB_TOKEN does not start CI. The merged commit is released
             # as is when it holds exactly the files verified above; if main moved in the
             # meantime, CI verifies the combination instead.
