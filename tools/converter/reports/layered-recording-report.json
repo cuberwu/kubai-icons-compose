@@ -5,14 +5,14 @@
     "sampleMoments": 129
   },
   "summary": {
-    "totalIcons": 3105,
+    "totalIcons": 3127,
     "tapIcons": 5,
-    "totalTracks": 6260,
-    "storedTracks": 6260,
+    "totalTracks": 6304,
+    "storedTracks": 6304,
     "reversibleTracks": 0,
     "totalBreakpoints": 639,
     "maxSampleCount": 98,
-    "avgSampleCount": 15.6,
+    "avgSampleCount": 15.62,
     "maxShapeError": 0.04,
     "maxOpacityError": 0.01,
     "allWithinTolerance": true
@@ -3632,6 +3632,114 @@
           "sampleCount": 8,
           "breakpointCount": 0,
           "maxShapeError": 0.0301,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "barber-pole",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0364,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0364,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "barber-pole-check",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 18,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "barber-pole-clock",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 22,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0366,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 21,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0347,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "barber-pole-heart",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0364,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0364,
           "maxOpacityError": 0
         }
       ]
@@ -21012,6 +21120,114 @@
       ]
     },
     {
+      "name": "cream-jar",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 14,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0392,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0304,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "cream-jar-check",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 20,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "cream-jar-heart",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 14,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0392,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0304,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "cream-jar-plus",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 14,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0392,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0304,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "credit-card",
       "tap": false,
       "channelCount": 2,
@@ -37428,6 +37644,87 @@
       ]
     },
     {
+      "name": "hair-clipper",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0292,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 14,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0351,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "hair-clipper-check",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 21,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 28,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "hair-clipper-plus",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0292,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 14,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0351,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "hair-dryer",
       "tap": false,
       "channelCount": 3,
@@ -47792,6 +48089,114 @@
           "breakpointCount": 0,
           "maxShapeError": 0.033,
           "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "makeup-brush",
+      "tap": false,
+      "channelCount": 3,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 34,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0391,
+          "maxOpacityError": 0.0095
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 11,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0257,
+          "maxOpacityError": 0.0085
+        }
+      ]
+    },
+    {
+      "name": "makeup-brush-check",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 35,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0.004
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0.0064
+        }
+      ]
+    },
+    {
+      "name": "makeup-brush-heart",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 34,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0391,
+          "maxOpacityError": 0.0095
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 11,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0257,
+          "maxOpacityError": 0.0085
+        }
+      ]
+    },
+    {
+      "name": "makeup-brush-plus",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 34,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0391,
+          "maxOpacityError": 0.0095
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 11,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0257,
+          "maxOpacityError": 0.0085
         }
       ]
     },
@@ -60972,6 +61377,87 @@
       ]
     },
     {
+      "name": "pump-bottle",
+      "tap": false,
+      "channelCount": 3,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0303,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0371,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "pump-bottle-check",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 22,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 26,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0343,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "pump-bottle-plus",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0303,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0371,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "puzzle",
       "tap": false,
       "channelCount": 2,
@@ -72118,6 +72604,114 @@
           "sampleCount": 9,
           "breakpointCount": 0,
           "maxShapeError": 0.0397,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "stone-stack",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0345,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "stone-stack-check",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 27,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "stone-stack-heart",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0345,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.029,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "stone-stack-plus",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0345,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 5,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0334,
           "maxOpacityError": 0
         }
       ]
