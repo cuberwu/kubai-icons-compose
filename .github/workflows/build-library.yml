@@ -1,0 +1,193 @@
+name: Build platform libraries
+
+on:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      release_version:
+        required: true
+        type: string
+
+concurrency:
+  group: kubai-maven-${{ inputs.release_version || github.run_id }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      revision: ${{ steps.plan.outputs.revision }}
+      deployment_id: ${{ steps.plan.outputs.deployment_id }}
+      deployment_name: ${{ steps.plan.outputs.deployment_name }}
+    steps:
+      - uses: actions/checkout@v4
+        if: inputs.release_version
+        with:
+          fetch-depth: 0
+      - name: Check version, existing tags and Maven Central
+        if: inputs.release_version
+        id: plan
+        env:
+          RELEASE_VERSION: ${{ inputs.release_version }}
+          MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+        run: node tools/release/plan.mjs
+      - name: Select unsigned preview
+        if: ${{ !inputs.release_version }}
+        run: echo 'Building an unsigned Maven repository for inspection.'
+
+  build:
+    needs: prepare
+    if: ${{ !inputs.release_version || needs.prepare.outputs.mode == 'build' }}
+    name: ${{ matrix.platform }}
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: Linux desktop
+            runner: ubuntu-24.04
+          - platform: macOS desktop and iOS
+            runner: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - name: Build and test the desktop library on Linux
+        if: runner.os == 'Linux'
+        run: xvfb-run -a ./gradlew desktopJar :kubai-icons-core:desktopTest
+
+      - name: Test on macOS and the iOS simulator
+        if: runner.os == 'macOS'
+        env:
+          DEVELOPER_DIR: /Applications/Xcode_26.4.app/Contents/Developer
+        run: |
+          ./gradlew --no-parallel --max-workers=2 \
+            :kubai-icons-core:desktopTest \
+            :kubai-icons-core:iosSimulatorArm64Test
+
+      - name: Assemble Maven repository
+        if: runner.os == 'macOS'
+        env:
+          DEVELOPER_DIR: /Applications/Xcode_26.4.app/Contents/Developer
+          KUBAI_PUBLISHING_URL: file://${{ runner.temp }}/kubai-maven
+          RELEASE_VERSION: ${{ inputs.release_version }}
+          SIGNING_IN_MEMORY_KEY: ${{ inputs.release_version && secrets.SIGNING_IN_MEMORY_KEY || '' }}
+          SIGNING_IN_MEMORY_KEY_PASSWORD: ${{ inputs.release_version && secrets.SIGNING_IN_MEMORY_KEY_PASSWORD || '' }}
+        run: |
+          if [[ -n "$RELEASE_VERSION" ]]; then
+            : "${SIGNING_IN_MEMORY_KEY:?Configure the GPG signing key in Actions secrets}"
+          fi
+          ./gradlew --no-daemon --no-parallel --max-workers=2 publishAllPublicationsToMavenCentralStagingRepository
+
+      - name: Upload Maven repository
+        if: runner.os == 'macOS'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kubai-icons-maven
+          path: ${{ runner.temp }}/kubai-maven/
+          if-no-files-found: error
+          overwrite: true
+
+  publish:
+    name: Submit release to Maven Central
+    needs: [prepare, build]
+    if: inputs.release_version
+    runs-on: ubuntu-24.04
+    outputs:
+      deployment_id: ${{ steps.upload.outputs.deployment_id }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: kubai-icons-maven
+          path: repository
+
+      - name: Bundle versioned Maven files
+        working-directory: repository
+        run: zip -qr "$RUNNER_TEMP/central.zip" . -x '*/maven-metadata.xml*'
+
+      - name: Upload for automatic publication
+        id: upload
+        env:
+          DEPLOYMENT_NAME: ${{ needs.prepare.outputs.deployment_name }}
+          MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+        run: |
+          : "${MAVEN_CENTRAL_USERNAME:?Missing Portal token username}" "${MAVEN_CENTRAL_PASSWORD:?Missing Portal token password}"
+          token=$(printf '%s:%s' "$MAVEN_CENTRAL_USERNAME" "$MAVEN_CENTRAL_PASSWORD" | base64 -w0)
+          echo "::add-mask::$token"
+          if ! curl --fail-with-body --silent --show-error --output "$RUNNER_TEMP/central-response" \
+            --header "Authorization: Bearer $token" \
+            --form "bundle=@$RUNNER_TEMP/central.zip;type=application/octet-stream" \
+            "https://central.sonatype.com/api/v1/publisher/upload?publishingType=AUTOMATIC&name=$DEPLOYMENT_NAME"; then
+            cat "$RUNNER_TEMP/central-response" >&2
+            exit 1
+          fi
+          deployment_id=$(cat "$RUNNER_TEMP/central-response")
+          echo "Central deployment: $deployment_id"
+          echo "deployment_id=$deployment_id" >> "$GITHUB_OUTPUT"
+
+  status:
+    name: Verify Maven Central publication
+    needs: [prepare, publish]
+    if: ${{ !cancelled() && (needs.publish.result == 'success' || needs.prepare.outputs.mode == 'resume') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Wait for publication
+        env:
+          DEPLOYMENT_ID: ${{ needs.publish.outputs.deployment_id || needs.prepare.outputs.deployment_id }}
+          MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+        run: |
+          token=$(printf '%s:%s' "$MAVEN_CENTRAL_USERNAME" "$MAVEN_CENTRAL_PASSWORD" | base64 -w0)
+          echo "::add-mask::$token"
+          while true; do
+            result=$(curl --fail-with-body --silent --show-error --retry 4 \
+              --header "Authorization: Bearer $token" --request POST \
+              "https://central.sonatype.com/api/v1/publisher/status?id=$DEPLOYMENT_ID")
+            state=$(jq -er '.deploymentState' <<< "$result")
+            echo "$DEPLOYMENT_ID: $state"
+            case "$state" in
+              PUBLISHED) exit 0 ;;
+              PENDING|VALIDATING|VALIDATED|PUBLISHING) sleep 30 ;;
+              *) jq . <<< "$result"; exit 1 ;;
+            esac
+          done
+
+  tag:
+    name: Tag the published commit
+    needs: [prepare, status]
+    if: ${{ !cancelled() && needs.status.result == 'success' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Record the published version
+        env:
+          VERSION: ${{ inputs.release_version }}
+          REVISION: ${{ needs.prepare.outputs.revision }}
+        run: |
+          tag="v$VERSION"
+          if git show-ref --verify --quiet "refs/tags/$tag"; then
+            test "$(git rev-parse "$tag^{commit}")" = "$REVISION"
+          else
+            git tag "$tag" "$REVISION"
+            git push origin "refs/tags/$tag"
+          fi

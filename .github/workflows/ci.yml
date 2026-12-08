@@ -1,0 +1,113 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    if: github.event.deleted != true
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    name: Build, Checks & Parity (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    steps:
+      - name: Checkout repository with upstream submodule
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Read the library version
+        id: version
+        shell: bash
+        run: |
+          version=$(sed -n 's/^kubaiIconsVersion=//p' gradle.properties)
+          echo "version=${version:?Missing kubaiIconsVersion}" >> "$GITHUB_OUTPUT"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tools/parity/package-lock.json
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - name: Install parity tool dependencies
+        working-directory: tools/parity
+        run: npm ci
+
+      - name: Build all targets, run unit tests & publishToMavenLocal
+        shell: bash
+        run: ./gradlew build publishToMavenLocal :kubai-icons-core:desktopTest :kubai-icons-core:testDebugUnitTest --console=plain
+
+      - name: Run structural checks (A2, A3, A5, A6, A16, A17, A20, A24)
+        run: node tools/checks/src/run-all.mjs
+
+      - name: Run converter unit tests
+        shell: bash
+        run: |
+          node tools/converter/src/svg-sanitize.test.mjs
+          node tools/converter/src/converter-failure.test.mjs
+
+      - name: Verify converter determinism (A4)
+        run: node tools/checks/src/check-a4-determinism.mjs --check-git-diff
+
+      - name: Verify five-gate sync evaluator (A23)
+        run: node tools/sync/src/verify-a23-gates.mjs
+
+      - name: Verify release APK tree-shaking (A7)
+        run: node tools/checks/src/check-a7-tree-shaking.mjs
+
+      - name: Verify parity fault detection (A22)
+        run: node tools/parity/src/verify-a22-fault.mjs
+
+      - name: Install fonts for Linux layered parity
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fontconfig fonts-noto-cjk
+
+      - name: Run fidelity parity checks (A8–A15, A18, A26)
+        shell: bash
+        run: |
+          node tools/parity/src/cli.mjs --style duotone
+          node tools/parity/src/cli.mjs --style duotone-motion
+          node tools/parity/src/cli.mjs --style line
+          node tools/parity/src/cli.mjs --style component
+          node tools/parity/src/cli.mjs --style layered
+
+  release:
+    needs: verify
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || (github.event_name == 'push' && github.ref_type == 'tag'))
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build-library.yml
+    with:
+      release_version: ${{ needs.verify.outputs.version }}
+    secrets: inherit

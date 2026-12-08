@@ -1,0 +1,3 @@
+[submodule "upstream/kubai-icons"]
+	path = upstream/kubai-icons
+	url = https://github.com/kubai087/kubai-icons.git

@@ -1,0 +1,228 @@
+name: Sync Upstream Kubai Icons
+
+on:
+  schedule:
+    # Monday 08:00 in Beijing (00:00 UTC)
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+    inputs:
+      upstream_ref:
+        description: 'Optional upstream branch, tag, or commit SHA (defaults to the upstream default branch)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream-kubai-icons
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    name: Sync upstream & evaluate 5 conditional auto-merge gates
+    runs-on: ubuntu-latest
+    outputs:
+      merged: ${{ steps.pull_request.outputs.merged }}
+
+    steps:
+      - name: Checkout repository with upstream submodule
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tools/parity/package-lock.json
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - name: Install parity tool dependencies
+        working-directory: tools/parity
+        run: npm ci
+
+      - name: Capture baseline manifests and public API snapshot
+        shell: bash
+        run: |
+          rm -rf .tmp
+          mkdir -p .tmp/baseline-manifests
+          cp tools/converter/manifests/*.json .tmp/baseline-manifests/
+          node tools/sync/src/public-api.mjs --out .tmp/baseline-api.json
+
+      - name: Update upstream/kubai-icons submodule
+        id: update_submodule
+        shell: bash
+        working-directory: upstream/kubai-icons
+        env:
+          UPSTREAM_REF: ${{ inputs.upstream_ref }}
+        run: |
+          OLD_SHA="$(git rev-parse HEAD)"
+          TARGET_REF="${UPSTREAM_REF:-HEAD}"
+          case "$TARGET_REF" in
+            refs/remotes/origin/*) TARGET_REF="refs/heads/${TARGET_REF#refs/remotes/origin/}" ;;
+            origin/*) TARGET_REF="refs/heads/${TARGET_REF#origin/}" ;;
+          esac
+          if [[ "$TARGET_REF" == -* ]] || ! git check-ref-format "refs/requested/$TARGET_REF"; then
+            echo "Invalid upstream ref" >&2
+            exit 1
+          fi
+          git fetch --no-tags --no-recurse-submodules origin "$TARGET_REF"
+          NEW_SHA="$(git rev-parse --verify 'FETCH_HEAD^{commit}')"
+          git checkout --detach "$NEW_SHA"
+          echo "old_sha=$OLD_SHA" >> "$GITHUB_OUTPUT"
+          echo "new_sha=$NEW_SHA" >> "$GITHUB_OUTPUT"
+          echo "short_sha=${NEW_SHA:0:8}" >> "$GITHUB_OUTPUT"
+          if [ "$OLD_SHA" = "$NEW_SHA" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Regenerate all 3 icon data packages, manifests & layered recording report
+        if: steps.update_submodule.outputs.changed == 'true'
+        run: |
+          node tools/sync/src/sync-version.mjs
+          node tools/converter/src/cli.mjs
+
+      - name: Run structural checks and determinism verification
+        if: steps.update_submodule.outputs.changed == 'true'
+        id: structural_checks
+        continue-on-error: true
+        run: |
+          node tools/checks/src/run-all.mjs
+          node tools/checks/src/check-a4-determinism.mjs
+
+      - name: Build enabled targets and run unit tests (Gate 3)
+        if: steps.update_submodule.outputs.changed == 'true'
+        id: build_tests
+        continue-on-error: true
+        shell: bash
+        run: ./gradlew build publishToMavenLocal :kubai-icons-core:desktopTest :kubai-icons-core:testDebugUnitTest --console=plain
+
+      - name: Install fonts for Linux layered parity
+        if: steps.update_submodule.outputs.changed == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fontconfig fonts-noto-cjk
+
+      - name: Run full fidelity parity suite (Gate 2)
+        if: steps.update_submodule.outputs.changed == 'true'
+        id: parity_suite
+        continue-on-error: true
+        run: |
+          node tools/parity/src/cli.mjs --style duotone
+          node tools/parity/src/cli.mjs --style duotone-motion
+          node tools/parity/src/cli.mjs --style line
+          node tools/parity/src/cli.mjs --style component
+          node tools/parity/src/cli.mjs --style layered
+
+      - name: Evaluate all 5 R15 auto-merge gates
+        if: steps.update_submodule.outputs.changed == 'true'
+        id: gates
+        shell: bash
+        run: |
+          BUILD_OK="false"
+          if [ "${{ steps.build_tests.outcome }}" = "success" ] && [ "${{ steps.structural_checks.outcome }}" = "success" ]; then
+            BUILD_OK="true"
+          fi
+          PARITY_OK="false"
+          if [ "${{ steps.parity_suite.outcome }}" = "success" ]; then
+            PARITY_OK="true"
+          fi
+
+          node tools/sync/src/evaluate-gates.mjs \
+            --baseline-manifests .tmp/baseline-manifests \
+            --baseline-api .tmp/baseline-api.json \
+            --build-passed "$BUILD_OK" \
+            --parity-passed "$PARITY_OK" \
+            --json-out .tmp/gate-decision.json \
+            --report-only
+
+          AUTO_MERGE="$(node -e "console.log(JSON.parse(require('fs').readFileSync('.tmp/gate-decision.json','utf8')).autoMerge)")"
+          DECISION="$(node -e "console.log(JSON.parse(require('fs').readFileSync('.tmp/gate-decision.json','utf8')).decision)")"
+          echo "auto_merge=$AUTO_MERGE" >> "$GITHUB_OUTPUT"
+          echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
+
+      - name: Create sync pull request and apply conditional auto-merge
+        if: steps.update_submodule.outputs.changed == 'true'
+        id: pull_request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          BRANCH="sync/upstream-${{ steps.update_submodule.outputs.short_sha }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add gradle.properties README.md README.zh-CN.md
+          git add upstream/kubai-icons kubai-icons-layered kubai-icons-duotone kubai-icons-line tools/converter/manifests tools/converter/reports
+          git commit -m "chore(sync): update upstream kubai-icons to ${{ steps.update_submodule.outputs.short_sha }}"
+          git push -u origin "$BRANCH" --force-with-lease
+
+          export OLD_SHA="${{ steps.update_submodule.outputs.old_sha }}"
+          export NEW_SHA="${{ steps.update_submodule.outputs.new_sha }}"
+          node -e '
+            const fs = require("fs");
+            const d = JSON.parse(fs.readFileSync(".tmp/gate-decision.json", "utf8"));
+            const rows = d.gates.map(g => `| Gate ${g.id}: \`${g.name}\` | ${g.passed ? "PASS" : "FAIL"} | ${g.summary.replace(/\|/g, "\\|")} |`).join("\n");
+            const reasons = d.reasons.length
+              ? "\n### Manual Review Required — Blocking Reasons\n" + d.reasons.map(r => `- ${r}`).join("\n") + "\n"
+              : "\nAll 5 R15 gates passed. Eligible for automatic merge.\n";
+            const body = [
+              `## Upstream Sync: \`${process.env.OLD_SHA}\` -> \`${process.env.NEW_SHA}\``,
+              "",
+              `**Decision:** \`${d.decision}\` (\`autoMerge: ${d.autoMerge}\`)`,
+              "",
+              "| Gate | Status | Details |",
+              "|---|---|---|",
+              rows,
+              reasons,
+            ].join("\n");
+            fs.writeFileSync(".tmp/pr-body.md", body, "utf8");
+          '
+
+          PR_URL="$(gh pr list --head "$BRANCH" --base main --state open --json url --jq '.[0].url // empty')"
+          if [[ -z "$PR_URL" ]]; then
+            PR_URL="$(gh pr create \
+              --title "chore(sync): update upstream kubai-icons to ${{ steps.update_submodule.outputs.short_sha }}" \
+              --body-file .tmp/pr-body.md --base main --head "$BRANCH")"
+          else
+            gh pr edit "$PR_URL" --body-file .tmp/pr-body.md
+          fi
+          echo "Sync PR: $PR_URL"
+
+          if [ "${{ steps.gates.outputs.auto_merge }}" = "true" ]; then
+            gh pr merge "$PR_URL" --squash --match-head-commit "$(git rev-parse HEAD)"
+            echo "merged=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Auto-merge blocked (${{ steps.gates.outputs.decision }}); PR left open for human review."
+          fi
+
+  verify_merge:
+    name: Start CI on the merged branch
+    needs: sync
+    if: needs.sync.outputs.merged == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      # A merge made with GITHUB_TOKEN does not trigger a push workflow.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main
