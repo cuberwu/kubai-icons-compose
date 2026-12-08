@@ -1,0 +1,191 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # Decides from the changed files how much of the suite below has to run.
+  plan:
+    if: github.event.deleted != true
+    name: Plan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      base: ${{ steps.base.outputs.base }}
+      skip: ${{ steps.changes.outputs.skip }}
+      deep: ${{ steps.changes.outputs.deep }}
+      parity_full: ${{ steps.changes.outputs.parity_full }}
+      regen: ${{ steps.changes.outputs.regen }}
+      native: ${{ steps.changes.outputs.native }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+
+      - name: Read the library version
+        id: version
+        run: |
+          version=$(sed -n 's/^kubaiIconsVersion=//p' gradle.properties)
+          echo "version=${version:?Missing kubaiIconsVersion}" >> "$GITHUB_OUTPUT"
+
+      # A pull request is compared with its target. A push to main is compared with the
+      # last commit that passed CI there, so a commit that failed is verified again by
+      # the next push instead of slipping through. Tags and manual runs verify everything.
+      - name: Choose the revision to compare with
+        id: base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base=
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            base=$(git rev-parse 'HEAD^1')
+          elif [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/main ]]; then
+            base=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&status=success&per_page=30" \
+              --jq '[.workflow_runs[] | select(.event != "pull_request")][0].head_sha // empty')
+          fi
+          echo "Comparing with: ${base:-nothing (full run)}"
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+
+      - name: Classify the change
+        id: changes
+        run: node tools/ci/changes.mjs --base "${{ steps.base.outputs.base }}"
+
+  verify:
+    needs: plan
+    if: needs.plan.outputs.skip != 'true'
+    name: Build, checks & parity
+    runs-on: ubuntu-latest
+    env:
+      DEEP: ${{ needs.plan.outputs.deep }}
+      PARITY_FULL: ${{ needs.plan.outputs.parity_full }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+
+      - uses: ./.github/actions/setup
+
+      - name: List the changed icons
+        run: node tools/ci/changes.mjs --base "${{ needs.plan.outputs.base }}"
+
+      # Hand-written code gets the whole build (every target, lint, the sample app).
+      # A change to generated icon data only needs to compile and pass the tests.
+      - name: Build and run unit tests
+        run: |
+          if [[ "$DEEP" == true ]]; then
+            ./gradlew build --console=plain
+          else
+            ./gradlew :kubai-icons-core:desktopTest :sample:assembleDebug \
+              :kubai-icons-layered:desktopJar :kubai-icons-duotone:desktopJar :kubai-icons-line:desktopJar \
+              --console=plain
+          fi
+
+      - name: Run structural checks (A2, A3, A5, A6, A16, A17, A20, A24)
+        run: node tools/checks/src/run-all.mjs
+
+      - name: Verify the converter reproduces the committed output (A4)
+        if: needs.plan.outputs.regen == 'true'
+        run: node tools/checks/src/check-a4-determinism.mjs --against-existing
+
+      - name: Run converter unit tests
+        if: env.DEEP == 'true'
+        run: |
+          node tools/converter/src/svg-sanitize.test.mjs
+          node tools/converter/src/converter-failure.test.mjs
+
+      - name: Verify five-gate sync evaluator (A23)
+        if: env.DEEP == 'true'
+        run: node tools/sync/src/verify-a23-gates.mjs
+
+      - name: Verify release APK tree-shaking (A7)
+        if: env.DEEP == 'true'
+        run: node tools/checks/src/check-a7-tree-shaking.mjs
+
+      - name: Run fidelity parity checks (A8–A15, A18, A26)
+        env:
+          LAYERED_SHARDED: 'true'
+        run: bash tools/ci/parity.sh
+
+      # Last: it corrupts a generated icon on purpose, which invalidates the compiled module.
+      - name: Verify parity fault detection (A22)
+        if: env.DEEP == 'true'
+        run: node tools/parity/src/verify-a22-fault.mjs
+
+  # Every layered icon, split so the 800,000 frames take a quarter of the time.
+  layered:
+    needs: plan
+    if: needs.plan.outputs.parity_full == 'true'
+    name: Layered parity (${{ matrix.shard }}/4)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: ./.github/actions/setup
+
+      - run: node tools/parity/src/cli.mjs --style layered --shard ${{ matrix.shard }}/4
+
+  # The only place the runtime executes as Kotlin/Native rather than on the JVM.
+  native:
+    needs: plan
+    if: needs.plan.outputs.native == 'true'
+    name: Kotlin/Native tests (iOS simulator)
+    runs-on: macos-26
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.4.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.konan
+          key: konan-${{ runner.os }}-${{ hashFiles('gradle/libs.versions.toml') }}
+
+      - run: ./gradlew --no-parallel --max-workers=2 :kubai-icons-core:iosSimulatorArm64Test --console=plain
+
+  release:
+    needs: [plan, verify, layered, native]
+    # Skipped jobs are fine (the plan ruled them out); failed or cancelled ones are not.
+    if: >-
+      ${{ !cancelled() && needs.plan.result == 'success'
+      && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
+      && github.event_name != 'pull_request'
+      && (github.ref == 'refs/heads/main' || (github.event_name == 'push' && github.ref_type == 'tag')) }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build-library.yml
+    with:
+      release_version: ${{ needs.plan.outputs.version }}
+    secrets: inherit

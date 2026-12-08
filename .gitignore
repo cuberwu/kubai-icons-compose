@@ -1,0 +1,33 @@
+# Local Comet files and documentation
+*.comet*
+docs/
+
+/.scratch/*
+/.agents/*
+/.codex/*
+/.claude/*
+AGENTS.md
+CLAUDE.md
+DIY_PLAN.md
+
+# Gradle & Kotlin / Android build outputs
+.gradle/
+build/
+**/build/
+local.properties
+*.hprof
+*.iml
+.idea/
+.kotlin/
+captures/
+
+# Node.js
+node_modules/
+**/node_modules/
+npm-debug.log*
+
+# Parity & temporary verification artifacts
+tools/parity/out/
+tools/parity/.tmp/
+.tmp/
+

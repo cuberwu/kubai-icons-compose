@@ -1,0 +1,16 @@
+{
+  "name": "kubai-icons-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:all": "node src/run-all.mjs",
+    "check:a2": "node src/check-a2-kmp-isolation.mjs",
+    "check:a3": "node src/check-a3-upstream-license.mjs",
+    "check:a4": "node src/check-a4-determinism.mjs --check-git-diff",
+    "check:a5": "node src/check-a5-icon-manifests.mjs",
+    "check:a6": "node src/check-a6-generated-code.mjs",
+    "check:a7": "node src/check-a7-tree-shaking.mjs",
+    "check:a16-a17": "node src/check-a16-a17-component-api.mjs",
+    "check:a24": "node src/check-a24-no-filters-shadows.mjs"
+  }
+}

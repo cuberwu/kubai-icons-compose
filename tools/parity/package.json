@@ -1,0 +1,14 @@
+{
+  "name": "kubai-icons-parity",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "parity:duotone": "node src/cli.mjs --style duotone",
+    "verify:a22": "node src/verify-a22-fault.mjs",
+    "check:algos": "node src/upstream-algo-hash.mjs --check"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "pngjs": "^7.0.0"
+  }
+}
