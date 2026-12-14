@@ -5,14 +5,14 @@
     "sampleMoments": 129
   },
   "summary": {
-    "totalIcons": 3127,
+    "totalIcons": 3160,
     "tapIcons": 5,
-    "totalTracks": 6304,
-    "storedTracks": 6304,
+    "totalTracks": 6370,
+    "storedTracks": 6370,
     "reversibleTracks": 0,
     "totalBreakpoints": 639,
     "maxSampleCount": 98,
-    "avgSampleCount": 15.62,
+    "avgSampleCount": 15.63,
     "maxShapeError": 0.04,
     "maxOpacityError": 0.01,
     "allWithinTolerance": true
@@ -19176,6 +19176,87 @@
       ]
     },
     {
+      "name": "combination-lock",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 13,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0349,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 13,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "combination-lock-check",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 18,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "combination-lock-x",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0399,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 13,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "command",
       "tap": false,
       "channelCount": 2,
@@ -29463,6 +29544,33 @@
       ]
     },
     {
+      "name": "file-pdf",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 9,
+          "breakpointCount": 0,
+          "maxShapeError": 0.04,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0224,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "file-plus",
       "tap": false,
       "channelCount": 5,
@@ -32834,6 +32942,141 @@
           "breakpointCount": 0,
           "maxShapeError": 0.0336,
           "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "flashcards",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
+        }
+      ]
+    },
+    {
+      "name": "flashcards-check",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 26,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0374,
+          "maxOpacityError": 0.005
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 31,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0055
+        }
+      ]
+    },
+    {
+      "name": "flashcards-clock",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 26,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0378,
+          "maxOpacityError": 0.0055
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 26,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0037
+        }
+      ]
+    },
+    {
+      "name": "flashcards-plus",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
+        }
+      ]
+    },
+    {
+      "name": "flashcards-sparkle",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 25,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0368,
+          "maxOpacityError": 0.0057
         }
       ]
     },
@@ -43390,6 +43633,114 @@
           "sampleCount": 20,
           "breakpointCount": 0,
           "maxShapeError": 0.0385,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "key-card",
+      "tap": false,
+      "channelCount": 3,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 27,
+          "breakpointCount": 0,
+          "maxShapeError": 0.037,
+          "maxOpacityError": 0.0085
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "key-card-check",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 30,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0.0096
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "key-card-lock",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 27,
+          "breakpointCount": 0,
+          "maxShapeError": 0.037,
+          "maxOpacityError": 0.0085
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0399,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "key-card-x",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 27,
+          "breakpointCount": 0,
+          "maxShapeError": 0.037,
+          "maxOpacityError": 0.0085
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 5,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0334,
           "maxOpacityError": 0
         }
       ]
@@ -56220,6 +56571,114 @@
       ]
     },
     {
+      "name": "passkey",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "passkey-check",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 20,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0392,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 27,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0333,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "passkey-plus",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "passkey-x",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 21,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.036,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "passport",
       "tap": false,
       "channelCount": 5,
@@ -64158,6 +64617,60 @@
       ]
     },
     {
+      "name": "ruby-text",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 9,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0336,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0271,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "ruby-text-off",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0322,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "ruler",
       "tap": false,
       "channelCount": 1,
@@ -66318,6 +66831,114 @@
       ]
     },
     {
+      "name": "security-key",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0298,
+          "maxOpacityError": 0.0088
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 12,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0381,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "security-key-check",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 22,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0.0085
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "security-key-plus",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0376,
+          "maxOpacityError": 0.0088
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 12,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0381,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "security-key-x",
+      "tap": false,
+      "channelCount": 7,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 18,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0228,
+          "maxOpacityError": 0.0085
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 12,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0381,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "seed-packet",
       "tap": false,
       "channelCount": 7,
@@ -67528,6 +68149,141 @@
           "sampleCount": 12,
           "breakpointCount": 0,
           "maxShapeError": 0.037,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "shield-user",
+      "tap": false,
+      "channelCount": 3,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 9,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0309,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0255,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "shield-user-alert",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 16,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0372,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0255,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "shield-user-check",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 19,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "shield-user-lock",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 9,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0318,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0399,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "shield-user-x",
+      "tap": false,
+      "channelCount": 6,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 13,
+          "breakpointCount": 0,
+          "maxShapeError": 0.03,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 7,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -75903,6 +76659,33 @@
       ]
     },
     {
+      "name": "text-split",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 21,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0386,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 18,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0387,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "theater",
       "tap": false,
       "channelCount": 2,
@@ -81190,6 +81973,114 @@
           "sampleCount": 15,
           "breakpointCount": 0,
           "maxShapeError": 0.0309,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "vault",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0326,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0326,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "vault-check",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 18,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0394,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 24,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0324,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "vault-lock",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0326,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0326,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "vault-x",
+      "tap": false,
+      "channelCount": 4,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 17,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0375,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0326,
           "maxOpacityError": 0
         }
       ]
