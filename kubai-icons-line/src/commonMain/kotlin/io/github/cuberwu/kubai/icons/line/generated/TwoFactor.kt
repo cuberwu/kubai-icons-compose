@@ -60,7 +60,7 @@ val TwoFactor: KubaiIconData
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ms = 260f, y = listOf(-1.2f, 0f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ox = 14f, oy = 12f, ms = 300f, r = listOf(20f, 0f)),
             ),
         ),
     ).also { _twoFactor = it }

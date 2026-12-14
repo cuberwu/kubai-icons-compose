@@ -60,7 +60,7 @@ val Lock: KubaiIconData
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ms = 260f, y = listOf(-1.8f, 0f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ox = 16f, oy = 11f, ms = 300f, r = listOf(14f, 0f)),
             ),
         ),
     ).also { _lock = it }

@@ -64,7 +64,7 @@ val LockOff: KubaiIconData
             ),
             fx = listOf(
                 LineFx(t = LineFxType.DRAW, on = listOf(listOf("slash"))),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ms = 260f, y = listOf(-1.5f, 0f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle")), ox = 16f, oy = 11f, ms = 300f, r = listOf(12f, 0f)),
             ),
         ),
     ).also { _lockOff = it }

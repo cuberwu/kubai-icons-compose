@@ -63,7 +63,7 @@ val FileLock: KubaiIconData
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle"), listOf("inside")), ms = 260f, y = listOf(-1.2f, 0.3f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("shackle"), listOf("inside")), ox = 14f, oy = 11f, ms = 300f, r = listOf(20f, 0f)),
             ),
         ),
     ).also { _fileLock = it }
