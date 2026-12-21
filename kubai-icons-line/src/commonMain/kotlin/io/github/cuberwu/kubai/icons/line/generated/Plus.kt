@@ -23,26 +23,26 @@ val Plus: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 3.75L12 20.25M3.75 12L20.25 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 1.75L12 22.25M1.75 12L22.25 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 3.75L12 20.25M3.75 12L20.25 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 1.75L12 22.25M1.75 12L22.25 12", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 4L12 20M4 12L20 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 2L12 22M2 12L22 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 4L12 20M4 12L20 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 2L12 22M2 12L22 12", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 4.25L12 19.75M4.25 12L19.75 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 2.25L12 21.75M2.25 12L21.75 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 4.25L12 19.75M4.25 12L19.75 12", part = "#0"),
+                        LineLayer(key = "plus", d = "M12 2.25L12 21.75M2.25 12L21.75 12", part = "#0"),
                     ),
                 ),
             ),

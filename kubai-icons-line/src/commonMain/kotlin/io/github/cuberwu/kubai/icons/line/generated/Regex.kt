@@ -24,37 +24,37 @@ val Regex: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M15 4.75L15 14.25M10.886 7.125L19.114 11.875M10.886 11.875L19.114 7.125", part = "#0"),
-                        LineLayer(key = "dot", d = "M2.7 19.5A1.8 1.8 0 1 1 6.3 19.5A1.8 1.8 0 1 1 2.7 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 2.55L14 17.45M7.548 6.275L20.452 13.725M7.548 13.725L20.452 6.275", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 19.84A2.16 2.16 0 1 1 5.32 19.84A2.16 2.16 0 1 1 1 19.84Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M15 4.75L15 14.25M10.886 7.125L19.114 11.875M10.886 11.875L19.114 7.125", part = "#0"),
-                        LineLayer(key = "dot", d = "M2.7 19.5A1.8 1.8 0 1 1 6.3 19.5A1.8 1.8 0 1 1 2.7 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 2.55L14 17.45M7.548 6.275L20.452 13.725M7.548 13.725L20.452 6.275", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 19.84A2.16 2.16 0 1 1 5.32 19.84A2.16 2.16 0 1 1 1 19.84Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M15 5L15 14M11.103 7.25L18.897 11.75M11.103 11.75L18.897 7.25", part = "#0"),
-                        LineLayer(key = "dot", d = "M2.1 19.5A2.4 2.4 0 1 1 6.9 19.5A2.4 2.4 0 1 1 2.1 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 2.8L14 17.2M7.765 6.4L20.235 13.6M7.765 13.6L20.235 6.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 19.12A2.88 2.88 0 1 1 6.76 19.12A2.88 2.88 0 1 1 1 19.12Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M15 5L15 14M11.103 7.25L18.897 11.75M11.103 11.75L18.897 7.25", part = "#0"),
-                        LineLayer(key = "dot", d = "M2.1 19.5A2.4 2.4 0 1 1 6.9 19.5A2.4 2.4 0 1 1 2.1 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 2.8L14 17.2M7.765 6.4L20.235 13.6M7.765 13.6L20.235 6.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 19.12A2.88 2.88 0 1 1 6.76 19.12A2.88 2.88 0 1 1 1 19.12Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M15 5.25L15 13.75M11.319 7.375L18.681 11.625M11.319 11.625L18.681 7.375", part = "#0"),
-                        LineLayer(key = "dot", d = "M1.5 19.5A3 3 0 1 1 7.5 19.5A3 3 0 1 1 1.5 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 3.05L14 16.95M7.981 6.525L20.019 13.475M7.981 13.475L20.019 6.525", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 18.4A3.6 3.6 0 1 1 8.2 18.4A3.6 3.6 0 1 1 1 18.4Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M15 5.25L15 13.75M11.319 7.375L18.681 11.625M11.319 11.625L18.681 7.375", part = "#0"),
-                        LineLayer(key = "dot", d = "M1.5 19.5A3 3 0 1 1 7.5 19.5A3 3 0 1 1 1.5 19.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "star", d = "M14 3.05L14 16.95M7.981 6.525L20.019 13.475M7.981 13.475L20.019 6.525", part = "#0"),
+                        LineLayer(key = "dot", d = "M1 18.4A3.6 3.6 0 1 1 8.2 18.4A3.6 3.6 0 1 1 1 18.4Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("star")), ox = 15f, oy = 9.5f, deg = 60f),
+                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("star")), ox = 14f, oy = 10f, deg = 60f),
             ),
         ),
     ).also { _regex = it }

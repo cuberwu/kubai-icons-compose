@@ -24,38 +24,38 @@ val Glasses: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l", d = "M2.75 13A3.5 3.5 0 1 1 9.75 13A3.5 3.5 0 1 1 2.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r", d = "M14.25 13A3.5 3.5 0 1 1 21.25 13A3.5 3.5 0 1 1 14.25 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M1.75 12.5A4 4 0 1 1 9.75 12.5A4 4 0 1 1 1.75 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r", d = "M14.25 12.5A4 4 0 1 1 22.25 12.5A4 4 0 1 1 14.25 12.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "l", d = "M2.75 13A3.5 3.5 0 1 1 9.75 13A3.5 3.5 0 1 1 2.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r", d = "M14.25 13A3.5 3.5 0 1 1 21.25 13A3.5 3.5 0 1 1 14.25 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M1.75 12.5A4 4 0 1 1 9.75 12.5A4 4 0 1 1 1.75 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r", d = "M14.25 12.5A4 4 0 1 1 22.25 12.5A4 4 0 1 1 14.25 12.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l", d = "M3 13A3.25 3.25 0 1 1 9.5 13A3.25 3.25 0 1 1 3 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r", d = "M14.5 13A3.25 3.25 0 1 1 21 13A3.25 3.25 0 1 1 14.5 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M2 12.5A3.75 3.75 0 1 1 9.5 12.5A3.75 3.75 0 1 1 2 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r", d = "M14.5 12.5A3.75 3.75 0 1 1 22 12.5A3.75 3.75 0 1 1 14.5 12.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "l", d = "M3 13A3.25 3.25 0 1 1 9.5 13A3.25 3.25 0 1 1 3 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r", d = "M14.5 13A3.25 3.25 0 1 1 21 13A3.25 3.25 0 1 1 14.5 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M2 12.5A3.75 3.75 0 1 1 9.5 12.5A3.75 3.75 0 1 1 2 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r", d = "M14.5 12.5A3.75 3.75 0 1 1 22 12.5A3.75 3.75 0 1 1 14.5 12.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l", d = "M3.25 13A3 3 0 1 1 9.25 13A3 3 0 1 1 3.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r", d = "M14.75 13A3 3 0 1 1 20.75 13A3 3 0 1 1 14.75 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M2.25 12.5A3.5 3.5 0 1 1 9.25 12.5A3.5 3.5 0 1 1 2.25 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r", d = "M14.75 12.5A3.5 3.5 0 1 1 21.75 12.5A3.5 3.5 0 1 1 14.75 12.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "l", d = "M3.25 13A3 3 0 1 1 9.25 13A3 3 0 1 1 3.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r", d = "M14.75 13A3 3 0 1 1 20.75 13A3 3 0 1 1 14.75 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bridge", d = "M8.25 13A3.75 3.75 0 0 1 15.75 13", part = "#2"),
+                        LineLayer(key = "l", d = "M2.25 12.5A3.5 3.5 0 1 1 9.25 12.5A3.5 3.5 0 1 1 2.25 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r", d = "M14.75 12.5A3.5 3.5 0 1 1 21.75 12.5A3.5 3.5 0 1 1 14.75 12.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bridge", d = "M8.75 12.5A3.25 3.25 0 0 1 15.25 12.5", part = "#2"),
                     ),
                 ),
             ),

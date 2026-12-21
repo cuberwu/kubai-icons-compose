@@ -24,38 +24,38 @@ val Target: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mid", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
-                        LineLayer(key = "eye", d = "M10.2 12A1.8 1.8 0 1 1 13.8 12A1.8 1.8 0 1 1 10.2 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
+                        LineLayer(key = "outer", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mid", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
+                        LineLayer(key = "eye", d = "M10.02 12A1.98 1.98 0 1 1 13.98 12A1.98 1.98 0 1 1 10.02 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mid", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
-                        LineLayer(key = "eye", d = "M10.2 12A1.8 1.8 0 1 1 13.8 12A1.8 1.8 0 1 1 10.2 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
+                        LineLayer(key = "outer", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mid", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "eye", d = "M10.02 12A1.98 1.98 0 1 1 13.98 12A1.98 1.98 0 1 1 10.02 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mid", d = "M7 12A5 5 0 1 1 17 12A5 5 0 1 1 7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
-                        LineLayer(key = "eye", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
+                        LineLayer(key = "outer", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mid", d = "M6.5 12A5.5 5.5 0 1 1 17.5 12A5.5 5.5 0 1 1 6.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
+                        LineLayer(key = "eye", d = "M9.76 12A2.24 2.24 0 1 1 14.24 12A2.24 2.24 0 1 1 9.76 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mid", d = "M7 12A5 5 0 1 1 17 12A5 5 0 1 1 7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
-                        LineLayer(key = "eye", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
+                        LineLayer(key = "outer", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mid", d = "M6.5 12A5.5 5.5 0 1 1 17.5 12A5.5 5.5 0 1 1 6.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "eye", d = "M9.76 12A2.24 2.24 0 1 1 14.24 12A2.24 2.24 0 1 1 9.76 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mid", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
-                        LineLayer(key = "eye", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
+                        LineLayer(key = "outer", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mid", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true, tint = true),
+                        LineLayer(key = "eye", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mid", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
-                        LineLayer(key = "eye", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
+                        LineLayer(key = "outer", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mid", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "eye", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SOLID, part = "#2", on = "mid"),
                     ),
                 ),
             ),

@@ -26,40 +26,40 @@ val Badminton: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "skirt", d = "M8.322 14.331C8.396 14.607 8.445 14.793 8.58 14.896C8.715 15 8.907 15 9.192 15L14.808 15C15.093 15 15.285 15 15.42 14.896C15.555 14.793 15.604 14.607 15.678 14.331L18.15 5.012C18.398 4.078 18.543 3.531 18.243 3.14C17.942 2.75 17.376 2.75 16.41 2.75L7.59 2.75C6.624 2.75 6.058 2.75 5.757 3.14C5.457 3.531 5.602 4.078 5.85 5.012Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "ribs", d = "M10.5 15L9.5 2.75M13.5 15L14.5 2.75", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "skirt", d = "M8.051 15.371C8.133 15.631 8.189 15.807 8.321 15.903C8.453 16 8.637 16 8.91 16L15.09 16C15.363 16 15.547 16 15.679 15.903C15.811 15.807 15.867 15.631 15.949 15.371L19.51 4.092C19.816 3.125 19.992 2.568 19.692 2.159C19.392 1.75 18.808 1.75 17.794 1.75L6.206 1.75C5.192 1.75 4.608 1.75 4.308 2.159C4.008 2.568 4.184 3.125 4.49 4.092Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "ribs", d = "M10.5 16L9.5 1.75M13.5 16L14.5 1.75", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle"),
-                        LineLayer(key = "skirt", d = "M8.322 14.331C8.396 14.607 8.445 14.793 8.58 14.896C8.715 15 8.907 15 9.192 15L14.808 15C15.093 15 15.285 15 15.42 14.896C15.555 14.793 15.604 14.607 15.678 14.331L18.15 5.012C18.398 4.078 18.543 3.531 18.243 3.14C17.942 2.75 17.376 2.75 16.41 2.75L7.59 2.75C6.624 2.75 6.058 2.75 5.757 3.14C5.457 3.531 5.602 4.078 5.85 5.012Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "skirt", d = "M8.051 15.371C8.133 15.631 8.189 15.807 8.321 15.903C8.453 16 8.637 16 8.91 16L15.09 16C15.363 16 15.547 16 15.679 15.903C15.811 15.807 15.867 15.631 15.949 15.371L19.51 4.092C19.816 3.125 19.992 2.568 19.692 2.159C19.392 1.75 18.808 1.75 17.794 1.75L6.206 1.75C5.192 1.75 4.608 1.75 4.308 2.159C4.008 2.568 4.184 3.125 4.49 4.092Z", k = LineLayerKind.SHELL, part = "shuttle"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "skirt", d = "M8.33 14.318C8.4 14.6 8.447 14.788 8.583 14.894C8.718 15 8.913 15 9.203 15L14.797 15C15.087 15 15.282 15 15.417 14.894C15.553 14.788 15.6 14.6 15.67 14.318L17.941 5.237C18.172 4.313 18.308 3.769 18.007 3.385C17.707 3 17.146 3 16.195 3L7.805 3C6.854 3 6.293 3 5.993 3.385C5.692 3.769 5.828 4.313 6.059 5.237Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "ribs", d = "M10.5 15L9.5 3M13.5 15L14.5 3", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "skirt", d = "M8.056 15.361C8.136 15.625 8.19 15.803 8.323 15.902C8.456 16 8.642 16 8.917 16L15.083 16C15.358 16 15.544 16 15.677 15.902C15.81 15.803 15.864 15.625 15.944 15.361L19.295 4.323C19.586 3.364 19.754 2.809 19.455 2.404C19.155 2 18.574 2 17.572 2L6.428 2C5.426 2 4.845 2 4.545 2.404C4.246 2.809 4.414 3.364 4.705 4.323Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "ribs", d = "M10.5 16L9.5 2M13.5 16L14.5 2", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle"),
-                        LineLayer(key = "skirt", d = "M8.33 14.318C8.4 14.6 8.447 14.788 8.583 14.894C8.718 15 8.913 15 9.203 15L14.797 15C15.087 15 15.282 15 15.417 14.894C15.553 14.788 15.6 14.6 15.67 14.318L17.941 5.237C18.172 4.313 18.308 3.769 18.007 3.385C17.707 3 17.146 3 16.195 3L7.805 3C6.854 3 6.293 3 5.993 3.385C5.692 3.769 5.828 4.313 6.059 5.237Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "skirt", d = "M8.056 15.361C8.136 15.625 8.19 15.803 8.323 15.902C8.456 16 8.642 16 8.917 16L15.083 16C15.358 16 15.544 16 15.677 15.902C15.81 15.803 15.864 15.625 15.944 15.361L19.295 4.323C19.586 3.364 19.754 2.809 19.455 2.404C19.155 2 18.574 2 17.572 2L6.428 2C5.426 2 4.845 2 4.545 2.404C4.246 2.809 4.414 3.364 4.705 4.323Z", k = LineLayerKind.SHELL, part = "shuttle"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "skirt", d = "M8.337 14.305C8.404 14.592 8.449 14.784 8.586 14.892C8.722 15 8.919 15 9.214 15L14.786 15C15.081 15 15.278 15 15.414 14.892C15.551 14.784 15.596 14.592 15.663 14.305L17.733 5.46C17.946 4.548 18.073 4.007 17.772 3.629C17.472 3.25 16.917 3.25 15.98 3.25L8.02 3.25C7.083 3.25 6.528 3.25 6.228 3.629C5.927 4.007 6.054 4.548 6.267 5.46Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
-                        LineLayer(key = "ribs", d = "M10.5 15L9.5 3.25M13.5 15L14.5 3.25", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "skirt", d = "M8.061 15.351C8.139 15.619 8.192 15.8 8.325 15.9C8.459 16 8.647 16 8.925 16L15.075 16C15.353 16 15.541 16 15.675 15.9C15.808 15.8 15.861 15.619 15.939 15.351L19.08 4.553C19.357 3.602 19.517 3.049 19.217 2.65C18.917 2.25 18.342 2.25 17.352 2.25L6.648 2.25C5.658 2.25 5.083 2.25 4.783 2.65C4.483 3.049 4.643 3.602 4.92 4.553Z", k = LineLayerKind.SHELL, part = "shuttle", tint = true),
+                        LineLayer(key = "ribs", d = "M10.5 16L9.5 2.25M13.5 16L14.5 2.25", part = "#2", on = "skirt", lit = true, clip = listOf(LineClip(key = "cork", kind = LineClipKind.OUT), LineClip(key = "skirt", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cork", d = "M8 15H16A4 4 0 0 1 8 15Z", k = LineLayerKind.SHELL, part = "shuttle"),
-                        LineLayer(key = "skirt", d = "M8.337 14.305C8.404 14.592 8.449 14.784 8.586 14.892C8.722 15 8.919 15 9.214 15L14.786 15C15.081 15 15.278 15 15.414 14.892C15.551 14.784 15.596 14.592 15.663 14.305L17.733 5.46C17.946 4.548 18.073 4.007 17.772 3.629C17.472 3.25 16.917 3.25 15.98 3.25L8.02 3.25C7.083 3.25 6.528 3.25 6.228 3.629C5.927 4.007 6.054 4.548 6.267 5.46Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "cork", d = "M7.75 16H16.25A4.25 4.25 0 0 1 7.75 16Z", k = LineLayerKind.SHELL, part = "shuttle"),
+                        LineLayer(key = "skirt", d = "M8.061 15.351C8.139 15.619 8.192 15.8 8.325 15.9C8.459 16 8.647 16 8.925 16L15.075 16C15.353 16 15.541 16 15.675 15.9C15.808 15.8 15.861 15.619 15.939 15.351L19.08 4.553C19.357 3.602 19.517 3.049 19.217 2.65C18.917 2.25 18.342 2.25 17.352 2.25L6.648 2.25C5.658 2.25 5.083 2.25 4.783 2.65C4.483 3.049 4.643 3.602 4.92 4.553Z", k = LineLayerKind.SHELL, part = "shuttle"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 17f, ms = 360f, r = listOf(-14f, 4f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 18f, ms = 360f, r = listOf(-12f, 4f)),
             ),
         ),
     ).also { _badminton = it }

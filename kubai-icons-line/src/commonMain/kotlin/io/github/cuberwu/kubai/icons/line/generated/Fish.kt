@@ -24,43 +24,43 @@ val Fish: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L9.721 8.654A6.25 6.25 0 1 1 9.721 15.346Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tail", d = "M7.6 12L5.789 10.282C4.534 9.092 3.96 8.548 3.355 8.808C2.75 9.068 2.75 9.859 2.75 11.588L2.75 12.412C2.75 14.141 2.75 14.932 3.355 15.192C3.96 15.452 4.534 14.908 5.789 13.718Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "eye", d = "M15.4 11A1.2 1.2 0 1 1 17.8 11A1.2 1.2 0 1 1 15.4 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M7.4 12L9.008 8.832A7 7 0 1 1 9.008 15.168Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tail", d = "M7.4 12L4.743 9.649C3.507 8.555 2.929 8.043 2.339 8.309C1.75 8.574 1.75 9.347 1.75 10.997L1.75 13.003C1.75 14.653 1.75 15.426 2.339 15.691C2.929 15.957 3.507 15.445 4.743 14.351Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "eye", d = "M15.93 11A1.32 1.32 0 1 1 18.57 11A1.32 1.32 0 1 1 15.93 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L9.721 8.654A6.25 6.25 0 1 1 9.721 15.346Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tail", d = "M7.6 12L5.789 10.282C4.534 9.092 3.96 8.548 3.355 8.808C2.75 9.068 2.75 9.859 2.75 11.588L2.75 12.412C2.75 14.141 2.75 14.932 3.355 15.192C3.96 15.452 4.534 14.908 5.789 13.718Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M15.4 11A1.2 1.2 0 1 1 17.8 11A1.2 1.2 0 1 1 15.4 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M7.4 12L9.008 8.832A7 7 0 1 1 9.008 15.168Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tail", d = "M7.4 12L4.743 9.649C3.507 8.555 2.929 8.043 2.339 8.309C1.75 8.574 1.75 9.347 1.75 10.997L1.75 13.003C1.75 14.653 1.75 15.426 2.339 15.691C2.929 15.957 3.507 15.445 4.743 14.351Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M15.93 11A1.32 1.32 0 1 1 18.57 11A1.32 1.32 0 1 1 15.93 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L10.135 8.488A6 6 0 1 1 10.135 15.512Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tail", d = "M7.6 12L6.073 10.473C4.804 9.204 4.235 8.635 3.617 8.89C3 9.146 3 9.952 3 11.746L3 12.254C3 14.048 3 14.854 3.617 15.11C4.235 15.365 4.804 14.796 6.073 13.527Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "eye", d = "M15.24 11A1.36 1.36 0 1 1 17.96 11A1.36 1.36 0 1 1 15.24 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M7.4 12L9.446 8.554A6.75 6.75 0 1 1 9.446 15.446Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tail", d = "M7.4 12L5.023 9.799C3.775 8.644 3.199 8.11 2.6 8.372C2 8.634 2 9.419 2 11.12L2 12.88C2 14.581 2 15.366 2.6 15.628C3.199 15.89 3.775 15.356 5.023 14.201Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "eye", d = "M15.89 11A1.36 1.36 0 1 1 18.61 11A1.36 1.36 0 1 1 15.89 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L10.135 8.488A6 6 0 1 1 10.135 15.512Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tail", d = "M7.6 12L6.073 10.473C4.804 9.204 4.235 8.635 3.617 8.89C3 9.146 3 9.952 3 11.746L3 12.254C3 14.048 3 14.854 3.617 15.11C4.235 15.365 4.804 14.796 6.073 13.527Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M15.24 11A1.36 1.36 0 1 1 17.96 11A1.36 1.36 0 1 1 15.24 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M7.4 12L9.446 8.554A6.75 6.75 0 1 1 9.446 15.446Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tail", d = "M7.4 12L5.023 9.799C3.775 8.644 3.199 8.11 2.6 8.372C2 8.634 2 9.419 2 11.12L2 12.88C2 14.581 2 15.366 2.6 15.628C3.199 15.89 3.775 15.356 5.023 14.201Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M15.89 11A1.36 1.36 0 1 1 18.61 11A1.36 1.36 0 1 1 15.89 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L10.532 8.381A5.75 5.75 0 1 1 10.532 15.619Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tail", d = "M7.6 12L6.358 10.686C5.075 9.33 4.511 8.733 3.88 8.984C3.25 9.235 3.25 10.056 3.25 11.923L3.25 12.077C3.25 13.944 3.25 14.765 3.88 15.016C4.511 15.267 5.075 14.67 6.358 13.314Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "eye", d = "M15.2 11A1.4 1.4 0 1 1 18 11A1.4 1.4 0 1 1 15.2 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M7.4 12L9.868 8.356A6.5 6.5 0 1 1 9.868 15.644Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tail", d = "M7.4 12L5.304 9.965C4.043 8.741 3.471 8.185 2.861 8.444C2.25 8.702 2.25 9.499 2.25 11.256L2.25 12.744C2.25 14.501 2.25 15.298 2.861 15.556C3.471 15.815 4.043 15.259 5.304 14.035Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "eye", d = "M16.05 11A1.2 1.2 0 1 1 18.45 11A1.2 1.2 0 1 1 16.05 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M7.6 12L10.532 8.381A5.75 5.75 0 1 1 10.532 15.619Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tail", d = "M7.6 12L6.358 10.686C5.075 9.33 4.511 8.733 3.88 8.984C3.25 9.235 3.25 10.056 3.25 11.923L3.25 12.077C3.25 13.944 3.25 14.765 3.88 15.016C4.511 15.267 5.075 14.67 6.358 13.314Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M15.2 11A1.4 1.4 0 1 1 18 11A1.4 1.4 0 1 1 15.2 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M7.4 12L9.868 8.356A6.5 6.5 0 1 1 9.868 15.644Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tail", d = "M7.4 12L5.304 9.965C4.043 8.741 3.471 8.185 2.861 8.444C2.25 8.702 2.25 9.499 2.25 11.256L2.25 12.744C2.25 14.501 2.25 15.298 2.861 15.556C3.471 15.815 4.043 15.259 5.304 14.035Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M16.05 11A1.2 1.2 0 1 1 18.45 11A1.2 1.2 0 1 1 16.05 11Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("tail")), ox = 7.6f, oy = 12f, deg = 16f, hz = 4f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("tail")), ox = 7.4f, oy = 12f, deg = 16f, hz = 4f),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("body"), listOf("eye")), ms = 380f, x = listOf(0.8f, -0.2f)),
             ),
         ),

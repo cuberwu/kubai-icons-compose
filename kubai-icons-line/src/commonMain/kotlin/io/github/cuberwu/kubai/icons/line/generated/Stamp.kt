@@ -26,38 +26,38 @@ val Stamp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "paper", d = "M4.75 21.25L19.25 21.25", part = "#0", lit = true),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
-                        LineLayer(key = "pad", d = "M4.75 15.9C4.75 14.6 4.75 13.775 5.263 13.263C5.775 12.75 6.6 12.75 7.9 12.75L16.1 12.75C17.4 12.75 18.225 12.75 18.737 13.263C19.25 13.775 19.25 14.6 19.25 15.9L19.25 16.8C19.25 16.986 19.25 17.104 19.177 17.177C19.104 17.25 18.986 17.25 18.8 17.25L5.2 17.25C5.014 17.25 4.896 17.25 4.823 17.177C4.75 17.104 4.75 16.986 4.75 16.8Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
+                        LineLayer(key = "paper", d = "M3.75 22.25L20.25 22.25", part = "#0", lit = true),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
+                        LineLayer(key = "pad", d = "M3.75 16.35C3.75 14.864 3.75 13.922 4.336 13.336C4.922 12.75 5.864 12.75 7.35 12.75L16.65 12.75C18.136 12.75 19.078 12.75 19.664 13.336C20.25 13.922 20.25 14.864 20.25 16.35L20.25 17.62C20.25 17.88 20.25 18.045 20.147 18.147C20.045 18.25 19.88 18.25 19.62 18.25L4.38 18.25C4.12 18.25 3.955 18.25 3.853 18.147C3.75 18.045 3.75 17.88 3.75 17.62Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "paper", d = "M4.75 21.25L19.25 21.25", part = "#0"),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp"),
-                        LineLayer(key = "pad", d = "M4.75 15.9C4.75 14.6 4.75 13.775 5.263 13.263C5.775 12.75 6.6 12.75 7.9 12.75L16.1 12.75C17.4 12.75 18.225 12.75 18.737 13.263C19.25 13.775 19.25 14.6 19.25 15.9L19.25 16.8C19.25 16.986 19.25 17.104 19.177 17.177C19.104 17.25 18.986 17.25 18.8 17.25L5.2 17.25C5.014 17.25 4.896 17.25 4.823 17.177C4.75 17.104 4.75 16.986 4.75 16.8Z", k = LineLayerKind.SHELL, part = "stamp"),
+                        LineLayer(key = "paper", d = "M3.75 22.25L20.25 22.25", part = "#0"),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp"),
+                        LineLayer(key = "pad", d = "M3.75 16.35C3.75 14.864 3.75 13.922 4.336 13.336C4.922 12.75 5.864 12.75 7.35 12.75L16.65 12.75C18.136 12.75 19.078 12.75 19.664 13.336C20.25 13.922 20.25 14.864 20.25 16.35L20.25 17.62C20.25 17.88 20.25 18.045 20.147 18.147C20.045 18.25 19.88 18.25 19.62 18.25L4.38 18.25C4.12 18.25 3.955 18.25 3.853 18.147C3.75 18.045 3.75 17.88 3.75 17.62Z", k = LineLayerKind.SHELL, part = "stamp"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "paper", d = "M5 21L19 21", part = "#0", lit = true),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
-                        LineLayer(key = "pad", d = "M5 15.7C5 14.585 5 13.879 5.439 13.439C5.879 13 6.585 13 7.7 13L16.3 13C17.415 13 18.121 13 18.561 13.439C19 13.879 19 14.585 19 15.7L19 17L5 17Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
+                        LineLayer(key = "paper", d = "M4 22L20 22", part = "#0", lit = true),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
+                        LineLayer(key = "pad", d = "M4 16.15C4 14.85 4 14.025 4.513 13.513C5.025 13 5.85 13 7.15 13L16.85 13C18.15 13 18.975 13 19.487 13.513C20 14.025 20 14.85 20 16.15L20 17.82C20 17.894 20 17.941 19.971 17.971C19.941 18 19.894 18 19.82 18L4.18 18C4.106 18 4.059 18 4.029 17.971C4 17.941 4 17.894 4 17.82Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "paper", d = "M5 21L19 21", part = "#0"),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp"),
-                        LineLayer(key = "pad", d = "M5 15.7C5 14.585 5 13.879 5.439 13.439C5.879 13 6.585 13 7.7 13L16.3 13C17.415 13 18.121 13 18.561 13.439C19 13.879 19 14.585 19 15.7L19 17L5 17Z", k = LineLayerKind.SHELL, part = "stamp"),
+                        LineLayer(key = "paper", d = "M4 22L20 22", part = "#0"),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp"),
+                        LineLayer(key = "pad", d = "M4 16.15C4 14.85 4 14.025 4.513 13.513C5.025 13 5.85 13 7.15 13L16.85 13C18.15 13 18.975 13 19.487 13.513C20 14.025 20 14.85 20 16.15L20 17.82C20 17.894 20 17.941 19.971 17.971C19.941 18 19.894 18 19.82 18L4.18 18C4.106 18 4.059 18 4.029 17.971C4 17.941 4 17.894 4 17.82Z", k = LineLayerKind.SHELL, part = "stamp"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "paper", d = "M5.25 20.75L18.75 20.75", part = "#0", lit = true),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
-                        LineLayer(key = "pad", d = "M5.25 15.5C5.25 14.571 5.25 13.982 5.616 13.616C5.982 13.25 6.571 13.25 7.5 13.25L16.5 13.25C17.429 13.25 18.018 13.25 18.384 13.616C18.75 13.982 18.75 14.571 18.75 15.5L18.75 16.75L5.25 16.75Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
+                        LineLayer(key = "paper", d = "M4.25 21.75L19.75 21.75", part = "#0", lit = true),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.OUT))),
+                        LineLayer(key = "pad", d = "M4.25 15.95C4.25 14.835 4.25 14.129 4.689 13.689C5.129 13.25 5.835 13.25 6.95 13.25L17.05 13.25C18.165 13.25 18.871 13.25 19.311 13.689C19.75 14.129 19.75 14.835 19.75 15.95L19.75 17.75L4.25 17.75Z", k = LineLayerKind.SHELL, part = "stamp", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "paper", d = "M5.25 20.75L18.75 20.75", part = "#0"),
-                        LineLayer(key = "handle", d = "M10 12V10C10 8.5 9 8 9 6A3 3 0 0 1 15 6C15 8 14 8.5 14 10V12", part = "stamp"),
-                        LineLayer(key = "pad", d = "M5.25 15.5C5.25 14.571 5.25 13.982 5.616 13.616C5.982 13.25 6.571 13.25 7.5 13.25L16.5 13.25C17.429 13.25 18.018 13.25 18.384 13.616C18.75 13.982 18.75 14.571 18.75 15.5L18.75 16.75L5.25 16.75Z", k = LineLayerKind.SHELL, part = "stamp"),
+                        LineLayer(key = "paper", d = "M4.25 21.75L19.75 21.75", part = "#0"),
+                        LineLayer(key = "handle", d = "M10 12V9.8C10 8.15 8.8 7.65 8.8 5.45A3.2 3.2 0 0 1 15.2 5.45C15.2 7.65 14 8.15 14 9.8V12", part = "stamp"),
+                        LineLayer(key = "pad", d = "M4.25 15.95C4.25 14.835 4.25 14.129 4.689 13.689C5.129 13.25 5.835 13.25 6.95 13.25L17.05 13.25C18.165 13.25 18.871 13.25 19.311 13.689C19.75 14.129 19.75 14.835 19.75 15.95L19.75 17.75L4.25 17.75Z", k = LineLayerKind.SHELL, part = "stamp"),
                     ),
                 ),
             ),

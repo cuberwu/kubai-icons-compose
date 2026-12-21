@@ -24,38 +24,38 @@ val CircleArrowUp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arrow", d = "M12 20.2L12 5.2M7 10.2L12 5.2L17 10.2", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 5.2L7 10.2L7 11.7L17 11.7L17 10.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arrow", d = "M12 21.2L12 4.2M6.5 9.7L12 4.2L17.5 9.7", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 4.2L6.5 9.7L6.5 11.2L17.5 11.2L17.5 9.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 20.2L12 5.2M7 10.2L12 5.2L17 10.2", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 5.2L7 10.2L7 11.7L17 11.7L17 10.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 21.2L12 4.2M6.5 9.7L12 4.2L17.5 9.7", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 4.2L6.5 9.7L6.5 11.2L17.5 11.2L17.5 9.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arrow", d = "M12 19.7L12 5.7M7 10.7L12 5.7L17 10.7", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 5.7L7 10.7L7 12.7L17 12.7L17 10.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M6.5 10.2L12 4.7L17.5 10.2", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 4.7L6.5 10.2L6.5 12.2L17.5 12.2L17.5 10.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 19.7L12 5.7M7 10.7L12 5.7L17 10.7", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 5.7L7 10.7L7 12.7L17 12.7L17 10.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M6.5 10.2L12 4.7L17.5 10.2", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 4.7L6.5 10.2L6.5 12.2L17.5 12.2L17.5 10.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arrow", d = "M12 19.2L12 6.2M7 11.2L12 6.2L17 11.2", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 6.2L7 11.2L7 13.7L17 13.7L17 11.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arrow", d = "M12 20.2L12 5.2M6.5 10.7L12 5.2L17.5 10.7", part = "#1", on = "encl", lit = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 5.2L6.5 10.7L6.5 13.2L17.5 13.2L17.5 10.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", ghost = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 19.2L12 6.2M7 11.2L12 6.2L17 11.2", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
-                        LineLayer(key = "head", d = "M12 6.2L7 11.2L7 13.7L17 13.7L17 11.2Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.2L12 5.2M6.5 10.7L12 5.2L17.5 10.7", part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "head", d = "M12 5.2L6.5 10.7L6.5 13.2L17.5 13.2L17.5 10.7Z", k = LineLayerKind.SOLID, part = "#2", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
             ),

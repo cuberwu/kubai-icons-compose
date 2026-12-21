@@ -24,47 +24,47 @@ val InboxArrowUp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M2.75 10V17.25A3 3 0 0 0 5.75 20.25H18.25A3 3 0 0 0 21.25 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M2.75 13L7 13L9 16L15 16L17 13L21.25 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 2.75M8 6.75L12 2.75L16 6.75", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M1.75 10.5V17.75A3.5 3.5 0 0 0 5.25 21.25H18.75A3.5 3.5 0 0 0 22.25 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M1.75 13L6.5 13L9 17L15 17L17.5 13L22.25 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 2.75M7.5 7.25L12 2.75L16.5 7.25", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M2.75 10V17.25A3 3 0 0 0 5.75 20.25H18.25A3 3 0 0 0 21.25 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M2.75 13L7 13L9 16L15 16L17 13L21.25 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 2.75M8 6.75L12 2.75L16 6.75", part = "#2"),
+                        LineLayer(key = "tray", d = "M1.75 10.5V17.75A3.5 3.5 0 0 0 5.25 21.25H18.75A3.5 3.5 0 0 0 22.25 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M1.75 13L6.5 13L9 17L15 17L17.5 13L22.25 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 2.75M7.5 7.25L12 2.75L16.5 7.25", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M2.75 10L21.25 10L21.25 14.85C21.25 17.079 21.25 18.493 20.371 19.371C19.493 20.25 18.079 20.25 15.85 20.25L8.15 20.25C5.921 20.25 4.507 20.25 3.629 19.371C2.75 18.493 2.75 17.079 2.75 14.85Z"),
+                        LineTintFill(key = "tray", d = "M1.75 10.5L22.25 10.5L22.25 14.95C22.25 17.55 22.25 19.2 21.225 20.225C20.2 21.25 18.55 21.25 15.95 21.25L8.05 21.25C5.45 21.25 3.8 21.25 2.775 20.225C1.75 19.2 1.75 17.55 1.75 14.95Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M3 10V17.25A2.75 2.75 0 0 0 5.75 20H18.25A2.75 2.75 0 0 0 21 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M3 13L7 13L9 16L15 16L17 13L21 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 3M8 7L12 3L16 7", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M2 10.5V17.75A3.25 3.25 0 0 0 5.25 21H18.75A3.25 3.25 0 0 0 22 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M2 13L6.5 13L9 17L15 17L17.5 13L22 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 3M7.5 7.5L12 3L16.5 7.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M3 10V17.25A2.75 2.75 0 0 0 5.75 20H18.25A2.75 2.75 0 0 0 21 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M3 13L7 13L9 16L15 16L17 13L21 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 3M8 7L12 3L16 7", part = "#2"),
+                        LineLayer(key = "tray", d = "M2 10.5V17.75A3.25 3.25 0 0 0 5.25 21H18.75A3.25 3.25 0 0 0 22 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M2 13L6.5 13L9 17L15 17L17.5 13L22 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 3M7.5 7.5L12 3L16.5 7.5", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M3 10L21 10L21 15.05C21 17.093 21 18.389 20.195 19.195C19.389 20 18.093 20 16.05 20L7.95 20C5.907 20 4.611 20 3.805 19.195C3 18.389 3 17.093 3 15.05Z"),
+                        LineTintFill(key = "tray", d = "M2 10.5L22 10.5L22 15.15C22 17.565 22 19.096 21.048 20.048C20.096 21 18.565 21 16.15 21L7.85 21C5.435 21 3.904 21 2.952 20.048C2 19.096 2 17.565 2 15.15Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M3.25 10V17.25A2.5 2.5 0 0 0 5.75 19.75H18.25A2.5 2.5 0 0 0 20.75 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M3.25 13L7 13L9 16L15 16L17 13L20.75 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 3.25M8 7.25L12 3.25L16 7.25", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M2.25 10.5V17.75A3 3 0 0 0 5.25 20.75H18.75A3 3 0 0 0 21.75 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M2.25 13L6.5 13L9 17L15 17L17.5 13L21.75 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 3.25M7.5 7.75L12 3.25L16.5 7.75", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M3.25 10V17.25A2.5 2.5 0 0 0 5.75 19.75H18.25A2.5 2.5 0 0 0 20.75 17.25V10", part = "#0"),
-                        LineLayer(key = "slot", d = "M3.25 13L7 13L9 16L15 16L17 13L20.75 13", part = "#1"),
-                        LineLayer(key = "arrow", d = "M12 11L12 3.25M8 7.25L12 3.25L16 7.25", part = "#2"),
+                        LineLayer(key = "tray", d = "M2.25 10.5V17.75A3 3 0 0 0 5.25 20.75H18.75A3 3 0 0 0 21.75 17.75V10.5", part = "#0"),
+                        LineLayer(key = "slot", d = "M2.25 13L6.5 13L9 17L15 17L17.5 13L21.75 13", part = "#1"),
+                        LineLayer(key = "arrow", d = "M12 11L12 3.25M7.5 7.75L12 3.25L16.5 7.75", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M3.25 10L20.75 10L20.75 15.25C20.75 17.107 20.75 18.286 20.018 19.018C19.286 19.75 18.107 19.75 16.25 19.75L7.75 19.75C5.893 19.75 4.714 19.75 3.982 19.018C3.25 18.286 3.25 17.107 3.25 15.25Z"),
+                        LineTintFill(key = "tray", d = "M2.25 10.5L21.75 10.5L21.75 15.35C21.75 17.579 21.75 18.993 20.871 19.871C19.993 20.75 18.579 20.75 16.35 20.75L7.65 20.75C5.421 20.75 4.007 20.75 3.129 19.871C2.25 18.993 2.25 17.579 2.25 15.35Z"),
                     ),
                 ),
             ),

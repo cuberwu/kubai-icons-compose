@@ -20,11 +20,11 @@ val CloudDownload: KubaiIconData
         body = DuotoneBody(
             key = "wide",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M1 10.25C1 8.455 2.455 7 4.25 7L11.75 7C13.545 7 15 8.455 15 10.25L15 10.25C15 12.045 13.545 13.5 11.75 13.5L4.25 13.5C2.455 13.5 1 12.045 1 10.25ZM4 7A4.5 4.5 0 1 1 13 7A4.5 4.5 0 1 1 4 7Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M7.25 5.5C7.25 5.086 7.586 4.75 8 4.75L8 4.75C8.414 4.75 8.75 5.086 8.75 5.5L8.75 9L8.75 9C9.349 9 9.732 9 9.866 9.291C9.999 9.583 9.75 9.873 9.36 10.327L9.292 10.406C8.802 10.977 8.459 11.375 8 11.375C7.541 11.375 7.198 10.977 6.708 10.406L6.64 10.327C6.25 9.873 6.001 9.583 6.134 9.291C6.268 9 6.651 9 7.25 9L7.25 9Z", gap = 1f, part = "#1"),
+                DuotoneLayer(n = "0", d = "M1 7.5A5 5 0 1 1 11 7.5A5 5 0 1 1 1 7.5ZM2.5 9C2.5 7.067 4.067 5.5 6 5.5L11.5 5.5C13.433 5.5 15 7.067 15 9L15 9C15 10.933 13.433 12.5 11.5 12.5L6 12.5C4.067 12.5 2.5 10.933 2.5 9Z", tone = DuotoneTone.LIGHT, part = "#0"),
+                DuotoneLayer(n = "1", d = "M8 9.75V13.75M5.75 11.5L8 13.75L10.25 11.5", sw = 1.5f, gap = 1f, part = "mark"),
             ),
             moves = mapOf(
-                "1" to DuotoneMove(sy = listOf(0f, 1f), oy = 4.5f),
+                "1" to DuotoneMove(y = listOf(1.25f, -0.25f, 0f)),
             ),
         ),
     ).also { _cloudDownload = it }

@@ -24,43 +24,43 @@ val Info: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M10.638 6.5A1.362 1.362 0 1 1 13.362 6.5A1.362 1.362 0 1 1 10.638 6.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
-                        LineLayer(key = "stem", d = "M12 10.75L12 18", part = "#2", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M10.638 6.25A1.362 1.362 0 1 1 13.362 6.25A1.362 1.362 0 1 1 10.638 6.25Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "stem", d = "M12 10.5L12 18.25", part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M10.638 6.5A1.362 1.362 0 1 1 13.362 6.5A1.362 1.362 0 1 1 10.638 6.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
-                        LineLayer(key = "stem", d = "M12 10.75L12 18", part = "#2", on = "ring"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M10.638 6.25A1.362 1.362 0 1 1 13.362 6.25A1.362 1.362 0 1 1 10.638 6.25Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "stem", d = "M12 10.5L12 18.25", part = "#2", on = "ring"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M10.4 7.25A1.6 1.6 0 1 1 13.6 7.25A1.6 1.6 0 1 1 10.4 7.25Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
-                        LineLayer(key = "stem", d = "M12 11.5L12 17.5", part = "#2", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M10.4 7A1.6 1.6 0 1 1 13.6 7A1.6 1.6 0 1 1 10.4 7Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "stem", d = "M12 11.25L12 17.75", part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M10.4 6.9A1.6 1.6 0 1 1 13.6 6.9A1.6 1.6 0 1 1 10.4 6.9Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
-                        LineLayer(key = "stem", d = "M12 11.5L12 17.5", part = "#2", on = "ring"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M10.4 6.65A1.6 1.6 0 1 1 13.6 6.65A1.6 1.6 0 1 1 10.4 6.65Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "stem", d = "M12 11.25L12 17.75", part = "#2", on = "ring"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M10.27 8A1.73 1.73 0 1 1 13.73 8A1.73 1.73 0 1 1 10.27 8Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
-                        LineLayer(key = "stem", d = "M12 12.25L12 17", part = "#2", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M10.27 7.75A1.73 1.73 0 1 1 13.73 7.75A1.73 1.73 0 1 1 10.27 7.75Z", k = LineLayerKind.SOLID, part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "stem", d = "M12 12L12 17.25", part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M10.27 6.77A1.73 1.73 0 1 1 13.73 6.77A1.73 1.73 0 1 1 10.27 6.77Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
-                        LineLayer(key = "stem", d = "M12 12.25L12 17", part = "#2", on = "ring"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M10.27 6.52A1.73 1.73 0 1 1 13.73 6.52A1.73 1.73 0 1 1 10.27 6.52Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "stem", d = "M12 12L12 17.25", part = "#2", on = "ring"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("dot"), listOf("stem")), by = true, ox = 12f, oy = 17.5f, amp = 1.1f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("dot"), listOf("stem")), by = true, ox = 12f, oy = 17.75f, amp = 1.1f),
             ),
         ),
     ).also { _info = it }

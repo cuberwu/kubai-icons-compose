@@ -25,32 +25,32 @@ val Crosshair: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 7.5M12 21.25L12 16.5M2.75 12L7.5 12M21.25 12L16.5 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 1.75L12 8M12 22.25L12 16M1.75 12L8 12M22.25 12L16 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 7.5M12 21.25L12 16.5M2.75 12L7.5 12M21.25 12L16.5 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 1.75L12 8M12 22.25L12 16M1.75 12L8 12M22.25 12L16 12", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3L12 7.5M12 21L12 16.5M3 12L7.5 12M21 12L16.5 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2L12 8M12 22L12 16M2 12L8 12M22 12L16 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3L12 7.5M12 21L12 16.5M3 12L7.5 12M21 12L16.5 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2L12 8M12 22L12 16M2 12L8 12M22 12L16 12", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 7.5M12 20.75L12 16.5M3.25 12L7.5 12M20.75 12L16.5 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 8M12 21.75L12 16M2.25 12L8 12M21.75 12L16 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 7.5M12 20.75L12 16.5M3.25 12L7.5 12M20.75 12L16.5 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 8M12 21.75L12 16M2.25 12L8 12M21.75 12L16 12", part = "#1"),
                     ),
                 ),
             ),

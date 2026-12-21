@@ -24,38 +24,38 @@ val Route: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "start", d = "M3.5 6A2.5 2.5 0 1 1 8.5 6A2.5 2.5 0 1 1 3.5 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "end", d = "M15.5 18A2.5 2.5 0 1 1 20.5 18A2.5 2.5 0 1 1 15.5 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "path", d = "M8.5 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H15.5", part = "#2"),
+                        LineLayer(key = "start", d = "M2.75 6A3.25 3.25 0 1 1 9.25 6A3.25 3.25 0 1 1 2.75 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "end", d = "M14.75 18A3.25 3.25 0 1 1 21.25 18A3.25 3.25 0 1 1 14.75 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "path", d = "M9.25 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H14.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "start", d = "M3.5 6A2.5 2.5 0 1 1 8.5 6A2.5 2.5 0 1 1 3.5 6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "end", d = "M15.5 18A2.5 2.5 0 1 1 20.5 18A2.5 2.5 0 1 1 15.5 18Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "path", d = "M8.5 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H15.5", part = "#2"),
+                        LineLayer(key = "start", d = "M2.75 6A3.25 3.25 0 1 1 9.25 6A3.25 3.25 0 1 1 2.75 6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "end", d = "M14.75 18A3.25 3.25 0 1 1 21.25 18A3.25 3.25 0 1 1 14.75 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "path", d = "M9.25 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H14.75", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "start", d = "M3.75 6A2.25 2.25 0 1 1 8.25 6A2.25 2.25 0 1 1 3.75 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "end", d = "M15.75 18A2.25 2.25 0 1 1 20.25 18A2.25 2.25 0 1 1 15.75 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "path", d = "M8.25 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H15.75", part = "#2"),
+                        LineLayer(key = "start", d = "M3 6A3 3 0 1 1 9 6A3 3 0 1 1 3 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "end", d = "M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "path", d = "M9 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H15", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "start", d = "M3.75 6A2.25 2.25 0 1 1 8.25 6A2.25 2.25 0 1 1 3.75 6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "end", d = "M15.75 18A2.25 2.25 0 1 1 20.25 18A2.25 2.25 0 1 1 15.75 18Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "path", d = "M8.25 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H15.75", part = "#2"),
+                        LineLayer(key = "start", d = "M3 6A3 3 0 1 1 9 6A3 3 0 1 1 3 6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "end", d = "M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "path", d = "M9 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H15", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "start", d = "M4 6A2 2 0 1 1 8 6A2 2 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "end", d = "M16 18A2 2 0 1 1 20 18A2 2 0 1 1 16 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "path", d = "M8 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H16", part = "#2"),
+                        LineLayer(key = "start", d = "M3.25 6A2.75 2.75 0 1 1 8.75 6A2.75 2.75 0 1 1 3.25 6Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "end", d = "M15.25 18A2.75 2.75 0 1 1 20.75 18A2.75 2.75 0 1 1 15.25 18Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "path", d = "M8.75 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H15.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "start", d = "M4 6A2 2 0 1 1 8 6A2 2 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "end", d = "M16 18A2 2 0 1 1 20 18A2 2 0 1 1 16 18Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "path", d = "M8 6H15A3 3 0 0 1 15 12H9A3 3 0 0 0 9 18H16", part = "#2"),
+                        LineLayer(key = "start", d = "M3.25 6A2.75 2.75 0 1 1 8.75 6A2.75 2.75 0 1 1 3.25 6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "end", d = "M15.25 18A2.75 2.75 0 1 1 20.75 18A2.75 2.75 0 1 1 15.25 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "path", d = "M8.75 6H15.5A3 3 0 0 1 15.5 12H8.5A3 3 0 0 0 8.5 18H15.25", part = "#2"),
                     ),
                 ),
             ),

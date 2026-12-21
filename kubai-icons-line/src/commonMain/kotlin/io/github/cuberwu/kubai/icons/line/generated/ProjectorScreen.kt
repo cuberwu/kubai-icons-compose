@@ -26,43 +26,43 @@ val ProjectorScreen: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M2.75 5L21.25 5", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
-                        LineLayer(key = "screen", d = "M4.75 5L19.25 5L19.25 14.1C19.25 15.4 19.25 16.225 18.737 16.737C18.225 17.25 17.4 17.25 16.1 17.25L7.9 17.25C6.6 17.25 5.775 17.25 5.263 16.737C4.75 16.225 4.75 15.4 4.75 14.1Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "cord", d = "M12 17.25L12 21M10.75 21L13.25 21", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bar", d = "M1.75 4L22.25 4", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "screen", d = "M3.75 4L20.25 4L20.25 14.2C20.25 15.872 20.25 16.932 19.591 17.591C18.932 18.25 17.872 18.25 16.2 18.25L7.8 18.25C6.128 18.25 5.068 18.25 4.409 17.591C3.75 16.932 3.75 15.872 3.75 14.2Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "cord", d = "M12 18.25L12 22.25M10.25 22.25L13.75 22.25", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M2.75 5L21.25 5", part = "#0"),
-                        LineLayer(key = "screen", d = "M4.75 5L19.25 5L19.25 14.1C19.25 15.4 19.25 16.225 18.737 16.737C18.225 17.25 17.4 17.25 16.1 17.25L7.9 17.25C6.6 17.25 5.775 17.25 5.263 16.737C4.75 16.225 4.75 15.4 4.75 14.1Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "cord", d = "M12 17.25L12 21M10.75 21L13.25 21", part = "#2"),
+                        LineLayer(key = "bar", d = "M1.75 4L22.25 4", part = "#0"),
+                        LineLayer(key = "screen", d = "M3.75 4L20.25 4L20.25 14.2C20.25 15.872 20.25 16.932 19.591 17.591C18.932 18.25 17.872 18.25 16.2 18.25L7.8 18.25C6.128 18.25 5.068 18.25 4.409 17.591C3.75 16.932 3.75 15.872 3.75 14.2Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "cord", d = "M12 18.25L12 22.25M10.25 22.25L13.75 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M3 5L21 5", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
-                        LineLayer(key = "screen", d = "M5 5L19 5L19 14.3C19 15.415 19 16.121 18.561 16.561C18.121 17 17.415 17 16.3 17L7.7 17C6.585 17 5.879 17 5.439 16.561C5 16.121 5 15.415 5 14.3Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "cord", d = "M12 17L12 21M11 21L13 21", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bar", d = "M2 4L22 4", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "screen", d = "M4 4L20 4L20 14.4C20 15.886 20 16.828 19.414 17.414C18.828 18 17.886 18 16.4 18L7.6 18C6.114 18 5.172 18 4.586 17.414C4 16.828 4 15.886 4 14.4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "cord", d = "M12 18L12 22M10.5 22L13.5 22", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M3 5L21 5", part = "#0"),
-                        LineLayer(key = "screen", d = "M5 5L19 5L19 14.3C19 15.415 19 16.121 18.561 16.561C18.121 17 17.415 17 16.3 17L7.7 17C6.585 17 5.879 17 5.439 16.561C5 16.121 5 15.415 5 14.3Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "cord", d = "M12 17L12 21M11 21L13 21", part = "#2"),
+                        LineLayer(key = "bar", d = "M2 4L22 4", part = "#0"),
+                        LineLayer(key = "screen", d = "M4 4L20 4L20 14.4C20 15.886 20 16.828 19.414 17.414C18.828 18 17.886 18 16.4 18L7.6 18C6.114 18 5.172 18 4.586 17.414C4 16.828 4 15.886 4 14.4Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "cord", d = "M12 18L12 22M10.5 22L13.5 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M3.25 5L20.75 5", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
-                        LineLayer(key = "screen", d = "M5.25 5L18.75 5L18.75 14.5C18.75 15.429 18.75 16.018 18.384 16.384C18.018 16.75 17.429 16.75 16.5 16.75L7.5 16.75C6.571 16.75 5.982 16.75 5.616 16.384C5.25 16.018 5.25 15.429 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "cord", d = "M12 16.75L12 21M11.25 21L12.75 21", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bar", d = "M2.25 4L21.75 4", part = "#0", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
+                        LineLayer(key = "screen", d = "M4.25 4L19.75 4L19.75 14.6C19.75 15.9 19.75 16.725 19.237 17.237C18.725 17.75 17.9 17.75 16.6 17.75L7.4 17.75C6.1 17.75 5.275 17.75 4.763 17.237C4.25 16.725 4.25 15.9 4.25 14.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "cord", d = "M12 17.75L12 21.75M10.75 21.75L13.25 21.75", part = "#2", lit = true, clip = listOf(LineClip(key = "screen", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M3.25 5L20.75 5", part = "#0"),
-                        LineLayer(key = "screen", d = "M5.25 5L18.75 5L18.75 14.5C18.75 15.429 18.75 16.018 18.384 16.384C18.018 16.75 17.429 16.75 16.5 16.75L7.5 16.75C6.571 16.75 5.982 16.75 5.616 16.384C5.25 16.018 5.25 15.429 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "cord", d = "M12 16.75L12 21M11.25 21L12.75 21", part = "#2"),
+                        LineLayer(key = "bar", d = "M2.25 4L21.75 4", part = "#0"),
+                        LineLayer(key = "screen", d = "M4.25 4L19.75 4L19.75 14.6C19.75 15.9 19.75 16.725 19.237 17.237C18.725 17.75 17.9 17.75 16.6 17.75L7.4 17.75C6.1 17.75 5.275 17.75 4.763 17.237C4.25 16.725 4.25 15.9 4.25 14.6Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "cord", d = "M12 17.75L12 21.75M10.75 21.75L13.25 21.75", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("screen"), listOf("cord")), ox = 12f, oy = 5f, ms = 380f, gy = listOf(0.6f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("screen"), listOf("cord")), ox = 12f, oy = 4f, ms = 380f, gy = listOf(0.6f)),
             ),
         ),
     ).also { _projectorScreen = it }

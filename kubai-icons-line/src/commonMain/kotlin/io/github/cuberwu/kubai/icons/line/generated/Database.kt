@@ -26,38 +26,38 @@ val Database: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "can", d = "M4.75 5.75A7.25 3 0 0 1 19.25 5.75V18.25A7.25 3 0 0 1 4.75 18.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r1", d = "M4.75 5.75A7.25 3 0 0 0 19.25 5.75", part = "#1", on = "can", lit = true),
-                        LineLayer(key = "r2", d = "M4.75 12A7.25 3 0 0 0 19.25 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
+                        LineLayer(key = "can", d = "M3.75 5A8.25 3.25 0 0 1 20.25 5V19A8.25 3.25 0 0 1 3.75 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r1", d = "M3.75 5A8.25 3.25 0 0 0 20.25 5", part = "#1", on = "can", lit = true),
+                        LineLayer(key = "r2", d = "M3.75 12A8.25 3.25 0 0 0 20.25 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "can", d = "M4.75 5.75A7.25 3 0 0 1 19.25 5.75V18.25A7.25 3 0 0 1 4.75 18.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r1", d = "M6.25 7.577A7.25 3 0 0 0 17.75 7.577", part = "#1", on = "can"),
-                        LineLayer(key = "r2", d = "M6.25 13.827A7.25 3 0 0 0 17.75 13.827", part = "#2", on = "can"),
+                        LineLayer(key = "can", d = "M3.75 5A8.25 3.25 0 0 1 20.25 5V19A8.25 3.25 0 0 1 3.75 19Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r1", d = "M5.262 6.875A8.25 3.25 0 0 0 18.738 6.875", part = "#1", on = "can"),
+                        LineLayer(key = "r2", d = "M5.262 13.875A8.25 3.25 0 0 0 18.738 13.875", part = "#2", on = "can"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "can", d = "M5 6A7 3 0 0 1 19 6V18A7 3 0 0 1 5 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r1", d = "M5 6A7 3 0 0 0 19 6", part = "#1", on = "can", lit = true),
-                        LineLayer(key = "r2", d = "M5 12A7 3 0 0 0 19 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
+                        LineLayer(key = "can", d = "M4 5.25A8 3.25 0 0 1 20 5.25V18.75A8 3.25 0 0 1 4 18.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r1", d = "M4 5.25A8 3.25 0 0 0 20 5.25", part = "#1", on = "can", lit = true),
+                        LineLayer(key = "r2", d = "M4 12A8 3.25 0 0 0 20 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "can", d = "M5 6A7 3 0 0 1 19 6V18A7 3 0 0 1 5 18Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r1", d = "M6.999 8.099A7 3 0 0 0 17.001 8.099", part = "#1", on = "can"),
-                        LineLayer(key = "r2", d = "M6.999 14.099A7 3 0 0 0 17.001 14.099", part = "#2", on = "can"),
+                        LineLayer(key = "can", d = "M4 5.25A8 3.25 0 0 1 20 5.25V18.75A8 3.25 0 0 1 4 18.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r1", d = "M6.012 7.405A8 3.25 0 0 0 17.988 7.405", part = "#1", on = "can"),
+                        LineLayer(key = "r2", d = "M6.012 14.155A8 3.25 0 0 0 17.988 14.155", part = "#2", on = "can"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "can", d = "M5.25 6.25A6.75 3 0 0 1 18.75 6.25V17.75A6.75 3 0 0 1 5.25 17.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "r1", d = "M5.25 6.25A6.75 3 0 0 0 18.75 6.25", part = "#1", on = "can", lit = true),
-                        LineLayer(key = "r2", d = "M5.25 12A6.75 3 0 0 0 18.75 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
+                        LineLayer(key = "can", d = "M4.25 5.5A7.75 3.25 0 0 1 19.75 5.5V18.5A7.75 3.25 0 0 1 4.25 18.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "r1", d = "M4.25 5.5A7.75 3.25 0 0 0 19.75 5.5", part = "#1", on = "can", lit = true),
+                        LineLayer(key = "r2", d = "M4.25 12A7.75 3.25 0 0 0 19.75 12", part = "#2", on = "can", lit = true, clip = listOf(LineClip(key = "can", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "can", d = "M5.25 6.25A6.75 3 0 0 1 18.75 6.25V17.75A6.75 3 0 0 1 5.25 17.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "r1", d = "M7.751 8.581A6.75 3 0 0 0 16.249 8.581", part = "#1", on = "can"),
-                        LineLayer(key = "r2", d = "M7.751 14.331A6.75 3 0 0 0 16.249 14.331", part = "#2", on = "can"),
+                        LineLayer(key = "can", d = "M4.25 5.5A7.75 3.25 0 0 1 19.75 5.5V18.5A7.75 3.25 0 0 1 4.25 18.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "r1", d = "M6.77 7.898A7.75 3.25 0 0 0 17.23 7.898", part = "#1", on = "can"),
+                        LineLayer(key = "r2", d = "M6.77 14.398A7.75 3.25 0 0 0 17.23 14.398", part = "#2", on = "can"),
                     ),
                 ),
             ),

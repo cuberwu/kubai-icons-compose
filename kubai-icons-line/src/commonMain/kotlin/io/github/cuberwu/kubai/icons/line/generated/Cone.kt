@@ -24,34 +24,34 @@ val Cone: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.813 18.703L11.081 4.092A1 1 0 0 1 12.919 4.092L19.187 18.703A7.25 2.25 0 1 1 4.813 18.703Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M4.813 18.703A7.25 2.25 0 0 1 19.187 18.703", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M3.836 19.105L11.083 2.456A1 1 0 0 1 12.917 2.456L20.164 19.105A8.25 2.75 0 1 1 3.836 19.105Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M3.836 19.105A8.25 2.75 0 0 1 20.164 19.105", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.813 18.703L11.081 4.092A1 1 0 0 1 12.919 4.092L19.187 18.703A7.25 2.25 0 1 1 4.813 18.703Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M3.836 19.105L11.083 2.456A1 1 0 0 1 12.917 2.456L20.164 19.105A8.25 2.75 0 1 1 3.836 19.105Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.05 18.762L11.078 4.397A1 1 0 0 1 12.922 4.397L18.95 18.762A7 2 0 1 1 5.05 18.762Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5.05 18.762A7 2 0 0 1 18.95 18.762", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4.07 19.169L11.08 2.754A1 1 0 0 1 12.92 2.754L19.93 19.169A8 2.5 0 1 1 4.07 19.169Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4.07 19.169A8 2.5 0 0 1 19.93 19.169", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.05 18.762L11.078 4.397A1 1 0 0 1 12.922 4.397L18.95 18.762A7 2 0 1 1 5.05 18.762Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4.07 19.169L11.08 2.754A1 1 0 0 1 12.92 2.754L19.93 19.169A8 2.5 0 1 1 4.07 19.169Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.288 18.815L11.075 4.706A1 1 0 0 1 12.925 4.706L18.712 18.815A6.75 1.75 0 1 1 5.288 18.815Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5.288 18.815A6.75 1.75 0 0 1 18.712 18.815", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4.307 19.229L11.078 3.054A1 1 0 0 1 12.922 3.054L19.693 19.229A7.75 2.25 0 1 1 4.307 19.229Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4.307 19.229A7.75 2.25 0 0 1 19.693 19.229", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.288 18.815L11.075 4.706A1 1 0 0 1 12.925 4.706L18.712 18.815A6.75 1.75 0 1 1 5.288 18.815Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4.307 19.229L11.078 3.054A1 1 0 0 1 12.922 3.054L19.693 19.229A7.75 2.25 0 1 1 4.307 19.229Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 0.6f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 23f, amp = 0.6f),
             ),
         ),
     ).also { _cone = it }

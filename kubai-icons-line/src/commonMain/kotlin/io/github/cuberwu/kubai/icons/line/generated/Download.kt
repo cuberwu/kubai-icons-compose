@@ -24,47 +24,47 @@ val Download: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M3.75 14.25V17.25A3 3 0 0 0 6.75 20.25H17.25A3 3 0 0 0 20.25 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 3.75L12 15.6", part = "#1", lit = true),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M2.75 14.5V18A3.25 3.25 0 0 0 6 21.25H18A3.25 3.25 0 0 0 21.25 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 2.75L12 16.2", part = "#1", lit = true),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M3.75 14.25V17.25A3 3 0 0 0 6.75 20.25H17.25A3 3 0 0 0 20.25 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 3.75L12 15.6", part = "#1"),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2"),
+                        LineLayer(key = "tray", d = "M2.75 14.5V18A3.25 3.25 0 0 0 6 21.25H18A3.25 3.25 0 0 0 21.25 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 2.75L12 16.2", part = "#1"),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M3.75 14.25L20.25 14.25L20.25 14.85C20.25 17.079 20.25 18.493 19.371 19.371C18.493 20.25 17.079 20.25 14.85 20.25L9.15 20.25C6.921 20.25 5.507 20.25 4.629 19.371C3.75 18.493 3.75 17.079 3.75 14.85Z"),
+                        LineTintFill(key = "tray", d = "M2.75 14.5L21.25 14.5L21.25 15.4C21.25 17.815 21.25 19.346 20.298 20.298C19.346 21.25 17.815 21.25 15.4 21.25L8.6 21.25C6.185 21.25 4.654 21.25 3.702 20.298C2.75 19.346 2.75 17.815 2.75 15.4Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M4 14.25V17.25A2.75 2.75 0 0 0 6.75 20H17.25A2.75 2.75 0 0 0 20 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 4L12 15.6", part = "#1", lit = true),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M3 14.5V18A3 3 0 0 0 6 21H18A3 3 0 0 0 21 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 3L12 16.2", part = "#1", lit = true),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M4 14.25V17.25A2.75 2.75 0 0 0 6.75 20H17.25A2.75 2.75 0 0 0 20 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 4L12 15.6", part = "#1"),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2"),
+                        LineLayer(key = "tray", d = "M3 14.5V18A3 3 0 0 0 6 21H18A3 3 0 0 0 21 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 3L12 16.2", part = "#1"),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M4 14.25L20 14.25L20 15.05C20 17.093 20 18.389 19.195 19.195C18.389 20 17.093 20 15.05 20L8.95 20C6.907 20 5.611 20 4.805 19.195C4 18.389 4 17.093 4 15.05Z"),
+                        LineTintFill(key = "tray", d = "M3 14.5L21 14.5L21 15.6C21 17.829 21 19.243 20.121 20.121C19.243 21 17.829 21 15.6 21L8.4 21C6.171 21 4.757 21 3.879 20.121C3 19.243 3 17.829 3 15.6Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tray", d = "M4.25 14.25V17.25A2.5 2.5 0 0 0 6.75 19.75H17.25A2.5 2.5 0 0 0 19.75 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 4.25L12 15.6", part = "#1", lit = true),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2", lit = true),
+                        LineLayer(key = "tray", d = "M3.25 14.5V18A2.75 2.75 0 0 0 6 20.75H18A2.75 2.75 0 0 0 20.75 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 3.25L12 16.2", part = "#1", lit = true),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tray", d = "M4.25 14.25V17.25A2.5 2.5 0 0 0 6.75 19.75H17.25A2.5 2.5 0 0 0 19.75 17.25V14.25", part = "#0"),
-                        LineLayer(key = "shaft", d = "M12 4.25L12 15.6", part = "#1"),
-                        LineLayer(key = "head", d = "M7 10.6L12 15.6L17 10.6", part = "#2"),
+                        LineLayer(key = "tray", d = "M3.25 14.5V18A2.75 2.75 0 0 0 6 20.75H18A2.75 2.75 0 0 0 20.75 18V14.5", part = "#0"),
+                        LineLayer(key = "shaft", d = "M12 3.25L12 16.2", part = "#1"),
+                        LineLayer(key = "head", d = "M6.5 10.7L12 16.2L17.5 10.7", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "tray", d = "M4.25 14.25L19.75 14.25L19.75 15.25C19.75 17.107 19.75 18.286 19.018 19.018C18.286 19.75 17.107 19.75 15.25 19.75L8.75 19.75C6.893 19.75 5.714 19.75 4.982 19.018C4.25 18.286 4.25 17.107 4.25 15.25Z"),
+                        LineTintFill(key = "tray", d = "M3.25 14.5L20.75 14.5L20.75 15.8C20.75 17.843 20.75 19.139 19.945 19.945C19.139 20.75 17.843 20.75 15.8 20.75L8.2 20.75C6.157 20.75 4.861 20.75 4.055 19.945C3.25 19.139 3.25 17.843 3.25 15.8Z"),
                     ),
                 ),
             ),

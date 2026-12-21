@@ -26,38 +26,38 @@ val GiftCard: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M2.75 10.7C2.75 8.657 2.75 7.361 3.555 6.555C4.361 5.75 5.657 5.75 7.7 5.75L16.3 5.75C18.343 5.75 19.639 5.75 20.445 6.555C21.25 7.361 21.25 8.657 21.25 10.7L21.25 13.3C21.25 15.343 21.25 16.639 20.445 17.445C19.639 18.25 18.343 18.25 16.3 18.25L7.7 18.25C5.657 18.25 4.361 18.25 3.555 17.445C2.75 16.639 2.75 15.343 2.75 13.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ribbon", d = "M8 5.75L8 18.25", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon-h", d = "M2.75 12L21.25 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "card", d = "M1.75 10.6C1.75 8.185 1.75 6.654 2.702 5.702C3.654 4.75 5.185 4.75 7.6 4.75L16.4 4.75C18.815 4.75 20.346 4.75 21.298 5.702C22.25 6.654 22.25 8.185 22.25 10.6L22.25 13.4C22.25 15.815 22.25 17.346 21.298 18.298C20.346 19.25 18.815 19.25 16.4 19.25L7.6 19.25C5.185 19.25 3.654 19.25 2.702 18.298C1.75 17.346 1.75 15.815 1.75 13.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ribbon", d = "M8 4.75L8 19.25", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon-h", d = "M1.75 12L22.25 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M2.75 10.7C2.75 8.657 2.75 7.361 3.555 6.555C4.361 5.75 5.657 5.75 7.7 5.75L16.3 5.75C18.343 5.75 19.639 5.75 20.445 6.555C21.25 7.361 21.25 8.657 21.25 10.7L21.25 13.3C21.25 15.343 21.25 16.639 20.445 17.445C19.639 18.25 18.343 18.25 16.3 18.25L7.7 18.25C5.657 18.25 4.361 18.25 3.555 17.445C2.75 16.639 2.75 15.343 2.75 13.3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ribbon", d = "M8 4.25L8 19.75", part = "ribbon", on = "card"),
-                        LineLayer(key = "ribbon-h", d = "M1.25 12L22.75 12", part = "ribbon", on = "card"),
+                        LineLayer(key = "card", d = "M1.75 10.6C1.75 8.185 1.75 6.654 2.702 5.702C3.654 4.75 5.185 4.75 7.6 4.75L16.4 4.75C18.815 4.75 20.346 4.75 21.298 5.702C22.25 6.654 22.25 8.185 22.25 10.6L22.25 13.4C22.25 15.815 22.25 17.346 21.298 18.298C20.346 19.25 18.815 19.25 16.4 19.25L7.6 19.25C5.185 19.25 3.654 19.25 2.702 18.298C1.75 17.346 1.75 15.815 1.75 13.4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ribbon", d = "M8 3.25L8 20.75", part = "ribbon", on = "card"),
+                        LineLayer(key = "ribbon-h", d = "M0.25 12L23.75 12", part = "ribbon", on = "card"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M3 10.5C3 8.643 3 7.464 3.732 6.732C4.464 6 5.643 6 7.5 6L16.5 6C18.357 6 19.536 6 20.268 6.732C21 7.464 21 8.643 21 10.5L21 13.5C21 15.357 21 16.536 20.268 17.268C19.536 18 18.357 18 16.5 18L7.5 18C5.643 18 4.464 18 3.732 17.268C3 16.536 3 15.357 3 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ribbon", d = "M8 6L8 18", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon-h", d = "M3 12L21 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "card", d = "M2 10.4C2 8.171 2 6.757 2.879 5.879C3.757 5 5.171 5 7.4 5L16.6 5C18.829 5 20.243 5 21.121 5.879C22 6.757 22 8.171 22 10.4L22 13.6C22 15.829 22 17.243 21.121 18.121C20.243 19 18.829 19 16.6 19L7.4 19C5.171 19 3.757 19 2.879 18.121C2 17.243 2 15.829 2 13.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ribbon", d = "M8 5L8 19", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon-h", d = "M2 12L22 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M3 10.5C3 8.643 3 7.464 3.732 6.732C4.464 6 5.643 6 7.5 6L16.5 6C18.357 6 19.536 6 20.268 6.732C21 7.464 21 8.643 21 10.5L21 13.5C21 15.357 21 16.536 20.268 17.268C19.536 18 18.357 18 16.5 18L7.5 18C5.643 18 4.464 18 3.732 17.268C3 16.536 3 15.357 3 13.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ribbon", d = "M8 4L8 20", part = "ribbon", on = "card"),
-                        LineLayer(key = "ribbon-h", d = "M1 12L23 12", part = "ribbon", on = "card"),
+                        LineLayer(key = "card", d = "M2 10.4C2 8.171 2 6.757 2.879 5.879C3.757 5 5.171 5 7.4 5L16.6 5C18.829 5 20.243 5 21.121 5.879C22 6.757 22 8.171 22 10.4L22 13.6C22 15.829 22 17.243 21.121 18.121C20.243 19 18.829 19 16.6 19L7.4 19C5.171 19 3.757 19 2.879 18.121C2 17.243 2 15.829 2 13.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ribbon", d = "M8 3L8 21", part = "ribbon", on = "card"),
+                        LineLayer(key = "ribbon-h", d = "M0 12L24 12", part = "ribbon", on = "card"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M3.25 10.3C3.25 8.628 3.25 7.568 3.909 6.909C4.568 6.25 5.628 6.25 7.3 6.25L16.7 6.25C18.372 6.25 19.432 6.25 20.091 6.909C20.75 7.568 20.75 8.628 20.75 10.3L20.75 13.7C20.75 15.372 20.75 16.432 20.091 17.091C19.432 17.75 18.372 17.75 16.7 17.75L7.3 17.75C5.628 17.75 4.568 17.75 3.909 17.091C3.25 16.432 3.25 15.372 3.25 13.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ribbon", d = "M8 6.25L8 17.75", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon-h", d = "M3.25 12L20.75 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "card", d = "M2.25 10.2C2.25 8.157 2.25 6.861 3.055 6.055C3.861 5.25 5.157 5.25 7.2 5.25L16.8 5.25C18.843 5.25 20.139 5.25 20.945 6.055C21.75 6.861 21.75 8.157 21.75 10.2L21.75 13.8C21.75 15.843 21.75 17.139 20.945 17.945C20.139 18.75 18.843 18.75 16.8 18.75L7.2 18.75C5.157 18.75 3.861 18.75 3.055 17.945C2.25 17.139 2.25 15.843 2.25 13.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ribbon", d = "M8 5.25L8 18.75", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon-h", d = "M2.25 12L21.75 12", part = "ribbon", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M3.25 10.3C3.25 8.628 3.25 7.568 3.909 6.909C4.568 6.25 5.628 6.25 7.3 6.25L16.7 6.25C18.372 6.25 19.432 6.25 20.091 6.909C20.75 7.568 20.75 8.628 20.75 10.3L20.75 13.7C20.75 15.372 20.75 16.432 20.091 17.091C19.432 17.75 18.372 17.75 16.7 17.75L7.3 17.75C5.628 17.75 4.568 17.75 3.909 17.091C3.25 16.432 3.25 15.372 3.25 13.7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ribbon", d = "M8 3.75L8 20.25", part = "ribbon", on = "card"),
-                        LineLayer(key = "ribbon-h", d = "M0.75 12L23.25 12", part = "ribbon", on = "card"),
+                        LineLayer(key = "card", d = "M2.25 10.2C2.25 8.157 2.25 6.861 3.055 6.055C3.861 5.25 5.157 5.25 7.2 5.25L16.8 5.25C18.843 5.25 20.139 5.25 20.945 6.055C21.75 6.861 21.75 8.157 21.75 10.2L21.75 13.8C21.75 15.843 21.75 17.139 20.945 17.945C20.139 18.75 18.843 18.75 16.8 18.75L7.2 18.75C5.157 18.75 3.861 18.75 3.055 17.945C2.25 17.139 2.25 15.843 2.25 13.8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ribbon", d = "M8 2.75L8 21.25", part = "ribbon", on = "card"),
+                        LineLayer(key = "ribbon-h", d = "M-0.25 12L24.25 12", part = "ribbon", on = "card"),
                     ),
                 ),
             ),

@@ -23,32 +23,32 @@ val Venus: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 15.25L12 20.25M8.75 18L15.25 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.75L12 21.75M8.75 19L15.25 19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 15.25L12 20.25M8.75 18L15.25 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.75L12 21.75M8.75 19L15.25 19", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M6.5 9.5A5.5 5.5 0 1 1 17.5 9.5A5.5 5.5 0 1 1 6.5 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 15L12 20M9 18L15 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M6 9.5A6 6 0 1 1 18 9.5A6 6 0 1 1 6 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.5L12 21.5M9 19L15 19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M6.5 9.5A5.5 5.5 0 1 1 17.5 9.5A5.5 5.5 0 1 1 6.5 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 15L12 20M9 18L15 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M6 9.5A6 6 0 1 1 18 9.5A6 6 0 1 1 6 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.5L12 21.5M9 19L15 19", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M6.75 9.5A5.25 5.25 0 1 1 17.25 9.5A5.25 5.25 0 1 1 6.75 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 14.75L12 19.75M9.25 18L14.75 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.25L12 21.25M9.25 19L14.75 19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M6.75 9.5A5.25 5.25 0 1 1 17.25 9.5A5.25 5.25 0 1 1 6.75 9.5Z", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 14.75L12 19.75M9.25 18L14.75 18", part = "#1"),
+                        LineLayer(key = "ring", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 15.25L12 21.25M9.25 19L14.75 19", part = "#1"),
                     ),
                 ),
             ),

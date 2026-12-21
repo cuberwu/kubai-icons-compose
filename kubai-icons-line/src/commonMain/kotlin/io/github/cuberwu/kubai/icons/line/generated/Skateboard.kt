@@ -24,37 +24,37 @@ val Skateboard: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "deck", d = "M2.75 7.5Q3 11 6 11H18Q21 11 21.25 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.25 16A1.75 1.75 0 1 1 8.75 16A1.75 1.75 0 1 1 5.25 16ZM15.25 16A1.75 1.75 0 1 1 18.75 16A1.75 1.75 0 1 1 15.25 16Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "deck", d = "M1.95 5.5Q2 10 5 10H19Q22 10 22.05 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M4.75 15.5A2.25 2.25 0 1 1 9.25 15.5A2.25 2.25 0 1 1 4.75 15.5ZM14.75 15.5A2.25 2.25 0 1 1 19.25 15.5A2.25 2.25 0 1 1 14.75 15.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "deck", d = "M2.75 7.5Q3 11 6 11H18Q21 11 21.25 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.25 16A1.75 1.75 0 1 1 8.75 16A1.75 1.75 0 1 1 5.25 16ZM15.25 16A1.75 1.75 0 1 1 18.75 16A1.75 1.75 0 1 1 15.25 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "deck", d = "M1.95 5.5Q2 10 5 10H19Q22 10 22.05 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M4.75 15.5A2.25 2.25 0 1 1 9.25 15.5A2.25 2.25 0 1 1 4.75 15.5ZM14.75 15.5A2.25 2.25 0 1 1 19.25 15.5A2.25 2.25 0 1 1 14.75 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "deck", d = "M3 7.5Q3 11 6 11H18Q21 11 21 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.5 16A1.5 1.5 0 1 1 8.5 16A1.5 1.5 0 1 1 5.5 16ZM15.5 16A1.5 1.5 0 1 1 18.5 16A1.5 1.5 0 1 1 15.5 16Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "deck", d = "M2.2 5.5Q2 10 5 10H19Q22 10 21.8 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M5 15.5A2 2 0 1 1 9 15.5A2 2 0 1 1 5 15.5ZM15 15.5A2 2 0 1 1 19 15.5A2 2 0 1 1 15 15.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "deck", d = "M3 7.5Q3 11 6 11H18Q21 11 21 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.5 16A1.5 1.5 0 1 1 8.5 16A1.5 1.5 0 1 1 5.5 16ZM15.5 16A1.5 1.5 0 1 1 18.5 16A1.5 1.5 0 1 1 15.5 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "deck", d = "M2.2 5.5Q2 10 5 10H19Q22 10 21.8 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M5 15.5A2 2 0 1 1 9 15.5A2 2 0 1 1 5 15.5ZM15 15.5A2 2 0 1 1 19 15.5A2 2 0 1 1 15 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "deck", d = "M3.25 7.5Q3 11 6 11H18Q21 11 20.75 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.75 16A1.25 1.25 0 1 1 8.25 16A1.25 1.25 0 1 1 5.75 16ZM15.75 16A1.25 1.25 0 1 1 18.25 16A1.25 1.25 0 1 1 15.75 16Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "deck", d = "M2.45 5.5Q2 10 5 10H19Q22 10 21.55 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M5.25 15.5A1.75 1.75 0 1 1 8.75 15.5A1.75 1.75 0 1 1 5.25 15.5ZM15.25 15.5A1.75 1.75 0 1 1 18.75 15.5A1.75 1.75 0 1 1 15.25 15.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "deck", d = "M3.25 7.5Q3 11 6 11H18Q21 11 20.75 7.5", part = "#0"),
-                        LineLayer(key = "wheels", d = "M5.75 16A1.25 1.25 0 1 1 8.25 16A1.25 1.25 0 1 1 5.75 16ZM15.75 16A1.25 1.25 0 1 1 18.25 16A1.25 1.25 0 1 1 15.75 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "deck", d = "M2.45 5.5Q2 10 5 10H19Q22 10 21.55 5.5", part = "#0"),
+                        LineLayer(key = "wheels", d = "M5.25 15.5A1.75 1.75 0 1 1 8.75 15.5A1.75 1.75 0 1 1 5.25 15.5ZM15.25 15.5A1.75 1.75 0 1 1 18.75 15.5A1.75 1.75 0 1 1 15.25 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 17f, oy = 19f, ms = 360f, x = listOf(1f, -0.2f), r = listOf(-6f, 1f)),
+                LineFx(t = LineFxType.KEYS, ox = 17f, oy = 18.5f, ms = 360f, x = listOf(1f, -0.2f), r = listOf(-6f, 1f)),
             ),
         ),
     ).also { _skateboard = it }

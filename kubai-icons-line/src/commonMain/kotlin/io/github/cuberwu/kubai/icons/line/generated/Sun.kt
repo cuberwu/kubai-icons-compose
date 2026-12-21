@@ -24,32 +24,32 @@ val Sun: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rays", d = "M20.05 12L21.25 12M17.692 17.692L18.541 18.541M12 20.05L12 21.25M6.308 17.692L5.459 18.541M3.95 12L2.75 12M6.308 6.308L5.459 5.459M12 3.95L12 2.75M17.692 6.308L18.541 5.459", part = "#1", lit = true),
+                        LineLayer(key = "core", d = "M7.65 12A4.35 4.35 0 1 1 16.35 12A4.35 4.35 0 1 1 7.65 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rays", d = "M20.6 12L22.25 12M18.081 18.081L19.248 19.248M12 20.6L12 22.25M5.919 18.081L4.752 19.248M3.4 12L1.75 12M5.919 5.919L4.752 4.752M12 3.4L12 1.75M18.081 5.919L19.248 4.752", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M20.05 12L21.25 12M17.692 17.692L18.541 18.541M12 20.05L12 21.25M6.308 17.692L5.459 18.541M3.95 12L2.75 12M6.308 6.308L5.459 5.459M12 3.95L12 2.75M17.692 6.308L18.541 5.459", part = "#1"),
+                        LineLayer(key = "core", d = "M7.65 12A4.35 4.35 0 1 1 16.35 12A4.35 4.35 0 1 1 7.65 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M20.6 12L22.25 12M18.081 18.081L19.248 19.248M12 20.6L12 22.25M5.919 18.081L4.752 19.248M3.4 12L1.75 12M5.919 5.919L4.752 4.752M12 3.4L12 1.75M18.081 5.919L19.248 4.752", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rays", d = "M20.3 12L21 12M17.869 17.869L18.364 18.364M12 20.3L12 21M6.131 17.869L5.636 18.364M3.7 12L3 12M6.131 6.131L5.636 5.636M12 3.7L12 3M17.869 6.131L18.364 5.636", part = "#1", lit = true),
+                        LineLayer(key = "core", d = "M7.9 12A4.1 4.1 0 1 1 16.1 12A4.1 4.1 0 1 1 7.9 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rays", d = "M20.85 12L22 12M18.258 18.258L19.071 19.071M12 20.85L12 22M5.742 18.258L4.929 19.071M3.15 12L2 12M5.742 5.742L4.929 4.929M12 3.15L12 2M18.258 5.742L19.071 4.929", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M20.3 12L21 12M17.869 17.869L18.364 18.364M12 20.3L12 21M6.131 17.869L5.636 18.364M3.7 12L3 12M6.131 6.131L5.636 5.636M12 3.7L12 3M17.869 6.131L18.364 5.636", part = "#1"),
+                        LineLayer(key = "core", d = "M7.9 12A4.1 4.1 0 1 1 16.1 12A4.1 4.1 0 1 1 7.9 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M20.85 12L22 12M18.258 18.258L19.071 19.071M12 20.85L12 22M5.742 18.258L4.929 19.071M3.15 12L2 12M5.742 5.742L4.929 4.929M12 3.15L12 2M18.258 5.742L19.071 4.929", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M8.5 12A3.5 3.5 0 1 1 15.5 12A3.5 3.5 0 1 1 8.5 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rays", d = "M20.55 12L20.75 12M18.046 18.046L18.187 18.187M12 20.55L12 20.75M5.954 18.046L5.813 18.187M3.45 12L3.25 12M5.954 5.954L5.813 5.813M12 3.45L12 3.25M18.046 5.954L18.187 5.813", part = "#1", lit = true),
+                        LineLayer(key = "core", d = "M8.15 12A3.8499999999999996 3.8499999999999996 0 1 1 15.85 12A3.8499999999999996 3.8499999999999996 0 1 1 8.15 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rays", d = "M21.1 12L21.75 12M18.435 18.435L18.894 18.894M12 21.1L12 21.75M5.565 18.435L5.106 18.894M2.9 12L2.25 12M5.565 5.565L5.106 5.106M12 2.9L12 2.25M18.435 5.565L18.894 5.106", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M8.5 12A3.5 3.5 0 1 1 15.5 12A3.5 3.5 0 1 1 8.5 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M20.55 12L20.75 12M18.046 18.046L18.187 18.187M12 20.55L12 20.75M5.954 18.046L5.813 18.187M3.45 12L3.25 12M5.954 5.954L5.813 5.813M12 3.45L12 3.25M18.046 5.954L18.187 5.813", part = "#1"),
+                        LineLayer(key = "core", d = "M8.15 12A3.8499999999999996 3.8499999999999996 0 1 1 15.85 12A3.8499999999999996 3.8499999999999996 0 1 1 8.15 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M21.1 12L21.75 12M18.435 18.435L18.894 18.894M12 21.1L12 21.75M5.565 18.435L5.106 18.894M2.9 12L2.25 12M5.565 5.565L5.106 5.106M12 2.9L12 2.25M18.435 5.565L18.894 5.106", part = "#1"),
                     ),
                 ),
             ),

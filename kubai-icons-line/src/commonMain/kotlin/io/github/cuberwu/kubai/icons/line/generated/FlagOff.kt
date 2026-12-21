@@ -27,44 +27,44 @@ val FlagOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 3.75L5 20.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M5 3.75H20.25A5.628 5.628 0 0 0 20.25 14.25H5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
+                        LineLayer(key = "pole", d = "M4 2.75L4 21.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M4 2.75H21.25A6.133 6.133 0 0 0 21.25 14.25H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "slash", d = "M3.03 3.03L20.97 20.97", part = "slash", cut = LineCut(d = "M3.03 1.97L22.03 20.97", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 3.75L5 20.25", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 3.75H20.25A5.628 5.628 0 0 0 20.25 14.25H5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
+                        LineLayer(key = "pole", d = "M4 2.75L4 21.25", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 2.75H21.25A6.133 6.133 0 0 0 21.25 14.25H4Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "slash", d = "M3.03 3.03L20.97 20.97", part = "slash", cut = LineCut(d = "M3.03 1.97L22.03 20.97", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 4L5 20", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT), LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-24.077 -24.077L48.077 48.077L19.793 76.362L-52.362 4.207Z"))),
-                        LineLayer(key = "cloth", d = "M5 4H20A5.272 5.272 0 0 0 20 14H5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
+                        LineLayer(key = "pole", d = "M4 3L4 21", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT), LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-25.077 -25.077L49.077 49.077L20.793 77.362L-53.362 3.207Z"))),
+                        LineLayer(key = "cloth", d = "M4 3H21A5.781 5.781 0 0 0 21 14H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "slash", d = "M3.207 3.207L20.793 20.793", part = "slash", cut = LineCut(d = "M3.119 1.881L22.119 20.881", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 4L5 20", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 4H20A5.272 5.272 0 0 0 20 14H5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
+                        LineLayer(key = "pole", d = "M4 3L4 21", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 3H21A5.781 5.781 0 0 0 21 14H4Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "slash", d = "M3.207 3.207L20.793 20.793", part = "slash", cut = LineCut(d = "M3.119 1.881L22.119 20.881", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 4.25L5 19.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.STRIP, d = "M2 5L2 4.75L2 4.5L2.879 2.129L5.25 1.25L5.5 1.25L5.75 1.25L6 1.25L6.25 1.25L6.5 1.25L6.75 1.25L7 1.25L7.25 1.25L7.5 1.25L7.75 1.25L8 1.25L8 4.25L7.75 4.25L7.5 4.25L7.25 4.25L7 4.25L6.75 4.25L6.5 4.25L6.25 4.25L6 4.25L5.75 4.25L5.5 4.25L5.25 4.25L5 4.25L5 4.5L5 4.75L5 5ZM7.949 13.75L7.703 13.75L7.457 13.75L7.212 13.75L6.966 13.75L6.72 13.75L6.474 13.75L6.229 13.75L5.983 13.75L5.737 13.75L5.491 13.75L5.246 13.75L5 13.75L5 13.5L5 13.25L5 13L5 12.75L5 12.5L5 12.25L5 12L5 11.75L5 11.5L5 11.25L5 11L5 10.75L5 10.5L5 10.25L5 10L5 9.75L5 9.5L5 9.25L5 9L5 8.75L5 8.5L5 8.25L5 8L5 7.75L5 7.5L5 7.25L5 7L5 6.75L5 6.5L5 6.25L5 6L5 5.75L5 5.5L5 5.25L5 5L5 4.75L5 4.5L5 4.25L5.228 4.25L5.456 4.25L5.683 4.25L5.911 4.25L6.139 4.25L6.367 4.25L6.594 4.25L6.822 4.25L7.05 4.25L7.05 7.25L6.822 7.25L6.594 7.25L6.367 7.25L6.139 7.25L5.911 7.25L5.683 7.25L5.456 7.25L5.228 7.25L7.218 6.27L8 4.5L8 4.75L8 5L8 5.25L8 5.5L8 5.75L8 6L8 6.25L8 6.5L8 6.75L8 7L8 7.25L8 7.5L8 7.75L8 8L8 8.25L8 8.5L8 8.75L8 9L8 9.25L8 9.5L8 9.75L8 10L8 10.25L8 10.5L8 10.75L8 11L8 11.25L8 11.5L8 11.75L8 12L8 12.25L8 12.5L8 12.75L8 13L8 13.25L8 13.5L7.139 11.647L5.246 10.75L5.491 10.75L5.737 10.75L5.983 10.75L6.229 10.75L6.474 10.75L6.72 10.75L6.966 10.75L7.212 10.75L7.457 10.75L7.703 10.75L7.949 10.75Z"), LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-23.9 -23.9L47.9 47.9L19.616 76.185L-52.185 4.384Z"))),
-                        LineLayer(key = "cloth", d = "M5 5L5 4.25L19.75 4.25A4.934 4.934 0 0 0 19.75 13.75M16.55 13.75L5 13.75L5 4.25L7.05 4.25", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
+                        LineLayer(key = "pole", d = "M4 3.25L4 20.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT), LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-24.9 -24.9L48.9 48.9L20.616 77.185L-53.185 3.384Z"))),
+                        LineLayer(key = "cloth", d = "M4 3.25H20.75A5.445 5.445 0 0 0 20.75 13.75H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "slash", d = "M3.384 3.384L20.616 20.616", part = "slash", cut = LineCut(d = "M3.207 1.793L22.207 20.793", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 4.25L5 19.75", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 4.25H19.75A4.934 4.934 0 0 0 19.75 13.75H5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
+                        LineLayer(key = "pole", d = "M4 3.25L4 20.75", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 3.25H20.75A5.445 5.445 0 0 0 20.75 13.75H4Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "slash", d = "M3.384 3.384L20.616 20.616", part = "slash", cut = LineCut(d = "M3.207 1.793L22.207 20.793", w = 4.5f)),
                     ),
                 ),
             ),
             fx = listOf(
                 LineFx(t = LineFxType.DRAW, on = listOf(listOf("slash"))),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 5f, oy = 9f, ms = 260f, sx = listOf(0.72f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 4f, oy = 8.5f, ms = 260f, sx = listOf(0.72f)),
             ),
         ),
     ).also { _flagOff = it }

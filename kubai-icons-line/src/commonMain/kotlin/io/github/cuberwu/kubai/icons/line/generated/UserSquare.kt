@@ -26,38 +26,38 @@ val UserSquare: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3.75 10.05C3.75 7.45 3.75 5.8 4.775 4.775C5.8 3.75 7.45 3.75 10.05 3.75L13.95 3.75C16.55 3.75 18.2 3.75 19.225 4.775C20.25 5.8 20.25 7.45 20.25 10.05L20.25 13.95C20.25 16.55 20.25 18.2 19.225 19.225C18.2 20.25 16.55 20.25 13.95 20.25L10.05 20.25C7.45 20.25 5.8 20.25 4.775 19.225C3.75 18.2 3.75 16.55 3.75 13.95Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "head", d = "M9 9.875A3 3 0 1 1 15 9.875A3 3 0 1 1 9 9.875Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
-                        LineLayer(key = "body", d = "M6.333 20.029A6 6 0 0 1 17.667 20.029", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M2.75 10.4C2.75 7.242 2.75 5.24 3.995 3.995C5.24 2.75 7.242 2.75 10.4 2.75L13.6 2.75C16.758 2.75 18.76 2.75 20.005 3.995C21.25 5.24 21.25 7.242 21.25 10.4L21.25 13.6C21.25 16.758 21.25 18.76 20.005 20.005C18.76 21.25 16.758 21.25 13.6 21.25L10.4 21.25C7.242 21.25 5.24 21.25 3.995 20.005C2.75 18.76 2.75 16.758 2.75 13.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "head", d = "M8.65 9.775A3.3499999999999996 3.3499999999999996 0 1 1 15.35 9.775A3.3499999999999996 3.3499999999999996 0 1 1 8.65 9.775Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
+                        LineLayer(key = "body", d = "M5.728 20.944A6.6 6.6 0 0 1 18.272 20.944", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3.75 10.05C3.75 7.45 3.75 5.8 4.775 4.775C5.8 3.75 7.45 3.75 10.05 3.75L13.95 3.75C16.55 3.75 18.2 3.75 19.225 4.775C20.25 5.8 20.25 7.45 20.25 10.05L20.25 13.95C20.25 16.55 20.25 18.2 19.225 19.225C18.2 20.25 16.55 20.25 13.95 20.25L10.05 20.25C7.45 20.25 5.8 20.25 4.775 19.225C3.75 18.2 3.75 16.55 3.75 13.95Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "head", d = "M9 9.875A3 3 0 1 1 15 9.875A3 3 0 1 1 9 9.875Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
-                        LineLayer(key = "body", d = "M6 22A6 6 0 1 1 18 22A6 6 0 1 1 6 22Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M2.75 10.4C2.75 7.242 2.75 5.24 3.995 3.995C5.24 2.75 7.242 2.75 10.4 2.75L13.6 2.75C16.758 2.75 18.76 2.75 20.005 3.995C21.25 5.24 21.25 7.242 21.25 10.4L21.25 13.6C21.25 16.758 21.25 18.76 20.005 20.005C18.76 21.25 16.758 21.25 13.6 21.25L10.4 21.25C7.242 21.25 5.24 21.25 3.995 20.005C2.75 18.76 2.75 16.758 2.75 13.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "head", d = "M8.65 9.775A3.3499999999999996 3.3499999999999996 0 1 1 15.35 9.775A3.3499999999999996 3.3499999999999996 0 1 1 8.65 9.775Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
+                        LineLayer(key = "body", d = "M5.4 23A6.6 6.6 0 1 1 18.6 23A6.6 6.6 0 1 1 5.4 23Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4 9.85C4 7.435 4 5.904 4.952 4.952C5.904 4 7.435 4 9.85 4L14.15 4C16.565 4 18.096 4 19.048 4.952C20 5.904 20 7.435 20 9.85L20 14.15C20 16.565 20 18.096 19.048 19.048C18.096 20 16.565 20 14.15 20L9.85 20C7.435 20 5.904 20 4.952 19.048C4 18.096 4 16.565 4 14.15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "head", d = "M9.5 10A2.5 2.5 0 1 1 14.5 10A2.5 2.5 0 1 1 9.5 10Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
-                        LineLayer(key = "body", d = "M6.418 19.8A6 6 0 0 1 17.582 19.8", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M3 10.2C3 7.228 3 5.343 4.172 4.172C5.343 3 7.228 3 10.2 3L13.8 3C16.772 3 18.657 3 19.828 4.172C21 5.343 21 7.228 21 10.2L21 13.8C21 16.772 21 18.657 19.828 19.828C18.657 21 16.772 21 13.8 21L10.2 21C7.228 21 5.343 21 4.172 19.828C3 18.657 3 16.772 3 13.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "head", d = "M9.15 9.9A2.85 2.85 0 1 1 14.85 9.9A2.85 2.85 0 1 1 9.15 9.9Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
+                        LineLayer(key = "body", d = "M5.809 20.713A6.6 6.6 0 0 1 18.191 20.713", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4 9.85C4 7.435 4 5.904 4.952 4.952C5.904 4 7.435 4 9.85 4L14.15 4C16.565 4 18.096 4 19.048 4.952C20 5.904 20 7.435 20 9.85L20 14.15C20 16.565 20 18.096 19.048 19.048C18.096 20 16.565 20 14.15 20L9.85 20C7.435 20 5.904 20 4.952 19.048C4 18.096 4 16.565 4 14.15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "head", d = "M9.5 9.5A2.5 2.5 0 1 1 14.5 9.5A2.5 2.5 0 1 1 9.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
-                        LineLayer(key = "body", d = "M6 22A6 6 0 1 1 18 22A6 6 0 1 1 6 22Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M3 10.2C3 7.228 3 5.343 4.172 4.172C5.343 3 7.228 3 10.2 3L13.8 3C16.772 3 18.657 3 19.828 4.172C21 5.343 21 7.228 21 10.2L21 13.8C21 16.772 21 18.657 19.828 19.828C18.657 21 16.772 21 13.8 21L10.2 21C7.228 21 5.343 21 4.172 19.828C3 18.657 3 16.772 3 13.8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "head", d = "M9.15 9.55A2.85 2.85 0 1 1 14.85 9.55A2.85 2.85 0 1 1 9.15 9.55Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
+                        LineLayer(key = "body", d = "M5.4 23A6.6 6.6 0 1 1 18.6 23A6.6 6.6 0 1 1 5.4 23Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4.25 9.65C4.25 7.421 4.25 6.007 5.129 5.129C6.007 4.25 7.421 4.25 9.65 4.25L14.35 4.25C16.579 4.25 17.993 4.25 18.871 5.129C19.75 6.007 19.75 7.421 19.75 9.65L19.75 14.35C19.75 16.579 19.75 17.993 18.871 18.871C17.993 19.75 16.579 19.75 14.35 19.75L9.65 19.75C7.421 19.75 6.007 19.75 5.129 18.871C4.25 17.993 4.25 16.579 4.25 14.35Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "head", d = "M10 10.125A2 2 0 1 1 14 10.125A2 2 0 1 1 10 10.125Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
-                        LineLayer(key = "body", d = "M6.513 19.572A6 6 0 0 1 17.487 19.572", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M3.25 10C3.25 7.214 3.25 5.447 4.348 4.348C5.447 3.25 7.214 3.25 10 3.25L14 3.25C16.786 3.25 18.553 3.25 19.652 4.348C20.75 5.447 20.75 7.214 20.75 10L20.75 14C20.75 16.786 20.75 18.553 19.652 19.652C18.553 20.75 16.786 20.75 14 20.75L10 20.75C7.214 20.75 5.447 20.75 4.348 19.652C3.25 18.553 3.25 16.786 3.25 14Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "head", d = "M9.65 10.025A2.35 2.35 0 1 1 14.35 10.025A2.35 2.35 0 1 1 9.65 10.025Z", k = LineLayerKind.SHELL, part = "#1", on = "frame", lit = true, tint = true),
+                        LineLayer(key = "body", d = "M5.898 20.485A6.6 6.6 0 0 1 18.102 20.485", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4.25 9.65C4.25 7.421 4.25 6.007 5.129 5.129C6.007 4.25 7.421 4.25 9.65 4.25L14.35 4.25C16.579 4.25 17.993 4.25 18.871 5.129C19.75 6.007 19.75 7.421 19.75 9.65L19.75 14.35C19.75 16.579 19.75 17.993 18.871 18.871C17.993 19.75 16.579 19.75 14.35 19.75L9.65 19.75C7.421 19.75 6.007 19.75 5.129 18.871C4.25 17.993 4.25 16.579 4.25 14.35Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "head", d = "M10 9A2 2 0 1 1 14 9A2 2 0 1 1 10 9Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
-                        LineLayer(key = "body", d = "M6 22A6 6 0 1 1 18 22A6 6 0 1 1 6 22Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M3.25 10C3.25 7.214 3.25 5.447 4.348 4.348C5.447 3.25 7.214 3.25 10 3.25L14 3.25C16.786 3.25 18.553 3.25 19.652 4.348C20.75 5.447 20.75 7.214 20.75 10L20.75 14C20.75 16.786 20.75 18.553 19.652 19.652C18.553 20.75 16.786 20.75 14 20.75L10 20.75C7.214 20.75 5.447 20.75 4.348 19.652C3.25 18.553 3.25 16.786 3.25 14Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "head", d = "M9.65 9.05A2.35 2.35 0 1 1 14.35 9.05A2.35 2.35 0 1 1 9.65 9.05Z", k = LineLayerKind.SHELL, part = "#1", on = "frame"),
+                        LineLayer(key = "body", d = "M5.4 23A6.6 6.6 0 1 1 18.6 23A6.6 6.6 0 1 1 5.4 23Z", k = LineLayerKind.SHELL, part = "#2", on = "frame"),
                     ),
                 ),
             ),

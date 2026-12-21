@@ -24,32 +24,32 @@ val Toggle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "track", d = "M2.75 12C2.75 8.548 5.548 5.75 9 5.75L15 5.75C18.452 5.75 21.25 8.548 21.25 12L21.25 12C21.25 15.452 18.452 18.25 15 18.25L9 18.25C5.548 18.25 2.75 15.452 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knob", d = "M12 12A3 3 0 1 1 18 12A3 3 0 1 1 12 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
+                        LineLayer(key = "track", d = "M1.75 12C1.75 7.996 4.996 4.75 9 4.75L15 4.75C19.004 4.75 22.25 7.996 22.25 12L22.25 12C22.25 16.004 19.004 19.25 15 19.25L9 19.25C4.996 19.25 1.75 16.004 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knob", d = "M11.5 12A3.5 3.5 0 1 1 18.5 12A3.5 3.5 0 1 1 11.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "track", d = "M2.75 12C2.75 8.548 5.548 5.75 9 5.75L15 5.75C18.452 5.75 21.25 8.548 21.25 12L21.25 12C21.25 15.452 18.452 18.25 15 18.25L9 18.25C5.548 18.25 2.75 15.452 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knob", d = "M12 12A3 3 0 1 1 18 12A3 3 0 1 1 12 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
+                        LineLayer(key = "track", d = "M1.75 12C1.75 7.996 4.996 4.75 9 4.75L15 4.75C19.004 4.75 22.25 7.996 22.25 12L22.25 12C22.25 16.004 19.004 19.25 15 19.25L9 19.25C4.996 19.25 1.75 16.004 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knob", d = "M11.5 12A3.5 3.5 0 1 1 18.5 12A3.5 3.5 0 1 1 11.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "track", d = "M3 12C3 8.686 5.686 6 9 6L15 6C18.314 6 21 8.686 21 12L21 12C21 15.314 18.314 18 15 18L9 18C5.686 18 3 15.314 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knob", d = "M12.5 12A2.5 2.5 0 1 1 17.5 12A2.5 2.5 0 1 1 12.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
+                        LineLayer(key = "track", d = "M2 12C2 8.134 5.134 5 9 5L15 5C18.866 5 22 8.134 22 12L22 12C22 15.866 18.866 19 15 19L9 19C5.134 19 2 15.866 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knob", d = "M12 12A3 3 0 1 1 18 12A3 3 0 1 1 12 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "track", d = "M3 12C3 8.686 5.686 6 9 6L15 6C18.314 6 21 8.686 21 12L21 12C21 15.314 18.314 18 15 18L9 18C5.686 18 3 15.314 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knob", d = "M12.5 12A2.5 2.5 0 1 1 17.5 12A2.5 2.5 0 1 1 12.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
+                        LineLayer(key = "track", d = "M2 12C2 8.134 5.134 5 9 5L15 5C18.866 5 22 8.134 22 12L22 12C22 15.866 18.866 19 15 19L9 19C5.134 19 2 15.866 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knob", d = "M12 12A3 3 0 1 1 18 12A3 3 0 1 1 12 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "track", d = "M3.25 12C3.25 8.824 5.824 6.25 9 6.25L15 6.25C18.176 6.25 20.75 8.824 20.75 12L20.75 12C20.75 15.176 18.176 17.75 15 17.75L9 17.75C5.824 17.75 3.25 15.176 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knob", d = "M13 12A2 2 0 1 1 17 12A2 2 0 1 1 13 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
+                        LineLayer(key = "track", d = "M2.25 12C2.25 8.272 5.272 5.25 9 5.25L15 5.25C18.728 5.25 21.75 8.272 21.75 12L21.75 12C21.75 15.728 18.728 18.75 15 18.75L9 18.75C5.272 18.75 2.25 15.728 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knob", d = "M12.5 12A2.5 2.5 0 1 1 17.5 12A2.5 2.5 0 1 1 12.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "track", d = "M3.25 12C3.25 8.824 5.824 6.25 9 6.25L15 6.25C18.176 6.25 20.75 8.824 20.75 12L20.75 12C20.75 15.176 18.176 17.75 15 17.75L9 17.75C5.824 17.75 3.25 15.176 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knob", d = "M13 12A2 2 0 1 1 17 12A2 2 0 1 1 13 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
+                        LineLayer(key = "track", d = "M2.25 12C2.25 8.272 5.272 5.25 9 5.25L15 5.25C18.728 5.25 21.75 8.272 21.75 12L21.75 12C21.75 15.728 18.728 18.75 15 18.75L9 18.75C5.272 18.75 2.25 15.728 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knob", d = "M12.5 12A2.5 2.5 0 1 1 17.5 12A2.5 2.5 0 1 1 12.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "track"),
                     ),
                 ),
             ),

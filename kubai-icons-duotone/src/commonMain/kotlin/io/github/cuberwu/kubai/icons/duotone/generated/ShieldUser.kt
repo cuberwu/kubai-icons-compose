@@ -25,8 +25,8 @@ val ShieldUser: KubaiIconData
                 DuotoneLayer(n = "2", d = "M5 10.4C5 9.075 6.075 8 7.4 8L8.6 8C9.925 8 11 9.075 11 10.4L11 10.4C11 10.731 10.731 11 10.4 11L5.6 11C5.269 11 5 10.731 5 10.4Z", part = "#2"),
             ),
             moves = mapOf(
-                "1" to DuotoneMove(y = listOf(-0.75f, -0.5f)),
-                "2" to DuotoneMove(y = listOf(-0.3f, -0.2f)),
+                "1" to DuotoneMove(y = listOf(-0.7f, -0.5f)),
+                "2" to DuotoneMove(y = listOf(-0.5f, -0.35f)),
             ),
         ),
     ).also { _shieldUser = it }

@@ -24,47 +24,47 @@ val CookingPot: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pot", d = "M5.75 10V17A3.25 3.25 0 0 0 9 20.25H15A3.25 3.25 0 0 0 18.25 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M2.75 10L21.25 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 3.75", part = "#2"),
+                        LineLayer(key = "pot", d = "M4.75 10V17.5A3.75 3.75 0 0 0 8.5 21.25H15.5A3.75 3.75 0 0 0 19.25 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M1.75 10L22.25 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 2.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pot", d = "M5.75 10V17A3.25 3.25 0 0 0 9 20.25H15A3.25 3.25 0 0 0 18.25 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M2.75 10L21.25 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 3.75", part = "#2"),
+                        LineLayer(key = "pot", d = "M4.75 10V17.5A3.75 3.75 0 0 0 8.5 21.25H15.5A3.75 3.75 0 0 0 19.25 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M1.75 10L22.25 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 2.75", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "pot", d = "M5.75 10V17A3.25 3.25 0 0 0 9 20.25H15A3.25 3.25 0 0 0 18.25 17V10Z"),
+                        LineTintFill(key = "pot", d = "M4.75 10V17.5A3.75 3.75 0 0 0 8.5 21.25H15.5A3.75 3.75 0 0 0 19.25 17.5V10Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pot", d = "M6 10V17A3 3 0 0 0 9 20H15A3 3 0 0 0 18 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M3 10L21 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 4", part = "#2"),
+                        LineLayer(key = "pot", d = "M5 10V17.5A3.5 3.5 0 0 0 8.5 21H15.5A3.5 3.5 0 0 0 19 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M2 10L22 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 3", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pot", d = "M6 10V17A3 3 0 0 0 9 20H15A3 3 0 0 0 18 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M3 10L21 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 4", part = "#2"),
+                        LineLayer(key = "pot", d = "M5 10V17.5A3.5 3.5 0 0 0 8.5 21H15.5A3.5 3.5 0 0 0 19 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M2 10L22 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 3", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "pot", d = "M6 10V17A3 3 0 0 0 9 20H15A3 3 0 0 0 18 17V10Z"),
+                        LineTintFill(key = "pot", d = "M5 10V17.5A3.5 3.5 0 0 0 8.5 21H15.5A3.5 3.5 0 0 0 19 17.5V10Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pot", d = "M6.25 10V17A2.75 2.75 0 0 0 9 19.75H15A2.75 2.75 0 0 0 17.75 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M2.5 10L21.5 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 4.25", part = "#2"),
+                        LineLayer(key = "pot", d = "M5.25 10V17.5A3.25 3.25 0 0 0 8.5 20.75H15.5A3.25 3.25 0 0 0 18.75 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M2.25 10L21.75 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 3.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pot", d = "M6.25 10V17A2.75 2.75 0 0 0 9 19.75H15A2.75 2.75 0 0 0 17.75 17V10", part = "#0"),
-                        LineLayer(key = "rim", d = "M2.5 10L21.5 10", part = "#1"),
-                        LineLayer(key = "lid", d = "M5.656 9.542A7 7 0 0 1 18.344 9.542M12 5.5L12 4.25", part = "#2"),
+                        LineLayer(key = "pot", d = "M5.25 10V17.5A3.25 3.25 0 0 0 8.5 20.75H15.5A3.25 3.25 0 0 0 18.75 17.5V10", part = "#0"),
+                        LineLayer(key = "rim", d = "M2.25 10L21.75 10", part = "#1"),
+                        LineLayer(key = "lid", d = "M4.75 10.119A8 8 0 0 1 19.25 10.119M12 5.5L12 3.25", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "pot", d = "M6.25 10V17A2.75 2.75 0 0 0 9 19.75H15A2.75 2.75 0 0 0 17.75 17V10Z"),
+                        LineTintFill(key = "pot", d = "M5.25 10V17.5A3.25 3.25 0 0 0 8.5 20.75H15.5A3.25 3.25 0 0 0 18.75 17.5V10Z"),
                     ),
                 ),
             ),

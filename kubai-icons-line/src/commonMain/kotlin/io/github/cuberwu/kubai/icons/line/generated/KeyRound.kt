@@ -24,38 +24,38 @@ val KeyRound: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M9.25 9A5.75 5.75 0 1 1 20.75 9A5.75 5.75 0 1 1 9.25 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M14.25 8.25A1.5 1.5 0 1 1 17.25 8.25A1.5 1.5 0 1 1 14.25 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M10.934 13.066L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M8.95 8.9A6.15 6.15 0 1 1 21.25 8.9A6.15 6.15 0 1 1 8.95 8.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M14.4 8.1A1.5 1.5 0 1 1 17.4 8.1A1.5 1.5 0 1 1 14.4 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M10.751 13.249L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M9.25 9A5.75 5.75 0 1 1 20.75 9A5.75 5.75 0 1 1 9.25 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M14.25 8.25A1.5 1.5 0 1 1 17.25 8.25A1.5 1.5 0 1 1 14.25 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M10.934 13.066L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M8.95 8.9A6.15 6.15 0 1 1 21.25 8.9A6.15 6.15 0 1 1 8.95 8.9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M14.4 8.1A1.5 1.5 0 1 1 17.4 8.1A1.5 1.5 0 1 1 14.4 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M10.751 13.249L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M9.5 9A5.5 5.5 0 1 1 20.5 9A5.5 5.5 0 1 1 9.5 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M14.15 8.25A1.6 1.6 0 1 1 17.35 8.25A1.6 1.6 0 1 1 14.15 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M11.111 12.889L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M9.2 8.9A5.9 5.9 0 1 1 21 8.9A5.9 5.9 0 1 1 9.2 8.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M14.3 8.1A1.6 1.6 0 1 1 17.5 8.1A1.6 1.6 0 1 1 14.3 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M10.928 13.072L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M9.5 9A5.5 5.5 0 1 1 20.5 9A5.5 5.5 0 1 1 9.5 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M14.15 8.25A1.6 1.6 0 1 1 17.35 8.25A1.6 1.6 0 1 1 14.15 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M11.111 12.889L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M9.2 8.9A5.9 5.9 0 1 1 21 8.9A5.9 5.9 0 1 1 9.2 8.9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M14.3 8.1A1.6 1.6 0 1 1 17.5 8.1A1.6 1.6 0 1 1 14.3 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M10.928 13.072L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M9.75 9A5.25 5.25 0 1 1 20.25 9A5.25 5.25 0 1 1 9.75 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M14.25 8.25A1.5 1.5 0 1 1 17.25 8.25A1.5 1.5 0 1 1 14.25 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M11.288 12.712L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M9.45 8.9A5.65 5.65 0 1 1 20.75 8.9A5.65 5.65 0 1 1 9.45 8.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M14.4 8.1A1.5 1.5 0 1 1 17.4 8.1A1.5 1.5 0 1 1 14.4 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M11.105 12.895L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M9.75 9A5.25 5.25 0 1 1 20.25 9A5.25 5.25 0 1 1 9.75 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M14.25 8.25A1.5 1.5 0 1 1 17.25 8.25A1.5 1.5 0 1 1 14.25 8.25Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
-                        LineLayer(key = "shaft", d = "M11.288 12.712L2.272 21.728M4.747 19.253L6.338 20.844M6.868 17.132L8.459 18.723", part = "#2"),
+                        LineLayer(key = "bow", d = "M9.45 8.9A5.65 5.65 0 1 1 20.75 8.9A5.65 5.65 0 1 1 9.45 8.9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M14.4 8.1A1.5 1.5 0 1 1 17.4 8.1A1.5 1.5 0 1 1 14.4 8.1Z", k = LineLayerKind.SOLID, part = "#1", on = "bow"),
+                        LineLayer(key = "shaft", d = "M11.105 12.895L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082", part = "#2"),
                     ),
                 ),
             ),

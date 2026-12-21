@@ -25,46 +25,46 @@ val ChefHat: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "band", d = "M7 15.25V19A1.25 1.25 0 0 0 8.25 20.25H15.75A1.25 1.25 0 0 0 17 19V15.25", part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 15.25A3.75 3.75 0 1 1 7.757 7.759A4.25 4.25 0 0 1 16.243 7.759A3.75 3.75 0 1 1 16.5 15.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "band", d = "M6 16.25V19.75A1.5 1.5 0 0 0 7.5 21.25H16.5A1.5 1.5 0 0 0 18 19.75V16.25", part = "#0"),
+                        LineLayer(key = "puff", d = "M7 16.25A4.25 4.25 0 1 1 7.257 7.758A4.75 4.75 0 1 1 16.743 7.758A4.25 4.25 0 1 1 17 16.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "band", d = "M6.25 15L17.75 15L17.75 17.4C17.75 18.886 17.75 19.828 17.164 20.414C16.578 21 15.636 21 14.15 21L9.85 21C8.364 21 7.422 21 6.836 20.414C6.25 19.828 6.25 18.886 6.25 17.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 15.25A3.75 3.75 0 1 1 7.757 7.759A4.25 4.25 0 0 1 16.243 7.759A3.75 3.75 0 1 1 16.5 15.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "band", d = "M5.25 16L18.75 16L18.75 18.55C18.75 19.665 18.75 20.371 18.311 20.811C17.871 21.25 17.165 21.25 16.05 21.25L7.95 21.25C6.835 21.25 6.129 21.25 5.689 20.811C5.25 20.371 5.25 19.665 5.25 18.55Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "puff", d = "M7 16.25A4.25 4.25 0 1 1 7.257 7.758A4.75 4.75 0 1 1 16.743 7.758A4.25 4.25 0 1 1 17 16.25Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "band", d = "M6.25 15L17.75 15L17.75 17.4C17.75 18.886 17.75 19.828 17.164 20.414C16.578 21 15.636 21 14.15 21L9.85 21C8.364 21 7.422 21 6.836 20.414C6.25 19.828 6.25 18.886 6.25 17.4Z"),
+                        LineTintFill(key = "band", d = "M5.25 16L18.75 16L18.75 18.55C18.75 19.665 18.75 20.371 18.311 20.811C17.871 21.25 17.165 21.25 16.05 21.25L7.95 21.25C6.835 21.25 6.129 21.25 5.689 20.811C5.25 20.371 5.25 19.665 5.25 18.55Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "band", d = "M7 15V19A1 1 0 0 0 8 20H16A1 1 0 0 0 17 19V15", part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 15A3.5 3.5 0 1 1 8 8.036A4 4 0 1 1 16 8.036A3.5 3.5 0 1 1 16.5 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "band", d = "M6 16V19.75A1.25 1.25 0 0 0 7.25 21H16.75A1.25 1.25 0 0 0 18 19.75V16", part = "#0"),
+                        LineLayer(key = "puff", d = "M7 16A4 4 0 1 1 7.532 8.036A4.5 4.5 0 1 1 16.468 8.036A4 4 0 1 1 17 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "band", d = "M6 15L18 15L18 17.4C18 18.886 18 19.828 17.414 20.414C16.828 21 15.886 21 14.4 21L9.6 21C8.114 21 7.172 21 6.586 20.414C6 19.828 6 18.886 6 17.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 15A3.5 3.5 0 1 1 8 8.036A4 4 0 1 1 16 8.036A3.5 3.5 0 1 1 16.5 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "band", d = "M5 16L19 16L19 18.75C19 19.679 19 20.268 18.634 20.634C18.268 21 17.679 21 16.75 21L7.25 21C6.321 21 5.732 21 5.366 20.634C5 20.268 5 19.679 5 18.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "puff", d = "M7 16A4 4 0 1 1 7.532 8.036A4.5 4.5 0 1 1 16.468 8.036A4 4 0 1 1 17 16Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "band", d = "M6 15L18 15L18 17.4C18 18.886 18 19.828 17.414 20.414C16.828 21 15.886 21 14.4 21L9.6 21C8.114 21 7.172 21 6.586 20.414C6 19.828 6 18.886 6 17.4Z"),
+                        LineTintFill(key = "band", d = "M5 16L19 16L19 18.75C19 19.679 19 20.268 18.634 20.634C18.268 21 17.679 21 16.75 21L7.25 21C6.321 21 5.732 21 5.366 20.634C5 20.268 5 19.679 5 18.75Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "band", d = "M7 14.75V19A0.75 0.75 0 0 0 7.75 19.75H16.25A0.75 0.75 0 0 0 17 19V14.75", part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 14.75A3.25 3.25 0 1 1 8.266 8.341A3.75 3.75 0 1 1 15.734 8.341A3.25 3.25 0 1 1 16.5 14.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "band", d = "M6 15.75V19.75A1 1 0 0 0 7 20.75H17A1 1 0 0 0 18 19.75V15.75", part = "#0"),
+                        LineLayer(key = "puff", d = "M7 15.75A3.75 3.75 0 1 1 7.835 8.344A4.25 4.25 0 1 1 16.165 8.344A3.75 3.75 0 1 1 17 15.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "band", d = "M5.75 15L18.25 15L18.25 17.4C18.25 18.886 18.25 19.828 17.664 20.414C17.078 21 16.136 21 14.65 21L9.35 21C7.864 21 6.922 21 6.336 20.414C5.75 19.828 5.75 18.886 5.75 17.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "puff", d = "M7.5 14.75A3.25 3.25 0 1 1 8.266 8.341A3.75 3.75 0 1 1 15.734 8.341A3.25 3.25 0 1 1 16.5 14.75Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "band", d = "M4.75 16L19.25 16L19.25 18.95C19.25 19.693 19.25 20.164 18.957 20.457C18.664 20.75 18.193 20.75 17.45 20.75L6.55 20.75C5.807 20.75 5.336 20.75 5.043 20.457C4.75 20.164 4.75 19.693 4.75 18.95Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "puff", d = "M7 15.75A3.75 3.75 0 1 1 7.835 8.344A4.25 4.25 0 1 1 16.165 8.344A3.75 3.75 0 1 1 17 15.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "band", d = "M5.75 15L18.25 15L18.25 17.4C18.25 18.886 18.25 19.828 17.664 20.414C17.078 21 16.136 21 14.65 21L9.35 21C7.864 21 6.922 21 6.336 20.414C5.75 19.828 5.75 18.886 5.75 17.4Z"),
+                        LineTintFill(key = "band", d = "M4.75 16L19.25 16L19.25 18.95C19.25 19.693 19.25 20.164 18.957 20.457C18.664 20.75 18.193 20.75 17.45 20.75L6.55 20.75C5.807 20.75 5.336 20.75 5.043 20.457C4.75 20.164 4.75 19.693 4.75 18.95Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("puff")), ox = 12f, oy = 16f, ms = 420f, s = listOf(1.08f, 0.98f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("puff")), ox = 12f, oy = 17f, ms = 420f, s = listOf(1.06f, 0.98f)),
             ),
         ),
     ).also { _chefHat = it }

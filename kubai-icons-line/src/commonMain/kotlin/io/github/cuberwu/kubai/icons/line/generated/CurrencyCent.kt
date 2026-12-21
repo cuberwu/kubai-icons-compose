@@ -23,32 +23,32 @@ val CurrencyCent: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 4.75L12 19.25", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 1.75L12 22.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 4.75L12 19.25", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 1.75L12 22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 5L12 19", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 2L12 22", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 5L12 19", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 2L12 22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 5.25L12 18.75", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 2.25L12 21.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c", d = "M16.536 15.536A5 5 0 1 1 16.536 8.464", part = "#0"),
-                        LineLayer(key = "bar", d = "M12 5.25L12 18.75", part = "#1"),
+                        LineLayer(key = "c", d = "M18.574 17.018A7.5 7.5 0 1 1 18.574 6.982", part = "#0"),
+                        LineLayer(key = "bar", d = "M12 2.25L12 21.75", part = "#1"),
                     ),
                 ),
             ),

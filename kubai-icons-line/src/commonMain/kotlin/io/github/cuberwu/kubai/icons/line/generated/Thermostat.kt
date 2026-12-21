@@ -24,38 +24,38 @@ val Thermostat: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "case", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 5.75L12 11.75", part = "#1", on = "case", lit = true),
-                        LineLayer(key = "bulb", d = "M9.25 14.5A2.75 2.75 0 1 1 14.75 14.5A2.75 2.75 0 1 1 9.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
+                        LineLayer(key = "case", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 5.5L12 12", part = "#1", on = "case", lit = true),
+                        LineLayer(key = "bulb", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "case", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 5.75L12 11.75", part = "#1", on = "case"),
-                        LineLayer(key = "bulb", d = "M9.25 14.5A2.75 2.75 0 1 1 14.75 14.5A2.75 2.75 0 1 1 9.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "case", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 5.5L12 12", part = "#1", on = "case"),
+                        LineLayer(key = "bulb", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "case", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 6.5L12 12", part = "#1", on = "case", lit = true),
-                        LineLayer(key = "bulb", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
+                        LineLayer(key = "case", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 6.25L12 12.25", part = "#1", on = "case", lit = true),
+                        LineLayer(key = "bulb", d = "M9.25 15A2.75 2.75 0 1 1 14.75 15A2.75 2.75 0 1 1 9.25 15Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "case", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 6.5L12 12", part = "#1", on = "case"),
-                        LineLayer(key = "bulb", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "case", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 6.25L12 12.25", part = "#1", on = "case"),
+                        LineLayer(key = "bulb", d = "M9.25 15A2.75 2.75 0 1 1 14.75 15A2.75 2.75 0 1 1 9.25 15Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "case", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 7L12 12.25", part = "#1", on = "case", lit = true),
-                        LineLayer(key = "bulb", d = "M9.75 14.5A2.25 2.25 0 1 1 14.25 14.5A2.25 2.25 0 1 1 9.75 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
+                        LineLayer(key = "case", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 6.75L12 12.25", part = "#1", on = "case", lit = true),
+                        LineLayer(key = "bulb", d = "M9.5 14.75A2.5 2.5 0 1 1 14.5 14.75A2.5 2.5 0 1 1 9.5 14.75Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "case", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 7L12 12.25", part = "#1", on = "case"),
-                        LineLayer(key = "bulb", d = "M9.75 14.5A2.25 2.25 0 1 1 14.25 14.5A2.25 2.25 0 1 1 9.75 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "case", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 6.75L12 12.25", part = "#1", on = "case"),
+                        LineLayer(key = "bulb", d = "M9.5 14.75A2.5 2.5 0 1 1 14.5 14.75A2.5 2.5 0 1 1 9.5 14.75Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
             ),

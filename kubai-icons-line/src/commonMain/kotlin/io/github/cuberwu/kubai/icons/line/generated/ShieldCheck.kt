@@ -24,32 +24,32 @@ val ShieldCheck: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "check", d = "M8.1 11.5L10.8 14.2L15.9 9.1", part = "#1", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M3.75 5.25A3.5 3.5 0 0 1 7.25 1.75H16.75A3.5 3.5 0 0 1 20.25 5.25V12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "check", d = "M7.68 11.62L10.68 14.62L16.32 8.98", part = "#1", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "check", d = "M8.1 11.5L10.8 14.2L15.9 9.1", part = "#1", on = "shield"),
+                        LineLayer(key = "shield", d = "M3.75 5.25A3.5 3.5 0 0 1 7.25 1.75H16.75A3.5 3.5 0 0 1 20.25 5.25V12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "check", d = "M7.68 11.62L10.68 14.62L16.32 8.98", part = "#1", on = "shield"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "check", d = "M8.75 11.5L11 13.75L15.25 9.5", part = "#1", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4 5.25A3.25 3.25 0 0 1 7.25 2H16.75A3.25 3.25 0 0 1 20 5.25V12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "check", d = "M8.4 11.6L10.9 14.1L15.6 9.4", part = "#1", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "check", d = "M8.75 11.5L11 13.75L15.25 9.5", part = "#1", on = "shield"),
+                        LineLayer(key = "shield", d = "M4 5.25A3.25 3.25 0 0 1 7.25 2H16.75A3.25 3.25 0 0 1 20 5.25V12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "check", d = "M8.4 11.6L10.9 14.1L15.6 9.4", part = "#1", on = "shield"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "check", d = "M9.4 11.5L11.2 13.3L14.6 9.9", part = "#1", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4.25 5.25A3 3 0 0 1 7.25 2.25H16.75A3 3 0 0 1 19.75 5.25V12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "check", d = "M9.12 11.58L11.12 13.58L14.88 9.82", part = "#1", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "check", d = "M9.4 11.5L11.2 13.3L14.6 9.9", part = "#1", on = "shield"),
+                        LineLayer(key = "shield", d = "M4.25 5.25A3 3 0 0 1 7.25 2.25H16.75A3 3 0 0 1 19.75 5.25V12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "check", d = "M9.12 11.58L11.12 13.58L14.88 9.82", part = "#1", on = "shield"),
                     ),
                 ),
             ),

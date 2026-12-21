@@ -24,41 +24,41 @@ val RotateCcw: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M4.28 13.072A8 8 0 1 0 7.661 5.822", part = "#0"),
-                        LineLayer(key = "head", d = "M10.973 6.953L7.661 5.822L8.793 2.51", part = "#1"),
+                        LineLayer(key = "arc", d = "M5.259 7.915A8.5 8.5 0 1 0 7.375 5.787", part = "#0"),
+                        LineLayer(key = "head", d = "M11.011 7.052L7.375 5.787L8.639 2.151", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M4.28 13.072A8 8 0 1 0 7.661 5.822", part = "#0"),
-                        LineLayer(key = "head", d = "M10.973 6.953L7.661 5.822L8.793 2.51", part = "#1"),
+                        LineLayer(key = "arc", d = "M5.259 7.915A8.5 8.5 0 1 0 7.375 5.787", part = "#0"),
+                        LineLayer(key = "head", d = "M11.011 7.052L7.375 5.787L8.639 2.151", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M4.25 12.375A8 8 0 1 1 20.25 12.375A8 8 0 1 1 4.25 12.375Z"),
+                        LineTintFill(key = "arc", d = "M3.75 12.75A8.5 8.5 0 1 1 20.75 12.75A8.5 8.5 0 1 1 3.75 12.75Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M4.529 13.05A7.75 7.75 0 1 0 7.805 6.027", part = "#0"),
-                        LineLayer(key = "head", d = "M11.111 7.175L7.805 6.027L8.953 2.72", part = "#1"),
+                        LineLayer(key = "arc", d = "M5.015 8.785A8.25 8.25 0 1 0 7.518 5.992", part = "#0"),
+                        LineLayer(key = "head", d = "M11.148 7.274L7.518 5.992L8.8 2.362", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M4.529 13.05A7.75 7.75 0 1 0 7.805 6.027", part = "#0"),
-                        LineLayer(key = "head", d = "M11.111 7.175L7.805 6.027L8.953 2.72", part = "#1"),
+                        LineLayer(key = "arc", d = "M5.015 8.785A8.25 8.25 0 1 0 7.518 5.992", part = "#0"),
+                        LineLayer(key = "head", d = "M11.148 7.274L7.518 5.992L8.8 2.362", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M4.5 12.375A7.75 7.75 0 1 1 20 12.375A7.75 7.75 0 1 1 4.5 12.375Z"),
+                        LineTintFill(key = "arc", d = "M4 12.75A8.25 8.25 0 1 1 20.5 12.75A8.25 8.25 0 1 1 4 12.75Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M4.779 13.029A7.5 7.5 0 1 0 7.948 6.231", part = "#0"),
-                        LineLayer(key = "head", d = "M11.248 7.397L7.948 6.231L9.114 2.931", part = "#1"),
+                        LineLayer(key = "arc", d = "M4.85 9.71A8 8 0 1 0 7.661 6.197", part = "#0"),
+                        LineLayer(key = "head", d = "M11.285 7.498L7.661 6.197L8.962 2.573", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M4.779 13.029A7.5 7.5 0 1 0 7.948 6.231", part = "#0"),
-                        LineLayer(key = "head", d = "M11.248 7.397L7.948 6.231L9.114 2.931", part = "#1"),
+                        LineLayer(key = "arc", d = "M4.85 9.71A8 8 0 1 0 7.661 6.197", part = "#0"),
+                        LineLayer(key = "head", d = "M11.285 7.498L7.661 6.197L8.962 2.573", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M4.75 12.375A7.5 7.5 0 1 1 19.75 12.375A7.5 7.5 0 1 1 4.75 12.375Z"),
+                        LineTintFill(key = "arc", d = "M4.25 12.75A8 8 0 1 1 20.25 12.75A8 8 0 1 1 4.25 12.75Z"),
                     ),
                 ),
             ),

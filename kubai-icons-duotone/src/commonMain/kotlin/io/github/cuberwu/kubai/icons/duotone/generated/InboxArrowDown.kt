@@ -25,7 +25,7 @@ val InboxArrowDown: KubaiIconData
                 DuotoneLayer(n = "2", d = "M8 4V8.75M5.5 6.25L8 8.75L10.5 6.25", sw = 1.5f, part = "#2"),
             ),
             moves = mapOf(
-                "2" to DuotoneMove(sy = listOf(0f, 1f), oy = 3.25f),
+                "2" to DuotoneMove(y = listOf(1f, -0.25f, 0f)),
             ),
         ),
     ).also { _inboxArrowDown = it }

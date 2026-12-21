@@ -24,37 +24,37 @@ val User: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M7.875 7.5A4.125 4.125 0 1 1 16.125 7.5A4.125 4.125 0 1 1 7.875 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M4.75 18.922C4.75 16.618 6.618 14.75 8.922 14.75L15.078 14.75C17.382 14.75 19.25 16.618 19.25 18.922L19.25 18.922C19.25 19.656 18.656 20.25 17.922 20.25L6.078 20.25C5.344 20.25 4.75 19.656 4.75 18.922Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "head", d = "M7.35 7.1A4.65 4.65 0 1 1 16.65 7.1A4.65 4.65 0 1 1 7.35 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M3.75 19.674C3.75 16.955 5.955 14.75 8.674 14.75L15.326 14.75C18.045 14.75 20.25 16.955 20.25 19.674L20.25 19.674C20.25 20.545 19.545 21.25 18.674 21.25L5.326 21.25C4.455 21.25 3.75 20.545 3.75 19.674Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M7.875 7.5A4.125 4.125 0 1 1 16.125 7.5A4.125 4.125 0 1 1 7.875 7.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M4.75 18.922C4.75 16.618 6.618 14.75 8.922 14.75L15.078 14.75C17.382 14.75 19.25 16.618 19.25 18.922L19.25 18.922C19.25 19.656 18.656 20.25 17.922 20.25L6.078 20.25C5.344 20.25 4.75 19.656 4.75 18.922Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "head", d = "M7.35 7.1A4.65 4.65 0 1 1 16.65 7.1A4.65 4.65 0 1 1 7.35 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M3.75 19.674C3.75 16.955 5.955 14.75 8.674 14.75L15.326 14.75C18.045 14.75 20.25 16.955 20.25 19.674L20.25 19.674C20.25 20.545 19.545 21.25 18.674 21.25L5.326 21.25C4.455 21.25 3.75 20.545 3.75 19.674Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M8.125 7.5A3.875 3.875 0 1 1 15.875 7.5A3.875 3.875 0 1 1 8.125 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M5 18.889C5 16.741 6.741 15 8.889 15L15.111 15C17.259 15 19 16.741 19 18.889L19 18.889C19 19.503 18.503 20 17.889 20L6.111 20C5.497 20 5 19.503 5 18.889Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "head", d = "M7.6 7.1A4.4 4.4 0 1 1 16.4 7.1A4.4 4.4 0 1 1 7.6 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M4 19.645C4 17.08 6.08 15 8.645 15L15.355 15C17.92 15 20 17.08 20 19.645L20 19.645C20 20.393 19.393 21 18.645 21L5.355 21C4.607 21 4 20.393 4 19.645Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M8.125 7.5A3.875 3.875 0 1 1 15.875 7.5A3.875 3.875 0 1 1 8.125 7.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M5 18.889C5 16.741 6.741 15 8.889 15L15.111 15C17.259 15 19 16.741 19 18.889L19 18.889C19 19.503 18.503 20 17.889 20L6.111 20C5.497 20 5 19.503 5 18.889Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "head", d = "M7.6 7.1A4.4 4.4 0 1 1 16.4 7.1A4.4 4.4 0 1 1 7.6 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4 19.645C4 17.08 6.08 15 8.645 15L15.355 15C17.92 15 20 17.08 20 19.645L20 19.645C20 20.393 19.393 21 18.645 21L5.355 21C4.607 21 4 20.393 4 19.645Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M8.375 7.5A3.625 3.625 0 1 1 15.625 7.5A3.625 3.625 0 1 1 8.375 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M5.25 18.85C5.25 16.862 6.862 15.25 8.85 15.25L15.15 15.25C17.138 15.25 18.75 16.862 18.75 18.85L18.75 18.85C18.75 19.347 18.347 19.75 17.85 19.75L6.15 19.75C5.653 19.75 5.25 19.347 5.25 18.85Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "head", d = "M7.85 7.1A4.15 4.15 0 1 1 16.15 7.1A4.15 4.15 0 1 1 7.85 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M4.25 19.612C4.25 17.203 6.203 15.25 8.612 15.25L15.388 15.25C17.797 15.25 19.75 17.203 19.75 19.612L19.75 19.612C19.75 20.241 19.241 20.75 18.612 20.75L5.388 20.75C4.759 20.75 4.25 20.241 4.25 19.612Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M8.375 7.5A3.625 3.625 0 1 1 15.625 7.5A3.625 3.625 0 1 1 8.375 7.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M5.25 18.85C5.25 16.862 6.862 15.25 8.85 15.25L15.15 15.25C17.138 15.25 18.75 16.862 18.75 18.85L18.75 18.85C18.75 19.347 18.347 19.75 17.85 19.75L6.15 19.75C5.653 19.75 5.25 19.347 5.25 18.85Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "head", d = "M7.85 7.1A4.15 4.15 0 1 1 16.15 7.1A4.15 4.15 0 1 1 7.85 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4.25 19.612C4.25 17.203 6.203 15.25 8.612 15.25L15.388 15.25C17.797 15.25 19.75 17.203 19.75 19.612L19.75 19.612C19.75 20.241 19.241 20.75 18.612 20.75L5.388 20.75C4.759 20.75 4.25 20.241 4.25 19.612Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("head"), listOf("body")), by = true, ox = 12f, oy = 21f, amp = 1.3f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("head"), listOf("body")), by = true, ox = 12f, oy = 22f, amp = 1.3f),
             ),
         ),
     ).also { _user = it }

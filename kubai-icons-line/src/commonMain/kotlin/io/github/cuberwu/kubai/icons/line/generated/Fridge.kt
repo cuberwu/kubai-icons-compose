@@ -26,38 +26,38 @@ val Fridge: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.75 8.6C4.75 6.185 4.75 4.654 5.702 3.702C6.654 2.75 8.185 2.75 10.6 2.75L13.4 2.75C15.815 2.75 17.346 2.75 18.298 3.702C19.25 4.654 19.25 6.185 19.25 8.6L19.25 15.4C19.25 17.815 19.25 19.346 18.298 20.298C17.346 21.25 15.815 21.25 13.4 21.25L10.6 21.25C8.185 21.25 6.654 21.25 5.702 20.298C4.75 19.346 4.75 17.815 4.75 15.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M4.75 11L19.25 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "handles", d = "M9 5.75L9 8M9 14L9 16.25", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M3.75 8.05C3.75 5.45 3.75 3.8 4.775 2.775C5.8 1.75 7.45 1.75 10.05 1.75L13.95 1.75C16.55 1.75 18.2 1.75 19.225 2.775C20.25 3.8 20.25 5.45 20.25 8.05L20.25 15.95C20.25 18.55 20.25 20.2 19.225 21.225C18.2 22.25 16.55 22.25 13.95 22.25L10.05 22.25C7.45 22.25 5.8 22.25 4.775 21.225C3.75 20.2 3.75 18.55 3.75 15.95Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M3.75 11L20.25 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "handles", d = "M8 5.25L8 8M8 14L8 17.75", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.75 8.6C4.75 6.185 4.75 4.654 5.702 3.702C6.654 2.75 8.185 2.75 10.6 2.75L13.4 2.75C15.815 2.75 17.346 2.75 18.298 3.702C19.25 4.654 19.25 6.185 19.25 8.6L19.25 15.4C19.25 17.815 19.25 19.346 18.298 20.298C17.346 21.25 15.815 21.25 13.4 21.25L10.6 21.25C8.185 21.25 6.654 21.25 5.702 20.298C4.75 19.346 4.75 17.815 4.75 15.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M3.25 11L20.75 11", part = "#1", on = "body"),
-                        LineLayer(key = "handles", d = "M9 5.75L9 8M9 14L9 16.25", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M3.75 8.05C3.75 5.45 3.75 3.8 4.775 2.775C5.8 1.75 7.45 1.75 10.05 1.75L13.95 1.75C16.55 1.75 18.2 1.75 19.225 2.775C20.25 3.8 20.25 5.45 20.25 8.05L20.25 15.95C20.25 18.55 20.25 20.2 19.225 21.225C18.2 22.25 16.55 22.25 13.95 22.25L10.05 22.25C7.45 22.25 5.8 22.25 4.775 21.225C3.75 20.2 3.75 18.55 3.75 15.95Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M2.25 11L21.75 11", part = "#1", on = "body"),
+                        LineLayer(key = "handles", d = "M8 5.25L8 8M8 14L8 17.75", part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5 8.4C5 6.171 5 4.757 5.879 3.879C6.757 3 8.171 3 10.4 3L13.6 3C15.829 3 17.243 3 18.121 3.879C19 4.757 19 6.171 19 8.4L19 15.6C19 17.829 19 19.243 18.121 20.121C17.243 21 15.829 21 13.6 21L10.4 21C8.171 21 6.757 21 5.879 20.121C5 19.243 5 17.829 5 15.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M5 11L19 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "handles", d = "M9 6.5L9 7.5M9 14.5L9 16", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4 7.85C4 5.435 4 3.904 4.952 2.952C5.904 2 7.435 2 9.85 2L14.15 2C16.565 2 18.096 2 19.048 2.952C20 3.904 20 5.435 20 7.85L20 16.15C20 18.565 20 20.096 19.048 21.048C18.096 22 16.565 22 14.15 22L9.85 22C7.435 22 5.904 22 4.952 21.048C4 20.096 4 18.565 4 16.15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M4 11L20 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "handles", d = "M8 6L8 7.5M8 14.5L8 17.5", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5 8.4C5 6.171 5 4.757 5.879 3.879C6.757 3 8.171 3 10.4 3L13.6 3C15.829 3 17.243 3 18.121 3.879C19 4.757 19 6.171 19 8.4L19 15.6C19 17.829 19 19.243 18.121 20.121C17.243 21 15.829 21 13.6 21L10.4 21C8.171 21 6.757 21 5.879 20.121C5 19.243 5 17.829 5 15.6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M3 11L21 11", part = "#1", on = "body"),
-                        LineLayer(key = "handles", d = "M9 6.5L9 7.5M9 15L9 16", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M4 7.85C4 5.435 4 3.904 4.952 2.952C5.904 2 7.435 2 9.85 2L14.15 2C16.565 2 18.096 2 19.048 2.952C20 3.904 20 5.435 20 7.85L20 16.15C20 18.565 20 20.096 19.048 21.048C18.096 22 16.565 22 14.15 22L9.85 22C7.435 22 5.904 22 4.952 21.048C4 20.096 4 18.565 4 16.15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M2 11L22 11", part = "#1", on = "body"),
+                        LineLayer(key = "handles", d = "M8 6L8 7.5M8 15L8 17.5", part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.25 8.2C5.25 6.157 5.25 4.861 6.055 4.055C6.861 3.25 8.157 3.25 10.2 3.25L13.8 3.25C15.843 3.25 17.139 3.25 17.945 4.055C18.75 4.861 18.75 6.157 18.75 8.2L18.75 15.8C18.75 17.843 18.75 19.139 17.945 19.945C17.139 20.75 15.843 20.75 13.8 20.75L10.2 20.75C8.157 20.75 6.861 20.75 6.055 19.945C5.25 19.139 5.25 17.843 5.25 15.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M5.25 11L18.75 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "handles", d = "M9 7L9 7.25M9 14.75L9 15.75", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4.25 7.65C4.25 5.421 4.25 4.007 5.129 3.129C6.007 2.25 7.421 2.25 9.65 2.25L14.35 2.25C16.579 2.25 17.993 2.25 18.871 3.129C19.75 4.007 19.75 5.421 19.75 7.65L19.75 16.35C19.75 18.579 19.75 19.993 18.871 20.871C17.993 21.75 16.579 21.75 14.35 21.75L9.65 21.75C7.421 21.75 6.007 21.75 5.129 20.871C4.25 19.993 4.25 18.579 4.25 16.35Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M4.25 11L19.75 11", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "handles", d = "M8.5 6.5L8.5 7.25M8.5 14.75L8.5 17.25", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.25 8.2C5.25 6.157 5.25 4.861 6.055 4.055C6.861 3.25 8.157 3.25 10.2 3.25L13.8 3.25C15.843 3.25 17.139 3.25 17.945 4.055C18.75 4.861 18.75 6.157 18.75 8.2L18.75 15.8C18.75 17.843 18.75 19.139 17.945 19.945C17.139 20.75 15.843 20.75 13.8 20.75L10.2 20.75C8.157 20.75 6.861 20.75 6.055 19.945C5.25 19.139 5.25 17.843 5.25 15.8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M2.75 11L21.25 11", part = "#1", on = "body"),
-                        LineLayer(key = "handles", d = "M9 16L9 15.75", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M4.25 7.65C4.25 5.421 4.25 4.007 5.129 3.129C6.007 2.25 7.421 2.25 9.65 2.25L14.35 2.25C16.579 2.25 17.993 2.25 18.871 3.129C19.75 4.007 19.75 5.421 19.75 7.65L19.75 16.35C19.75 18.579 19.75 19.993 18.871 20.871C17.993 21.75 16.579 21.75 14.35 21.75L9.65 21.75C7.421 21.75 6.007 21.75 5.129 20.871C4.25 19.993 4.25 18.579 4.25 16.35Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M1.75 11L22.25 11", part = "#1", on = "body"),
+                        LineLayer(key = "handles", d = "M8.5 16L8.5 17.25", part = "#2", on = "body"),
                     ),
                 ),
             ),

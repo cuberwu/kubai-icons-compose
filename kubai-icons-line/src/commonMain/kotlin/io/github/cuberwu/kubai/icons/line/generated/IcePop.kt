@@ -24,43 +24,43 @@ val IcePop: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stick", d = "M12 16.25L12 21.25", part = "#0"),
-                        LineLayer(key = "pop", d = "M6.75 8C6.75 5.101 9.101 2.75 12 2.75L12 2.75C14.899 2.75 17.25 5.101 17.25 8L17.25 14C17.25 14.929 17.25 15.518 16.884 15.884C16.518 16.25 15.929 16.25 15 16.25L9 16.25C8.071 16.25 7.482 16.25 7.116 15.884C6.75 15.518 6.75 14.929 6.75 14Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop", lit = true),
+                        LineLayer(key = "stick", d = "M12 17.25L12 22.25", part = "#0"),
+                        LineLayer(key = "pop", d = "M4.75 9C4.75 4.996 7.996 1.75 12 1.75L12 1.75C16.004 1.75 19.25 4.996 19.25 9L19.25 14.236C19.25 15.4 19.25 16.225 18.737 16.737C18.225 17.25 17.4 17.25 16.236 17.25L7.764 17.25C6.6 17.25 5.775 17.25 5.263 16.737C4.75 16.225 4.75 15.4 4.75 14.236Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "groove", d = "M12 6.5L12 13.75", part = "#2", on = "pop", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stick", d = "M12 16.25L12 21.25", part = "#0"),
-                        LineLayer(key = "pop", d = "M6.75 8C6.75 5.101 9.101 2.75 12 2.75L12 2.75C14.899 2.75 17.25 5.101 17.25 8L17.25 14C17.25 14.929 17.25 15.518 16.884 15.884C16.518 16.25 15.929 16.25 15 16.25L9 16.25C8.071 16.25 7.482 16.25 7.116 15.884C6.75 15.518 6.75 14.929 6.75 14Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop"),
+                        LineLayer(key = "stick", d = "M12 17.25L12 22.25", part = "#0"),
+                        LineLayer(key = "pop", d = "M4.75 9C4.75 4.996 7.996 1.75 12 1.75L12 1.75C16.004 1.75 19.25 4.996 19.25 9L19.25 14.236C19.25 15.4 19.25 16.225 18.737 16.737C18.225 17.25 17.4 17.25 16.236 17.25L7.764 17.25C6.6 17.25 5.775 17.25 5.263 16.737C4.75 16.225 4.75 15.4 4.75 14.236Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "groove", d = "M12 6.5L12 13.75", part = "#2", on = "pop"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stick", d = "M12 16L12 21", part = "#0"),
-                        LineLayer(key = "pop", d = "M7 8C7 5.239 9.239 3 12 3L12 3C14.761 3 17 5.239 17 8L17 14.2C17 14.943 17 15.414 16.707 15.707C16.414 16 15.943 16 15.2 16L8.8 16C8.057 16 7.586 16 7.293 15.707C7 15.414 7 14.943 7 14.2Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop", lit = true),
+                        LineLayer(key = "stick", d = "M12 17L12 22", part = "#0"),
+                        LineLayer(key = "pop", d = "M5 9C5 5.134 8.134 2 12 2L12 2C15.866 2 19 5.134 19 9L19 14.353C19 15.415 19 16.121 18.561 16.561C18.121 17 17.415 17 16.353 17L7.647 17C6.585 17 5.879 17 5.439 16.561C5 16.121 5 15.415 5 14.353Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "groove", d = "M12 6.5L12 13", part = "#2", on = "pop", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stick", d = "M12 16L12 21", part = "#0"),
-                        LineLayer(key = "pop", d = "M7 8C7 5.239 9.239 3 12 3L12 3C14.761 3 17 5.239 17 8L17 14.2C17 14.943 17 15.414 16.707 15.707C16.414 16 15.943 16 15.2 16L8.8 16C8.057 16 7.586 16 7.293 15.707C7 15.414 7 14.943 7 14.2Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop"),
+                        LineLayer(key = "stick", d = "M12 17L12 22", part = "#0"),
+                        LineLayer(key = "pop", d = "M5 9C5 5.134 8.134 2 12 2L12 2C15.866 2 19 5.134 19 9L19 14.353C19 15.415 19 16.121 18.561 16.561C18.121 17 17.415 17 16.353 17L7.647 17C6.585 17 5.879 17 5.439 16.561C5 16.121 5 15.415 5 14.353Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "groove", d = "M12 6.5L12 13", part = "#2", on = "pop"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stick", d = "M12 15.75L12 20.75", part = "#0"),
-                        LineLayer(key = "pop", d = "M7.25 8C7.25 5.377 9.377 3.25 12 3.25L12 3.25C14.623 3.25 16.75 5.377 16.75 8L16.75 14.4C16.75 14.957 16.75 15.311 16.53 15.53C16.311 15.75 15.957 15.75 15.4 15.75L8.6 15.75C8.043 15.75 7.689 15.75 7.47 15.53C7.25 15.311 7.25 14.957 7.25 14.4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop", lit = true),
+                        LineLayer(key = "stick", d = "M12 16.75L12 21.75", part = "#0"),
+                        LineLayer(key = "pop", d = "M5.25 9C5.25 5.272 8.272 2.25 12 2.25L12 2.25C15.728 2.25 18.75 5.272 18.75 9L18.75 14.5C18.75 15.429 18.75 16.018 18.384 16.384C18.018 16.75 17.429 16.75 16.5 16.75L7.5 16.75C6.571 16.75 5.982 16.75 5.616 16.384C5.25 16.018 5.25 15.429 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "groove", d = "M12 6.5L12 12.5", part = "#2", on = "pop", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stick", d = "M12 15.75L12 20.75", part = "#0"),
-                        LineLayer(key = "pop", d = "M7.25 8C7.25 5.377 9.377 3.25 12 3.25L12 3.25C14.623 3.25 16.75 5.377 16.75 8L16.75 14.4C16.75 14.957 16.75 15.311 16.53 15.53C16.311 15.75 15.957 15.75 15.4 15.75L8.6 15.75C8.043 15.75 7.689 15.75 7.47 15.53C7.25 15.311 7.25 14.957 7.25 14.4Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "groove", d = "M12 7L12 11.5", part = "#2", on = "pop"),
+                        LineLayer(key = "stick", d = "M12 16.75L12 21.75", part = "#0"),
+                        LineLayer(key = "pop", d = "M5.25 9C5.25 5.272 8.272 2.25 12 2.25L12 2.25C15.728 2.25 18.75 5.272 18.75 9L18.75 14.5C18.75 15.429 18.75 16.018 18.384 16.384C18.018 16.75 17.429 16.75 16.5 16.75L7.5 16.75C6.571 16.75 5.982 16.75 5.616 16.384C5.25 16.018 5.25 15.429 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "groove", d = "M12 6.5L12 12.5", part = "#2", on = "pop"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 22f, ms = 460f, r = listOf(-8f, 4f, 0f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 23f, ms = 460f, r = listOf(-7f, 4f, 0f)),
             ),
         ),
     ).also { _icePop = it }

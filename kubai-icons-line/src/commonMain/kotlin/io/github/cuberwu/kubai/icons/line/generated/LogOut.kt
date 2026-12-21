@@ -24,46 +24,46 @@ val LogOut: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "door", d = "M11 3.75H8A3.25 3.25 0 0 0 4.75 7V17A3.25 3.25 0 0 0 8 20.25H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L21.25 12M16.25 7L21.25 12L16.25 17", part = "#1", lit = true),
+                        LineLayer(key = "door", d = "M11 2.75H7.5A3.75 3.75 0 0 0 3.75 6.5V17.5A3.75 3.75 0 0 0 7.5 21.25H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L22.25 12M16.75 6.5L22.25 12L16.75 17.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "door", d = "M11 3.75H8A3.25 3.25 0 0 0 4.75 7V17A3.25 3.25 0 0 0 8 20.25H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L21.25 12M16.25 7L21.25 12L16.25 17", part = "#1"),
+                        LineLayer(key = "door", d = "M11 2.75H7.5A3.75 3.75 0 0 0 3.75 6.5V17.5A3.75 3.75 0 0 0 7.5 21.25H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L22.25 12M16.75 6.5L22.25 12L16.75 17.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "door", d = "M4.75 9.6C4.75 7.185 4.75 5.654 5.702 4.702C6.654 3.75 8.185 3.75 10.6 3.75L11 3.75L11 20.25L10.6 20.25C8.185 20.25 6.654 20.25 5.702 19.298C4.75 18.346 4.75 16.815 4.75 14.4Z"),
+                        LineTintFill(key = "door", d = "M3.75 9.5C3.75 6.714 3.75 4.947 4.848 3.848C5.947 2.75 7.714 2.75 10.5 2.75L11 2.75L11 21.25L10.5 21.25C7.714 21.25 5.947 21.25 4.848 20.152C3.75 19.053 3.75 17.286 3.75 14.5Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "door", d = "M11 4H8A3 3 0 0 0 5 7V17A3 3 0 0 0 8 20H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L21 12M16 7L21 12L16 17", part = "#1", lit = true),
+                        LineLayer(key = "door", d = "M11 3H7.5A3.5 3.5 0 0 0 4 6.5V17.5A3.5 3.5 0 0 0 7.5 21H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L22 12M16.5 6.5L22 12L16.5 17.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "door", d = "M11 4H8A3 3 0 0 0 5 7V17A3 3 0 0 0 8 20H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L21 12M16 7L21 12L16 17", part = "#1"),
+                        LineLayer(key = "door", d = "M11 3H7.5A3.5 3.5 0 0 0 4 6.5V17.5A3.5 3.5 0 0 0 7.5 21H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L22 12M16.5 6.5L22 12L16.5 17.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "door", d = "M5 9.4C5 7.171 5 5.757 5.879 4.879C6.757 4 8.171 4 10.4 4L11 4L11 20L10.4 20C8.171 20 6.757 20 5.879 19.121C5 18.243 5 16.829 5 14.6Z"),
+                        LineTintFill(key = "door", d = "M4 9.3C4 6.7 4 5.05 5.025 4.025C6.05 3 7.7 3 10.3 3L11 3L11 21L10.3 21C7.7 21 6.05 21 5.025 19.975C4 18.95 4 17.3 4 14.7Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "door", d = "M11 4.25H8A2.75 2.75 0 0 0 5.25 7V17A2.75 2.75 0 0 0 8 19.75H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L20.75 12M15.75 7L20.75 12L15.75 17", part = "#1", lit = true),
+                        LineLayer(key = "door", d = "M11 3.25H7.5A3.25 3.25 0 0 0 4.25 6.5V17.5A3.25 3.25 0 0 0 7.5 20.75H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L21.75 12M16.25 6.5L21.75 12L16.25 17.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "door", d = "M11 4.25H8A2.75 2.75 0 0 0 5.25 7V17A2.75 2.75 0 0 0 8 19.75H11", part = "#0"),
-                        LineLayer(key = "arrow", d = "M10 12L20.75 12M15.75 7L20.75 12L15.75 17", part = "#1"),
+                        LineLayer(key = "door", d = "M11 3.25H7.5A3.25 3.25 0 0 0 4.25 6.5V17.5A3.25 3.25 0 0 0 7.5 20.75H11", part = "#0"),
+                        LineLayer(key = "arrow", d = "M10 12L21.75 12M16.25 6.5L21.75 12L16.25 17.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "door", d = "M5.25 9.2C5.25 7.157 5.25 5.861 6.055 5.055C6.861 4.25 8.157 4.25 10.2 4.25L11 4.25L11 19.75L10.2 19.75C8.157 19.75 6.861 19.75 6.055 18.945C5.25 18.139 5.25 16.843 5.25 14.8Z"),
+                        LineTintFill(key = "door", d = "M4.25 9.1C4.25 6.685 4.25 5.154 5.202 4.202C6.154 3.25 7.685 3.25 10.1 3.25L11 3.25L11 20.75L10.1 20.75C7.685 20.75 6.154 20.75 5.202 19.798C4.25 18.846 4.25 17.315 4.25 14.9Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(1.4f, -0.2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(0.8f, -0.2f)),
             ),
         ),
     ).also { _logOut = it }

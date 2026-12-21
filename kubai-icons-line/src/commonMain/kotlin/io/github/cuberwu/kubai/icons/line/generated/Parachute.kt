@@ -26,44 +26,44 @@ val Parachute: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lines", d = "M2.75 12L10.5 19M12 10.384L12 19M21.25 12L13.5 19", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
-                        LineLayer(key = "canopy", d = "M2.75 12A9.25 9.25 0 0 1 21.25 12A3.75 3.75 0 0 0 15.083 12A3.75 3.75 0 0 0 8.917 12A3.75 3.75 0 0 0 2.75 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "lines", d = "M1.75 12L10.5 20M12 10.166L12 20M22.25 12L13.5 20", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
+                        LineLayer(key = "canopy", d = "M1.75 12A10.25 10.25 0 0 1 22.25 12A4.1 4.1 0 0 0 15.417 12A4.1 4.1 0 0 0 8.583 12A4.1 4.1 0 0 0 1.75 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lines", d = "M2.75 12L10.5 19M12 10.384L12 19M21.25 12L13.5 19", part = "#0"),
-                        LineLayer(key = "canopy", d = "M2.75 12A9.25 9.25 0 0 1 21.25 12A3.75 3.75 0 0 0 15.083 12A3.75 3.75 0 0 0 8.917 12A3.75 3.75 0 0 0 2.75 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "lines", d = "M1.75 12L10.5 20M12 10.166L12 20M22.25 12L13.5 20", part = "#0"),
+                        LineLayer(key = "canopy", d = "M1.75 12A10.25 10.25 0 0 1 22.25 12A4.1 4.1 0 0 0 15.417 12A4.1 4.1 0 0 0 8.583 12A4.1 4.1 0 0 0 1.75 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lines", d = "M3 12L10.5 19M12 10.5L12 19M21 12L13.5 19", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
-                        LineLayer(key = "canopy", d = "M3 12A9 9 0 0 1 21 12A3.75 3.75 0 0 0 15 12A3.75 3.75 0 0 0 9 12A3.75 3.75 0 0 0 3 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "lines", d = "M2 12L10.5 20M12 10.287L12 20M22 12L13.5 20", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
+                        LineLayer(key = "canopy", d = "M2 12A10 10 0 0 1 22 12A4.1 4.1 0 0 0 15.333 12A4.1 4.1 0 0 0 8.667 12A4.1 4.1 0 0 0 2 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lines", d = "M3 12L10.5 19M12 10.5L12 19M21 12L13.5 19", part = "#0"),
-                        LineLayer(key = "canopy", d = "M3 12A9 9 0 0 1 21 12A3.75 3.75 0 0 0 15 12A3.75 3.75 0 0 0 9 12A3.75 3.75 0 0 0 3 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "lines", d = "M2 12L10.5 20M12 10.287L12 20M22 12L13.5 20", part = "#0"),
+                        LineLayer(key = "canopy", d = "M2 12A10 10 0 0 1 22 12A4.1 4.1 0 0 0 15.333 12A4.1 4.1 0 0 0 8.667 12A4.1 4.1 0 0 0 2 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lines", d = "M3.25 12L10.5 19M12 10.607L12 19M20.75 12L13.5 19", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
-                        LineLayer(key = "canopy", d = "M3.25 12A8.75 8.75 0 0 1 20.75 12A3.75 3.75 0 0 0 14.917 12A3.75 3.75 0 0 0 9.083 12A3.75 3.75 0 0 0 3.25 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "lines", d = "M2.25 12L10.5 20M12 10.399L12 20M21.75 12L13.5 20", part = "#0", lit = true, clip = listOf(LineClip(key = "canopy", kind = LineClipKind.OUT))),
+                        LineLayer(key = "canopy", d = "M2.25 12A9.75 9.75 0 0 1 21.75 12A4.1 4.1 0 0 0 15.25 12A4.1 4.1 0 0 0 8.75 12A4.1 4.1 0 0 0 2.25 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lines", d = "M3.25 12L10.5 19M12 10.607L12 19M20.75 12L13.5 19", part = "#0"),
-                        LineLayer(key = "canopy", d = "M3.25 12A8.75 8.75 0 0 1 20.75 12A3.75 3.75 0 0 0 14.917 12A3.75 3.75 0 0 0 9.083 12A3.75 3.75 0 0 0 3.25 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "load", d = "M9.5 20.5C9.5 20.057 9.5 19.586 9.793 19.293C10.086 19 10.557 19 11 19L13 19C13.443 19 13.914 19 14.207 19.293C14.5 19.586 14.5 20.057 14.5 20.5L14.5 20.5C14.5 20.943 14.5 21.414 14.207 21.707C13.914 22 13.443 22 13 22L11 22C10.557 22 10.086 22 9.793 21.707C9.5 21.414 9.5 20.943 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "lines", d = "M2.25 12L10.5 20M12 10.399L12 20M21.75 12L13.5 20", part = "#0"),
+                        LineLayer(key = "canopy", d = "M2.25 12A9.75 9.75 0 0 1 21.75 12A4.1 4.1 0 0 0 15.25 12A4.1 4.1 0 0 0 8.75 12A4.1 4.1 0 0 0 2.25 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "load", d = "M9.25 21.5C9.25 21.057 9.25 20.586 9.543 20.293C9.836 20 10.307 20 10.75 20L13.25 20C13.693 20 14.164 20 14.457 20.293C14.75 20.586 14.75 21.057 14.75 21.5L14.75 21.5C14.75 21.943 14.75 22.414 14.457 22.707C14.164 23 13.693 23 13.25 23L10.75 23C10.307 23 9.836 23 9.543 22.707C9.25 22.414 9.25 21.943 9.25 21.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 3f, deg = 6f, hz = 1.6f),
-                LineFx(t = LineFxType.KEYS, ms = 520f, y = listOf(1f, 0f)),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 3f, deg = 5f, hz = 1.6f),
+                LineFx(t = LineFxType.KEYS, ms = 520f, y = listOf(0.8f, 0f)),
             ),
         ),
     ).also { _parachute = it }

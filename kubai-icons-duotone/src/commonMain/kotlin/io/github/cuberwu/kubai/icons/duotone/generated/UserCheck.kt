@@ -27,8 +27,8 @@ val UserCheck: KubaiIconData
                 DuotoneLayer(n = "2", d = "M9.154 11.231L10.538 12.615L13.308 9.846", sw = 1.5f, part = "badge"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(y = listOf(-1.25f, -1f)),
-                "1" to DuotoneMove(y = listOf(-0.5f, -0.4f)),
+                "0" to DuotoneMove(y = listOf(-1f, -0.8f)),
+                "1" to DuotoneMove(y = listOf(-0.8f, -0.6f)),
                 "2" to DuotoneMove(w = listOf(0f, 1f)),
             ),
         ),

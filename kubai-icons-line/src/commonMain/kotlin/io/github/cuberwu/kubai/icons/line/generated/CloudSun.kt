@@ -5,13 +5,12 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 import io.github.cuberwu.kubai.icons.KubaiViewBox
 import io.github.cuberwu.kubai.icons.LineBody
-import io.github.cuberwu.kubai.icons.LineClip
-import io.github.cuberwu.kubai.icons.LineClipKind
 import io.github.cuberwu.kubai.icons.LineFx
 import io.github.cuberwu.kubai.icons.LineFxType
 import io.github.cuberwu.kubai.icons.LineLayer
 import io.github.cuberwu.kubai.icons.LineLayerKind
 import io.github.cuberwu.kubai.icons.LineSnapshot
+import io.github.cuberwu.kubai.icons.LineTintFill
 import io.github.cuberwu.kubai.icons.LineWeights
 
 private var _cloudSun: KubaiIconData? = null
@@ -26,43 +25,52 @@ val CloudSun: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M7.25 9A2.75 2.75 0 1 1 12.75 9A2.75 2.75 0 1 1 7.25 9Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "cloud", kind = LineClipKind.OUT))),
-                        LineLayer(key = "rays", d = "M5.581 13.419L4.873 14.127M3.75 9L2.75 9M5.581 4.581L4.873 3.873M10 2.75L10 1.75M14.419 4.581L15.127 3.873", part = "#1", lit = true),
-                        LineLayer(key = "cloud", d = "M10.825 20.25A3.075 3.075 0 0 1 10.527 14.114A4.425 4.425 0 1 1 19.205 15.201A2.55 2.55 0 0 1 18.7 20.25Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
+                        LineLayer(key = "core", d = "M11.846 7.988A3.25 3.25 0 1 1 17.715 10.725", part = "#0", lit = true),
+                        LineLayer(key = "rays", d = "M10.481 4.681L9.703 3.903M14.9 2.85L14.9 1.75M19.319 4.681L20.097 3.903M21.15 9.1L22.25 9.1", part = "#1", lit = true),
+                        LineLayer(key = "cloud", d = "M12.082 20.25H6.714A4.964 4.964 0 1 1 11.435 13.75H12.082A3.25 3.25 0 0 1 12.082 20.25Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M7.25 9A2.75 2.75 0 1 1 12.75 9A2.75 2.75 0 1 1 7.25 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M5.581 13.419L4.873 14.127M3.75 9L2.75 9M5.581 4.581L4.873 3.873M10 2.75L10 1.75M14.419 4.581L15.127 3.873", part = "#1"),
-                        LineLayer(key = "cloud", d = "M11.075 20.75A3.075 3.075 0 0 1 10.777 14.614A4.425 4.425 0 1 1 19.455 15.701A2.55 2.55 0 0 1 18.95 20.75Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                        LineLayer(key = "core", d = "M11.65 9.1A3.25 3.25 0 1 1 18.15 9.1A3.25 3.25 0 1 1 11.65 9.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M10.481 4.681L9.703 3.903M14.9 2.85L14.9 1.75M19.319 4.681L20.097 3.903M21.15 9.1L22.25 9.1", part = "#1"),
+                        LineLayer(key = "cloud", d = "M12.082 20.25H6.714A4.964 4.964 0 1 1 11.435 13.75H12.082A3.25 3.25 0 0 1 12.082 20.25Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "core", d = "M11.65 9.1A3.25 3.25 0 1 1 18.15 9.1A3.25 3.25 0 1 1 11.65 9.1Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M7.5 9A2.5 2.5 0 1 1 12.5 9A2.5 2.5 0 1 1 7.5 9Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "cloud", kind = LineClipKind.OUT))),
-                        LineLayer(key = "rays", d = "M5.404 13.596L5.05 13.95M3.5 9L3 9M5.404 4.404L5.05 4.05M10 2.5L10 2M14.596 4.404L14.95 4.05", part = "#1", lit = true),
-                        LineLayer(key = "cloud", d = "M10.825 20A2.825 2.825 0 0 1 10.791 14.35A4.175 4.175 0 1 1 18.876 15.407A2.3 2.3 0 0 1 18.7 20Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
+                        LineLayer(key = "core", d = "M12.081 8.074A3 3 0 1 1 17.498 10.6", part = "#0", lit = true),
+                        LineLayer(key = "rays", d = "M10.304 4.504L9.88 4.08M14.9 2.6L14.9 2M19.496 4.504L19.92 4.08M21.4 9.1L22 9.1", part = "#1", lit = true),
+                        LineLayer(key = "cloud", d = "M12.082 20H6.714A4.714 4.714 0 1 1 11.25 14H12.082A3 3 0 0 1 12.082 20Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M7.5 9A2.5 2.5 0 1 1 12.5 9A2.5 2.5 0 1 1 7.5 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M5.404 13.596L5.05 13.95M3.5 9L3 9M5.404 4.404L5.05 4.05M10 2.5L10 2M14.596 4.404L14.95 4.05", part = "#1"),
-                        LineLayer(key = "cloud", d = "M11.075 20.5A2.825 2.825 0 0 1 11.041 14.85A4.175 4.175 0 1 1 19.126 15.907A2.3 2.3 0 0 1 18.95 20.5Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                        LineLayer(key = "core", d = "M11.9 9.1A3 3 0 1 1 17.9 9.1A3 3 0 1 1 11.9 9.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M10.304 4.504L9.88 4.08M14.9 2.6L14.9 2M19.496 4.504L19.92 4.08M21.4 9.1L22 9.1", part = "#1"),
+                        LineLayer(key = "cloud", d = "M12.082 20H6.714A4.714 4.714 0 1 1 11.25 14H12.082A3 3 0 0 1 12.082 20Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "core", d = "M11.9 9.1A3 3 0 1 1 17.9 9.1A3 3 0 1 1 11.9 9.1Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "core", d = "M7.75 9A2.25 2.25 0 1 1 12.25 9A2.25 2.25 0 1 1 7.75 9Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "cloud", kind = LineClipKind.OUT))),
-                        LineLayer(key = "rays", d = "M5.227 13.773L5.227 13.773M3.25 9L3.25 9M5.227 4.227L5.227 4.227M10 2.25L10 2.25M14.773 4.227L14.773 4.227", part = "#1", lit = true),
-                        LineLayer(key = "cloud", d = "M10.825 19.75A2.575 2.575 0 1 1 11.075 14.612A3.925 3.925 0 1 1 18.501 15.66A2.05 2.05 0 1 1 18.7 19.75Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
+                        LineLayer(key = "core", d = "M12.316 8.159A2.75 2.75 0 1 1 17.282 10.475", part = "#0", lit = true),
+                        LineLayer(key = "rays", d = "M10.127 4.327L10.056 4.256M14.9 2.35L14.9 2.25M19.673 4.327L19.744 4.256M21.65 9.1L21.75 9.1", part = "#1", lit = true),
+                        LineLayer(key = "cloud", d = "M12.082 19.75H6.714A4.464 4.464 0 1 1 11.057 14.25H12.082A2.75 2.75 0 0 1 12.082 19.75Z", k = LineLayerKind.SHELL, part = "#2", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "core", d = "M7.75 9A2.25 2.25 0 1 1 12.25 9A2.25 2.25 0 1 1 7.75 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rays", d = "M5.227 13.773L5.227 13.773M3.25 9L3.25 9M5.227 4.227L5.227 4.227M10 2.25L10 2.25M14.773 4.227L14.773 4.227", part = "#1"),
-                        LineLayer(key = "cloud", d = "M11.075 20.25A2.575 2.575 0 1 1 11.325 15.112A3.925 3.925 0 1 1 18.751 16.16A2.05 2.05 0 1 1 18.95 20.25Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                        LineLayer(key = "core", d = "M12.15 9.1A2.75 2.75 0 1 1 17.65 9.1A2.75 2.75 0 1 1 12.15 9.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rays", d = "M10.127 4.327L10.056 4.256M14.9 2.35L14.9 2.25M19.673 4.327L19.744 4.256M21.65 9.1L21.75 9.1", part = "#1"),
+                        LineLayer(key = "cloud", d = "M12.082 19.75H6.714A4.464 4.464 0 1 1 11.057 14.25H12.082A2.75 2.75 0 0 1 12.082 19.75Z", k = LineLayerKind.SHELL, part = "#2", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "core", d = "M12.15 9.1A2.75 2.75 0 1 1 17.65 9.1A2.75 2.75 0 1 1 12.15 9.1Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("rays")), ox = 10f, oy = 9f, deg = 45f),
+                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("rays")), ox = 14.9f, oy = 9.1f, deg = 45f),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloud")), x = listOf(0.9f, -0.5f)),
             ),
         ),

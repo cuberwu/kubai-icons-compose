@@ -23,45 +23,45 @@ val Scale3d: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4 4A2 2 0 1 1 8 4A2 2 0 1 1 4 4Z", part = "#1", lit = true),
-                        LineLayer(key = "hb", d = "M18 18A2 2 0 1 1 22 18A2 2 0 1 1 18 18Z", part = "#2", lit = true),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M2.75 4A2.25 2.25 0 1 1 7.25 4A2.25 2.25 0 1 1 2.75 4Z", part = "#1", lit = true),
+                        LineLayer(key = "hb", d = "M17.75 19A2.25 2.25 0 1 1 22.25 19A2.25 2.25 0 1 1 17.75 19Z", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4 4A2 2 0 1 1 8 4A2 2 0 1 1 4 4Z", part = "#1"),
-                        LineLayer(key = "hb", d = "M18 18A2 2 0 1 1 22 18A2 2 0 1 1 18 18Z", part = "#2"),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M2.75 4A2.25 2.25 0 1 1 7.25 4A2.25 2.25 0 1 1 2.75 4Z", part = "#1"),
+                        LineLayer(key = "hb", d = "M17.75 19A2.25 2.25 0 1 1 22.25 19A2.25 2.25 0 1 1 17.75 19Z", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4.25 4A1.75 1.75 0 1 1 7.75 4A1.75 1.75 0 1 1 4.25 4Z", part = "#1", lit = true),
-                        LineLayer(key = "hb", d = "M18.25 18A1.75 1.75 0 1 1 21.75 18A1.75 1.75 0 1 1 18.25 18Z", part = "#2", lit = true),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M3 4A2 2 0 1 1 7 4A2 2 0 1 1 3 4Z", part = "#1", lit = true),
+                        LineLayer(key = "hb", d = "M18 19A2 2 0 1 1 22 19A2 2 0 1 1 18 19Z", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4.25 4A1.75 1.75 0 1 1 7.75 4A1.75 1.75 0 1 1 4.25 4Z", part = "#1"),
-                        LineLayer(key = "hb", d = "M18.25 18A1.75 1.75 0 1 1 21.75 18A1.75 1.75 0 1 1 18.25 18Z", part = "#2"),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M3 4A2 2 0 1 1 7 4A2 2 0 1 1 3 4Z", part = "#1"),
+                        LineLayer(key = "hb", d = "M18 19A2 2 0 1 1 22 19A2 2 0 1 1 18 19Z", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4.5 4A1.5 1.5 0 1 1 7.5 4A1.5 1.5 0 1 1 4.5 4Z", part = "#1", lit = true),
-                        LineLayer(key = "hb", d = "M18.5 18A1.5 1.5 0 1 1 21.5 18A1.5 1.5 0 1 1 18.5 18Z", part = "#2", lit = true),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M3.25 4A1.75 1.75 0 1 1 6.75 4A1.75 1.75 0 1 1 3.25 4Z", part = "#1", lit = true),
+                        LineLayer(key = "hb", d = "M18.25 19A1.75 1.75 0 1 1 21.75 19A1.75 1.75 0 1 1 18.25 19Z", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axes", d = "M6 9.5V16A2 2 0 0 0 8 18H14.5M6.6 17.4L12 12", part = "#0"),
-                        LineLayer(key = "ha", d = "M4.5 4A1.5 1.5 0 1 1 7.5 4A1.5 1.5 0 1 1 4.5 4Z", part = "#1"),
-                        LineLayer(key = "hb", d = "M18.5 18A1.5 1.5 0 1 1 21.5 18A1.5 1.5 0 1 1 18.5 18Z", part = "#2"),
+                        LineLayer(key = "axes", d = "M5 9.75V16.75A2.25 2.25 0 0 0 7.25 19H14.25M5.7 18.3L12 12", part = "#0"),
+                        LineLayer(key = "ha", d = "M3.25 4A1.75 1.75 0 1 1 6.75 4A1.75 1.75 0 1 1 3.25 4Z", part = "#1"),
+                        LineLayer(key = "hb", d = "M18.25 19A1.75 1.75 0 1 1 21.75 19A1.75 1.75 0 1 1 18.25 19Z", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("axes")), ox = 6f, oy = 18f, ms = 380f, gx = listOf(0.82f), gy = listOf(0.82f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("ha")), ms = 380f, y = listOf(1.53f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("hb")), ms = 380f, x = listOf(-1.53f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("axes")), ox = 5f, oy = 19f, ms = 380f, gx = listOf(0.82f), gy = listOf(0.82f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("ha")), ms = 380f, y = listOf(1.85f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("hb")), ms = 380f, x = listOf(-1.85f)),
             ),
         ),
     ).also { _scale3d = it }

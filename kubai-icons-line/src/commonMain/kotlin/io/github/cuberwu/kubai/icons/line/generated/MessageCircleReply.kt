@@ -24,35 +24,35 @@ val MessageCircleReply: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bubble", d = "M2.75 12A9.25 9.25 0 1 1 12 21.25H2.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "reply", d = "M6.325 10.925H13.8A2.875 2.875 0 0 1 16.675 13.8V15.525M9.775 7.475L6.325 10.925L9.775 14.375", part = "#1", on = "bubble", lit = true),
+                        LineLayer(key = "bubble", d = "M1.75 12A10.25 10.25 0 1 1 12 22.25H1.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "reply", d = "M6.1 11H13.25A2.75 2.75 0 0 1 16 13.75V15.4M9.4 7.7L6.1 11L9.4 14.3", part = "#1", on = "bubble", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bubble", d = "M2.75 12A9.25 9.25 0 1 1 12 21.25H2.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "reply", d = "M6.325 10.925H13.8A2.875 2.875 0 0 1 16.675 13.8V15.525M9.775 7.475L6.325 10.925L9.775 14.375", part = "#1", on = "bubble"),
-                        LineLayer(key = "head", d = "M6.325 10.925L9.775 7.475L10.525 7.475L10.525 14.375L9.775 14.375Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
+                        LineLayer(key = "bubble", d = "M1.75 12A10.25 10.25 0 1 1 12 22.25H1.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "reply", d = "M6.1 11H13.25A2.75 2.75 0 0 1 16 13.75V15.4M9.4 7.7L6.1 11L9.4 14.3", part = "#1", on = "bubble"),
+                        LineLayer(key = "head", d = "M6.1 11L9.4 7.7L10.15 7.7L10.15 14.3L9.4 14.3Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bubble", d = "M3 12A9 9 0 1 1 12 21H3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "reply", d = "M7 11H13.5A2.5 2.5 0 0 1 16 13.5V15M10 8L7 11L10 14", part = "#1", on = "bubble", lit = true),
+                        LineLayer(key = "bubble", d = "M2 12A10 10 0 1 1 12 22H2Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "reply", d = "M6.1 11H13.25A2.75 2.75 0 0 1 16 13.75V15.4M9.4 7.7L6.1 11L9.4 14.3", part = "#1", on = "bubble", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bubble", d = "M3 12A9 9 0 1 1 12 21H3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "reply", d = "M7 11H13.5A2.5 2.5 0 0 1 16 13.5V15M10 8L7 11L10 14", part = "#1", on = "bubble"),
-                        LineLayer(key = "head", d = "M7 11L10 8L11 8L11 14L10 14Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
+                        LineLayer(key = "bubble", d = "M2 12A10 10 0 1 1 12 22H2Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "reply", d = "M6.1 11H13.25A2.75 2.75 0 0 1 16 13.75V15.4M9.4 7.7L6.1 11L9.4 14.3", part = "#1", on = "bubble"),
+                        LineLayer(key = "head", d = "M6.1 11L9.4 7.7L10.4 7.7L10.4 14.3L9.4 14.3Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bubble", d = "M3.25 12A8.75 8.75 0 1 1 12 20.75H3.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "reply", d = "M7.675 11.075H13.2A2.125 2.125 0 0 1 15.325 13.2V14.475M10.225 8.525L7.675 11.075L10.225 13.625", part = "#1", on = "bubble", lit = true),
+                        LineLayer(key = "bubble", d = "M2.25 12A9.75 9.75 0 1 1 12 21.75H2.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "reply", d = "M7.45 11H13.625A2.375 2.375 0 0 1 16 13.375V14.8M10.3 8.15L7.45 11L10.3 13.85", part = "#1", on = "bubble", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bubble", d = "M3.25 12A8.75 8.75 0 1 1 12 20.75H3.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "reply", d = "M7.675 11.075H13.2A2.125 2.125 0 0 1 15.325 13.2V14.475M10.225 8.525L7.675 11.075L10.225 13.625", part = "#1", on = "bubble"),
-                        LineLayer(key = "head", d = "M7.675 11.075L10.225 8.525L11.475 8.525L11.475 13.625L10.225 13.625Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
+                        LineLayer(key = "bubble", d = "M2.25 12A9.75 9.75 0 1 1 12 21.75H2.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "reply", d = "M7.45 11H13.625A2.375 2.375 0 0 1 16 13.375V14.8M10.3 8.15L7.45 11L10.3 13.85", part = "#1", on = "bubble"),
+                        LineLayer(key = "head", d = "M7.45 11L10.3 8.15L11.55 8.15L11.55 13.85L10.3 13.85Z", k = LineLayerKind.SOLID, part = "#2", on = "bubble"),
                     ),
                 ),
             ),

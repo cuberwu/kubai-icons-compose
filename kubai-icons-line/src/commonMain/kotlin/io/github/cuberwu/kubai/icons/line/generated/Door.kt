@@ -26,56 +26,56 @@ val Door: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "leaf", d = "M5.75 21.25V5A2.25 2.25 0 0 1 8 2.75H16A2.25 2.25 0 0 1 18.25 5V21.25", part = "#0"),
-                        LineLayer(key = "ground", d = "M2.75 21.25L21.25 21.25", part = "#1"),
-                        LineLayer(key = "knob", d = "M13.16 12.5A0.84 0.84 0 1 1 14.84 12.5A0.84 0.84 0 1 1 13.16 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
-                        LineLayer(key = "swing", d = "M5.75 21.25V5A2.25 2.25 0 0 1 8 2.75H16A2.25 2.25 0 0 1 18.25 5V21.25", part = "#3", ghost = true),
+                        LineLayer(key = "leaf", d = "M4.75 22.25V4.5A2.75 2.75 0 0 1 7.5 1.75H16.5A2.75 2.75 0 0 1 19.25 4.5V22.25", part = "#0"),
+                        LineLayer(key = "ground", d = "M1.75 22.25L22.25 22.25", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.66 13A0.84 0.84 0 1 1 15.34 13A0.84 0.84 0 1 1 13.66 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
+                        LineLayer(key = "swing", d = "M4.75 22.25V4.5A2.75 2.75 0 0 1 7.5 1.75H16.5A2.75 2.75 0 0 1 19.25 4.5V22.25", part = "#3", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "leaf", d = "M5.75 6.8C5.75 5.128 5.75 4.068 6.409 3.409C7.068 2.75 8.128 2.75 9.8 2.75L14.2 2.75C15.872 2.75 16.932 2.75 17.591 3.409C18.25 4.068 18.25 5.128 18.25 6.8L18.25 21.25L5.75 21.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ground", d = "M2.75 21.25L21.25 21.25", part = "#1"),
-                        LineLayer(key = "knob", d = "M13.16 12.5A0.84 0.84 0 1 1 14.84 12.5A0.84 0.84 0 1 1 13.16 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
+                        LineLayer(key = "leaf", d = "M4.75 6.7C4.75 4.657 4.75 3.361 5.555 2.555C6.361 1.75 7.657 1.75 9.7 1.75L14.3 1.75C16.343 1.75 17.639 1.75 18.445 2.555C19.25 3.361 19.25 4.657 19.25 6.7L19.25 22.25L4.75 22.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ground", d = "M1.75 22.25L22.25 22.25", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.66 13A0.84 0.84 0 1 1 15.34 13A0.84 0.84 0 1 1 13.66 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "leaf", d = "M5.75 6.8C5.75 5.128 5.75 4.068 6.409 3.409C7.068 2.75 8.128 2.75 9.8 2.75L14.2 2.75C15.872 2.75 16.932 2.75 17.591 3.409C18.25 4.068 18.25 5.128 18.25 6.8L18.25 21.25L5.75 21.25Z"),
+                        LineTintFill(key = "leaf", d = "M4.75 6.7C4.75 4.657 4.75 3.361 5.555 2.555C6.361 1.75 7.657 1.75 9.7 1.75L14.3 1.75C16.343 1.75 17.639 1.75 18.445 2.555C19.25 3.361 19.25 4.657 19.25 6.7L19.25 22.25L4.75 22.25Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "leaf", d = "M6 21V5A2 2 0 0 1 8 3H16A2 2 0 0 1 18 5V21", part = "#0"),
-                        LineLayer(key = "ground", d = "M3 21L21 21", part = "#1"),
-                        LineLayer(key = "knob", d = "M12.88 12.5A1.1199999999999999 1.1199999999999999 0 1 1 15.12 12.5A1.1199999999999999 1.1199999999999999 0 1 1 12.88 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
-                        LineLayer(key = "swing", d = "M6 21V5A2 2 0 0 1 8 3H16A2 2 0 0 1 18 5V21", part = "#3", ghost = true),
+                        LineLayer(key = "leaf", d = "M5 22V4.5A2.5 2.5 0 0 1 7.5 2H16.5A2.5 2.5 0 0 1 19 4.5V22", part = "#0"),
+                        LineLayer(key = "ground", d = "M2 22L22 22", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.38 13A1.1199999999999999 1.1199999999999999 0 1 1 15.62 13A1.1199999999999999 1.1199999999999999 0 1 1 13.38 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
+                        LineLayer(key = "swing", d = "M5 22V4.5A2.5 2.5 0 0 1 7.5 2H16.5A2.5 2.5 0 0 1 19 4.5V22", part = "#3", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "leaf", d = "M6 6.6C6 5.114 6 4.172 6.586 3.586C7.172 3 8.114 3 9.6 3L14.4 3C15.886 3 16.828 3 17.414 3.586C18 4.172 18 5.114 18 6.6L18 21L6 21Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ground", d = "M3 21L21 21", part = "#1"),
-                        LineLayer(key = "knob", d = "M12.88 12.5A1.1199999999999999 1.1199999999999999 0 1 1 15.12 12.5A1.1199999999999999 1.1199999999999999 0 1 1 12.88 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
+                        LineLayer(key = "leaf", d = "M5 6.5C5 4.643 5 3.464 5.732 2.732C6.464 2 7.643 2 9.5 2L14.5 2C16.357 2 17.536 2 18.268 2.732C19 3.464 19 4.643 19 6.5L19 22L5 22Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ground", d = "M2 22L22 22", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.38 13A1.1199999999999999 1.1199999999999999 0 1 1 15.62 13A1.1199999999999999 1.1199999999999999 0 1 1 13.38 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "leaf", d = "M6 6.6C6 5.114 6 4.172 6.586 3.586C7.172 3 8.114 3 9.6 3L14.4 3C15.886 3 16.828 3 17.414 3.586C18 4.172 18 5.114 18 6.6L18 21L6 21Z"),
+                        LineTintFill(key = "leaf", d = "M5 6.5C5 4.643 5 3.464 5.732 2.732C6.464 2 7.643 2 9.5 2L14.5 2C16.357 2 17.536 2 18.268 2.732C19 3.464 19 4.643 19 6.5L19 22L5 22Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "leaf", d = "M6.25 20.75V5A1.75 1.75 0 0 1 8 3.25H16A1.75 1.75 0 0 1 17.75 5V20.75", part = "#0"),
-                        LineLayer(key = "ground", d = "M2.5 20.75L21.5 20.75", part = "#1"),
-                        LineLayer(key = "knob", d = "M12.85 12.5A1.15 1.15 0 1 1 15.15 12.5A1.15 1.15 0 1 1 12.85 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
-                        LineLayer(key = "swing", d = "M6.25 20.75V5A1.75 1.75 0 0 1 8 3.25H16A1.75 1.75 0 0 1 17.75 5V20.75", part = "#3", ghost = true),
+                        LineLayer(key = "leaf", d = "M5.25 21.75V4.5A2.25 2.25 0 0 1 7.5 2.25H16.5A2.25 2.25 0 0 1 18.75 4.5V21.75", part = "#0"),
+                        LineLayer(key = "ground", d = "M2.25 21.75L21.75 21.75", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.35 13A1.15 1.15 0 1 1 15.65 13A1.15 1.15 0 1 1 13.35 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf", lit = true),
+                        LineLayer(key = "swing", d = "M5.25 21.75V4.5A2.25 2.25 0 0 1 7.5 2.25H16.5A2.25 2.25 0 0 1 18.75 4.5V21.75", part = "#3", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "leaf", d = "M6.25 6.4C6.25 5.1 6.25 4.275 6.763 3.763C7.275 3.25 8.1 3.25 9.4 3.25L14.6 3.25C15.9 3.25 16.725 3.25 17.237 3.763C17.75 4.275 17.75 5.1 17.75 6.4L17.75 20.75L6.25 20.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ground", d = "M2.5 20.75L21.5 20.75", part = "#1"),
-                        LineLayer(key = "knob", d = "M12.85 12.5A1.15 1.15 0 1 1 15.15 12.5A1.15 1.15 0 1 1 12.85 12.5Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
+                        LineLayer(key = "leaf", d = "M5.25 6.3C5.25 4.628 5.25 3.568 5.909 2.909C6.568 2.25 7.628 2.25 9.3 2.25L14.7 2.25C16.372 2.25 17.432 2.25 18.091 2.909C18.75 3.568 18.75 4.628 18.75 6.3L18.75 21.75L5.25 21.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ground", d = "M2.25 21.75L21.75 21.75", part = "#1"),
+                        LineLayer(key = "knob", d = "M13.35 13A1.15 1.15 0 1 1 15.65 13A1.15 1.15 0 1 1 13.35 13Z", k = LineLayerKind.SOLID, part = "#2", on = "leaf"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "leaf", d = "M6.25 6.4C6.25 5.1 6.25 4.275 6.763 3.763C7.275 3.25 8.1 3.25 9.4 3.25L14.6 3.25C15.9 3.25 16.725 3.25 17.237 3.763C17.75 4.275 17.75 5.1 17.75 6.4L17.75 20.75L6.25 20.75Z"),
+                        LineTintFill(key = "leaf", d = "M5.25 6.3C5.25 4.628 5.25 3.568 5.909 2.909C6.568 2.25 7.628 2.25 9.3 2.25L14.7 2.25C16.372 2.25 17.432 2.25 18.091 2.909C18.75 3.568 18.75 4.628 18.75 6.3L18.75 21.75L5.25 21.75Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("swing")), ox = 6f, oy = 12f, gx = listOf(0.35f, 0.35f, 1.03f), a = listOf(1f), fill = LineFxFillOverride(on = listOf(listOf("leaf")), clearA = true)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("knob")), ox = 6f, oy = 12f, gx = listOf(0.35f, 0.35f, 1.03f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("swing")), ox = 5f, oy = 12f, gx = listOf(0.35f, 0.35f, 1.03f), a = listOf(1f), fill = LineFxFillOverride(on = listOf(listOf("leaf")), clearA = true)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("knob")), ox = 5f, oy = 12f, gx = listOf(0.35f, 0.35f, 1.03f)),
             ),
         ),
     ).also { _door = it }

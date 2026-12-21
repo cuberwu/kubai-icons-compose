@@ -24,37 +24,37 @@ val PersonStanding: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M9.9 4.1A2.1 2.1 0 1 1 14.1 4.1A2.1 2.1 0 1 1 9.9 4.1Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.65 3.35A2.35 2.35 0 1 1 14.35 3.35A2.35 2.35 0 1 1 9.65 3.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 22.25L12 15L16 22.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M9.9 4.1A2.1 2.1 0 1 1 14.1 4.1A2.1 2.1 0 1 1 9.9 4.1Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.65 3.35A2.35 2.35 0 1 1 14.35 3.35A2.35 2.35 0 1 1 9.65 3.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 22.25L12 15L16 22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M9.75 4.25A2.25 2.25 0 1 1 14.25 4.25A2.25 2.25 0 1 1 9.75 4.25Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.5 3.5A2.5 2.5 0 1 1 14.5 3.5A2.5 2.5 0 1 1 9.5 3.5Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 22L12 15L16 22", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M9.75 4.25A2.25 2.25 0 1 1 14.25 4.25A2.25 2.25 0 1 1 9.75 4.25Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.5 3.5A2.5 2.5 0 1 1 14.5 3.5A2.5 2.5 0 1 1 9.5 3.5Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 22L12 15L16 22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M9.6 4.4A2.4 2.4 0 1 1 14.4 4.4A2.4 2.4 0 1 1 9.6 4.4Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.35 3.65A2.65 2.65 0 1 1 14.65 3.65A2.65 2.65 0 1 1 9.35 3.65Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 21.75L12 15L16 21.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M9.6 4.4A2.4 2.4 0 1 1 14.4 4.4A2.4 2.4 0 1 1 9.6 4.4Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M8 14L12 10L16 14M12 10L12 15M8.5 21L12 15L15.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M9.35 3.65A2.65 2.65 0 1 1 14.65 3.65A2.65 2.65 0 1 1 9.35 3.65Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M7 14L12 9.5L17 14M12 9.5L12 15M8 21.75L12 15L16 21.75", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("head"), listOf("body")), by = true, ox = 12f, oy = 22f, amp = 1.1f, stagger = 60f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("head"), listOf("body")), by = true, ox = 12f, oy = 23f, amp = 0.6f, stagger = 60f),
             ),
         ),
     ).also { _personStanding = it }

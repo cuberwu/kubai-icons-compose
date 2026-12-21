@@ -23,37 +23,37 @@ val RemoveFormatting: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.425 15.425L19.575 19.575M19.575 15.425L15.425 19.575", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M15.825 15.825L21.175 21.175M21.175 15.825L15.825 21.175", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.425 15.425L19.575 19.575M19.575 15.425L15.425 19.575", part = "#1"),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M15.825 15.825L21.175 21.175M21.175 15.825L15.825 21.175", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.6 15.6L19.4 19.4M19.4 15.6L15.6 19.4", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M16 16L21 21M21 16L16 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.6 15.6L19.4 19.4M19.4 15.6L15.6 19.4", part = "#1"),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M16 16L21 21M21 16L16 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.775 15.775L19.225 19.225M19.225 15.775L15.775 19.225", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M16.175 16.175L20.825 20.825M20.825 16.175L16.175 20.825", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M4 7V4H16V7M10 4L10 20", part = "#0"),
-                        LineLayer(key = "x", d = "M15.775 15.775L19.225 19.225M19.225 15.775L15.775 19.225", part = "#1"),
+                        LineLayer(key = "T", d = "M3 7V3H17V7M10 3L10 21", part = "#0"),
+                        LineLayer(key = "x", d = "M16.175 16.175L20.825 20.825M20.825 16.175L16.175 20.825", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("x")), ox = 17.5f, oy = 17.5f, deg = 90f),
+                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("x")), ox = 18.5f, oy = 18.5f, deg = 90f),
             ),
         ),
     ).also { _removeFormatting = it }

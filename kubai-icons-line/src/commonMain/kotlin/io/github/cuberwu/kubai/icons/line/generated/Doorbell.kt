@@ -24,43 +24,43 @@ val Doorbell: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plate", d = "M5.75 9C5.75 7.771 5.75 5.532 7.141 4.141C8.532 2.75 10.771 2.75 12 2.75L12 2.75C13.229 2.75 15.468 2.75 16.859 4.141C18.25 5.532 18.25 7.771 18.25 9L18.25 15C18.25 16.229 18.25 18.468 16.859 19.859C15.468 21.25 13.229 21.25 12 21.25L12 21.25C10.771 21.25 8.532 21.25 7.141 19.859C5.75 18.468 5.75 16.229 5.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M11.16 7.5A0.84 0.84 0 1 1 12.84 7.5A0.84 0.84 0 1 1 11.16 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
-                        LineLayer(key = "button", d = "M9.25 14.5A2.75 2.75 0 1 1 14.75 14.5A2.75 2.75 0 1 1 9.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
+                        LineLayer(key = "plate", d = "M4.75 9C4.75 7.299 4.75 4.825 6.288 3.288C7.825 1.75 10.299 1.75 12 1.75L12 1.75C13.701 1.75 16.175 1.75 17.712 3.288C19.25 4.825 19.25 7.299 19.25 9L19.25 15C19.25 16.701 19.25 19.175 17.712 20.712C16.175 22.25 13.701 22.25 12 22.25L12 22.25C10.299 22.25 7.825 22.25 6.288 20.712C4.75 19.175 4.75 16.701 4.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M11.16 7A0.84 0.84 0 1 1 12.84 7A0.84 0.84 0 1 1 11.16 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
+                        LineLayer(key = "button", d = "M8.75 15A3.25 3.25 0 1 1 15.25 15A3.25 3.25 0 1 1 8.75 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plate", d = "M5.75 9C5.75 7.771 5.75 5.532 7.141 4.141C8.532 2.75 10.771 2.75 12 2.75L12 2.75C13.229 2.75 15.468 2.75 16.859 4.141C18.25 5.532 18.25 7.771 18.25 9L18.25 15C18.25 16.229 18.25 18.468 16.859 19.859C15.468 21.25 13.229 21.25 12 21.25L12 21.25C10.771 21.25 8.532 21.25 7.141 19.859C5.75 18.468 5.75 16.229 5.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M11.16 7.5A0.84 0.84 0 1 1 12.84 7.5A0.84 0.84 0 1 1 11.16 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
-                        LineLayer(key = "button", d = "M9.25 14.5A2.75 2.75 0 1 1 14.75 14.5A2.75 2.75 0 1 1 9.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
+                        LineLayer(key = "plate", d = "M4.75 9C4.75 7.299 4.75 4.825 6.288 3.288C7.825 1.75 10.299 1.75 12 1.75L12 1.75C13.701 1.75 16.175 1.75 17.712 3.288C19.25 4.825 19.25 7.299 19.25 9L19.25 15C19.25 16.701 19.25 19.175 17.712 20.712C16.175 22.25 13.701 22.25 12 22.25L12 22.25C10.299 22.25 7.825 22.25 6.288 20.712C4.75 19.175 4.75 16.701 4.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M11.16 7A0.84 0.84 0 1 1 12.84 7A0.84 0.84 0 1 1 11.16 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
+                        LineLayer(key = "button", d = "M8.75 15A3.25 3.25 0 1 1 15.25 15A3.25 3.25 0 1 1 8.75 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plate", d = "M6 9C6 7.757 6 5.636 7.318 4.318C8.636 3 10.757 3 12 3L12 3C13.243 3 15.364 3 16.682 4.318C18 5.636 18 7.757 18 9L18 15C18 16.243 18 18.364 16.682 19.682C15.364 21 13.243 21 12 21L12 21C10.757 21 8.636 21 7.318 19.682C6 18.364 6 16.243 6 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M10.88 7.5A1.1199999999999999 1.1199999999999999 0 1 1 13.12 7.5A1.1199999999999999 1.1199999999999999 0 1 1 10.88 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
-                        LineLayer(key = "button", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
+                        LineLayer(key = "plate", d = "M5 9C5 7.285 5 4.929 6.464 3.464C7.929 2 10.285 2 12 2L12 2C13.715 2 16.071 2 17.536 3.464C19 4.929 19 7.285 19 9L19 15C19 16.715 19 19.071 17.536 20.536C16.071 22 13.715 22 12 22L12 22C10.285 22 7.929 22 6.464 20.536C5 19.071 5 16.715 5 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M10.88 7A1.1199999999999999 1.1199999999999999 0 1 1 13.12 7A1.1199999999999999 1.1199999999999999 0 1 1 10.88 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
+                        LineLayer(key = "button", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plate", d = "M6 9C6 7.757 6 5.636 7.318 4.318C8.636 3 10.757 3 12 3L12 3C13.243 3 15.364 3 16.682 4.318C18 5.636 18 7.757 18 9L18 15C18 16.243 18 18.364 16.682 19.682C15.364 21 13.243 21 12 21L12 21C10.757 21 8.636 21 7.318 19.682C6 18.364 6 16.243 6 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M10.88 7.5A1.1199999999999999 1.1199999999999999 0 1 1 13.12 7.5A1.1199999999999999 1.1199999999999999 0 1 1 10.88 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
-                        LineLayer(key = "button", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
+                        LineLayer(key = "plate", d = "M5 9C5 7.285 5 4.929 6.464 3.464C7.929 2 10.285 2 12 2L12 2C13.715 2 16.071 2 17.536 3.464C19 4.929 19 7.285 19 9L19 15C19 16.715 19 19.071 17.536 20.536C16.071 22 13.715 22 12 22L12 22C10.285 22 7.929 22 6.464 20.536C5 19.071 5 16.715 5 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M10.88 7A1.1199999999999999 1.1199999999999999 0 1 1 13.12 7A1.1199999999999999 1.1199999999999999 0 1 1 10.88 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
+                        LineLayer(key = "button", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plate", d = "M6.25 9C6.25 7.742 6.25 5.74 7.495 4.495C8.74 3.25 10.742 3.25 12 3.25L12 3.25C13.258 3.25 15.26 3.25 16.505 4.495C17.75 5.74 17.75 7.742 17.75 9L17.75 15C17.75 16.258 17.75 18.26 16.505 19.505C15.26 20.75 13.258 20.75 12 20.75L12 20.75C10.742 20.75 8.74 20.75 7.495 19.505C6.25 18.26 6.25 16.258 6.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M10.85 7.5A1.15 1.15 0 1 1 13.15 7.5A1.15 1.15 0 1 1 10.85 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
-                        LineLayer(key = "button", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
+                        LineLayer(key = "plate", d = "M5.25 9C5.25 7.271 5.25 5.032 6.641 3.641C8.032 2.25 10.271 2.25 12 2.25L12 2.25C13.729 2.25 15.968 2.25 17.359 3.641C18.75 5.032 18.75 7.271 18.75 9L18.75 15C18.75 16.729 18.75 18.968 17.359 20.359C15.968 21.75 13.729 21.75 12 21.75L12 21.75C10.271 21.75 8.032 21.75 6.641 20.359C5.25 18.968 5.25 16.729 5.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M10.85 7A1.15 1.15 0 1 1 13.15 7A1.15 1.15 0 1 1 10.85 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate", lit = true),
+                        LineLayer(key = "button", d = "M9.5 15A2.5 2.5 0 1 1 14.5 15A2.5 2.5 0 1 1 9.5 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plate", d = "M6.25 9C6.25 7.742 6.25 5.74 7.495 4.495C8.74 3.25 10.742 3.25 12 3.25L12 3.25C13.258 3.25 15.26 3.25 16.505 4.495C17.75 5.74 17.75 7.742 17.75 9L17.75 15C17.75 16.258 17.75 18.26 16.505 19.505C15.26 20.75 13.258 20.75 12 20.75L12 20.75C10.742 20.75 8.74 20.75 7.495 19.505C6.25 18.26 6.25 16.258 6.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M10.85 7.5A1.15 1.15 0 1 1 13.15 7.5A1.15 1.15 0 1 1 10.85 7.5Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
-                        LineLayer(key = "button", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
+                        LineLayer(key = "plate", d = "M5.25 9C5.25 7.271 5.25 5.032 6.641 3.641C8.032 2.25 10.271 2.25 12 2.25L12 2.25C13.729 2.25 15.968 2.25 17.359 3.641C18.75 5.032 18.75 7.271 18.75 9L18.75 15C18.75 16.729 18.75 18.968 17.359 20.359C15.968 21.75 13.729 21.75 12 21.75L12 21.75C10.271 21.75 8.032 21.75 6.641 20.359C5.25 18.968 5.25 16.729 5.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M10.85 7A1.15 1.15 0 1 1 13.15 7A1.15 1.15 0 1 1 10.85 7Z", k = LineLayerKind.SOLID, part = "#1", on = "plate"),
+                        LineLayer(key = "button", d = "M9.5 15A2.5 2.5 0 1 1 14.5 15A2.5 2.5 0 1 1 9.5 15Z", k = LineLayerKind.SHELL, part = "#2", on = "plate"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("button")), ox = 12f, oy = 14.5f, ms = 300f, s = listOf(0.75f, 1.05f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("button")), ox = 12f, oy = 15f, ms = 300f, s = listOf(0.75f, 1.05f)),
             ),
         ),
     ).also { _doorbell = it }

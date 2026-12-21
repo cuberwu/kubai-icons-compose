@@ -24,38 +24,38 @@ val TextSearch: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M3.75 4L20.25 4M3.75 11L8.25 11M3.75 18L8.25 18", part = "#0", lit = true),
-                        LineLayer(key = "lens", d = "M11.75 15.5A3.75 3.75 0 1 1 19.25 15.5A3.75 3.75 0 1 1 11.75 15.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "handle", d = "M18.152 18.152L20.25 20.25", part = "#2"),
+                        LineLayer(key = "rows", d = "M2.75 3L21.25 3M2.75 12L8.25 12M2.75 21L8.25 21", part = "#0", lit = true),
+                        LineLayer(key = "lens", d = "M11.75 16A4.25 4.25 0 1 1 20.25 16A4.25 4.25 0 1 1 11.75 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M19.005 19.005L21.25 21.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M3.75 4L20.25 4M3.75 11L8.25 11M3.75 18L8.25 18", part = "#0"),
-                        LineLayer(key = "lens", d = "M11.75 15.5A3.75 3.75 0 1 1 19.25 15.5A3.75 3.75 0 1 1 11.75 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "handle", d = "M18.152 18.152L20.25 20.25", part = "#2"),
+                        LineLayer(key = "rows", d = "M2.75 3L21.25 3M2.75 12L8.25 12M2.75 21L8.25 21", part = "#0"),
+                        LineLayer(key = "lens", d = "M11.75 16A4.25 4.25 0 1 1 20.25 16A4.25 4.25 0 1 1 11.75 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M19.005 19.005L21.25 21.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M4 4L20 4M4 11L8 11M4 18L8 18", part = "#0", lit = true),
-                        LineLayer(key = "lens", d = "M12 15.5A3.5 3.5 0 1 1 19 15.5A3.5 3.5 0 1 1 12 15.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "handle", d = "M17.975 17.975L20 20", part = "#2"),
+                        LineLayer(key = "rows", d = "M3 3L21 3M3 12L8 12M3 21L8 21", part = "#0", lit = true),
+                        LineLayer(key = "lens", d = "M12 16A4 4 0 1 1 20 16A4 4 0 1 1 12 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M18.828 18.828L21 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M4 4L20 4M4 11L8 11M4 18L8 18", part = "#0"),
-                        LineLayer(key = "lens", d = "M12 15.5A3.5 3.5 0 1 1 19 15.5A3.5 3.5 0 1 1 12 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "handle", d = "M17.975 17.975L20 20", part = "#2"),
+                        LineLayer(key = "rows", d = "M3 3L21 3M3 12L8 12M3 21L8 21", part = "#0"),
+                        LineLayer(key = "lens", d = "M12 16A4 4 0 1 1 20 16A4 4 0 1 1 12 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M18.828 18.828L21 21", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M4.25 4L19.75 4M4.25 11L7.75 11M4.25 18L7.75 18", part = "#0", lit = true),
-                        LineLayer(key = "lens", d = "M12.25 15.5A3.25 3.25 0 1 1 18.75 15.5A3.25 3.25 0 1 1 12.25 15.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "handle", d = "M17.798 17.798L19.75 19.75", part = "#2"),
+                        LineLayer(key = "rows", d = "M3.25 3L20.75 3M3.25 12L7.75 12M3.25 21L7.75 21", part = "#0", lit = true),
+                        LineLayer(key = "lens", d = "M12.25 16A3.75 3.75 0 1 1 19.75 16A3.75 3.75 0 1 1 12.25 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M18.652 18.652L20.75 20.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M4.25 4L19.75 4M4.25 11L7.75 11M4.25 18L7.75 18", part = "#0"),
-                        LineLayer(key = "lens", d = "M12.25 15.5A3.25 3.25 0 1 1 18.75 15.5A3.25 3.25 0 1 1 12.25 15.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "handle", d = "M17.798 17.798L19.75 19.75", part = "#2"),
+                        LineLayer(key = "rows", d = "M3.25 3L20.75 3M3.25 12L7.75 12M3.25 21L7.75 21", part = "#0"),
+                        LineLayer(key = "lens", d = "M12.25 16A3.75 3.75 0 1 1 19.75 16A3.75 3.75 0 1 1 12.25 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M18.652 18.652L20.75 20.75", part = "#2"),
                     ),
                 ),
             ),

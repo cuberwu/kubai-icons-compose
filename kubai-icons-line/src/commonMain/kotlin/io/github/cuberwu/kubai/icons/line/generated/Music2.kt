@@ -24,37 +24,37 @@ val Music2: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12.25 18L12.25 2.75L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M5.75 18A3.25 3.25 0 1 1 12.25 18A3.25 3.25 0 1 1 5.75 18Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "stem", d = "M12.25 18.75L12.25 1.75L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.25 18.75A3.5 3.5 0 1 1 12.25 18.75A3.5 3.5 0 1 1 5.25 18.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12.25 18L12.25 2.75L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M5.75 18A3.25 3.25 0 1 1 12.25 18A3.25 3.25 0 1 1 5.75 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "stem", d = "M12.25 18.75L12.25 1.75L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.25 18.75A3.5 3.5 0 1 1 12.25 18.75A3.5 3.5 0 1 1 5.25 18.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 18L12 3L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M6 18A3 3 0 1 1 12 18A3 3 0 1 1 6 18Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "stem", d = "M12 18.75L12 2L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.5 18.75A3.25 3.25 0 1 1 12 18.75A3.25 3.25 0 1 1 5.5 18.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 18L12 3L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M6 18A3 3 0 1 1 12 18A3 3 0 1 1 6 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 18.75L12 2L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.5 18.75A3.25 3.25 0 1 1 12 18.75A3.25 3.25 0 1 1 5.5 18.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M11.75 18L11.75 3.25L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M6.25 18A2.75 2.75 0 1 1 11.75 18A2.75 2.75 0 1 1 6.25 18Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "stem", d = "M11.75 18.75L11.75 2.25L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.75 18.75A3 3 0 1 1 11.75 18.75A3 3 0 1 1 5.75 18.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M11.75 18L11.75 3.25L18 6.5", part = "#0"),
-                        LineLayer(key = "head", d = "M6.25 18A2.75 2.75 0 1 1 11.75 18A2.75 2.75 0 1 1 6.25 18Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "stem", d = "M11.75 18.75L11.75 2.25L21 8.5", part = "#0"),
+                        LineLayer(key = "head", d = "M5.75 18.75A3 3 0 1 1 11.75 18.75A3 3 0 1 1 5.75 18.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 9f, oy = 22f, deg = 8f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 8.75f, oy = 23f, deg = 5f, hz = 2.4f),
             ),
         ),
     ).also { _music2 = it }

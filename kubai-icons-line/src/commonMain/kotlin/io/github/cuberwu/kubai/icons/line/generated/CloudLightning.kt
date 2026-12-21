@@ -24,32 +24,32 @@ val CloudLightning: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 14.25A3.016 3.016 0 0 1 8.1 8.231A4.345 4.345 0 1 1 16.619 9.299A2.499 2.499 0 0 1 16.135 14.25", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bolt", d = "M15 11L9 18L15 18L10.5 22.25", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "cloud", d = "M15.896 13.25H9.857A5.679 5.679 0 1 1 15.236 5.75H15.896A3.75 3.75 0 0 1 15.896 13.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bolt", d = "M15.5 10.5L8.5 18L15.5 18L10.5 22.25", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 14.25A3.016 3.016 0 0 1 8.1 8.231A4.345 4.345 0 1 1 16.619 9.299A2.499 2.499 0 0 1 16.135 14.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bolt", d = "M12 14.5L9 18L15 18L10.5 22.25", part = "#1", gap = true),
+                        LineLayer(key = "cloud", d = "M15.896 13.25H9.857A5.679 5.679 0 1 1 15.236 5.75H15.896A3.75 3.75 0 0 1 15.896 13.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bolt", d = "M12.23 14L8.5 18L15.5 18L10.5 22.25", part = "#1", gap = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M16.305 9.46A4.095 4.095 0 0 1 16.288 9.507A2.249 2.249 0 0 1 16.135 14M8.382 14A2.766 2.766 0 0 1 8.365 8.468A4.095 4.095 0 1 1 16.288 9.507A2.249 2.249 0 0 1 16.919 9.642", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bolt", d = "M15 11L9 18L15 18L10.5 22", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "cloud", d = "M15.147 13L9.857 13A5.429 5.429 0 1 1 15.053 6L15.896 6A3.5 3.5 0 0 1 15.896 13L15.696 13", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bolt", d = "M15.5 10.5L8.5 18L15.5 18L10.5 22", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 14A2.766 2.766 0 0 1 8.365 8.468A4.095 4.095 0 1 1 16.288 9.507A2.249 2.249 0 0 1 16.135 14Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bolt", d = "M12 14.5L9 18L15 18L10.5 22", part = "#1", gap = true),
+                        LineLayer(key = "cloud", d = "M15.896 13H9.857A5.429 5.429 0 1 1 15.053 6H15.896A3.5 3.5 0 0 1 15.896 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bolt", d = "M12.23 14L8.5 18L15.5 18L10.5 22", part = "#1", gap = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M15.24 13.75L8.382 13.75A2.516 2.516 0 1 1 8.651 8.732A3.845 3.845 0 1 1 15.907 9.765A1.999 1.999 0 0 1 16.603 9.808", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bolt", d = "M15 11L9 18L15 18L10.5 21.75", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "cloud", d = "M15.996 12.748A3.25 3.25 0 0 1 15.896 12.75L9.857 12.75A5.179 5.179 0 1 1 14.864 6.25L15.896 6.25A3.25 3.25 0 0 1 17.345 12.409", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bolt", d = "M15.5 10.5L8.5 18L15.5 18L10.5 21.75", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 13.75A2.516 2.516 0 1 1 8.651 8.732A3.845 3.845 0 1 1 15.907 9.765A1.999 1.999 0 1 1 16.135 13.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bolt", d = "M12 14.5L9 18L15 18L10.5 21.75", part = "#1", gap = true),
+                        LineLayer(key = "cloud", d = "M15.896 12.75H9.857A5.179 5.179 0 1 1 14.864 6.25H15.896A3.25 3.25 0 0 1 15.896 12.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bolt", d = "M12.23 14L8.5 18L15.5 18L10.5 21.75", part = "#1", gap = true),
                     ),
                 ),
             ),

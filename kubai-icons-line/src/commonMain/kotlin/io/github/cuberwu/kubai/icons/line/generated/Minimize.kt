@@ -23,32 +23,32 @@ val Minimize: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L3.75 3.75", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L20.25 20.25", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L2.75 2.75", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L21.25 21.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L3.75 3.75", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L20.25 20.25", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L2.75 2.75", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L21.25 21.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L4 4", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L20 20", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L3 3", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L21 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L4 4", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L20 20", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L3 3", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L21 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L4.25 4.25", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L19.75 19.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L3.25 3.25", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L20.75 20.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M4 10L10 10L10 4M10 10L4.25 4.25", part = "#0"),
-                        LineLayer(key = "br", d = "M20 14L14 14L14 20M14 14L19.75 19.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M3 10L10 10L10 3M10 10L3.25 3.25", part = "#0"),
+                        LineLayer(key = "br", d = "M21 14L14 14L14 21M14 14L20.75 20.75", part = "#1"),
                     ),
                 ),
             ),

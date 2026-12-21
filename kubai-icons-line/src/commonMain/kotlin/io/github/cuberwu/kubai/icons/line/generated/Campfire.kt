@@ -24,37 +24,37 @@ val Campfire: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "logs", d = "M4 16.75L20 20M4 20L20 16.75", part = "#0", lit = true),
-                        LineLayer(key = "flame", d = "M12 3.975L14.619 6.928A3.5 3.5 0 1 1 9.381 6.928Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "logs", d = "M3 16.75L21 21.25M3 21.25L21 16.75", part = "#0", lit = true),
+                        LineLayer(key = "flame", d = "M12 2.975L15.012 6.002A4.25 4.25 0 1 1 8.988 6.002Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "logs", d = "M4 16.75L20 20M4 20L20 16.75", part = "#0"),
-                        LineLayer(key = "flame", d = "M12 3.975L14.619 6.928A3.5 3.5 0 1 1 9.381 6.928Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "logs", d = "M3 16.75L21 21.25M3 21.25L21 16.75", part = "#0"),
+                        LineLayer(key = "flame", d = "M12 2.975L15.012 6.002A4.25 4.25 0 1 1 8.988 6.002Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "logs", d = "M4 17L20 20M4 20L20 17", part = "#0", lit = true),
-                        LineLayer(key = "flame", d = "M12 4.3L14.451 7.116A3.25 3.25 0 1 1 9.549 7.116Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "logs", d = "M3 17L21 21M3 21L21 17", part = "#0", lit = true),
+                        LineLayer(key = "flame", d = "M12 3.3L14.85 6.193A4 4 0 1 1 9.15 6.193Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "logs", d = "M4 17L20 20M4 20L20 17", part = "#0"),
-                        LineLayer(key = "flame", d = "M12 4.3L14.451 7.116A3.25 3.25 0 1 1 9.549 7.116Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "logs", d = "M3 17L21 21M3 21L21 17", part = "#0"),
+                        LineLayer(key = "flame", d = "M12 3.3L14.85 6.193A4 4 0 1 1 9.15 6.193Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "logs", d = "M4 17.25L20 20M4 20L20 17.25", part = "#0", lit = true),
-                        LineLayer(key = "flame", d = "M12 4.625L14.283 7.304A3 3 0 1 1 9.717 7.304Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "logs", d = "M3 17.25L21 20.75M3 20.75L21 17.25", part = "#0", lit = true),
+                        LineLayer(key = "flame", d = "M12 3.625L14.687 6.384A3.75 3.75 0 1 1 9.313 6.384Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "logs", d = "M4 17.25L20 20M4 20L20 17.25", part = "#0"),
-                        LineLayer(key = "flame", d = "M12 4.625L14.283 7.304A3 3 0 1 1 9.717 7.304Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "logs", d = "M3 17.25L21 20.75M3 20.75L21 17.25", part = "#0"),
+                        LineLayer(key = "flame", d = "M12 3.625L14.687 6.384A3.75 3.75 0 1 1 9.313 6.384Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("flame")), ox = 12f, oy = 13.5f, deg = 7f, hz = 3f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("flame")), ox = 12f, oy = 14f, deg = 7f, hz = 3f),
             ),
         ),
     ).also { _campfire = it }

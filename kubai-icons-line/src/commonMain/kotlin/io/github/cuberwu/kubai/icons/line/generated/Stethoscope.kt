@@ -24,37 +24,37 @@ val Stethoscope: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.75", part = "#0"),
-                        LineLayer(key = "head", d = "M15.75 10.5A2.25 2.25 0 1 1 20.25 10.5A2.25 2.25 0 1 1 15.75 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 10.5A3.25 3.25 0 1 1 21.25 10.5A3.25 3.25 0 1 1 14.75 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.75", part = "#0"),
-                        LineLayer(key = "head", d = "M15.75 10.5A2.25 2.25 0 1 1 20.25 10.5A2.25 2.25 0 1 1 15.75 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 10.5A3.25 3.25 0 1 1 21.25 10.5A3.25 3.25 0 1 1 14.75 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.5", part = "#0"),
-                        LineLayer(key = "head", d = "M16 10.5A2 2 0 1 1 20 10.5A2 2 0 1 1 16 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.5", part = "#0"),
+                        LineLayer(key = "head", d = "M15 10.5A3 3 0 1 1 21 10.5A3 3 0 1 1 15 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.5", part = "#0"),
-                        LineLayer(key = "head", d = "M16 10.5A2 2 0 1 1 20 10.5A2 2 0 1 1 16 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.5", part = "#0"),
+                        LineLayer(key = "head", d = "M15 10.5A3 3 0 1 1 21 10.5A3 3 0 1 1 15 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.25", part = "#0"),
-                        LineLayer(key = "head", d = "M16.25 10.5A1.75 1.75 0 1 1 19.75 10.5A1.75 1.75 0 1 1 16.25 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 10.5A2.75 2.75 0 1 1 20.75 10.5A2.75 2.75 0 1 1 15.25 10.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M6 4H5A1 1 0 0 0 4 5V8A4 4 0 0 0 12 8V5A1 1 0 0 0 11 4H10M8 12V15A5 5 0 0 0 18 15V12.25", part = "#0"),
-                        LineLayer(key = "head", d = "M16.25 10.5A1.75 1.75 0 1 1 19.75 10.5A1.75 1.75 0 1 1 16.25 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "tube", d = "M6.5 3H4.5A1.5 1.5 0 0 0 3 4.5V8.5A4 4 0 0 0 11 8.5V4.5A1.5 1.5 0 0 0 9.5 3H7.5M7 12.5V15.5A5.5 5.5 0 0 0 18 15.5V13.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 10.5A2.75 2.75 0 1 1 20.75 10.5A2.75 2.75 0 1 1 15.25 10.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BEAT, on = listOf(listOf("head")), ox = 18f, oy = 12.5f, amp = 0.16f),
+                LineFx(t = LineFxType.BEAT, on = listOf(listOf("head")), ox = 18f, oy = 14.5f, amp = 0.14f),
             ),
         ),
     ).also { _stethoscope = it }

@@ -26,38 +26,38 @@ val Warehouse: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "house", d = "M10.602 4.639C11.179 4.319 11.585 4.093 12 4.093C12.415 4.093 12.821 4.319 13.398 4.639L20.376 8.514C20.609 8.644 20.517 9 20.25 9L20.25 9L20.25 15.75C20.25 17.607 20.25 18.786 19.518 19.518C18.786 20.25 17.607 20.25 15.75 20.25L8.25 20.25C6.393 20.25 5.214 20.25 4.482 19.518C3.75 18.786 3.75 17.607 3.75 15.75L3.75 9L3.75 9C3.483 9 3.391 8.644 3.624 8.514Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "door", d = "M8 20.25V12A1 1 0 0 1 9 11H15A1 1 0 0 1 16 12V20.25", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door", lit = true),
+                        LineLayer(key = "house", d = "M10.52 3.748C11.131 3.383 11.558 3.127 12 3.127C12.442 3.127 12.869 3.383 13.48 3.748L21.392 8.486C21.633 8.63 21.531 9 21.25 9L21.25 9L21.25 16.3C21.25 18.343 21.25 19.639 20.445 20.445C19.639 21.25 18.343 21.25 16.3 21.25L7.7 21.25C5.657 21.25 4.361 21.25 3.555 20.445C2.75 19.639 2.75 18.343 2.75 16.3L2.75 9L2.75 9C2.469 9 2.367 8.63 2.608 8.486Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "door", d = "M7 21.25V12.5A1.5 1.5 0 0 1 8.5 11H15.5A1.5 1.5 0 0 1 17 12.5V21.25", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "house", d = "M10.602 4.639C11.179 4.319 11.585 4.093 12 4.093C12.415 4.093 12.821 4.319 13.398 4.639L20.376 8.514C20.609 8.644 20.517 9 20.25 9L20.25 9L20.25 15.75C20.25 17.607 20.25 18.786 19.518 19.518C18.786 20.25 17.607 20.25 15.75 20.25L8.25 20.25C6.393 20.25 5.214 20.25 4.482 19.518C3.75 18.786 3.75 17.607 3.75 15.75L3.75 9L3.75 9C3.483 9 3.391 8.644 3.624 8.514Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "door", d = "M7 21V12A2 2 0 0 1 9 10H15A2 2 0 0 1 17 12V21Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door"),
+                        LineLayer(key = "house", d = "M10.52 3.748C11.131 3.383 11.558 3.127 12 3.127C12.442 3.127 12.869 3.383 13.48 3.748L21.392 8.486C21.633 8.63 21.531 9 21.25 9L21.25 9L21.25 16.3C21.25 18.343 21.25 19.639 20.445 20.445C19.639 21.25 18.343 21.25 16.3 21.25L7.7 21.25C5.657 21.25 4.361 21.25 3.555 20.445C2.75 19.639 2.75 18.343 2.75 16.3L2.75 9L2.75 9C2.469 9 2.367 8.63 2.608 8.486Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "door", d = "M6 22V12.5A2.5 2.5 0 0 1 8.5 10H15.5A2.5 2.5 0 0 1 18 12.5V22Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "house", d = "M10.634 4.886C11.198 4.582 11.596 4.368 12 4.368C12.404 4.368 12.802 4.582 13.366 4.886L20.12 8.526C20.35 8.65 20.262 9 20 9L20 9L20 15.95C20 17.622 20 18.682 19.341 19.341C18.682 20 17.622 20 15.95 20L8.05 20C6.378 20 5.318 20 4.659 19.341C4 18.682 4 17.622 4 15.95L4 9L4 9C3.738 9 3.65 8.65 3.88 8.526Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "door", d = "M8 20V12A1 1 0 0 1 9 11H15A1 1 0 0 1 16 12V20", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door", lit = true),
+                        LineLayer(key = "house", d = "M10.546 4.001C11.146 3.65 11.566 3.404 12 3.404C12.434 3.404 12.854 3.65 13.454 4.001L21.137 8.495C21.375 8.635 21.276 9 21 9L21 9L21 16.5C21 18.357 21 19.536 20.268 20.268C19.536 21 18.357 21 16.5 21L7.5 21C5.643 21 4.464 21 3.732 20.268C3 19.536 3 18.357 3 16.5L3 9L3 9C2.724 9 2.625 8.635 2.863 8.495Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "door", d = "M7 21V12.5A1.5 1.5 0 0 1 8.5 11H15.5A1.5 1.5 0 0 1 17 12.5V21", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "house", d = "M10.634 4.886C11.198 4.582 11.596 4.368 12 4.368C12.404 4.368 12.802 4.582 13.366 4.886L20.12 8.526C20.35 8.65 20.262 9 20 9L20 9L20 15.95C20 17.622 20 18.682 19.341 19.341C18.682 20 17.622 20 15.95 20L8.05 20C6.378 20 5.318 20 4.659 19.341C4 18.682 4 17.622 4 15.95L4 9L4 9C3.738 9 3.65 8.65 3.88 8.526Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "door", d = "M7 21V12A2 2 0 0 1 9 10H15A2 2 0 0 1 17 12V21Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door"),
+                        LineLayer(key = "house", d = "M10.546 4.001C11.146 3.65 11.566 3.404 12 3.404C12.434 3.404 12.854 3.65 13.454 4.001L21.137 8.495C21.375 8.635 21.276 9 21 9L21 9L21 16.5C21 18.357 21 19.536 20.268 20.268C19.536 21 18.357 21 16.5 21L7.5 21C5.643 21 4.464 21 3.732 20.268C3 19.536 3 18.357 3 16.5L3 9L3 9C2.724 9 2.625 8.635 2.863 8.495Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "door", d = "M6 22V12.5A2.5 2.5 0 0 1 8.5 10H15.5A2.5 2.5 0 0 1 18 12.5V22Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "house", d = "M10.668 5.132C11.218 4.845 11.608 4.642 12 4.642C12.392 4.642 12.782 4.845 13.332 5.132L19.863 8.538C20.091 8.656 20.006 9 19.75 9L19.75 9L19.75 16.15C19.75 17.636 19.75 18.578 19.164 19.164C18.578 19.75 17.636 19.75 16.15 19.75L7.85 19.75C6.364 19.75 5.422 19.75 4.836 19.164C4.25 18.578 4.25 17.636 4.25 16.15L4.25 9L4.25 9C3.994 9 3.909 8.656 4.137 8.538Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "door", d = "M8 19.75V12A1 1 0 0 1 9 11H15A1 1 0 0 1 16 12V19.75", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door", lit = true),
+                        LineLayer(key = "house", d = "M10.573 4.252C11.162 3.916 11.576 3.68 12 3.68C12.424 3.68 12.838 3.916 13.427 4.252L20.881 8.504C21.118 8.639 21.022 9 20.75 9L20.75 9L20.75 16.7C20.75 18.372 20.75 19.432 20.091 20.091C19.432 20.75 18.372 20.75 16.7 20.75L7.3 20.75C5.628 20.75 4.568 20.75 3.909 20.091C3.25 19.432 3.25 18.372 3.25 16.7L3.25 9L3.25 9C2.978 9 2.882 8.639 3.119 8.504Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "door", d = "M7 20.75V12.5A1.5 1.5 0 0 1 8.5 11H15.5A1.5 1.5 0 0 1 17 12.5V20.75", part = "#1", on = "house", lit = true, clip = listOf(LineClip(key = "house", kind = LineClipKind.IN))),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "house", d = "M10.668 5.132C11.218 4.845 11.608 4.642 12 4.642C12.392 4.642 12.782 4.845 13.332 5.132L19.863 8.538C20.091 8.656 20.006 9 19.75 9L19.75 9L19.75 16.15C19.75 17.636 19.75 18.578 19.164 19.164C18.578 19.75 17.636 19.75 16.15 19.75L7.85 19.75C6.364 19.75 5.422 19.75 4.836 19.164C4.25 18.578 4.25 17.636 4.25 16.15L4.25 9L4.25 9C3.994 9 3.909 8.656 4.137 8.538Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "door", d = "M7 21V12A2 2 0 0 1 9 10H15A2 2 0 0 1 17 12V21Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
-                        LineLayer(key = "slat", d = "M8 15L16 15", part = "#2", on = "door"),
+                        LineLayer(key = "house", d = "M10.573 4.252C11.162 3.916 11.576 3.68 12 3.68C12.424 3.68 12.838 3.916 13.427 4.252L20.881 8.504C21.118 8.639 21.022 9 20.75 9L20.75 9L20.75 16.7C20.75 18.372 20.75 19.432 20.091 20.091C19.432 20.75 18.372 20.75 16.7 20.75L7.3 20.75C5.628 20.75 4.568 20.75 3.909 20.091C3.25 19.432 3.25 18.372 3.25 16.7L3.25 9L3.25 9C2.978 9 2.882 8.639 3.119 8.504Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "door", d = "M6 22V12.5A2.5 2.5 0 0 1 8.5 10H15.5A2.5 2.5 0 0 1 18 12.5V22Z", k = LineLayerKind.SOLID, part = "#1", on = "house"),
+                        LineLayer(key = "slat", d = "M7 15L17 15", part = "#2", on = "door"),
                     ),
                 ),
             ),

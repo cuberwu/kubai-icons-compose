@@ -24,38 +24,38 @@ val Clock: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "face", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "min", d = "M12 12L12 6.25", part = "#1", on = "face", lit = true),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face", lit = true),
+                        LineLayer(key = "face", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "min", d = "M12 12L12 5.5", part = "#1", on = "face", lit = true),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "face", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "min", d = "M12 12L12 6.25", part = "#1", on = "face"),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face"),
+                        LineLayer(key = "face", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "min", d = "M12 12L12 5.5", part = "#1", on = "face"),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "face", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "min", d = "M12 12L12 7", part = "#1", on = "face", lit = true),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face", lit = true),
+                        LineLayer(key = "face", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "min", d = "M12 12L12 6.25", part = "#1", on = "face", lit = true),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "face", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "min", d = "M12 12L12 7", part = "#1", on = "face"),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face"),
+                        LineLayer(key = "face", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "min", d = "M12 12L12 6.25", part = "#1", on = "face"),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "face", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "min", d = "M12 12L12 7.75", part = "#1", on = "face", lit = true),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face", lit = true),
+                        LineLayer(key = "face", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "min", d = "M12 12L12 7", part = "#1", on = "face", lit = true),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "face", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "min", d = "M12 12L12 7.75", part = "#1", on = "face"),
-                        LineLayer(key = "hour", d = "M12 12L15.9 14.25", part = "#2", on = "face"),
+                        LineLayer(key = "face", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "min", d = "M12 12L12 7", part = "#1", on = "face"),
+                        LineLayer(key = "hour", d = "M12 12L16.3 14.5", part = "#2", on = "face"),
                     ),
                 ),
             ),

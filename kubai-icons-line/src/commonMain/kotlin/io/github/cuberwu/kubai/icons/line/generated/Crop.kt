@@ -23,32 +23,32 @@ val Crop: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M7 3.75V15A2 2 0 0 0 9 17H20.25", part = "#0"),
-                        LineLayer(key = "c2", d = "M3.75 7H15A2 2 0 0 1 17 9V20.25", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 2.75V15.75A2.25 2.25 0 0 0 8.25 18H21.25", part = "#0"),
+                        LineLayer(key = "c2", d = "M2.75 6H15.75A2.25 2.25 0 0 1 18 8.25V21.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M7 3.75V15A2 2 0 0 0 9 17H20.25", part = "#0"),
-                        LineLayer(key = "c2", d = "M3.75 7H15A2 2 0 0 1 17 9V20.25", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 2.75V15.75A2.25 2.25 0 0 0 8.25 18H21.25", part = "#0"),
+                        LineLayer(key = "c2", d = "M2.75 6H15.75A2.25 2.25 0 0 1 18 8.25V21.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M7 4V15A2 2 0 0 0 9 17H20", part = "#0"),
-                        LineLayer(key = "c2", d = "M4 7H15A2 2 0 0 1 17 9V20", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 3V15.75A2.25 2.25 0 0 0 8.25 18H21", part = "#0"),
+                        LineLayer(key = "c2", d = "M3 6H15.75A2.25 2.25 0 0 1 18 8.25V21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M7 4V15A2 2 0 0 0 9 17H20", part = "#0"),
-                        LineLayer(key = "c2", d = "M4 7H15A2 2 0 0 1 17 9V20", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 3V15.75A2.25 2.25 0 0 0 8.25 18H21", part = "#0"),
+                        LineLayer(key = "c2", d = "M3 6H15.75A2.25 2.25 0 0 1 18 8.25V21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M7 4.25V15A2 2 0 0 0 9 17H19.75", part = "#0"),
-                        LineLayer(key = "c2", d = "M4.25 7H15A2 2 0 0 1 17 9V19.75", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 3.25V15.75A2.25 2.25 0 0 0 8.25 18H20.75", part = "#0"),
+                        LineLayer(key = "c2", d = "M3.25 6H15.75A2.25 2.25 0 0 1 18 8.25V20.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M7 4.25V15A2 2 0 0 0 9 17H19.75", part = "#0"),
-                        LineLayer(key = "c2", d = "M4.25 7H15A2 2 0 0 1 17 9V19.75", part = "#1"),
+                        LineLayer(key = "c1", d = "M6 3.25V15.75A2.25 2.25 0 0 0 8.25 18H20.75", part = "#0"),
+                        LineLayer(key = "c2", d = "M3.25 6H15.75A2.25 2.25 0 0 1 18 8.25V20.75", part = "#1"),
                     ),
                 ),
             ),

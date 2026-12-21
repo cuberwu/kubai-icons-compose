@@ -5,8 +5,6 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 import io.github.cuberwu.kubai.icons.KubaiViewBox
 import io.github.cuberwu.kubai.icons.LineBody
-import io.github.cuberwu.kubai.icons.LineClip
-import io.github.cuberwu.kubai.icons.LineClipKind
 import io.github.cuberwu.kubai.icons.LineFx
 import io.github.cuberwu.kubai.icons.LineFxType
 import io.github.cuberwu.kubai.icons.LineLayer
@@ -26,56 +24,56 @@ val PosTerminal: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M8.75 4.1C8.75 3.543 8.75 3.189 8.97 2.97C9.189 2.75 9.543 2.75 10.1 2.75L13.9 2.75C14.457 2.75 14.811 2.75 15.03 2.97C15.25 3.189 15.25 3.543 15.25 4.1L15.25 9.9C15.25 10.457 15.25 10.811 15.03 11.03C14.811 11.25 14.457 11.25 13.9 11.25L10.1 11.25C9.543 11.25 9.189 11.25 8.97 11.03C8.75 10.811 8.75 10.457 8.75 9.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M4.75 13.6C4.75 11.185 4.75 9.654 5.702 8.702C6.654 7.75 8.185 7.75 10.6 7.75L13.4 7.75C15.815 7.75 17.346 7.75 18.298 8.702C19.25 9.654 19.25 11.185 19.25 13.6L19.25 15.4C19.25 17.815 19.25 19.346 18.298 20.298C17.346 21.25 15.815 21.25 13.4 21.25L10.6 21.25C8.185 21.25 6.654 21.25 5.702 20.298C4.75 19.346 4.75 17.815 4.75 15.4Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
-                        LineLayer(key = "screen", d = "M7.75 12L16.25 12", part = "body", on = "body", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.OUT))),
-                        LineLayer(key = "k0", d = "M7.41 16.5A0.84 0.84 0 1 1 9.09 16.5A0.84 0.84 0 1 1 7.41 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k1", d = "M11.16 16.5A0.84 0.84 0 1 1 12.84 16.5A0.84 0.84 0 1 1 11.16 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k2", d = "M14.91 16.5A0.84 0.84 0 1 1 16.59 16.5A0.84 0.84 0 1 1 14.91 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "card", d = "M8.75 3.55C8.75 2.807 8.75 2.336 9.043 2.043C9.336 1.75 9.807 1.75 10.55 1.75L13.45 1.75C14.193 1.75 14.664 1.75 14.957 2.043C15.25 2.336 15.25 2.807 15.25 3.55L15.25 8.45C15.25 9.193 15.25 9.664 14.957 9.957C14.664 10.25 14.193 10.25 13.45 10.25L10.55 10.25C9.807 10.25 9.336 10.25 9.043 9.957C8.75 9.664 8.75 9.193 8.75 8.45Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M3.75 14.05C3.75 11.45 3.75 9.8 4.775 8.775C5.8 7.75 7.45 7.75 10.05 7.75L13.95 7.75C16.55 7.75 18.2 7.75 19.225 8.775C20.25 9.8 20.25 11.45 20.25 14.05L20.25 15.95C20.25 18.55 20.25 20.2 19.225 21.225C18.2 22.25 16.55 22.25 13.95 22.25L10.05 22.25C7.45 22.25 5.8 22.25 4.775 21.225C3.75 20.2 3.75 18.55 3.75 15.95Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
+                        LineLayer(key = "screen", d = "M7.25 12L16.75 12", part = "body", on = "body", lit = true),
+                        LineLayer(key = "k0", d = "M6.91 17A0.84 0.84 0 1 1 8.59 17A0.84 0.84 0 1 1 6.91 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k1", d = "M11.16 17A0.84 0.84 0 1 1 12.84 17A0.84 0.84 0 1 1 11.16 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k2", d = "M15.41 17A0.84 0.84 0 1 1 17.09 17A0.84 0.84 0 1 1 15.41 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M8.75 4.1C8.75 3.543 8.75 3.189 8.97 2.97C9.189 2.75 9.543 2.75 10.1 2.75L13.9 2.75C14.457 2.75 14.811 2.75 15.03 2.97C15.25 3.189 15.25 3.543 15.25 4.1L15.25 9.9C15.25 10.457 15.25 10.811 15.03 11.03C14.811 11.25 14.457 11.25 13.9 11.25L10.1 11.25C9.543 11.25 9.189 11.25 8.97 11.03C8.75 10.811 8.75 10.457 8.75 9.9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M4.75 13.6C4.75 11.185 4.75 9.654 5.702 8.702C6.654 7.75 8.185 7.75 10.6 7.75L13.4 7.75C15.815 7.75 17.346 7.75 18.298 8.702C19.25 9.654 19.25 11.185 19.25 13.6L19.25 15.4C19.25 17.815 19.25 19.346 18.298 20.298C17.346 21.25 15.815 21.25 13.4 21.25L10.6 21.25C8.185 21.25 6.654 21.25 5.702 20.298C4.75 19.346 4.75 17.815 4.75 15.4Z", k = LineLayerKind.SHELL, part = "body", occ = true),
-                        LineLayer(key = "screen", d = "M7.75 12L16.25 12", part = "body", on = "body"),
-                        LineLayer(key = "k0", d = "M7.41 16.5A0.84 0.84 0 1 1 9.09 16.5A0.84 0.84 0 1 1 7.41 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k1", d = "M11.16 16.5A0.84 0.84 0 1 1 12.84 16.5A0.84 0.84 0 1 1 11.16 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k2", d = "M14.91 16.5A0.84 0.84 0 1 1 16.59 16.5A0.84 0.84 0 1 1 14.91 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "card", d = "M8.75 3.55C8.75 2.807 8.75 2.336 9.043 2.043C9.336 1.75 9.807 1.75 10.55 1.75L13.45 1.75C14.193 1.75 14.664 1.75 14.957 2.043C15.25 2.336 15.25 2.807 15.25 3.55L15.25 8.45C15.25 9.193 15.25 9.664 14.957 9.957C14.664 10.25 14.193 10.25 13.45 10.25L10.55 10.25C9.807 10.25 9.336 10.25 9.043 9.957C8.75 9.664 8.75 9.193 8.75 8.45Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M3.75 14.05C3.75 11.45 3.75 9.8 4.775 8.775C5.8 7.75 7.45 7.75 10.05 7.75L13.95 7.75C16.55 7.75 18.2 7.75 19.225 8.775C20.25 9.8 20.25 11.45 20.25 14.05L20.25 15.95C20.25 18.55 20.25 20.2 19.225 21.225C18.2 22.25 16.55 22.25 13.95 22.25L10.05 22.25C7.45 22.25 5.8 22.25 4.775 21.225C3.75 20.2 3.75 18.55 3.75 15.95Z", k = LineLayerKind.SHELL, part = "body", occ = true),
+                        LineLayer(key = "screen", d = "M7.25 12L16.75 12", part = "body", on = "body"),
+                        LineLayer(key = "k0", d = "M6.91 17A0.84 0.84 0 1 1 8.59 17A0.84 0.84 0 1 1 6.91 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k1", d = "M11.16 17A0.84 0.84 0 1 1 12.84 17A0.84 0.84 0 1 1 11.16 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k2", d = "M15.41 17A0.84 0.84 0 1 1 17.09 17A0.84 0.84 0 1 1 15.41 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M9 3.9C9 3.529 9 3.293 9.146 3.146C9.293 3 9.528 3 9.9 3L14.1 3C14.472 3 14.707 3 14.854 3.146C15 3.293 15 3.529 15 3.9L15 10.1C15 10.472 15 10.707 14.854 10.854C14.707 11 14.472 11 14.1 11L9.9 11C9.528 11 9.293 11 9.146 10.854C9 10.707 9 10.472 9 10.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M5 13.4C5 11.171 5 9.757 5.879 8.879C6.757 8 8.171 8 10.4 8L13.6 8C15.829 8 17.243 8 18.121 8.879C19 9.757 19 11.171 19 13.4L19 15.6C19 17.829 19 19.243 18.121 20.121C17.243 21 15.829 21 13.6 21L10.4 21C8.171 21 6.757 21 5.879 20.121C5 19.243 5 17.829 5 15.6Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
-                        LineLayer(key = "screen", d = "M8.5 12L15.5 12", part = "body", on = "body", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.OUT))),
-                        LineLayer(key = "k0", d = "M7.5 16.5A1 1 0 1 1 9.5 16.5A1 1 0 1 1 7.5 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k1", d = "M11 16.5A1 1 0 1 1 13 16.5A1 1 0 1 1 11 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k2", d = "M14.5 16.5A1 1 0 1 1 16.5 16.5A1 1 0 1 1 14.5 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "card", d = "M9 3.35C9 2.793 9 2.439 9.22 2.22C9.439 2 9.793 2 10.35 2L13.65 2C14.207 2 14.561 2 14.78 2.22C15 2.439 15 2.793 15 3.35L15 8.65C15 9.207 15 9.561 14.78 9.78C14.561 10 14.207 10 13.65 10L10.35 10C9.793 10 9.439 10 9.22 9.78C9 9.561 9 9.207 9 8.65Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M4 13.85C4 11.435 4 9.904 4.952 8.952C5.904 8 7.435 8 9.85 8L14.15 8C16.565 8 18.096 8 19.048 8.952C20 9.904 20 11.435 20 13.85L20 16.15C20 18.565 20 20.096 19.048 21.048C18.096 22 16.565 22 14.15 22L9.85 22C7.435 22 5.904 22 4.952 21.048C4 20.096 4 18.565 4 16.15Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
+                        LineLayer(key = "screen", d = "M8 12L16 12", part = "body", on = "body", lit = true),
+                        LineLayer(key = "k0", d = "M7 17A1 1 0 1 1 9 17A1 1 0 1 1 7 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k2", d = "M15 17A1 1 0 1 1 17 17A1 1 0 1 1 15 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M9 3.9C9 3.529 9 3.293 9.146 3.146C9.293 3 9.528 3 9.9 3L14.1 3C14.472 3 14.707 3 14.854 3.146C15 3.293 15 3.529 15 3.9L15 10.1C15 10.472 15 10.707 14.854 10.854C14.707 11 14.472 11 14.1 11L9.9 11C9.528 11 9.293 11 9.146 10.854C9 10.707 9 10.472 9 10.1Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M5 13.4C5 11.171 5 9.757 5.879 8.879C6.757 8 8.171 8 10.4 8L13.6 8C15.829 8 17.243 8 18.121 8.879C19 9.757 19 11.171 19 13.4L19 15.6C19 17.829 19 19.243 18.121 20.121C17.243 21 15.829 21 13.6 21L10.4 21C8.171 21 6.757 21 5.879 20.121C5 19.243 5 17.829 5 15.6Z", k = LineLayerKind.SHELL, part = "body", occ = true),
-                        LineLayer(key = "screen", d = "M8.5 12L15.5 12", part = "body", on = "body"),
-                        LineLayer(key = "k0", d = "M7 16.5A1 1 0 1 1 9 16.5A1 1 0 1 1 7 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k1", d = "M11 16.5A1 1 0 1 1 13 16.5A1 1 0 1 1 11 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k2", d = "M15 16.5A1 1 0 1 1 17 16.5A1 1 0 1 1 15 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "card", d = "M9 3.35C9 2.793 9 2.439 9.22 2.22C9.439 2 9.793 2 10.35 2L13.65 2C14.207 2 14.561 2 14.78 2.22C15 2.439 15 2.793 15 3.35L15 8.65C15 9.207 15 9.561 14.78 9.78C14.561 10 14.207 10 13.65 10L10.35 10C9.793 10 9.439 10 9.22 9.78C9 9.561 9 9.207 9 8.65Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4 13.85C4 11.435 4 9.904 4.952 8.952C5.904 8 7.435 8 9.85 8L14.15 8C16.565 8 18.096 8 19.048 8.952C20 9.904 20 11.435 20 13.85L20 16.15C20 18.565 20 20.096 19.048 21.048C18.096 22 16.565 22 14.15 22L9.85 22C7.435 22 5.904 22 4.952 21.048C4 20.096 4 18.565 4 16.15Z", k = LineLayerKind.SHELL, part = "body", occ = true),
+                        LineLayer(key = "screen", d = "M8 12L16 12", part = "body", on = "body"),
+                        LineLayer(key = "k0", d = "M7 17A1 1 0 1 1 9 17A1 1 0 1 1 7 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k2", d = "M15 17A1 1 0 1 1 17 17A1 1 0 1 1 15 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M9.25 3.7C9.25 3.514 9.25 3.396 9.323 3.323C9.396 3.25 9.514 3.25 9.7 3.25L14.3 3.25C14.486 3.25 14.604 3.25 14.677 3.323C14.75 3.396 14.75 3.514 14.75 3.7L14.75 10.3C14.75 10.486 14.75 10.604 14.677 10.677C14.604 10.75 14.486 10.75 14.3 10.75L9.7 10.75C9.514 10.75 9.396 10.75 9.323 10.677C9.25 10.604 9.25 10.486 9.25 10.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M5.25 13.2C5.25 11.157 5.25 9.861 6.055 9.055C6.861 8.25 8.157 8.25 10.2 8.25L13.8 8.25C15.843 8.25 17.139 8.25 17.945 9.055C18.75 9.861 18.75 11.157 18.75 13.2L18.75 15.8C18.75 17.843 18.75 19.139 17.945 19.945C17.139 20.75 15.843 20.75 13.8 20.75L10.2 20.75C8.157 20.75 6.861 20.75 6.055 19.945C5.25 19.139 5.25 17.843 5.25 15.8Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
-                        LineLayer(key = "screen", d = "M9 12L15 12", part = "body", on = "body", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.OUT))),
-                        LineLayer(key = "k0", d = "M7.75 16.5A1 1 0 1 1 9.75 16.5A1 1 0 1 1 7.75 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k1", d = "M11 16.5A1 1 0 1 1 13 16.5A1 1 0 1 1 11 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
-                        LineLayer(key = "k2", d = "M14.25 16.5A1 1 0 1 1 16.25 16.5A1 1 0 1 1 14.25 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "card", d = "M9.25 3.15C9.25 2.779 9.25 2.543 9.396 2.396C9.543 2.25 9.778 2.25 10.15 2.25L13.85 2.25C14.222 2.25 14.457 2.25 14.604 2.396C14.75 2.543 14.75 2.779 14.75 3.15L14.75 8.85C14.75 9.222 14.75 9.457 14.604 9.604C14.457 9.75 14.222 9.75 13.85 9.75L10.15 9.75C9.778 9.75 9.543 9.75 9.396 9.604C9.25 9.457 9.25 9.222 9.25 8.85Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M4.25 13.65C4.25 11.421 4.25 10.007 5.129 9.129C6.007 8.25 7.421 8.25 9.65 8.25L14.35 8.25C16.579 8.25 17.993 8.25 18.871 9.129C19.75 10.007 19.75 11.421 19.75 13.65L19.75 16.35C19.75 18.579 19.75 19.993 18.871 20.871C17.993 21.75 16.579 21.75 14.35 21.75L9.65 21.75C7.421 21.75 6.007 21.75 5.129 20.871C4.25 19.993 4.25 18.579 4.25 16.35Z", k = LineLayerKind.SHELL, part = "body", tint = true, occ = true),
+                        LineLayer(key = "screen", d = "M8.5 12L15.5 12", part = "body", on = "body", lit = true),
+                        LineLayer(key = "k0", d = "M7.25 17A1 1 0 1 1 9.25 17A1 1 0 1 1 7.25 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
+                        LineLayer(key = "k2", d = "M14.75 17A1 1 0 1 1 16.75 17A1 1 0 1 1 14.75 17Z", k = LineLayerKind.SOLID, part = "body", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M9.25 3.7C9.25 3.514 9.25 3.396 9.323 3.323C9.396 3.25 9.514 3.25 9.7 3.25L14.3 3.25C14.486 3.25 14.604 3.25 14.677 3.323C14.75 3.396 14.75 3.514 14.75 3.7L14.75 10.3C14.75 10.486 14.75 10.604 14.677 10.677C14.604 10.75 14.486 10.75 14.3 10.75L9.7 10.75C9.514 10.75 9.396 10.75 9.323 10.677C9.25 10.604 9.25 10.486 9.25 10.3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M5.25 13.2C5.25 11.157 5.25 9.861 6.055 9.055C6.861 8.25 8.157 8.25 10.2 8.25L13.8 8.25C15.843 8.25 17.139 8.25 17.945 9.055C18.75 9.861 18.75 11.157 18.75 13.2L18.75 15.8C18.75 17.843 18.75 19.139 17.945 19.945C17.139 20.75 15.843 20.75 13.8 20.75L10.2 20.75C8.157 20.75 6.861 20.75 6.055 19.945C5.25 19.139 5.25 17.843 5.25 15.8Z", k = LineLayerKind.SHELL, part = "body", occ = true),
-                        LineLayer(key = "screen", d = "M9 12L15 12", part = "body", on = "body"),
-                        LineLayer(key = "k0", d = "M6.5 16.5A1 1 0 1 1 8.5 16.5A1 1 0 1 1 6.5 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k1", d = "M11 16.5A1 1 0 1 1 13 16.5A1 1 0 1 1 11 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
-                        LineLayer(key = "k2", d = "M15.5 16.5A1 1 0 1 1 17.5 16.5A1 1 0 1 1 15.5 16.5Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "card", d = "M9.25 3.15C9.25 2.779 9.25 2.543 9.396 2.396C9.543 2.25 9.778 2.25 10.15 2.25L13.85 2.25C14.222 2.25 14.457 2.25 14.604 2.396C14.75 2.543 14.75 2.779 14.75 3.15L14.75 8.85C14.75 9.222 14.75 9.457 14.604 9.604C14.457 9.75 14.222 9.75 13.85 9.75L10.15 9.75C9.778 9.75 9.543 9.75 9.396 9.604C9.25 9.457 9.25 9.222 9.25 8.85Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M4.25 13.65C4.25 11.421 4.25 10.007 5.129 9.129C6.007 8.25 7.421 8.25 9.65 8.25L14.35 8.25C16.579 8.25 17.993 8.25 18.871 9.129C19.75 10.007 19.75 11.421 19.75 13.65L19.75 16.35C19.75 18.579 19.75 19.993 18.871 20.871C17.993 21.75 16.579 21.75 14.35 21.75L9.65 21.75C7.421 21.75 6.007 21.75 5.129 20.871C4.25 19.993 4.25 18.579 4.25 16.35Z", k = LineLayerKind.SHELL, part = "body", occ = true),
+                        LineLayer(key = "screen", d = "M8.5 12L15.5 12", part = "body", on = "body"),
+                        LineLayer(key = "k0", d = "M6.5 17A1 1 0 1 1 8.5 17A1 1 0 1 1 6.5 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
+                        LineLayer(key = "k2", d = "M15.5 17A1 1 0 1 1 17.5 17A1 1 0 1 1 15.5 17Z", k = LineLayerKind.SOLID, part = "body", on = "body"),
                     ),
                 ),
             ),

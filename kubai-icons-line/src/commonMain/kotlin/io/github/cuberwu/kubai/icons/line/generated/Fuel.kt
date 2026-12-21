@@ -26,43 +26,43 @@ val Fuel: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3.75 7.8C3.75 6.128 3.75 5.068 4.409 4.409C5.068 3.75 6.128 3.75 7.8 3.75L10.2 3.75C11.872 3.75 12.932 3.75 13.591 4.409C14.25 5.068 14.25 6.128 14.25 7.8L14.25 16.2C14.25 17.872 14.25 18.932 13.591 19.591C12.932 20.25 11.872 20.25 10.2 20.25L7.8 20.25C6.128 20.25 5.068 20.25 4.409 19.591C3.75 18.932 3.75 17.872 3.75 16.2Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "screen", d = "M3.75 9L14.25 9", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "hose", d = "M14.25 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M2.75 7.25C2.75 5.393 2.75 4.214 3.482 3.482C4.214 2.75 5.393 2.75 7.25 2.75L10.75 2.75C12.607 2.75 13.786 2.75 14.518 3.482C15.25 4.214 15.25 5.393 15.25 7.25L15.25 16.75C15.25 18.607 15.25 19.786 14.518 20.518C13.786 21.25 12.607 21.25 10.75 21.25L7.25 21.25C5.393 21.25 4.214 21.25 3.482 20.518C2.75 19.786 2.75 18.607 2.75 16.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "screen", d = "M2.75 8L15.25 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "hose", d = "M15.25 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3.75 7.8C3.75 6.128 3.75 5.068 4.409 4.409C5.068 3.75 6.128 3.75 7.8 3.75L10.2 3.75C11.872 3.75 12.932 3.75 13.591 4.409C14.25 5.068 14.25 6.128 14.25 7.8L14.25 16.2C14.25 17.872 14.25 18.932 13.591 19.591C12.932 20.25 11.872 20.25 10.2 20.25L7.8 20.25C6.128 20.25 5.068 20.25 4.409 19.591C3.75 18.932 3.75 17.872 3.75 16.2Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "screen", d = "M2.25 9L15.75 9", part = "#1", on = "body"),
-                        LineLayer(key = "hose", d = "M14.25 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M2.75 7.25C2.75 5.393 2.75 4.214 3.482 3.482C4.214 2.75 5.393 2.75 7.25 2.75L10.75 2.75C12.607 2.75 13.786 2.75 14.518 3.482C15.25 4.214 15.25 5.393 15.25 7.25L15.25 16.75C15.25 18.607 15.25 19.786 14.518 20.518C13.786 21.25 12.607 21.25 10.75 21.25L7.25 21.25C5.393 21.25 4.214 21.25 3.482 20.518C2.75 19.786 2.75 18.607 2.75 16.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "screen", d = "M1.25 8L16.75 8", part = "#1", on = "body"),
+                        LineLayer(key = "hose", d = "M15.25 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4 7.6C4 6.114 4 5.172 4.586 4.586C5.172 4 6.114 4 7.6 4L10.4 4C11.886 4 12.828 4 13.414 4.586C14 5.172 14 6.114 14 7.6L14 16.4C14 17.886 14 18.828 13.414 19.414C12.828 20 11.886 20 10.4 20L7.6 20C6.114 20 5.172 20 4.586 19.414C4 18.828 4 17.886 4 16.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "screen", d = "M4 9L14 9", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "hose", d = "M14 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M3 7.05C3 5.378 3 4.318 3.659 3.659C4.318 3 5.378 3 7.05 3L10.95 3C12.622 3 13.682 3 14.341 3.659C15 4.318 15 5.378 15 7.05L15 16.95C15 18.622 15 19.682 14.341 20.341C13.682 21 12.622 21 10.95 21L7.05 21C5.378 21 4.318 21 3.659 20.341C3 19.682 3 18.622 3 16.95Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "screen", d = "M3 8L15 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "hose", d = "M15 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4 7.6C4 6.114 4 5.172 4.586 4.586C5.172 4 6.114 4 7.6 4L10.4 4C11.886 4 12.828 4 13.414 4.586C14 5.172 14 6.114 14 7.6L14 16.4C14 17.886 14 18.828 13.414 19.414C12.828 20 11.886 20 10.4 20L7.6 20C6.114 20 5.172 20 4.586 19.414C4 18.828 4 17.886 4 16.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "screen", d = "M2 9L16 9", part = "#1", on = "body"),
-                        LineLayer(key = "hose", d = "M14 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M3 7.05C3 5.378 3 4.318 3.659 3.659C4.318 3 5.378 3 7.05 3L10.95 3C12.622 3 13.682 3 14.341 3.659C15 4.318 15 5.378 15 7.05L15 16.95C15 18.622 15 19.682 14.341 20.341C13.682 21 12.622 21 10.95 21L7.05 21C5.378 21 4.318 21 3.659 20.341C3 19.682 3 18.622 3 16.95Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "screen", d = "M1 8L17 8", part = "#1", on = "body"),
+                        LineLayer(key = "hose", d = "M15 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.25 7.4C4.25 6.1 4.25 5.275 4.763 4.763C5.275 4.25 6.1 4.25 7.4 4.25L10.6 4.25C11.9 4.25 12.725 4.25 13.237 4.763C13.75 5.275 13.75 6.1 13.75 7.4L13.75 16.6C13.75 17.9 13.75 18.725 13.237 19.237C12.725 19.75 11.9 19.75 10.6 19.75L7.4 19.75C6.1 19.75 5.275 19.75 4.763 19.237C4.25 18.725 4.25 17.9 4.25 16.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "screen", d = "M4.25 9L13.75 9", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "hose", d = "M13.75 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M3.25 6.85C3.25 5.364 3.25 4.422 3.836 3.836C4.422 3.25 5.364 3.25 6.85 3.25L11.15 3.25C12.636 3.25 13.578 3.25 14.164 3.836C14.75 4.422 14.75 5.364 14.75 6.85L14.75 17.15C14.75 18.636 14.75 19.578 14.164 20.164C13.578 20.75 12.636 20.75 11.15 20.75L6.85 20.75C5.364 20.75 4.422 20.75 3.836 20.164C3.25 19.578 3.25 18.636 3.25 17.15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "screen", d = "M3.25 8L14.75 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "hose", d = "M14.75 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.25 7.4C4.25 6.1 4.25 5.275 4.763 4.763C5.275 4.25 6.1 4.25 7.4 4.25L10.6 4.25C11.9 4.25 12.725 4.25 13.237 4.763C13.75 5.275 13.75 6.1 13.75 7.4L13.75 16.6C13.75 17.9 13.75 18.725 13.237 19.237C12.725 19.75 11.9 19.75 10.6 19.75L7.4 19.75C6.1 19.75 5.275 19.75 4.763 19.237C4.25 18.725 4.25 17.9 4.25 16.6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "screen", d = "M1.75 9L16.25 9", part = "#1", on = "body"),
-                        LineLayer(key = "hose", d = "M13.75 15H18A2 2 0 0 0 20 13V8L18 6", part = "#2"),
+                        LineLayer(key = "body", d = "M3.25 6.85C3.25 5.364 3.25 4.422 3.836 3.836C4.422 3.25 5.364 3.25 6.85 3.25L11.15 3.25C12.636 3.25 13.578 3.25 14.164 3.836C14.75 4.422 14.75 5.364 14.75 6.85L14.75 17.15C14.75 18.636 14.75 19.578 14.164 20.164C13.578 20.75 12.636 20.75 11.15 20.75L6.85 20.75C5.364 20.75 4.422 20.75 3.836 20.164C3.25 19.578 3.25 18.636 3.25 17.15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "screen", d = "M0.75 8L17.25 8", part = "#1", on = "body"),
+                        LineLayer(key = "hose", d = "M14.75 16H19A2 2 0 0 0 21 14V8L19 6", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("hose")), ox = 14f, oy = 15f, ms = 320f, r = listOf(-9f, 2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("hose")), ox = 15f, oy = 16f, ms = 320f, r = listOf(-8f, 2f)),
             ),
         ),
     ).also { _fuel = it }

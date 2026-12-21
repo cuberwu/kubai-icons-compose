@@ -26,32 +26,32 @@ val GitCommitVertical: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 2.75L12 9.5M12 14.5L12 21.25", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
-                        LineLayer(key = "node", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "line", d = "M12 1.75L12 9M12 15L12 22.25", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
+                        LineLayer(key = "node", d = "M9 12A3 3 0 1 1 15 12A3 3 0 1 1 9 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 2.75L12 9.5M12 14.5L12 21.25", part = "graph"),
-                        LineLayer(key = "node", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "line", d = "M12 1.75L12 9M12 15L12 22.25", part = "graph"),
+                        LineLayer(key = "node", d = "M9 12A3 3 0 1 1 15 12A3 3 0 1 1 9 12Z", k = LineLayerKind.SHELL, part = "graph"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 3L12 9.75M12 14.25L12 21", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
-                        LineLayer(key = "node", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "line", d = "M12 2L12 9.25M12 14.75L12 22", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
+                        LineLayer(key = "node", d = "M9.25 12A2.75 2.75 0 1 1 14.75 12A2.75 2.75 0 1 1 9.25 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 3L12 9.75M12 14.25L12 21", part = "graph"),
-                        LineLayer(key = "node", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "line", d = "M12 2L12 9.25M12 14.75L12 22", part = "graph"),
+                        LineLayer(key = "node", d = "M9.25 12A2.75 2.75 0 1 1 14.75 12A2.75 2.75 0 1 1 9.25 12Z", k = LineLayerKind.SHELL, part = "graph"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 3.25L12 10M12 14L12 20.75", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
-                        LineLayer(key = "node", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "line", d = "M12 2.25L12 9.5M12 14.5L12 21.75", part = "graph", lit = true, clip = listOf(LineClip(key = "node", kind = LineClipKind.OUT))),
+                        LineLayer(key = "node", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 3.25L12 10M12 14L12 20.75", part = "graph"),
-                        LineLayer(key = "node", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "line", d = "M12 2.25L12 9.5M12 14.5L12 21.75", part = "graph"),
+                        LineLayer(key = "node", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "graph"),
                     ),
                 ),
             ),

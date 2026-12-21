@@ -24,32 +24,32 @@ val ExclamationMark: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 2.75L12 16.49", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.62 20.62A1.38 1.38 0 1 1 13.38 20.62A1.38 1.38 0 1 1 10.62 20.62Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 1.75L12 17.49", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.62 21.62A1.38 1.38 0 1 1 13.38 21.62A1.38 1.38 0 1 1 10.62 21.62Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 2.75L12 16.49", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.62 20.62A1.38 1.38 0 1 1 13.38 20.62A1.38 1.38 0 1 1 10.62 20.62Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 1.75L12 17.49", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.62 21.62A1.38 1.38 0 1 1 13.38 21.62A1.38 1.38 0 1 1 10.62 21.62Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 3L12 15.32", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.16 20.16A1.84 1.84 0 1 1 13.84 20.16A1.84 1.84 0 1 1 10.16 20.16Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 2L12 16.32", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.16 21.16A1.84 1.84 0 1 1 13.84 21.16A1.84 1.84 0 1 1 10.16 21.16Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 3L12 15.32", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.16 20.16A1.84 1.84 0 1 1 13.84 20.16A1.84 1.84 0 1 1 10.16 20.16Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 2L12 16.32", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.16 21.16A1.84 1.84 0 1 1 13.84 21.16A1.84 1.84 0 1 1 10.16 21.16Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 3.25L12 14.4", part = "#0"),
-                        LineLayer(key = "dot", d = "M9.7 19.7A2.3 2.3 0 1 1 14.3 19.7A2.3 2.3 0 1 1 9.7 19.7Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 2.25L12 15.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M9.7 20.7A2.3 2.3 0 1 1 14.3 20.7A2.3 2.3 0 1 1 9.7 20.7Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 3.25L12 14.4", part = "#0"),
-                        LineLayer(key = "dot", d = "M9.7 19.7A2.3 2.3 0 1 1 14.3 19.7A2.3 2.3 0 1 1 9.7 19.7Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "stem", d = "M12 2.25L12 15.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M9.7 20.7A2.3 2.3 0 1 1 14.3 20.7A2.3 2.3 0 1 1 9.7 20.7Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
             ),

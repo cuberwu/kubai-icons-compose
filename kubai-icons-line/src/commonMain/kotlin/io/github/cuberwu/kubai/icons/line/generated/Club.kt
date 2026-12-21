@@ -26,37 +26,37 @@ val Club: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "club", d = "M12 15.884A5 5 0 1 1 7.031 8.302A5 5 0 1 1 16.969 8.302A5 5 0 1 1 12 15.884Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 15.884L12 21.25", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
+                        LineLayer(key = "club", d = "M12 16.023A5.5 5.5 0 1 1 6.527 7.798A5.5 5.5 0 1 1 17.473 7.798A5.5 5.5 0 1 1 12 16.023Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 16.023L12 22.25", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "club", d = "M12 15.884A5 5 0 1 1 7.031 8.302A5 5 0 1 1 16.969 8.302A5 5 0 1 1 12 15.884Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 15.884L12 21.25", part = "#1"),
+                        LineLayer(key = "club", d = "M12 16.023A5.5 5.5 0 1 1 6.527 7.798A5.5 5.5 0 1 1 17.473 7.798A5.5 5.5 0 1 1 12 16.023Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 16.023L12 22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "club", d = "M12 15.371A4.75 4.75 0 1 1 7.313 8.52A4.75 4.75 0 1 1 16.687 8.52A4.75 4.75 0 1 1 12 15.371Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 15.371L12 21", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
+                        LineLayer(key = "club", d = "M12 15.486A5.25 5.25 0 1 1 6.807 8.019A5.25 5.25 0 1 1 17.193 8.019A5.25 5.25 0 1 1 12 15.486Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 15.486L12 22", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "club", d = "M12 15.371A4.75 4.75 0 1 1 7.313 8.52A4.75 4.75 0 1 1 16.687 8.52A4.75 4.75 0 1 1 12 15.371Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 15.371L12 21", part = "#1"),
+                        LineLayer(key = "club", d = "M12 15.486A5.25 5.25 0 1 1 6.807 8.019A5.25 5.25 0 1 1 17.193 8.019A5.25 5.25 0 1 1 12 15.486Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 15.486L12 22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "club", d = "M12 14.729A4.5 4.5 0 1 1 7.613 8.752A4.5 4.5 0 1 1 16.387 8.752A4.5 4.5 0 1 1 12 14.729Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M12 14.729L12 20.75", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
+                        LineLayer(key = "club", d = "M12 14.811A5 5 0 1 1 7.101 8.252A5 5 0 1 1 16.899 8.252A5 5 0 1 1 12 14.811Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M12 14.811L12 21.75", part = "#1", lit = true, clip = listOf(LineClip(key = "club", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "club", d = "M12 14.729A4.5 4.5 0 1 1 7.613 8.752A4.5 4.5 0 1 1 16.387 8.752A4.5 4.5 0 1 1 12 14.729Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M12 14.729L12 20.75", part = "#1"),
+                        LineLayer(key = "club", d = "M12 14.811A5 5 0 1 1 7.101 8.252A5 5 0 1 1 16.899 8.252A5 5 0 1 1 12 14.811Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M12 14.811L12 21.75", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 8f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 8f),
             ),
         ),
     ).also { _club = it }

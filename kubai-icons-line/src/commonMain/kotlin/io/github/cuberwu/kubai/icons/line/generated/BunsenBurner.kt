@@ -24,43 +24,43 @@ val BunsenBurner: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner", lit = true),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
-                        LineLayer(key = "flame", d = "M12 2.975L10.28 4.355A2.75 2.75 0 1 0 13.72 4.355Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner", lit = true),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
+                        LineLayer(key = "flame", d = "M12 1.975L9.392 4.217A4 4 0 1 0 14.608 4.217Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner"),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner"),
-                        LineLayer(key = "flame", d = "M12 2.975L10.28 4.355A2.75 2.75 0 1 0 13.72 4.355Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner"),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner"),
+                        LineLayer(key = "flame", d = "M12 1.975L9.392 4.217A4 4 0 1 0 14.608 4.217Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner", lit = true),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
-                        LineLayer(key = "flame", d = "M12 3.3L10.439 4.547A2.5 2.5 0 1 0 13.561 4.547Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner", lit = true),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
+                        LineLayer(key = "flame", d = "M12 2.3L9.552 4.409A3.75 3.75 0 1 0 14.448 4.409Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner"),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner"),
-                        LineLayer(key = "flame", d = "M12 3.3L10.439 4.547A2.5 2.5 0 1 0 13.561 4.547Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner"),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner"),
+                        LineLayer(key = "flame", d = "M12 2.3L9.552 4.409A3.75 3.75 0 1 0 14.448 4.409Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner", lit = true),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
-                        LineLayer(key = "flame", d = "M12 3.625L10.599 4.739A2.25 2.25 0 1 0 13.401 4.739Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner", lit = true),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner", lit = true),
+                        LineLayer(key = "flame", d = "M12 2.625L9.712 4.601A3.5 3.5 0 1 0 14.288 4.601Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M12 12.5L12 19", part = "burner"),
-                        LineLayer(key = "base", d = "M5 20.5C5 19.672 5.672 19 6.5 19L17.5 19C18.328 19 19 19.672 19 20.5L19 20.5C19 21.328 18.328 22 17.5 22L6.5 22C5.672 22 5 21.328 5 20.5Z", k = LineLayerKind.SOLID, part = "burner"),
-                        LineLayer(key = "flame", d = "M12 3.625L10.599 4.739A2.25 2.25 0 1 0 13.401 4.739Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "tube", d = "M12 14.5L12 20", part = "burner"),
+                        LineLayer(key = "base", d = "M3 21.5C3 20.672 3.672 20 4.5 20L19.5 20C20.328 20 21 20.672 21 21.5L21 21.5C21 22.328 20.328 23 19.5 23L4.5 23C3.672 23 3 22.328 3 21.5Z", k = LineLayerKind.SOLID, part = "burner"),
+                        LineLayer(key = "flame", d = "M12 2.625L9.712 4.601A3.5 3.5 0 1 0 14.288 4.601Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("flame")), ox = 12f, oy = 10f, ms = 520f, s = listOf(0.86f, 1.08f, 0.94f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("flame")), ox = 12f, oy = 12f, ms = 520f, s = listOf(0.86f, 1.08f, 0.94f)),
             ),
         ),
     ).also { _bunsenBurner = it }

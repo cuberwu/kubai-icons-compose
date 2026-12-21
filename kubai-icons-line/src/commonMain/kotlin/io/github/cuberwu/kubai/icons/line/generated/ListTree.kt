@@ -25,32 +25,32 @@ val ListTree: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M3.75 4L20.25 4M12.75 12L20.25 12M12.75 20L20.25 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M3.75 4V10A2 2 0 0 0 5.75 12H9M3.75 10V18A2 2 0 0 0 5.75 20H9", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M3.75 2L4 2L4.25 2L4.5 2L4.75 2L5 2L5.25 2L5.5 2L5.75 2L5.75 4L5.5 4L5.25 4L5 4L4.75 4L4.5 4L4.25 4L4 4L3.75 4Z"))),
+                        LineLayer(key = "rows", d = "M2.75 3L21.25 3M10.75 12L21.25 12M10.75 21L21.25 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M2.75 3V10A2 2 0 0 0 4.75 12H7M2.75 10V19A2 2 0 0 0 4.75 21H7", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M2.75 1L3 1L3.25 1L3.5 1L3.75 1L4 1L4.25 1L4.5 1L4.75 1L4.75 3L4.5 3L4.25 3L4 3L3.75 3L3.5 3L3.25 3L3 3L2.75 3Z"))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M3.75 4L20.25 4M12.75 12L20.25 12M12.75 20L20.25 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M3.75 4V10A2 2 0 0 0 5.75 12H9M3.75 10V18A2 2 0 0 0 5.75 20H9", part = "#1"),
+                        LineLayer(key = "rows", d = "M2.75 3L21.25 3M10.75 12L21.25 12M10.75 21L21.25 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M2.75 3V10A2 2 0 0 0 4.75 12H7M2.75 10V19A2 2 0 0 0 4.75 21H7", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M4 4L20 4M13 12L20 12M13 20L20 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M4 4V10A2 2 0 0 0 6 12H9M4 10V18A2 2 0 0 0 6 20H9", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M4 1.5L4.25 1.5L4.5 1.5L4.75 1.5L5 1.5L5.25 1.5L5.5 1.5L5.75 1.5L6 1.5L6.25 1.5L6.5 1.5L6.5 4L6.25 4L6 4L5.75 4L5.5 4L5.25 4L5 4L4.75 4L4.5 4L4.25 4L4 4Z"))),
+                        LineLayer(key = "rows", d = "M3 3L21 3M11 12L21 12M11 21L21 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M3 3V10A2 2 0 0 0 5 12H7M3 10V19A2 2 0 0 0 5 21H7", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M3 0.5L3.25 0.5L3.5 0.5L3.75 0.5L4 0.5L4.25 0.5L4.5 0.5L4.75 0.5L5 0.5L5.25 0.5L5.5 0.5L5.5 3L5.25 3L5 3L4.75 3L4.5 3L4.25 3L4 3L3.75 3L3.5 3L3.25 3L3 3Z"))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M4 4L20 4M13 12L20 12M13 20L20 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M4 4V10A2 2 0 0 0 6 12H9M4 10V18A2 2 0 0 0 6 20H9", part = "#1"),
+                        LineLayer(key = "rows", d = "M3 3L21 3M11 12L21 12M11 21L21 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M3 3V10A2 2 0 0 0 5 12H7M3 10V19A2 2 0 0 0 5 21H7", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rows", d = "M4.25 4L19.75 4M13.25 12L19.75 12M13.25 20L19.75 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M4.25 4V10A2 2 0 0 0 6.25 12H9M4.25 10V18A2 2 0 0 0 6.25 20H9", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M4.25 1L4.5 1L4.75 1L5 1L5.25 1L5.5 1L5.75 1L6 1L6.25 1L6.5 1L6.75 1L7 1L7.25 1L7.25 4L7 4L6.75 4L6.5 4L6.25 4L6 4L5.75 4L5.5 4L5.25 4L5 4L4.75 4L4.5 4L4.25 4Z"))),
+                        LineLayer(key = "rows", d = "M3.25 3L20.75 3M11.25 12L20.75 12M11.25 21L20.75 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M3.25 3V10A2 2 0 0 0 5.25 12H7M3.25 10V19A2 2 0 0 0 5.25 21H7", part = "#1", lit = true, clip = listOf(LineClip(key = "rows", kind = LineClipKind.STRIP, d = "M3.25 0L3.5 0L3.75 0L4 0L4.25 0L4.5 0L4.75 0L5 0L5.25 0L5.5 0L5.75 0L6 0L6.25 0L6.25 3L6 3L5.75 3L5.5 3L5.25 3L5 3L4.75 3L4.5 3L4.25 3L4 3L3.75 3L3.5 3L3.25 3Z"))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rows", d = "M4.25 4L19.75 4M13.25 12L19.75 12M13.25 20L19.75 20", part = "#0"),
-                        LineLayer(key = "tree", d = "M4.25 4V10A2 2 0 0 0 6.25 12H9M4.25 10V18A2 2 0 0 0 6.25 20H9", part = "#1"),
+                        LineLayer(key = "rows", d = "M3.25 3L20.75 3M11.25 12L20.75 12M11.25 21L20.75 21", part = "#0"),
+                        LineLayer(key = "tree", d = "M3.25 3V10A2 2 0 0 0 5.25 12H7M3.25 10V19A2 2 0 0 0 5.25 21H7", part = "#1"),
                     ),
                 ),
             ),

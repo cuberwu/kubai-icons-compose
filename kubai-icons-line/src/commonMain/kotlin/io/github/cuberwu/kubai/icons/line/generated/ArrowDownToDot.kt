@@ -24,37 +24,37 @@ val ArrowDownToDot: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dot", d = "M10.5 19.5A1.5 1.5 0 1 1 13.5 19.5A1.5 1.5 0 1 1 10.5 19.5Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 3.75L12 15.25M17 10.25L12 15.25L7 10.25", part = "#1", lit = true),
+                        LineLayer(key = "dot", d = "M10.35 20.35A1.65 1.65 0 1 1 13.65 20.35A1.65 1.65 0 1 1 10.35 20.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2.75L12 15.95M17.5 10.45L12 15.95L6.5 10.45", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dot", d = "M10.5 19.5A1.5 1.5 0 1 1 13.5 19.5A1.5 1.5 0 1 1 10.5 19.5Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 3.75L12 15.25M17 10.25L12 15.25L7 10.25", part = "#1"),
+                        LineLayer(key = "dot", d = "M10.35 20.35A1.65 1.65 0 1 1 13.65 20.35A1.65 1.65 0 1 1 10.35 20.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2.75L12 15.95M17.5 10.45L12 15.95L6.5 10.45", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dot", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 4L12 14M17 9L12 14L7 9", part = "#1", lit = true),
+                        LineLayer(key = "dot", d = "M9.8 19.8A2.2 2.2 0 1 1 14.2 19.8A2.2 2.2 0 1 1 9.8 19.8Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 3L12 14.6M17.5 9.1L12 14.6L6.5 9.1", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dot", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 4L12 14M17 9L12 14L7 9", part = "#1"),
+                        LineLayer(key = "dot", d = "M9.8 19.8A2.2 2.2 0 1 1 14.2 19.8A2.2 2.2 0 1 1 9.8 19.8Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 3L12 14.6M17.5 9.1L12 14.6L6.5 9.1", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dot", d = "M9.5 18.5A2.5 2.5 0 1 1 14.5 18.5A2.5 2.5 0 1 1 9.5 18.5Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 4.25L12 12.75M17 7.75L12 12.75L7 7.75", part = "#1", lit = true),
+                        LineLayer(key = "dot", d = "M9.25 19.25A2.75 2.75 0 1 1 14.75 19.25A2.75 2.75 0 1 1 9.25 19.25Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 3.25L12 13.25M17.5 7.75L12 13.25L6.5 7.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dot", d = "M9.5 18.5A2.5 2.5 0 1 1 14.5 18.5A2.5 2.5 0 1 1 9.5 18.5Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "arrow", d = "M12 4.25L12 12.75M17 7.75L12 12.75L7 7.75", part = "#1"),
+                        LineLayer(key = "dot", d = "M9.25 19.25A2.75 2.75 0 1 1 14.75 19.25A2.75 2.75 0 1 1 9.25 19.25Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 3.25L12 13.25M17.5 7.75L12 13.25L6.5 7.75", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(0f, 0f), y = listOf(1.4f, -0.25f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(0f, 0f), y = listOf(1.2f, -0.25f)),
             ),
         ),
     ).also { _arrowDownToDot = it }

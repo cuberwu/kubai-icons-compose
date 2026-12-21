@@ -24,35 +24,35 @@ val Bold: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "B", d = "M7 4H12.5A4 4 0 0 1 12.5 12H13.5A4 4 0 0 1 13.5 20H7Z"),
+                        LineTintFill(key = "B", d = "M5 3H13.5A4.5 4.5 0 0 1 13.5 12H14.5A4.5 4.5 0 0 1 14.5 21H5Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "B", d = "M7 4H12.5A4 4 0 0 1 12.5 12H13.5A4 4 0 0 1 13.5 20H7Z"),
+                        LineTintFill(key = "B", d = "M5 3H13.5A4.5 4.5 0 0 1 13.5 12H14.5A4.5 4.5 0 0 1 14.5 21H5Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "B", d = "M7 12H12.5A4 4 0 0 0 12.5 4H7V20H13.5A4 4 0 0 0 13.5 12H7", part = "#0"),
+                        LineLayer(key = "B", d = "M5 12H13.5A4.5 4.5 0 0 0 13.5 3H5V21H14.5A4.5 4.5 0 0 0 14.5 12H5", part = "#0"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "B", d = "M7 4H12.5A4 4 0 0 1 12.5 12H13.5A4 4 0 0 1 13.5 20H7Z"),
+                        LineTintFill(key = "B", d = "M5 3H13.5A4.5 4.5 0 0 1 13.5 12H14.5A4.5 4.5 0 0 1 14.5 21H5Z"),
                     ),
                 ),
             ),

@@ -23,31 +23,31 @@ val Heading: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M6 4L6 20M18 4L18 20M6 12L18 12", part = "#0"),
+                        LineLayer(key = "H", d = "M5 3L5 21M19 3L19 21M5 12L19 12", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 20f, ms = 260f, s = listOf(1.04f), sy = listOf(1.12f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, ms = 260f, sy = listOf(1.05f)),
             ),
         ),
     ).also { _heading = it }

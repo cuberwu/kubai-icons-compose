@@ -24,8 +24,8 @@ val User: KubaiIconData
                 DuotoneLayer(n = "1", d = "M2 12.846C2 10.722 3.722 9 5.846 9L10.154 9C12.278 9 14 10.722 14 12.846L14 12.846C14 13.483 13.483 14 12.846 14L3.154 14C2.517 14 2 13.483 2 12.846Z", tone = DuotoneTone.LIGHT, part = "#1"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(y = listOf(-1.25f, -1f)),
-                "1" to DuotoneMove(y = listOf(-0.5f, -0.4f)),
+                "0" to DuotoneMove(y = listOf(-1f, -0.8f)),
+                "1" to DuotoneMove(y = listOf(-0.8f, -0.6f)),
             ),
         ),
     ).also { _user = it }

@@ -24,37 +24,37 @@ val LocateFixed: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M5.75 12A6.25 6.25 0 1 1 18.25 12A6.25 6.25 0 1 1 5.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 5.75M12 18.25L12 21.25M2.75 12L5.75 12M18.25 12L21.25 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M4.75 12A7.25 7.25 0 1 1 19.25 12A7.25 7.25 0 1 1 4.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ticks", d = "M12 2L12 4.75M12 19.25L12 22M2 12L4.75 12M19.25 12L22 12", part = "#1"),
                         LineLayer(key = "dot", d = "M10.26 12A1.74 1.74 0 1 1 13.74 12A1.74 1.74 0 1 1 10.26 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M5.75 12A6.25 6.25 0 1 1 18.25 12A6.25 6.25 0 1 1 5.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 5.75M12 18.25L12 21.25M2.75 12L5.75 12M18.25 12L21.25 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M4.75 12A7.25 7.25 0 1 1 19.25 12A7.25 7.25 0 1 1 4.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2L12 4.75M12 19.25L12 22M2 12L4.75 12M19.25 12L22 12", part = "#1"),
                         LineLayer(key = "dot", d = "M10.26 12A1.74 1.74 0 1 1 13.74 12A1.74 1.74 0 1 1 10.26 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M6 12A6 6 0 1 1 18 12A6 6 0 1 1 6 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 3L12 6M12 18L12 21M3 12L6 12M18 12L21 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M5 12A7 7 0 1 1 19 12A7 7 0 1 1 5 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 5M12 19L12 21.75M2.25 12L5 12M19 12L21.75 12", part = "#1"),
                         LineLayer(key = "dot", d = "M9.92 12A2.08 2.08 0 1 1 14.08 12A2.08 2.08 0 1 1 9.92 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M6 12A6 6 0 1 1 18 12A6 6 0 1 1 6 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3L12 6M12 18L12 21M3 12L6 12M18 12L21 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M5 12A7 7 0 1 1 19 12A7 7 0 1 1 5 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 5M12 19L12 21.75M2.25 12L5 12M19 12L21.75 12", part = "#1"),
                         LineLayer(key = "dot", d = "M9.92 12A2.08 2.08 0 1 1 14.08 12A2.08 2.08 0 1 1 9.92 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 6.25M12 17.75L12 20.75M3.25 12L6.25 12M17.75 12L20.75 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M5.25 12A6.75 6.75 0 1 1 18.75 12A6.75 6.75 0 1 1 5.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "ticks", d = "M12 2.5L12 5.25M12 18.75L12 21.5M2.5 12L5.25 12M18.75 12L21.5 12", part = "#1"),
                         LineLayer(key = "dot", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 6.25M12 17.75L12 20.75M3.25 12L6.25 12M17.75 12L20.75 12", part = "#1"),
+                        LineLayer(key = "ring", d = "M5.25 12A6.75 6.75 0 1 1 18.75 12A6.75 6.75 0 1 1 5.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "ticks", d = "M12 2.5L12 5.25M12 18.75L12 21.5M2.5 12L5.25 12M18.75 12L21.5 12", part = "#1"),
                         LineLayer(key = "dot", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SOLID, part = "#2", on = "ring"),
                     ),
                 ),

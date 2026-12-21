@@ -24,37 +24,37 @@ val Cylinder: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.75 5V19A7.25 2.25 0 0 0 19.25 19V5A7.25 2.25 0 0 0 4.75 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M4.75 5A7.25 2.25 0 0 0 19.25 5", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M3.75 4.5V19.5A8.25 2.75 0 0 0 20.25 19.5V4.5A8.25 2.75 0 0 0 3.75 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M3.75 4.5A8.25 2.75 0 0 0 20.25 4.5", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.75 5V19A7.25 2.25 0 0 0 19.25 19V5A7.25 2.25 0 0 0 4.75 5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M6.925 6.598A7.25 2.25 0 0 0 17.075 6.598", part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M3.75 4.5V19.5A8.25 2.75 0 0 0 20.25 19.5V4.5A8.25 2.75 0 0 0 3.75 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M6.225 6.452A8.25 2.75 0 0 0 17.775 6.452", part = "#1", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5 5V19A7 2 0 0 0 19 19V5A7 2 0 0 0 5 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5 5A7 2 0 0 0 19 5", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4 4.5V19.5A8 2.5 0 0 0 20 19.5V4.5A8 2.5 0 0 0 4 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4 4.5A8 2.5 0 0 0 20 4.5", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5 5V19A7 2 0 0 0 19 19V5A7 2 0 0 0 5 5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M7.1 6.42A7 2 0 0 0 16.9 6.42", part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M4 4.5V19.5A8 2.5 0 0 0 20 19.5V4.5A8 2.5 0 0 0 4 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M6.4 6.275A8 2.5 0 0 0 17.6 6.275", part = "#1", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.25 5V19A6.75 1.75 0 0 0 18.75 19V5A6.75 1.75 0 0 0 5.25 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5.25 5A6.75 1.75 0 0 0 18.75 5", part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4.25 4.5V19.5A7.75 2.25 0 0 0 19.75 19.5V4.5A7.75 2.25 0 0 0 4.25 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4.25 4.5A7.75 2.25 0 0 0 19.75 4.5", part = "#1", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.25 5V19A6.75 1.75 0 0 0 18.75 19V5A6.75 1.75 0 0 0 5.25 5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M7.275 6.242A6.75 1.75 0 0 0 16.725 6.242", part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M4.25 4.5V19.5A7.75 2.25 0 0 0 19.75 19.5V4.5A7.75 2.25 0 0 0 4.25 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M6.575 6.098A7.75 2.25 0 0 0 17.425 6.098", part = "#1", on = "body"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 0.6f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 23f, amp = 0.5f),
             ),
         ),
     ).also { _cylinder = it }

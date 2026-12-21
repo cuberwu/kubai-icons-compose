@@ -26,44 +26,44 @@ val Helicopter: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rotor", d = "M2.75 4L17.25 4M9 4L9 8.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "frame", d = "M14.25 12L21 12M21 9L21 15M6 16.041L6 20M11 16.23L11 20M3.75 20L14.25 20", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cabin", d = "M3.75 12.5C3.75 12.185 3.75 10.654 4.702 9.702C5.654 8.75 7.185 8.75 7.5 8.75L10.5 8.75C10.815 8.75 12.346 8.75 13.298 9.702C14.25 10.654 14.25 12.185 14.25 12.5L14.25 12.5C14.25 12.815 14.25 14.346 13.298 15.298C12.346 16.25 10.815 16.25 10.5 16.25L7.5 16.25C7.185 16.25 5.654 16.25 4.702 15.298C3.75 14.346 3.75 12.815 3.75 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "rotor", d = "M1.75 3L18.25 3M10 3L10 8.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M16.25 13L22.25 13M22.25 9.5L22.25 16.5M7 17.166L7 21M13 17.166L13 21M3.75 21L16.25 21", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cabin", d = "M3.75 13C3.75 12.714 3.75 10.947 4.848 9.848C5.947 8.75 7.714 8.75 8 8.75L12 8.75C12.286 8.75 14.053 8.75 15.152 9.848C16.25 10.947 16.25 12.714 16.25 13L16.25 13C16.25 13.286 16.25 15.053 15.152 16.152C14.053 17.25 12.286 17.25 12 17.25L8 17.25C7.714 17.25 5.947 17.25 4.848 16.152C3.75 15.053 3.75 13.286 3.75 13Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rotor", d = "M2.75 4L17.25 4M9 4L9 8.75", part = "#0"),
-                        LineLayer(key = "frame", d = "M14.25 12L21 12M21 9L21 15M6 16.041L6 20M11 16.23L11 20M3.75 20L14.25 20", part = "#1"),
-                        LineLayer(key = "cabin", d = "M3.75 12.5C3.75 12.185 3.75 10.654 4.702 9.702C5.654 8.75 7.185 8.75 7.5 8.75L10.5 8.75C10.815 8.75 12.346 8.75 13.298 9.702C14.25 10.654 14.25 12.185 14.25 12.5L14.25 12.5C14.25 12.815 14.25 14.346 13.298 15.298C12.346 16.25 10.815 16.25 10.5 16.25L7.5 16.25C7.185 16.25 5.654 16.25 4.702 15.298C3.75 14.346 3.75 12.815 3.75 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "rotor", d = "M1.75 3L18.25 3M10 3L10 8.75", part = "#0"),
+                        LineLayer(key = "frame", d = "M16.25 13L22.25 13M22.25 9.5L22.25 16.5M7 17.166L7 21M13 17.166L13 21M3.75 21L16.25 21", part = "#1"),
+                        LineLayer(key = "cabin", d = "M3.75 13C3.75 12.714 3.75 10.947 4.848 9.848C5.947 8.75 7.714 8.75 8 8.75L12 8.75C12.286 8.75 14.053 8.75 15.152 9.848C16.25 10.947 16.25 12.714 16.25 13L16.25 13C16.25 13.286 16.25 15.053 15.152 16.152C14.053 17.25 12.286 17.25 12 17.25L8 17.25C7.714 17.25 5.947 17.25 4.848 16.152C3.75 15.053 3.75 13.286 3.75 13Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rotor", d = "M3 4L17 4M9 4L9 9", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "frame", d = "M14 12L21 12M21 9L21 15M6 15.783L6 20M11 15.98L11 20M4 20L14 20", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cabin", d = "M4 12.5C4 12.171 4 10.757 4.879 9.879C5.757 9 7.171 9 7.5 9L10.5 9C10.829 9 12.243 9 13.121 9.879C14 10.757 14 12.171 14 12.5L14 12.5C14 12.829 14 14.243 13.121 15.121C12.243 16 10.829 16 10.5 16L7.5 16C7.171 16 5.757 16 4.879 15.121C4 14.243 4 12.829 4 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "rotor", d = "M2 3L18 3M10 3L10 9", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M16 13L22 13M22 9.5L22 16.5M7 16.914L7 21M13 16.914L13 21M4 21L16 21", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cabin", d = "M4 13C4 12.7 4 11.05 5.025 10.025C6.05 9 7.7 9 8 9L12 9C12.3 9 13.95 9 14.975 10.025C16 11.05 16 12.7 16 13L16 13C16 13.3 16 14.95 14.975 15.975C13.95 17 12.3 17 12 17L8 17C7.7 17 6.05 17 5.025 15.975C4 14.95 4 13.3 4 13Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rotor", d = "M3 4L17 4M9 4L9 9", part = "#0"),
-                        LineLayer(key = "frame", d = "M14 12L21 12M21 9L21 15M6 15.783L6 20M11 15.98L11 20M4 20L14 20", part = "#1"),
-                        LineLayer(key = "cabin", d = "M4 12.5C4 12.171 4 10.757 4.879 9.879C5.757 9 7.171 9 7.5 9L10.5 9C10.829 9 12.243 9 13.121 9.879C14 10.757 14 12.171 14 12.5L14 12.5C14 12.829 14 14.243 13.121 15.121C12.243 16 10.829 16 10.5 16L7.5 16C7.171 16 5.757 16 4.879 15.121C4 14.243 4 12.829 4 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "rotor", d = "M2 3L18 3M10 3L10 9", part = "#0"),
+                        LineLayer(key = "frame", d = "M16 13L22 13M22 9.5L22 16.5M7 16.914L7 21M13 16.914L13 21M4 21L16 21", part = "#1"),
+                        LineLayer(key = "cabin", d = "M4 13C4 12.7 4 11.05 5.025 10.025C6.05 9 7.7 9 8 9L12 9C12.3 9 13.95 9 14.975 10.025C16 11.05 16 12.7 16 13L16 13C16 13.3 16 14.95 14.975 15.975C13.95 17 12.3 17 12 17L8 17C7.7 17 6.05 17 5.025 15.975C4 14.95 4 13.3 4 13Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rotor", d = "M3.25 4L16.75 4M9 4L9 9.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "frame", d = "M13.75 12L21 12M21 9L21 15M6 15.522L6 20M11 15.731L11 20M4.25 20L13.75 20", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cabin", d = "M4.25 12.5C4.25 12.157 4.25 10.861 5.055 10.055C5.861 9.25 7.157 9.25 7.5 9.25L10.5 9.25C10.843 9.25 12.139 9.25 12.945 10.055C13.75 10.861 13.75 12.157 13.75 12.5L13.75 12.5C13.75 12.843 13.75 14.139 12.945 14.945C12.139 15.75 10.843 15.75 10.5 15.75L7.5 15.75C7.157 15.75 5.861 15.75 5.055 14.945C4.25 14.139 4.25 12.843 4.25 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "rotor", d = "M2.25 3L17.75 3M10 3L10 9.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M15.75 13L21.75 13M21.75 9.5L21.75 16.5M7 16.663L7 21M13 16.663L13 21M4.25 21L15.75 21", part = "#1", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cabin", d = "M4.25 13C4.25 12.685 4.25 11.154 5.202 10.202C6.154 9.25 7.685 9.25 8 9.25L12 9.25C12.315 9.25 13.846 9.25 14.798 10.202C15.75 11.154 15.75 12.685 15.75 13L15.75 13C15.75 13.315 15.75 14.846 14.798 15.798C13.846 16.75 12.315 16.75 12 16.75L8 16.75C7.685 16.75 6.154 16.75 5.202 15.798C4.25 14.846 4.25 13.315 4.25 13Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rotor", d = "M3.25 4L16.75 4M9 4L9 9.25", part = "#0"),
-                        LineLayer(key = "frame", d = "M13.75 12L21 12M21 9L21 15M6 15.522L6 20M11 15.731L11 20M4.25 20L13.75 20", part = "#1"),
-                        LineLayer(key = "cabin", d = "M4.25 12.5C4.25 12.157 4.25 10.861 5.055 10.055C5.861 9.25 7.157 9.25 7.5 9.25L10.5 9.25C10.843 9.25 12.139 9.25 12.945 10.055C13.75 10.861 13.75 12.157 13.75 12.5L13.75 12.5C13.75 12.843 13.75 14.139 12.945 14.945C12.139 15.75 10.843 15.75 10.5 15.75L7.5 15.75C7.157 15.75 5.861 15.75 5.055 14.945C4.25 14.139 4.25 12.843 4.25 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "rotor", d = "M2.25 3L17.75 3M10 3L10 9.25", part = "#0"),
+                        LineLayer(key = "frame", d = "M15.75 13L21.75 13M21.75 9.5L21.75 16.5M7 16.663L7 21M13 16.663L13 21M4.25 21L15.75 21", part = "#1"),
+                        LineLayer(key = "cabin", d = "M4.25 13C4.25 12.685 4.25 11.154 5.202 10.202C6.154 9.25 7.685 9.25 8 9.25L12 9.25C12.315 9.25 13.846 9.25 14.798 10.202C15.75 11.154 15.75 12.685 15.75 13L15.75 13C15.75 13.315 15.75 14.846 14.798 15.798C13.846 16.75 12.315 16.75 12 16.75L8 16.75C7.685 16.75 6.154 16.75 5.202 15.798C4.25 14.846 4.25 13.315 4.25 13Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("rotor")), ox = 9f, oy = 4f, ms = 520f, sx = listOf(0.2f, 1f, 0.2f, 1f)),
-                LineFx(t = LineFxType.KEYS, ms = 420f, y = listOf(-1.2f, 0.2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("rotor")), ox = 10f, oy = 3f, ms = 520f, sx = listOf(0.2f, 1f, 0.2f, 1f)),
+                LineFx(t = LineFxType.KEYS, ms = 420f, y = listOf(-1f, 0.2f)),
             ),
         ),
     ).also { _helicopter = it }

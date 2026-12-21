@@ -26,8 +26,8 @@ val ContactBook: KubaiIconData
                 DuotoneLayer(n = "3", d = "M6.25 11.188C6.25 9.841 7.341 8.75 8.688 8.75L9.813 8.75C11.159 8.75 12.25 9.841 12.25 11.188L12.25 11.188C12.25 11.636 11.886 12 11.438 12L7.063 12C6.614 12 6.25 11.636 6.25 11.188Z", part = "#3"),
             ),
             moves = mapOf(
-                "2" to DuotoneMove(y = listOf(-1f, -0.75f)),
-                "3" to DuotoneMove(y = listOf(-0.4f, -0.3f)),
+                "2" to DuotoneMove(y = listOf(-0.9f, -0.7f)),
+                "3" to DuotoneMove(y = listOf(-0.7f, -0.5f)),
             ),
         ),
     ).also { _contactBook = it }

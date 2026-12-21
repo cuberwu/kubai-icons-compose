@@ -26,43 +26,43 @@ val Joystick: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M3.75 18C3.75 17.6 3.75 16.775 4.263 16.263C4.775 15.75 5.6 15.75 6 15.75L18 15.75C18.4 15.75 19.225 15.75 19.737 16.263C20.25 16.775 20.25 17.6 20.25 18L20.25 18C20.25 18.4 20.25 19.225 19.737 19.737C19.225 20.25 18.4 20.25 18 20.25L6 20.25C5.6 20.25 4.775 20.25 4.263 19.737C3.75 19.225 3.75 18.4 3.75 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stick", d = "M12 10.25L12 15.75", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
-                        LineLayer(key = "ball", d = "M8.75 7A3.25 3.25 0 1 1 15.25 7A3.25 3.25 0 1 1 8.75 7Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
+                        LineLayer(key = "base", d = "M2.75 19C2.75 17.757 3.757 16.75 5 16.75L19 16.75C20.243 16.75 21.25 17.757 21.25 19L21.25 19C21.25 20.243 20.243 21.25 19 21.25L5 21.25C3.757 21.25 2.75 20.243 2.75 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stick", d = "M12 10.25L12 16.75", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
+                        LineLayer(key = "ball", d = "M8.25 6.5A3.75 3.75 0 1 1 15.75 6.5A3.75 3.75 0 1 1 8.25 6.5Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M3.75 18C3.75 17.6 3.75 16.775 4.263 16.263C4.775 15.75 5.6 15.75 6 15.75L18 15.75C18.4 15.75 19.225 15.75 19.737 16.263C20.25 16.775 20.25 17.6 20.25 18L20.25 18C20.25 18.4 20.25 19.225 19.737 19.737C19.225 20.25 18.4 20.25 18 20.25L6 20.25C5.6 20.25 4.775 20.25 4.263 19.737C3.75 19.225 3.75 18.4 3.75 18Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stick", d = "M12 10.25L12 15.75", part = "knob"),
-                        LineLayer(key = "ball", d = "M8.75 7A3.25 3.25 0 1 1 15.25 7A3.25 3.25 0 1 1 8.75 7Z", k = LineLayerKind.SHELL, part = "knob"),
+                        LineLayer(key = "base", d = "M2.75 19C2.75 17.757 3.757 16.75 5 16.75L19 16.75C20.243 16.75 21.25 17.757 21.25 19L21.25 19C21.25 20.243 20.243 21.25 19 21.25L5 21.25C3.757 21.25 2.75 20.243 2.75 19Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stick", d = "M12 10.25L12 16.75", part = "knob"),
+                        LineLayer(key = "ball", d = "M8.25 6.5A3.75 3.75 0 1 1 15.75 6.5A3.75 3.75 0 1 1 8.25 6.5Z", k = LineLayerKind.SHELL, part = "knob"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M4 18C4 17.585 4 16.879 4.439 16.439C4.879 16 5.585 16 6 16L18 16C18.415 16 19.121 16 19.561 16.439C20 16.879 20 17.585 20 18L20 18C20 18.415 20 19.121 19.561 19.561C19.121 20 18.415 20 18 20L6 20C5.585 20 4.879 20 4.439 19.561C4 19.121 4 18.415 4 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stick", d = "M12 10L12 16", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
-                        LineLayer(key = "ball", d = "M9 7A3 3 0 1 1 15 7A3 3 0 1 1 9 7Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
+                        LineLayer(key = "base", d = "M3 19C3 17.895 3.895 17 5 17L19 17C20.105 17 21 17.895 21 19L21 19C21 20.105 20.105 21 19 21L5 21C3.895 21 3 20.105 3 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stick", d = "M12 10L12 17", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
+                        LineLayer(key = "ball", d = "M8.5 6.5A3.5 3.5 0 1 1 15.5 6.5A3.5 3.5 0 1 1 8.5 6.5Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M4 18C4 17.585 4 16.879 4.439 16.439C4.879 16 5.585 16 6 16L18 16C18.415 16 19.121 16 19.561 16.439C20 16.879 20 17.585 20 18L20 18C20 18.415 20 19.121 19.561 19.561C19.121 20 18.415 20 18 20L6 20C5.585 20 4.879 20 4.439 19.561C4 19.121 4 18.415 4 18Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stick", d = "M12 10L12 16", part = "knob"),
-                        LineLayer(key = "ball", d = "M9 7A3 3 0 1 1 15 7A3 3 0 1 1 9 7Z", k = LineLayerKind.SHELL, part = "knob"),
+                        LineLayer(key = "base", d = "M3 19C3 17.895 3.895 17 5 17L19 17C20.105 17 21 17.895 21 19L21 19C21 20.105 20.105 21 19 21L5 21C3.895 21 3 20.105 3 19Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stick", d = "M12 10L12 17", part = "knob"),
+                        LineLayer(key = "ball", d = "M8.5 6.5A3.5 3.5 0 1 1 15.5 6.5A3.5 3.5 0 1 1 8.5 6.5Z", k = LineLayerKind.SHELL, part = "knob"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M4.25 18C4.25 17.571 4.25 16.982 4.616 16.616C4.982 16.25 5.571 16.25 6 16.25L18 16.25C18.429 16.25 19.018 16.25 19.384 16.616C19.75 16.982 19.75 17.571 19.75 18L19.75 18C19.75 18.429 19.75 19.018 19.384 19.384C19.018 19.75 18.429 19.75 18 19.75L6 19.75C5.571 19.75 4.982 19.75 4.616 19.384C4.25 19.018 4.25 18.429 4.25 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stick", d = "M12 9.75L12 16.25", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
-                        LineLayer(key = "ball", d = "M9.25 7A2.75 2.75 0 1 1 14.75 7A2.75 2.75 0 1 1 9.25 7Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
+                        LineLayer(key = "base", d = "M3.25 19C3.25 18.034 4.034 17.25 5 17.25L19 17.25C19.966 17.25 20.75 18.034 20.75 19L20.75 19C20.75 19.966 19.966 20.75 19 20.75L5 20.75C4.034 20.75 3.25 19.966 3.25 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stick", d = "M12 9.75L12 17.25", part = "knob", lit = true, clip = listOf(LineClip(key = "base", kind = LineClipKind.OUT))),
+                        LineLayer(key = "ball", d = "M8.75 6.5A3.25 3.25 0 1 1 15.25 6.5A3.25 3.25 0 1 1 8.75 6.5Z", k = LineLayerKind.SHELL, part = "knob", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M4.25 18C4.25 17.571 4.25 16.982 4.616 16.616C4.982 16.25 5.571 16.25 6 16.25L18 16.25C18.429 16.25 19.018 16.25 19.384 16.616C19.75 16.982 19.75 17.571 19.75 18L19.75 18C19.75 18.429 19.75 19.018 19.384 19.384C19.018 19.75 18.429 19.75 18 19.75L6 19.75C5.571 19.75 4.982 19.75 4.616 19.384C4.25 19.018 4.25 18.429 4.25 18Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stick", d = "M12 9.75L12 16.25", part = "knob"),
-                        LineLayer(key = "ball", d = "M9.25 7A2.75 2.75 0 1 1 14.75 7A2.75 2.75 0 1 1 9.25 7Z", k = LineLayerKind.SHELL, part = "knob"),
+                        LineLayer(key = "base", d = "M3.25 19C3.25 18.034 4.034 17.25 5 17.25L19 17.25C19.966 17.25 20.75 18.034 20.75 19L20.75 19C20.75 19.966 19.966 20.75 19 20.75L5 20.75C4.034 20.75 3.25 19.966 3.25 19Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stick", d = "M12 9.75L12 17.25", part = "knob"),
+                        LineLayer(key = "ball", d = "M8.75 6.5A3.25 3.25 0 1 1 15.25 6.5A3.25 3.25 0 1 1 8.75 6.5Z", k = LineLayerKind.SHELL, part = "knob"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("stick"), listOf("ball")), ox = 12f, oy = 15f, deg = 14f, hz = 2.2f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("stick"), listOf("ball")), ox = 12f, oy = 16f, deg = 14f, hz = 2.2f),
             ),
         ),
     ).also { _joystick = it }

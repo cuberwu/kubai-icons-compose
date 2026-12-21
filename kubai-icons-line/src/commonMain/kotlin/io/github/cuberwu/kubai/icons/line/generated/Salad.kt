@@ -24,38 +24,38 @@ val Salad: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l0", d = "M10 8A5.116 5.116 0 0 1 5 2.5A5.116 5.116 0 0 1 10 8Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "l1", d = "M14 8A5.116 5.116 0 0 1 19 2.5A5.116 5.116 0 0 1 14 8Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 7.75 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "l0", d = "M10 8A5.356 5.356 0 0 1 4.3 2.5A5.356 5.356 0 0 1 10 8Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "l1", d = "M14 8A5.356 5.356 0 0 1 19.7 2.5A5.356 5.356 0 0 1 14 8Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "bowl", d = "M1.75 12H22.25A10.25 8.75 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "l0", d = "M10 8A5.116 5.116 0 0 1 5 2.5A5.116 5.116 0 0 1 10 8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "l1", d = "M14 8A5.116 5.116 0 0 1 19 2.5A5.116 5.116 0 0 1 14 8Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 7.75 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "l0", d = "M10 8A5.356 5.356 0 0 1 4.3 2.5A5.356 5.356 0 0 1 10 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "l1", d = "M14 8A5.356 5.356 0 0 1 19.7 2.5A5.356 5.356 0 0 1 14 8Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bowl", d = "M1.75 12H22.25A10.25 8.75 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l0", d = "M10 7.5A4.706 4.706 0 0 1 5 2.5A4.706 4.706 0 0 1 10 7.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "l1", d = "M14 7.5A4.706 4.706 0 0 1 19 2.5A4.706 4.706 0 0 1 14 7.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "bowl", d = "M3 12H21A9 7.5 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "l0", d = "M10 7.5A4.981 4.981 0 0 1 4.3 2.5A4.981 4.981 0 0 1 10 7.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "l1", d = "M14 7.5A4.981 4.981 0 0 1 19.7 2.5A4.981 4.981 0 0 1 14 7.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "bowl", d = "M2 12H22A10 8.5 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "l0", d = "M10 7.5A4.706 4.706 0 0 1 5 2.5A4.706 4.706 0 0 1 10 7.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "l1", d = "M14 7.5A4.706 4.706 0 0 1 19 2.5A4.706 4.706 0 0 1 14 7.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bowl", d = "M3 12H21A9 7.5 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "l0", d = "M10 7.5A4.981 4.981 0 0 1 4.3 2.5A4.981 4.981 0 0 1 10 7.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "l1", d = "M14 7.5A4.981 4.981 0 0 1 19.7 2.5A4.981 4.981 0 0 1 14 7.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bowl", d = "M2 12H22A10 8.5 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "l0", d = "M10 7.25A4.516 4.516 0 0 1 5 2.5A4.516 4.516 0 0 1 10 7.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "l1", d = "M14 7.25A4.516 4.516 0 0 1 19 2.5A4.516 4.516 0 0 1 14 7.25Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "bowl", d = "M3.25 12H20.75A8.75 7.25 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "l0", d = "M10 7.25A4.807 4.807 0 0 1 4.3 2.5A4.807 4.807 0 0 1 10 7.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "l1", d = "M14 7.25A4.807 4.807 0 0 1 19.7 2.5A4.807 4.807 0 0 1 14 7.25Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "bowl", d = "M2.25 12H21.75A9.75 8.25 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "l0", d = "M10 7.25A4.516 4.516 0 0 1 5 2.5A4.516 4.516 0 0 1 10 7.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "l1", d = "M14 7.25A4.516 4.516 0 0 1 19 2.5A4.516 4.516 0 0 1 14 7.25Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "bowl", d = "M3.25 12H20.75A8.75 7.25 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "l0", d = "M10 7.25A4.807 4.807 0 0 1 4.3 2.5A4.807 4.807 0 0 1 10 7.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "l1", d = "M14 7.25A4.807 4.807 0 0 1 19.7 2.5A4.807 4.807 0 0 1 14 7.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "bowl", d = "M2.25 12H21.75A9.75 8.25 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),

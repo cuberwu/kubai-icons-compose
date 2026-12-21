@@ -23,26 +23,26 @@ val Space: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M3.75 9V13A2 2 0 0 0 5.75 15H18.25A2 2 0 0 0 20.25 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M2.75 8.5V12.75A2.25 2.25 0 0 0 5 15H19A2.25 2.25 0 0 0 21.25 12.75V8.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M3.75 9V13A2 2 0 0 0 5.75 15H18.25A2 2 0 0 0 20.25 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M2.75 8.5V12.75A2.25 2.25 0 0 0 5 15H19A2.25 2.25 0 0 0 21.25 12.75V8.5", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M4 9V13A2 2 0 0 0 6 15H18A2 2 0 0 0 20 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M3 8.5V12.75A2.25 2.25 0 0 0 5.25 15H18.75A2.25 2.25 0 0 0 21 12.75V8.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M4 9V13A2 2 0 0 0 6 15H18A2 2 0 0 0 20 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M3 8.5V12.75A2.25 2.25 0 0 0 5.25 15H18.75A2.25 2.25 0 0 0 21 12.75V8.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M4.25 9V13A2 2 0 0 0 6.25 15H17.75A2 2 0 0 0 19.75 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M3.25 8.5V12.75A2.25 2.25 0 0 0 5.5 15H18.5A2.25 2.25 0 0 0 20.75 12.75V8.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M4.25 9V13A2 2 0 0 0 6.25 15H17.75A2 2 0 0 0 19.75 13V9", part = "#0"),
+                        LineLayer(key = "bar", d = "M3.25 8.5V12.75A2.25 2.25 0 0 0 5.5 15H18.5A2.25 2.25 0 0 0 20.75 12.75V8.5", part = "#0"),
                     ),
                 ),
             ),
