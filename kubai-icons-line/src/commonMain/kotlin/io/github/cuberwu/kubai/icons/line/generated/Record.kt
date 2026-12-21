@@ -24,32 +24,32 @@ val Record: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", part = "#1", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M6.75 12A5.25 5.25 0 1 1 17.25 12A5.25 5.25 0 1 1 6.75 12Z", part = "#1", on = "ring"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M7.5 12A4.5 4.5 0 1 1 16.5 12A4.5 4.5 0 1 1 7.5 12Z", part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M7 12A5 5 0 1 1 17 12A5 5 0 1 1 7 12Z", part = "#1", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M7.5 12A4.5 4.5 0 1 1 16.5 12A4.5 4.5 0 1 1 7.5 12Z", part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M7 12A5 5 0 1 1 17 12A5 5 0 1 1 7 12Z", part = "#1", on = "ring"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "dot", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", part = "#1", on = "ring", lit = true),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "dot", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", part = "#1", on = "ring", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "dot", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "dot", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", part = "#1", on = "ring"),
                     ),
                 ),
             ),

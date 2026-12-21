@@ -24,46 +24,46 @@ val Export: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "page", d = "M13.25 10V6.75L9.25 2.75H6A2.25 2.25 0 0 0 3.75 5V19A2.25 2.25 0 0 0 6 21.25H11A2.25 2.25 0 0 0 13.25 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L21.25 14M17.25 10L21.25 14L17.25 18", part = "#1", lit = true),
+                        LineLayer(key = "page", d = "M13.25 10V5.75L9.25 1.75H6A2.25 2.25 0 0 0 3.75 4V20A2.25 2.25 0 0 0 6 22.25H11A2.25 2.25 0 0 0 13.25 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L22.25 14M17.75 9.5L22.25 14L17.75 18.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "page", d = "M13.25 10V6.75L9.25 2.75H6A2.25 2.25 0 0 0 3.75 5V19A2.25 2.25 0 0 0 6 21.25H11A2.25 2.25 0 0 0 13.25 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L21.25 14M17.25 10L21.25 14L17.25 18", part = "#1"),
+                        LineLayer(key = "page", d = "M13.25 10V5.75L9.25 1.75H6A2.25 2.25 0 0 0 3.75 4V20A2.25 2.25 0 0 0 6 22.25H11A2.25 2.25 0 0 0 13.25 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L22.25 14M17.75 9.5L22.25 14L17.75 18.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "page", d = "M13.25 6.75L9.25 2.75H6A2.25 2.25 0 0 0 3.75 5V19A2.25 2.25 0 0 0 6 21.25H11A2.25 2.25 0 0 0 13.25 19Z"),
+                        LineTintFill(key = "page", d = "M13.25 5.75L9.25 1.75H6A2.25 2.25 0 0 0 3.75 4V20A2.25 2.25 0 0 0 6 22.25H11A2.25 2.25 0 0 0 13.25 20Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "page", d = "M13 10V7L9 3H6A2 2 0 0 0 4 5V19A2 2 0 0 0 6 21H11A2 2 0 0 0 13 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L21 14M17 10L21 14L17 18", part = "#1", lit = true),
+                        LineLayer(key = "page", d = "M13 10V6L9 2H6A2 2 0 0 0 4 4V20A2 2 0 0 0 6 22H11A2 2 0 0 0 13 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L22 14M17.5 9.5L22 14L17.5 18.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "page", d = "M13 10V7L9 3H6A2 2 0 0 0 4 5V19A2 2 0 0 0 6 21H11A2 2 0 0 0 13 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L21 14M17 10L21 14L17 18", part = "#1"),
+                        LineLayer(key = "page", d = "M13 10V6L9 2H6A2 2 0 0 0 4 4V20A2 2 0 0 0 6 22H11A2 2 0 0 0 13 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L22 14M17.5 9.5L22 14L17.5 18.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "page", d = "M13 7L9 3H6A2 2 0 0 0 4 5V19A2 2 0 0 0 6 21H11A2 2 0 0 0 13 19Z"),
+                        LineTintFill(key = "page", d = "M13 6L9 2H6A2 2 0 0 0 4 4V20A2 2 0 0 0 6 22H11A2 2 0 0 0 13 20Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "page", d = "M12.75 10V7.25L8.75 3.25H6A1.75 1.75 0 0 0 4.25 5V19A1.75 1.75 0 0 0 6 20.75H11A1.75 1.75 0 0 0 12.75 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L20.75 14M16.75 10L20.75 14L16.75 18", part = "#1", lit = true),
+                        LineLayer(key = "page", d = "M12.75 10V6.25L8.75 2.25H6A1.75 1.75 0 0 0 4.25 4V20A1.75 1.75 0 0 0 6 21.75H11A1.75 1.75 0 0 0 12.75 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L21.75 14M17.25 9.5L21.75 14L17.25 18.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "page", d = "M12.75 10V7.25L8.75 3.25H6A1.75 1.75 0 0 0 4.25 5V19A1.75 1.75 0 0 0 6 20.75H11A1.75 1.75 0 0 0 12.75 19V18", part = "#0"),
-                        LineLayer(key = "arrow", d = "M8 14L20.75 14M16.75 10L20.75 14L16.75 18", part = "#1"),
+                        LineLayer(key = "page", d = "M12.75 10V6.25L8.75 2.25H6A1.75 1.75 0 0 0 4.25 4V20A1.75 1.75 0 0 0 6 21.75H11A1.75 1.75 0 0 0 12.75 20V18", part = "#0"),
+                        LineLayer(key = "arrow", d = "M8 14L21.75 14M17.25 9.5L21.75 14L17.25 18.5", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "page", d = "M12.75 7.25L8.75 3.25H6A1.75 1.75 0 0 0 4.25 5V19A1.75 1.75 0 0 0 6 20.75H11A1.75 1.75 0 0 0 12.75 19Z"),
+                        LineTintFill(key = "page", d = "M12.75 6.25L8.75 2.25H6A1.75 1.75 0 0 0 4.25 4V20A1.75 1.75 0 0 0 6 21.75H11A1.75 1.75 0 0 0 12.75 20Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(1.2f, -0.2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("arrow")), x = listOf(0.9f, -0.2f)),
             ),
         ),
     ).also { _export = it }

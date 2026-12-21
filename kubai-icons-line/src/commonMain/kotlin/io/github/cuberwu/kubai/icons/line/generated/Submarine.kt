@@ -24,43 +24,43 @@ val Submarine: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tower", d = "M8 10.75V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V10.75M11 7L11 4M11 4L13 4M19.25 15L21.25 15M21.25 12.5L21.25 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M2.75 14.5C2.75 12.429 4.429 10.75 6.5 10.75L15.5 10.75C17.571 10.75 19.25 12.429 19.25 14.5L19.25 14.5C19.25 16.571 17.571 18.25 15.5 18.25L6.5 18.25C4.429 18.25 2.75 16.571 2.75 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "ports", d = "M7.01 14.5A0.99 0.99 0 1 1 8.99 14.5A0.99 0.99 0 1 1 7.01 14.5ZM12.01 14.5A0.99 0.99 0 1 1 13.99 14.5A0.99 0.99 0 1 1 12.01 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
+                        LineLayer(key = "tower", d = "M7 10.75V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V10.75M11 7L11 4M11 4L13.5 4M19.25 15L22.25 15M22.25 12L22.25 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M1.75 15C1.75 12.653 3.653 10.75 6 10.75L15 10.75C17.347 10.75 19.25 12.653 19.25 15L19.25 15C19.25 17.347 17.347 19.25 15 19.25L6 19.25C3.653 19.25 1.75 17.347 1.75 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ports", d = "M6.51 15A0.99 0.99 0 1 1 8.49 15A0.99 0.99 0 1 1 6.51 15ZM12.01 15A0.99 0.99 0 1 1 13.99 15A0.99 0.99 0 1 1 12.01 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tower", d = "M8 10.75V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V10.75M11 7L11 4M11 4L13 4M19.25 15L21.25 15M21.25 12.5L21.25 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M2.75 14.5C2.75 12.429 4.429 10.75 6.5 10.75L15.5 10.75C17.571 10.75 19.25 12.429 19.25 14.5L19.25 14.5C19.25 16.571 17.571 18.25 15.5 18.25L6.5 18.25C4.429 18.25 2.75 16.571 2.75 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "ports", d = "M7.01 14.5A0.99 0.99 0 1 1 8.99 14.5A0.99 0.99 0 1 1 7.01 14.5ZM12.01 14.5A0.99 0.99 0 1 1 13.99 14.5A0.99 0.99 0 1 1 12.01 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
+                        LineLayer(key = "tower", d = "M7 10.75V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V10.75M11 7L11 4M11 4L13.5 4M19.25 15L22.25 15M22.25 12L22.25 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M1.75 15C1.75 12.653 3.653 10.75 6 10.75L15 10.75C17.347 10.75 19.25 12.653 19.25 15L19.25 15C19.25 17.347 17.347 19.25 15 19.25L6 19.25C3.653 19.25 1.75 17.347 1.75 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ports", d = "M6.51 15A0.99 0.99 0 1 1 8.49 15A0.99 0.99 0 1 1 6.51 15ZM12.01 15A0.99 0.99 0 1 1 13.99 15A0.99 0.99 0 1 1 12.01 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tower", d = "M8 11V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11M11 7L11 4M11 4L13 4M19 15L21 15M21 12.5L21 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M3 14.5C3 12.567 4.567 11 6.5 11L15.5 11C17.433 11 19 12.567 19 14.5L19 14.5C19 16.433 17.433 18 15.5 18L6.5 18C4.567 18 3 16.433 3 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "ports", d = "M7.04 14.5A0.96 0.96 0 1 1 8.96 14.5A0.96 0.96 0 1 1 7.04 14.5ZM12.04 14.5A0.96 0.96 0 1 1 13.96 14.5A0.96 0.96 0 1 1 12.04 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
+                        LineLayer(key = "tower", d = "M7 11V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11M11 7L11 4M11 4L13.5 4M19 15L22 15M22 12L22 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M2 15C2 12.791 3.791 11 6 11L15 11C17.209 11 19 12.791 19 15L19 15C19 17.209 17.209 19 15 19L6 19C3.791 19 2 17.209 2 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ports", d = "M6.54 15A0.96 0.96 0 1 1 8.46 15A0.96 0.96 0 1 1 6.54 15ZM12.04 15A0.96 0.96 0 1 1 13.96 15A0.96 0.96 0 1 1 12.04 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tower", d = "M8 11V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11M11 7L11 4M11 4L13 4M19 15L21 15M21 12.5L21 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M3 14.5C3 12.567 4.567 11 6.5 11L15.5 11C17.433 11 19 12.567 19 14.5L19 14.5C19 16.433 17.433 18 15.5 18L6.5 18C4.567 18 3 16.433 3 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "ports", d = "M7.04 14.5A0.96 0.96 0 1 1 8.96 14.5A0.96 0.96 0 1 1 7.04 14.5ZM12.04 14.5A0.96 0.96 0 1 1 13.96 14.5A0.96 0.96 0 1 1 12.04 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
+                        LineLayer(key = "tower", d = "M7 11V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11M11 7L11 4M11 4L13.5 4M19 15L22 15M22 12L22 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M2 15C2 12.791 3.791 11 6 11L15 11C17.209 11 19 12.791 19 15L19 15C19 17.209 17.209 19 15 19L6 19C3.791 19 2 17.209 2 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ports", d = "M6.54 15A0.96 0.96 0 1 1 8.46 15A0.96 0.96 0 1 1 6.54 15ZM12.04 15A0.96 0.96 0 1 1 13.96 15A0.96 0.96 0 1 1 12.04 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tower", d = "M8 11.25V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11.25M11 7L11 4M11 4L13 4M18.75 15L20.75 15M20.75 12.5L20.75 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M3.25 14.5C3.25 12.705 4.705 11.25 6.5 11.25L15.5 11.25C17.295 11.25 18.75 12.705 18.75 14.5L18.75 14.5C18.75 16.295 17.295 17.75 15.5 17.75L6.5 17.75C4.705 17.75 3.25 16.295 3.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "ports", d = "M7.25 14.5A0.75 0.75 0 1 1 8.75 14.5A0.75 0.75 0 1 1 7.25 14.5ZM12.25 14.5A0.75 0.75 0 1 1 13.75 14.5A0.75 0.75 0 1 1 12.25 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
+                        LineLayer(key = "tower", d = "M7 11.25V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11.25M11 7L11 4M11 4L13.5 4M18.75 15L21.75 15M21.75 12L21.75 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M2.25 15C2.25 12.929 3.929 11.25 6 11.25L15 11.25C17.071 11.25 18.75 12.929 18.75 15L18.75 15C18.75 17.071 17.071 18.75 15 18.75L6 18.75C3.929 18.75 2.25 17.071 2.25 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ports", d = "M6.75 15A0.75 0.75 0 1 1 8.25 15A0.75 0.75 0 1 1 6.75 15ZM12.25 15A0.75 0.75 0 1 1 13.75 15A0.75 0.75 0 1 1 12.25 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tower", d = "M8 11.25V8.5A1.5 1.5 0 0 1 9.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11.25M11 7L11 4M11 4L13 4M18.75 15L20.75 15M20.75 12.5L20.75 17.5", part = "#0"),
-                        LineLayer(key = "hull", d = "M3.25 14.5C3.25 12.705 4.705 11.25 6.5 11.25L15.5 11.25C17.295 11.25 18.75 12.705 18.75 14.5L18.75 14.5C18.75 16.295 17.295 17.75 15.5 17.75L6.5 17.75C4.705 17.75 3.25 16.295 3.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "ports", d = "M7.25 14.5A0.75 0.75 0 1 1 8.75 14.5A0.75 0.75 0 1 1 7.25 14.5ZM12.25 14.5A0.75 0.75 0 1 1 13.75 14.5A0.75 0.75 0 1 1 12.25 14.5Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
+                        LineLayer(key = "tower", d = "M7 11.25V8.5A1.5 1.5 0 0 1 8.5 7H12.5A1.5 1.5 0 0 1 14 8.5V11.25M11 7L11 4M11 4L13.5 4M18.75 15L21.75 15M21.75 12L21.75 18", part = "#0"),
+                        LineLayer(key = "hull", d = "M2.25 15C2.25 12.929 3.929 11.25 6 11.25L15 11.25C17.071 11.25 18.75 12.929 18.75 15L18.75 15C18.75 17.071 17.071 18.75 15 18.75L6 18.75C3.929 18.75 2.25 17.071 2.25 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ports", d = "M6.75 15A0.75 0.75 0 1 1 8.25 15A0.75 0.75 0 1 1 6.75 15ZM12.25 15A0.75 0.75 0 1 1 13.75 15A0.75 0.75 0 1 1 12.25 15Z", k = LineLayerKind.SOLID, part = "#2", on = "hull"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 15f, ms = 460f, y = listOf(1.2f, -0.3f), r = listOf(4f, -1f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 15f, ms = 460f, y = listOf(1f, -0.3f), r = listOf(3f, -1f)),
             ),
         ),
     ).also { _submarine = it }

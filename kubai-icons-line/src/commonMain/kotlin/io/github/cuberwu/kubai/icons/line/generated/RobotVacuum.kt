@@ -24,38 +24,38 @@ val RobotVacuum: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lidar", d = "M9.75 8.5A2.25 2.25 0 1 1 14.25 8.5A2.25 2.25 0 1 1 9.75 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "button", d = "M11.16 15A0.84 0.84 0 1 1 12.84 15A0.84 0.84 0 1 1 11.16 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lidar", d = "M9.5 8.5A2.5 2.5 0 1 1 14.5 8.5A2.5 2.5 0 1 1 9.5 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "button", d = "M11.16 15.5A0.84 0.84 0 1 1 12.84 15.5A0.84 0.84 0 1 1 11.16 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lidar", d = "M9.75 8.5A2.25 2.25 0 1 1 14.25 8.5A2.25 2.25 0 1 1 9.75 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
-                        LineLayer(key = "button", d = "M11.16 15A0.84 0.84 0 1 1 12.84 15A0.84 0.84 0 1 1 11.16 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lidar", d = "M9.5 8.5A2.5 2.5 0 1 1 14.5 8.5A2.5 2.5 0 1 1 9.5 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "button", d = "M11.16 15.5A0.84 0.84 0 1 1 12.84 15.5A0.84 0.84 0 1 1 11.16 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lidar", d = "M10 8.5A2 2 0 1 1 14 8.5A2 2 0 1 1 10 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "button", d = "M10.88 15A1.1199999999999999 1.1199999999999999 0 1 1 13.12 15A1.1199999999999999 1.1199999999999999 0 1 1 10.88 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lidar", d = "M9.75 8.5A2.25 2.25 0 1 1 14.25 8.5A2.25 2.25 0 1 1 9.75 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "button", d = "M10.88 15.5A1.1199999999999999 1.1199999999999999 0 1 1 13.12 15.5A1.1199999999999999 1.1199999999999999 0 1 1 10.88 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lidar", d = "M10 8.5A2 2 0 1 1 14 8.5A2 2 0 1 1 10 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
-                        LineLayer(key = "button", d = "M10.88 15A1.1199999999999999 1.1199999999999999 0 1 1 13.12 15A1.1199999999999999 1.1199999999999999 0 1 1 10.88 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lidar", d = "M9.75 8.5A2.25 2.25 0 1 1 14.25 8.5A2.25 2.25 0 1 1 9.75 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "button", d = "M10.88 15.5A1.1199999999999999 1.1199999999999999 0 1 1 13.12 15.5A1.1199999999999999 1.1199999999999999 0 1 1 10.88 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lidar", d = "M10.5 8.5A1.5 1.5 0 1 1 13.5 8.5A1.5 1.5 0 1 1 10.5 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "button", d = "M10.85 15A1.15 1.15 0 1 1 13.15 15A1.15 1.15 0 1 1 10.85 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lidar", d = "M10.25 8.5A1.75 1.75 0 1 1 13.75 8.5A1.75 1.75 0 1 1 10.25 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "button", d = "M10.85 15.5A1.15 1.15 0 1 1 13.15 15.5A1.15 1.15 0 1 1 10.85 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lidar", d = "M10.5 8.5A1.5 1.5 0 1 1 13.5 8.5A1.5 1.5 0 1 1 10.5 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
-                        LineLayer(key = "button", d = "M10.85 15A1.15 1.15 0 1 1 13.15 15A1.15 1.15 0 1 1 10.85 15Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lidar", d = "M10.25 8.5A1.75 1.75 0 1 1 13.75 8.5A1.75 1.75 0 1 1 10.25 8.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "button", d = "M10.85 15.5A1.15 1.15 0 1 1 13.15 15.5A1.15 1.15 0 1 1 10.85 15.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
             ),

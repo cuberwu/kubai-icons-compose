@@ -24,38 +24,38 @@ val Webcam: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M4.75 10A7.25 7.25 0 1 1 19.25 10A7.25 7.25 0 1 1 4.75 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M9 10A3 3 0 1 1 15 10A3 3 0 1 1 9 10Z", part = "#1", on = "head", lit = true),
-                        LineLayer(key = "stand", d = "M12 17.25L12 21M7.75 21L16.25 21", part = "#2"),
+                        LineLayer(key = "head", d = "M3.75 10A8.25 8.25 0 1 1 20.25 10A8.25 8.25 0 1 1 3.75 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M8.5 10A3.5 3.5 0 1 1 15.5 10A3.5 3.5 0 1 1 8.5 10Z", part = "#1", on = "head", lit = true),
+                        LineLayer(key = "stand", d = "M12 18.25L12 22.25M7.75 22.25L16.25 22.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M4.75 10A7.25 7.25 0 1 1 19.25 10A7.25 7.25 0 1 1 4.75 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M9 10A3 3 0 1 1 15 10A3 3 0 1 1 9 10Z", part = "#1", on = "head"),
-                        LineLayer(key = "stand", d = "M12 17.25L12 21M7.75 21L16.25 21", part = "#2"),
+                        LineLayer(key = "head", d = "M3.75 10A8.25 8.25 0 1 1 20.25 10A8.25 8.25 0 1 1 3.75 10Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M8.5 10A3.5 3.5 0 1 1 15.5 10A3.5 3.5 0 1 1 8.5 10Z", part = "#1", on = "head"),
+                        LineLayer(key = "stand", d = "M12 18.25L12 22.25M7.75 22.25L16.25 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M5 10A7 7 0 1 1 19 10A7 7 0 1 1 5 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M9.5 10A2.5 2.5 0 1 1 14.5 10A2.5 2.5 0 1 1 9.5 10Z", part = "#1", on = "head", lit = true),
-                        LineLayer(key = "stand", d = "M12 17L12 21M8 21L16 21", part = "#2"),
+                        LineLayer(key = "head", d = "M4 10A8 8 0 1 1 20 10A8 8 0 1 1 4 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M9 10A3 3 0 1 1 15 10A3 3 0 1 1 9 10Z", part = "#1", on = "head", lit = true),
+                        LineLayer(key = "stand", d = "M12 18L12 22M8 22L16 22", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M5 10A7 7 0 1 1 19 10A7 7 0 1 1 5 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M9.5 10A2.5 2.5 0 1 1 14.5 10A2.5 2.5 0 1 1 9.5 10Z", part = "#1", on = "head"),
-                        LineLayer(key = "stand", d = "M12 17L12 21M8 21L16 21", part = "#2"),
+                        LineLayer(key = "head", d = "M4 10A8 8 0 1 1 20 10A8 8 0 1 1 4 10Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M9 10A3 3 0 1 1 15 10A3 3 0 1 1 9 10Z", part = "#1", on = "head"),
+                        LineLayer(key = "stand", d = "M12 18L12 22M8 22L16 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M5.25 10A6.75 6.75 0 1 1 18.75 10A6.75 6.75 0 1 1 5.25 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M10 10A2 2 0 1 1 14 10A2 2 0 1 1 10 10Z", part = "#1", on = "head", lit = true),
-                        LineLayer(key = "stand", d = "M12 16.75L12 21M8.25 21L15.75 21", part = "#2"),
+                        LineLayer(key = "head", d = "M4.25 10A7.75 7.75 0 1 1 19.75 10A7.75 7.75 0 1 1 4.25 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M9.5 10A2.5 2.5 0 1 1 14.5 10A2.5 2.5 0 1 1 9.5 10Z", part = "#1", on = "head", lit = true),
+                        LineLayer(key = "stand", d = "M12 17.75L12 21.75M8.25 21.75L15.75 21.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M5.25 10A6.75 6.75 0 1 1 18.75 10A6.75 6.75 0 1 1 5.25 10Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "head", d = "M4.25 10A7.75 7.75 0 1 1 19.75 10A7.75 7.75 0 1 1 4.25 10Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "lens", d = "M9.5 10A2.5 2.5 0 1 1 14.5 10A2.5 2.5 0 1 1 9.5 10Z", part = "#1", on = "head"),
-                        LineLayer(key = "stand", d = "M12 16.75L12 21M8.25 21L15.75 21", part = "#2"),
+                        LineLayer(key = "stand", d = "M12 17.75L12 21.75M8.25 21.75L15.75 21.75", part = "#2"),
                     ),
                 ),
             ),

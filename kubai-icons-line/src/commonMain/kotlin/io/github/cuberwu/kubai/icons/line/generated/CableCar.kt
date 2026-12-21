@@ -26,43 +26,43 @@ val CableCar: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cable", d = "M2.75 3L21.25 3M12 3L12 8.75", part = "#0"),
-                        LineLayer(key = "cabin", d = "M5.75 12.8C5.75 11.128 5.75 10.068 6.409 9.409C7.068 8.75 8.128 8.75 9.8 8.75L14.2 8.75C15.872 8.75 16.932 8.75 17.591 9.409C18.25 10.068 18.25 11.128 18.25 12.8L18.25 17.2C18.25 18.872 18.25 19.932 17.591 20.591C16.932 21.25 15.872 21.25 14.2 21.25L9.8 21.25C8.128 21.25 7.068 21.25 6.409 20.591C5.75 19.932 5.75 18.872 5.75 17.2Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "window", d = "M5.75 14L18.25 14M12 8.75L12 14", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
+                        LineLayer(key = "cable", d = "M1.75 2L22.25 2M12 2L12 8.75", part = "#0"),
+                        LineLayer(key = "cabin", d = "M4.75 13.7C4.75 11.657 4.75 10.361 5.555 9.555C6.361 8.75 7.657 8.75 9.7 8.75L14.3 8.75C16.343 8.75 17.639 8.75 18.445 9.555C19.25 10.361 19.25 11.657 19.25 13.7L19.25 17.3C19.25 19.343 19.25 20.639 18.445 21.445C17.639 22.25 16.343 22.25 14.3 22.25L9.7 22.25C7.657 22.25 6.361 22.25 5.555 21.445C4.75 20.639 4.75 19.343 4.75 17.3Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "window", d = "M4.75 15L19.25 15M12 8.75L12 15", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cable", d = "M2.75 3L21.25 3M12 3L12 8.75", part = "#0"),
-                        LineLayer(key = "cabin", d = "M5.75 12.8C5.75 11.128 5.75 10.068 6.409 9.409C7.068 8.75 8.128 8.75 9.8 8.75L14.2 8.75C15.872 8.75 16.932 8.75 17.591 9.409C18.25 10.068 18.25 11.128 18.25 12.8L18.25 17.2C18.25 18.872 18.25 19.932 17.591 20.591C16.932 21.25 15.872 21.25 14.2 21.25L9.8 21.25C8.128 21.25 7.068 21.25 6.409 20.591C5.75 19.932 5.75 18.872 5.75 17.2Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "window", d = "M3.5 14L20.5 14M12 10.25L12 14", part = "#2", on = "cabin"),
+                        LineLayer(key = "cable", d = "M1.75 2L22.25 2M12 2L12 8.75", part = "#0"),
+                        LineLayer(key = "cabin", d = "M4.75 13.7C4.75 11.657 4.75 10.361 5.555 9.555C6.361 8.75 7.657 8.75 9.7 8.75L14.3 8.75C16.343 8.75 17.639 8.75 18.445 9.555C19.25 10.361 19.25 11.657 19.25 13.7L19.25 17.3C19.25 19.343 19.25 20.639 18.445 21.445C17.639 22.25 16.343 22.25 14.3 22.25L9.7 22.25C7.657 22.25 6.361 22.25 5.555 21.445C4.75 20.639 4.75 19.343 4.75 17.3Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "window", d = "M2.5 15L21.5 15M12 10.25L12 15", part = "#2", on = "cabin"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cable", d = "M3 3L21 3M12 3L12 9", part = "#0"),
-                        LineLayer(key = "cabin", d = "M6 12.6C6 11.114 6 10.172 6.586 9.586C7.172 9 8.114 9 9.6 9L14.4 9C15.886 9 16.828 9 17.414 9.586C18 10.172 18 11.114 18 12.6L18 17.4C18 18.886 18 19.828 17.414 20.414C16.828 21 15.886 21 14.4 21L9.6 21C8.114 21 7.172 21 6.586 20.414C6 19.828 6 18.886 6 17.4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "window", d = "M6 14L18 14M12 9L12 14", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
+                        LineLayer(key = "cable", d = "M2 2L22 2M12 2L12 9", part = "#0"),
+                        LineLayer(key = "cabin", d = "M5 13.5C5 11.643 5 10.464 5.732 9.732C6.464 9 7.643 9 9.5 9L14.5 9C16.357 9 17.536 9 18.268 9.732C19 10.464 19 11.643 19 13.5L19 17.5C19 19.357 19 20.536 18.268 21.268C17.536 22 16.357 22 14.5 22L9.5 22C7.643 22 6.464 22 5.732 21.268C5 20.536 5 19.357 5 17.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "window", d = "M5 15L19 15M12 9L12 15", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cable", d = "M3 3L21 3M12 3L12 9", part = "#0"),
-                        LineLayer(key = "cabin", d = "M6 12.6C6 11.114 6 10.172 6.586 9.586C7.172 9 8.114 9 9.6 9L14.4 9C15.886 9 16.828 9 17.414 9.586C18 10.172 18 11.114 18 12.6L18 17.4C18 18.886 18 19.828 17.414 20.414C16.828 21 15.886 21 14.4 21L9.6 21C8.114 21 7.172 21 6.586 20.414C6 19.828 6 18.886 6 17.4Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "window", d = "M3 14L21 14M12 11L12 14", part = "#2", on = "cabin"),
+                        LineLayer(key = "cable", d = "M2 2L22 2M12 2L12 9", part = "#0"),
+                        LineLayer(key = "cabin", d = "M5 13.5C5 11.643 5 10.464 5.732 9.732C6.464 9 7.643 9 9.5 9L14.5 9C16.357 9 17.536 9 18.268 9.732C19 10.464 19 11.643 19 13.5L19 17.5C19 19.357 19 20.536 18.268 21.268C17.536 22 16.357 22 14.5 22L9.5 22C7.643 22 6.464 22 5.732 21.268C5 20.536 5 19.357 5 17.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "window", d = "M2 15L22 15M12 11L12 15", part = "#2", on = "cabin"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cable", d = "M3.25 3L20.75 3M12 3L12 9.25", part = "#0"),
-                        LineLayer(key = "cabin", d = "M6.25 12.4C6.25 11.1 6.25 10.275 6.763 9.763C7.275 9.25 8.1 9.25 9.4 9.25L14.6 9.25C15.9 9.25 16.725 9.25 17.237 9.763C17.75 10.275 17.75 11.1 17.75 12.4L17.75 17.6C17.75 18.9 17.75 19.725 17.237 20.237C16.725 20.75 15.9 20.75 14.6 20.75L9.4 20.75C8.1 20.75 7.275 20.75 6.763 20.237C6.25 19.725 6.25 18.9 6.25 17.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "window", d = "M6.25 14L17.75 14M12 9.25L12 14", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
+                        LineLayer(key = "cable", d = "M2.25 2.25L21.75 2.25M12 2.25L12 9.25", part = "#0"),
+                        LineLayer(key = "cabin", d = "M5.25 13.3C5.25 11.628 5.25 10.568 5.909 9.909C6.568 9.25 7.628 9.25 9.3 9.25L14.7 9.25C16.372 9.25 17.432 9.25 18.091 9.909C18.75 10.568 18.75 11.628 18.75 13.3L18.75 17.7C18.75 19.372 18.75 20.432 18.091 21.091C17.432 21.75 16.372 21.75 14.7 21.75L9.3 21.75C7.628 21.75 6.568 21.75 5.909 21.091C5.25 20.432 5.25 19.372 5.25 17.7Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "window", d = "M5.25 15L18.75 15M12 9.25L12 15", part = "#2", on = "cabin", lit = true, clip = listOf(LineClip(key = "cabin", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cable", d = "M3.25 3L20.75 3M12 3L12 9.25", part = "#0"),
-                        LineLayer(key = "cabin", d = "M6.25 12.4C6.25 11.1 6.25 10.275 6.763 9.763C7.275 9.25 8.1 9.25 9.4 9.25L14.6 9.25C15.9 9.25 16.725 9.25 17.237 9.763C17.75 10.275 17.75 11.1 17.75 12.4L17.75 17.6C17.75 18.9 17.75 19.725 17.237 20.237C16.725 20.75 15.9 20.75 14.6 20.75L9.4 20.75C8.1 20.75 7.275 20.75 6.763 20.237C6.25 19.725 6.25 18.9 6.25 17.6Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "window", d = "M2.5 14L21.5 14M12 11.75L12 14", part = "#2", on = "cabin"),
+                        LineLayer(key = "cable", d = "M2.25 2.25L21.75 2.25M12 2.25L12 9.25", part = "#0"),
+                        LineLayer(key = "cabin", d = "M5.25 13.3C5.25 11.628 5.25 10.568 5.909 9.909C6.568 9.25 7.628 9.25 9.3 9.25L14.7 9.25C16.372 9.25 17.432 9.25 18.091 9.909C18.75 10.568 18.75 11.628 18.75 13.3L18.75 17.7C18.75 19.372 18.75 20.432 18.091 21.091C17.432 21.75 16.372 21.75 14.7 21.75L9.3 21.75C7.628 21.75 6.568 21.75 5.909 21.091C5.25 20.432 5.25 19.372 5.25 17.7Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "window", d = "M1.5 15L22.5 15M12 11.75L12 15", part = "#2", on = "cabin"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("cabin"), listOf("window")), ox = 12f, oy = 3f, deg = 6f, hz = 1.6f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("cabin"), listOf("window")), ox = 12f, oy = 2f, deg = 5f, hz = 1.6f),
             ),
         ),
     ).also { _cableCar = it }

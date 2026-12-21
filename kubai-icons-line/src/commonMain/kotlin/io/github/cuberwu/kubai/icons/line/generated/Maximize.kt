@@ -23,32 +23,32 @@ val Maximize: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M9.75 3.75L3.75 3.75L3.75 9.75M3.75 3.75L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M14.25 20.25L20.25 20.25L20.25 14.25M20.25 20.25L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M9.75 2.75L2.75 2.75L2.75 9.75M2.75 2.75L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M14.25 21.25L21.25 21.25L21.25 14.25M21.25 21.25L13.75 13.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M9.75 3.75L3.75 3.75L3.75 9.75M3.75 3.75L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M14.25 20.25L20.25 20.25L20.25 14.25M20.25 20.25L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M9.75 2.75L2.75 2.75L2.75 9.75M2.75 2.75L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M14.25 21.25L21.25 21.25L21.25 14.25M21.25 21.25L13.75 13.75", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M10 4L4 4L4 10M4 4L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M14 20L20 20L20 14M20 20L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M10 3L3 3L3 10M3 3L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M14 21L21 21L21 14M21 21L13.75 13.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M10 4L4 4L4 10M4 4L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M14 20L20 20L20 14M20 20L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M10 3L3 3L3 10M3 3L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M14 21L21 21L21 14M21 21L13.75 13.75", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tl", d = "M10.25 4.25L4.25 4.25L4.25 10.25M4.25 4.25L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M13.75 19.75L19.75 19.75L19.75 13.75M19.75 19.75L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M10.25 3.25L3.25 3.25L3.25 10.25M3.25 3.25L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M13.75 20.75L20.75 20.75L20.75 13.75M20.75 20.75L13.75 13.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "tl", d = "M10.25 4.25L4.25 4.25L4.25 10.25M4.25 4.25L10.25 10.25", part = "#0"),
-                        LineLayer(key = "br", d = "M13.75 19.75L19.75 19.75L19.75 13.75M19.75 19.75L13.75 13.75", part = "#1"),
+                        LineLayer(key = "tl", d = "M10.25 3.25L3.25 3.25L3.25 10.25M3.25 3.25L10.25 10.25", part = "#0"),
+                        LineLayer(key = "br", d = "M13.75 20.75L20.75 20.75L20.75 13.75M20.75 20.75L13.75 13.75", part = "#1"),
                     ),
                 ),
             ),

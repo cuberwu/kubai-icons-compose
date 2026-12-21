@@ -23,31 +23,31 @@ val Italic: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L18.25 4M14 4L10 20M5.75 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L21.25 3M14.5 3L9.5 21M2.75 21L14.5 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L18.25 4M14 4L10 20M5.75 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L21.25 3M14.5 3L9.5 21M2.75 21L14.5 21", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L18 4M14 4L10 20M6 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L21 3M14.5 3L9.5 21M3 21L14.5 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L18 4M14 4L10 20M6 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L21 3M14.5 3L9.5 21M3 21L14.5 21", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L17.75 4M14 4L10 20M6.25 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L20.75 3M14.5 3L9.5 21M3.25 21L14.5 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L17.75 4M14 4L10 20M6.25 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M9.5 3L20.75 3M14.5 3L9.5 21M3.25 21L14.5 21", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 20f, ms = 260f, r = listOf(9f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, ms = 260f, r = listOf(7f)),
             ),
         ),
     ).also { _italic = it }

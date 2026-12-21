@@ -5,14 +5,14 @@
     "sampleMoments": 129
   },
   "summary": {
-    "totalIcons": 3160,
+    "totalIcons": 3168,
     "tapIcons": 5,
-    "totalTracks": 6370,
-    "storedTracks": 6370,
+    "totalTracks": 6386,
+    "storedTracks": 6386,
     "reversibleTracks": 0,
-    "totalBreakpoints": 639,
+    "totalBreakpoints": 641,
     "maxSampleCount": 98,
-    "avgSampleCount": 15.63,
+    "avgSampleCount": 15.62,
     "maxShapeError": 0.04,
     "maxOpacityError": 0.01,
     "allWithinTolerance": true
@@ -338,6 +338,33 @@
           "sampleCount": 14,
           "breakpointCount": 0,
           "maxShapeError": 0.037,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "adult-content",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 10,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0343,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
           "maxOpacityError": 0
         }
       ]
@@ -16368,6 +16395,33 @@
       ]
     },
     {
+      "name": "circle-chat",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 9,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0398,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 8,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0263,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "circle-check",
       "tap": false,
       "channelCount": 2,
@@ -16449,6 +16503,60 @@
       ]
     },
     {
+      "name": "circle-mail",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 29,
+          "breakpointCount": 2,
+          "maxShapeError": 0.021,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "circle-mic",
+      "tap": false,
+      "channelCount": 1,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 6,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0374,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "circle-minus",
       "tap": false,
       "channelCount": 2,
@@ -16476,6 +16584,33 @@
       ]
     },
     {
+      "name": "circle-phone",
+      "tap": false,
+      "channelCount": 3,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 15,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0363,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 4,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0366,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
       "name": "circle-plus",
       "tap": false,
       "channelCount": 2,
@@ -16498,6 +16633,60 @@
           "sampleCount": 5,
           "breakpointCount": 0,
           "maxShapeError": 0.0306,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "circle-send",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 31,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0384,
+          "maxOpacityError": 0.0067
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 2,
+          "breakpointCount": 0,
+          "maxShapeError": 0,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "circle-video",
+      "tap": false,
+      "channelCount": 2,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 5,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0307,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 5,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0307,
           "maxOpacityError": 0
         }
       ]
@@ -17362,6 +17551,33 @@
           "sampleCount": 49,
           "breakpointCount": 0,
           "maxShapeError": 0.0398,
+          "maxOpacityError": 0
+        }
+      ]
+    },
+    {
+      "name": "cloud-backup",
+      "tap": false,
+      "channelCount": 5,
+      "tracks": [
+        {
+          "fromPose": 0,
+          "toPose": 1,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 28,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0391,
+          "maxOpacityError": 0
+        },
+        {
+          "fromPose": 1,
+          "toPose": 0,
+          "reversible": false,
+          "storedSeparately": true,
+          "sampleCount": 66,
+          "breakpointCount": 0,
+          "maxShapeError": 0.0372,
           "maxOpacityError": 0
         }
       ]
@@ -19178,16 +19394,16 @@
     {
       "name": "combination-lock",
       "tap": false,
-      "channelCount": 1,
+      "channelCount": 4,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 13,
+          "sampleCount": 14,
           "breakpointCount": 0,
-          "maxShapeError": 0.0349,
+          "maxShapeError": 0.0338,
           "maxOpacityError": 0
         },
         {
@@ -19197,7 +19413,7 @@
           "storedSeparately": true,
           "sampleCount": 13,
           "breakpointCount": 0,
-          "maxShapeError": 0.036,
+          "maxShapeError": 0.0379,
           "maxOpacityError": 0
         }
       ]
@@ -19205,14 +19421,14 @@
     {
       "name": "combination-lock-check",
       "tap": false,
-      "channelCount": 4,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 18,
+          "sampleCount": 19,
           "breakpointCount": 0,
           "maxShapeError": 0.0394,
           "maxOpacityError": 0
@@ -19232,16 +19448,16 @@
     {
       "name": "combination-lock-x",
       "tap": false,
-      "channelCount": 4,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 16,
+          "sampleCount": 18,
           "breakpointCount": 0,
-          "maxShapeError": 0.0399,
+          "maxShapeError": 0.0338,
           "maxOpacityError": 0
         },
         {
@@ -19251,7 +19467,7 @@
           "storedSeparately": true,
           "sampleCount": 13,
           "breakpointCount": 0,
-          "maxShapeError": 0.036,
+          "maxShapeError": 0.0379,
           "maxOpacityError": 0
         }
       ]
@@ -38060,7 +38276,7 @@
           "storedSeparately": true,
           "sampleCount": 31,
           "breakpointCount": 0,
-          "maxShapeError": 0.0324,
+          "maxShapeError": 0.0317,
           "maxOpacityError": 0
         },
         {
@@ -38186,7 +38402,7 @@
     {
       "name": "hand-grab",
       "tap": false,
-      "channelCount": 4,
+      "channelCount": 2,
       "tracks": [
         {
           "fromPose": 0,
@@ -38195,7 +38411,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0245,
+          "maxShapeError": 0.0223,
           "maxOpacityError": 0
         },
         {
@@ -38205,7 +38421,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0245,
+          "maxShapeError": 0.0223,
           "maxOpacityError": 0
         }
       ]
@@ -68165,7 +68381,7 @@
           "storedSeparately": true,
           "sampleCount": 9,
           "breakpointCount": 0,
-          "maxShapeError": 0.0309,
+          "maxShapeError": 0.0305,
           "maxOpacityError": 0
         },
         {
@@ -68173,9 +68389,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 7,
+          "sampleCount": 5,
           "breakpointCount": 0,
-          "maxShapeError": 0.0255,
+          "maxShapeError": 0.0385,
           "maxOpacityError": 0
         }
       ]
@@ -68200,9 +68416,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 7,
+          "sampleCount": 5,
           "breakpointCount": 0,
-          "maxShapeError": 0.0255,
+          "maxShapeError": 0.0385,
           "maxOpacityError": 0
         }
       ]
@@ -68246,7 +68462,7 @@
           "storedSeparately": true,
           "sampleCount": 9,
           "breakpointCount": 0,
-          "maxShapeError": 0.0318,
+          "maxShapeError": 0.0357,
           "maxOpacityError": 0
         },
         {
@@ -68281,9 +68497,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 7,
+          "sampleCount": 5,
           "breakpointCount": 0,
-          "maxShapeError": 0.0255,
+          "maxShapeError": 0.0385,
           "maxOpacityError": 0
         }
       ]
@@ -69290,16 +69506,16 @@
     {
       "name": "shuffle",
       "tap": false,
-      "channelCount": 4,
+      "channelCount": 5,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 14,
+          "sampleCount": 15,
           "breakpointCount": 0,
-          "maxShapeError": 0.0385,
+          "maxShapeError": 0.0395,
           "maxOpacityError": 0
         },
         {
@@ -69307,9 +69523,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 14,
+          "sampleCount": 15,
           "breakpointCount": 0,
-          "maxShapeError": 0.0385,
+          "maxShapeError": 0.0395,
           "maxOpacityError": 0
         }
       ]
@@ -76994,7 +77210,7 @@
           "storedSeparately": true,
           "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0359,
+          "maxShapeError": 0.0357,
           "maxOpacityError": 0
         },
         {
@@ -77004,7 +77220,7 @@
           "storedSeparately": true,
           "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0361,
+          "maxShapeError": 0.0358,
           "maxOpacityError": 0
         }
       ]
@@ -77021,7 +77237,7 @@
           "storedSeparately": true,
           "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0359,
+          "maxShapeError": 0.0357,
           "maxOpacityError": 0
         },
         {
@@ -77031,7 +77247,7 @@
           "storedSeparately": true,
           "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0361,
+          "maxShapeError": 0.0358,
           "maxOpacityError": 0
         }
       ]
@@ -79827,9 +80043,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -79837,9 +80053,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -79864,9 +80080,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -79881,9 +80097,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0233,
+          "maxShapeError": 0.0322,
           "maxOpacityError": 0
         },
         {
@@ -79893,7 +80109,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0206,
           "maxOpacityError": 0
         }
       ]
@@ -80340,9 +80556,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0236,
           "maxOpacityError": 0
         },
         {
@@ -80350,9 +80566,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.029,
           "maxOpacityError": 0
         }
       ]
@@ -80367,9 +80583,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0239,
+          "maxShapeError": 0.0376,
           "maxOpacityError": 0
         },
         {
@@ -80377,9 +80593,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0399,
           "maxOpacityError": 0
         }
       ]
@@ -80394,9 +80610,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -80404,9 +80620,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80421,9 +80637,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -80431,9 +80647,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80450,7 +80666,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -80460,7 +80676,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80475,7 +80691,7 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 17,
+          "sampleCount": 16,
           "breakpointCount": 0,
           "maxShapeError": 0.0344,
           "maxOpacityError": 0
@@ -80487,7 +80703,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80585,7 +80801,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0236,
           "maxOpacityError": 0
         },
         {
@@ -80595,7 +80811,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.029,
           "maxOpacityError": 0
         }
       ]
@@ -80603,7 +80819,7 @@
     {
       "name": "user-round-info",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 4,
       "tracks": [
         {
           "fromPose": 0,
@@ -80612,7 +80828,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0334,
           "maxOpacityError": 0
         },
         {
@@ -80622,7 +80838,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0322,
           "maxOpacityError": 0
         }
       ]
@@ -80637,9 +80853,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0239,
+          "maxShapeError": 0.0376,
           "maxOpacityError": 0
         },
         {
@@ -80649,7 +80865,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0399,
           "maxOpacityError": 0
         }
       ]
@@ -80666,7 +80882,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -80676,7 +80892,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80693,7 +80909,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         },
         {
@@ -80703,7 +80919,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80720,7 +80936,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0317,
           "maxOpacityError": 0
         },
         {
@@ -80730,7 +80946,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0382,
           "maxOpacityError": 0
         }
       ]
@@ -80828,7 +81044,7 @@
           "storedSeparately": true,
           "sampleCount": 13,
           "breakpointCount": 0,
-          "maxShapeError": 0.0398,
+          "maxShapeError": 0.0355,
           "maxOpacityError": 0
         },
         {
@@ -80838,7 +81054,7 @@
           "storedSeparately": true,
           "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.039,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80853,9 +81069,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0317,
           "maxOpacityError": 0
         },
         {
@@ -80863,9 +81079,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0382,
           "maxOpacityError": 0
         }
       ]
@@ -80961,9 +81177,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 12,
+          "sampleCount": 13,
           "breakpointCount": 0,
-          "maxShapeError": 0.0398,
+          "maxShapeError": 0.0355,
           "maxOpacityError": 0
         },
         {
@@ -80971,9 +81187,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0225,
+          "maxShapeError": 0.0255,
           "maxOpacityError": 0
         }
       ]
@@ -80981,16 +81197,16 @@
     {
       "name": "users",
       "tap": false,
-      "channelCount": 2,
+      "channelCount": 4,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0348,
           "maxOpacityError": 0
         },
         {
@@ -81000,7 +81216,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]
@@ -81008,7 +81224,7 @@
     {
       "name": "users-alert",
       "tap": false,
-      "channelCount": 4,
+      "channelCount": 6,
       "tracks": [
         {
           "fromPose": 0,
@@ -81027,7 +81243,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]
@@ -81035,14 +81251,14 @@
     {
       "name": "users-check",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 19,
+          "sampleCount": 18,
           "breakpointCount": 0,
           "maxShapeError": 0.0394,
           "maxOpacityError": 0
@@ -81054,7 +81270,7 @@
           "storedSeparately": true,
           "sampleCount": 24,
           "breakpointCount": 0,
-          "maxShapeError": 0.0394,
+          "maxShapeError": 0.034,
           "maxOpacityError": 0
         }
       ]
@@ -81062,16 +81278,16 @@
     {
       "name": "users-clock",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 23,
+          "sampleCount": 22,
           "breakpointCount": 0,
-          "maxShapeError": 0.0366,
+          "maxShapeError": 0.0375,
           "maxOpacityError": 0
         },
         {
@@ -81089,7 +81305,7 @@
     {
       "name": "users-cog",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81098,7 +81314,7 @@
           "storedSeparately": true,
           "sampleCount": 11,
           "breakpointCount": 0,
-          "maxShapeError": 0.0333,
+          "maxShapeError": 0.0359,
           "maxOpacityError": 0
         },
         {
@@ -81106,9 +81322,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 11,
+          "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0284,
+          "maxShapeError": 0.038,
           "maxOpacityError": 0
         }
       ]
@@ -81116,16 +81332,16 @@
     {
       "name": "users-heart",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0348,
           "maxOpacityError": 0
         },
         {
@@ -81135,7 +81351,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]
@@ -81143,7 +81359,7 @@
     {
       "name": "users-info",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81152,7 +81368,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0214,
           "maxOpacityError": 0
         },
         {
@@ -81160,9 +81376,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.039,
           "maxOpacityError": 0
         }
       ]
@@ -81170,16 +81386,16 @@
     {
       "name": "users-lock",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.038,
           "maxOpacityError": 0
         },
         {
@@ -81189,7 +81405,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0399,
           "maxOpacityError": 0
         }
       ]
@@ -81197,16 +81413,16 @@
     {
       "name": "users-minus",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0348,
           "maxOpacityError": 0
         },
         {
@@ -81216,7 +81432,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]
@@ -81224,16 +81440,16 @@
     {
       "name": "users-plus",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0348,
           "maxOpacityError": 0
         },
         {
@@ -81243,7 +81459,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]
@@ -81251,7 +81467,7 @@
     {
       "name": "users-right",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81260,7 +81476,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0231,
           "maxOpacityError": 0
         },
         {
@@ -81268,9 +81484,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.039,
           "maxOpacityError": 0
         }
       ]
@@ -81285,9 +81501,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0304,
           "maxOpacityError": 0
         },
         {
@@ -81297,7 +81513,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0225,
           "maxOpacityError": 0
         }
       ]
@@ -81312,7 +81528,7 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 19,
+          "sampleCount": 18,
           "breakpointCount": 0,
           "maxShapeError": 0.0394,
           "maxOpacityError": 0
@@ -81324,7 +81540,7 @@
           "storedSeparately": true,
           "sampleCount": 24,
           "breakpointCount": 0,
-          "maxShapeError": 0.0394,
+          "maxShapeError": 0.034,
           "maxOpacityError": 0
         }
       ]
@@ -81341,7 +81557,7 @@
           "storedSeparately": true,
           "sampleCount": 11,
           "breakpointCount": 0,
-          "maxShapeError": 0.0333,
+          "maxShapeError": 0.0359,
           "maxOpacityError": 0
         },
         {
@@ -81349,9 +81565,9 @@
           "toPose": 0,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 11,
+          "sampleCount": 10,
           "breakpointCount": 0,
-          "maxShapeError": 0.0284,
+          "maxShapeError": 0.038,
           "maxOpacityError": 0
         }
       ]
@@ -81366,9 +81582,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0348,
           "maxOpacityError": 0
         },
         {
@@ -81378,7 +81594,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0225,
           "maxOpacityError": 0
         }
       ]
@@ -81393,9 +81609,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.038,
           "maxOpacityError": 0
         },
         {
@@ -81405,7 +81621,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0399,
           "maxOpacityError": 0
         }
       ]
@@ -81420,9 +81636,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0304,
           "maxOpacityError": 0
         },
         {
@@ -81432,7 +81648,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0225,
           "maxOpacityError": 0
         }
       ]
@@ -81447,9 +81663,9 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 8,
+          "sampleCount": 7,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0304,
           "maxOpacityError": 0
         },
         {
@@ -81459,7 +81675,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0225,
           "maxOpacityError": 0
         }
       ]
@@ -81476,7 +81692,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0227,
           "maxOpacityError": 0
         },
         {
@@ -81486,7 +81702,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0328,
           "maxOpacityError": 0
         }
       ]
@@ -81501,7 +81717,7 @@
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 11,
+          "sampleCount": 13,
           "breakpointCount": 0,
           "maxShapeError": 0.0315,
           "maxOpacityError": 0
@@ -81513,7 +81729,7 @@
           "storedSeparately": true,
           "sampleCount": 11,
           "breakpointCount": 0,
-          "maxShapeError": 0.0343,
+          "maxShapeError": 0.037,
           "maxOpacityError": 0
         }
       ]
@@ -81567,7 +81783,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0225,
           "maxOpacityError": 0
         }
       ]
@@ -81575,7 +81791,7 @@
     {
       "name": "users-search",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81584,7 +81800,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0336,
+          "maxShapeError": 0.0227,
           "maxOpacityError": 0
         },
         {
@@ -81594,7 +81810,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0328,
           "maxOpacityError": 0
         }
       ]
@@ -81602,14 +81818,14 @@
     {
       "name": "users-star",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
           "toPose": 1,
           "reversible": false,
           "storedSeparately": true,
-          "sampleCount": 11,
+          "sampleCount": 13,
           "breakpointCount": 0,
           "maxShapeError": 0.0315,
           "maxOpacityError": 0
@@ -81621,7 +81837,7 @@
           "storedSeparately": true,
           "sampleCount": 11,
           "breakpointCount": 0,
-          "maxShapeError": 0.0343,
+          "maxShapeError": 0.037,
           "maxOpacityError": 0
         }
       ]
@@ -81629,7 +81845,7 @@
     {
       "name": "users-sync",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81656,7 +81872,7 @@
     {
       "name": "users-x",
       "tap": false,
-      "channelCount": 5,
+      "channelCount": 7,
       "tracks": [
         {
           "fromPose": 0,
@@ -81675,7 +81891,7 @@
           "storedSeparately": true,
           "sampleCount": 8,
           "breakpointCount": 0,
-          "maxShapeError": 0.0375,
+          "maxShapeError": 0.0201,
           "maxOpacityError": 0
         }
       ]

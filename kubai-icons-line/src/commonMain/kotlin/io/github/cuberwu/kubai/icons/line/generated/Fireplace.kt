@@ -25,52 +25,52 @@ val Fireplace: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3.75 20.25V6.5A2.75 2.75 0 0 1 6.5 3.75H17.5A2.75 2.75 0 0 1 20.25 6.5V20.25", part = "#0"),
-                        LineLayer(key = "shelf", d = "M2.75 3.75L21.25 3.75", part = "#1"),
-                        LineLayer(key = "mouth", d = "M8 20.25V13A4 4 0 0 1 16 13V20.25", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M2.75 21.25V5.5A2.75 2.75 0 0 1 5.5 2.75H18.5A2.75 2.75 0 0 1 21.25 5.5V21.25", part = "#0"),
+                        LineLayer(key = "shelf", d = "M1.75 2.75L22.25 2.75", part = "#1"),
+                        LineLayer(key = "mouth", d = "M7 21.25V13A5 5 0 0 1 17 13V21.25", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3.75 8.7C3.75 6.657 3.75 5.361 4.555 4.555C5.361 3.75 6.657 3.75 8.7 3.75L15.3 3.75C17.343 3.75 18.639 3.75 19.445 4.555C20.25 5.361 20.25 6.657 20.25 8.7L20.25 20.25L3.75 20.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shelf", d = "M2.75 3.75L21.25 3.75", part = "#1"),
-                        LineLayer(key = "mouth", d = "M7 21V13A5 5 0 0 1 17 13V21Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M2.75 7.7C2.75 5.657 2.75 4.361 3.555 3.555C4.361 2.75 5.657 2.75 7.7 2.75L16.3 2.75C18.343 2.75 19.639 2.75 20.445 3.555C21.25 4.361 21.25 5.657 21.25 7.7L21.25 21.25L2.75 21.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shelf", d = "M1.75 2.75L22.25 2.75", part = "#1"),
+                        LineLayer(key = "mouth", d = "M6 22V13A6 6 0 0 1 18 13V22Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "body", d = "M3.75 8.7C3.75 6.657 3.75 5.361 4.555 4.555C5.361 3.75 6.657 3.75 8.7 3.75L15.3 3.75C17.343 3.75 18.639 3.75 19.445 4.555C20.25 5.361 20.25 6.657 20.25 8.7L20.25 20.25L3.75 20.25Z"),
+                        LineTintFill(key = "body", d = "M2.75 7.7C2.75 5.657 2.75 4.361 3.555 3.555C4.361 2.75 5.657 2.75 7.7 2.75L16.3 2.75C18.343 2.75 19.639 2.75 20.445 3.555C21.25 4.361 21.25 5.657 21.25 7.7L21.25 21.25L2.75 21.25Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4 20V6.5A2.5 2.5 0 0 1 6.5 4H17.5A2.5 2.5 0 0 1 20 6.5V20", part = "#0"),
-                        LineLayer(key = "shelf", d = "M3 4L21 4", part = "#1"),
-                        LineLayer(key = "mouth", d = "M8 20V13A4 4 0 0 1 16 13V20", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M3 21V5.5A2.5 2.5 0 0 1 5.5 3H18.5A2.5 2.5 0 0 1 21 5.5V21", part = "#0"),
+                        LineLayer(key = "shelf", d = "M2 3L22 3", part = "#1"),
+                        LineLayer(key = "mouth", d = "M7 21V13A5 5 0 0 1 17 13V21", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 20L4 20Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shelf", d = "M3 4L21 4", part = "#1"),
-                        LineLayer(key = "mouth", d = "M7 21V13A5 5 0 0 1 17 13V21Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M3 7.5C3 5.643 3 4.464 3.732 3.732C4.464 3 5.643 3 7.5 3L16.5 3C18.357 3 19.536 3 20.268 3.732C21 4.464 21 5.643 21 7.5L21 21L3 21Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shelf", d = "M2 3L22 3", part = "#1"),
+                        LineLayer(key = "mouth", d = "M6 22V13A6 6 0 0 1 18 13V22Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "body", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 20L4 20Z"),
+                        LineTintFill(key = "body", d = "M3 7.5C3 5.643 3 4.464 3.732 3.732C4.464 3 5.643 3 7.5 3L16.5 3C18.357 3 19.536 3 20.268 3.732C21 4.464 21 5.643 21 7.5L21 21L3 21Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.25 19.75V6.5A2.25 2.25 0 0 1 6.5 4.25H17.5A2.25 2.25 0 0 1 19.75 6.5V19.75", part = "#0"),
-                        LineLayer(key = "shelf", d = "M3.25 4.25L20.75 4.25", part = "#1"),
-                        LineLayer(key = "mouth", d = "M8 19.75V13A4 4 0 0 1 16 13V19.75", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M3.25 20.75V5.5A2.25 2.25 0 0 1 5.5 3.25H18.5A2.25 2.25 0 0 1 20.75 5.5V20.75", part = "#0"),
+                        LineLayer(key = "shelf", d = "M2.25 3.25L21.75 3.25", part = "#1"),
+                        LineLayer(key = "mouth", d = "M7 20.75V13A5 5 0 0 1 17 13V20.75", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.25 8.3C4.25 6.628 4.25 5.568 4.909 4.909C5.568 4.25 6.628 4.25 8.3 4.25L15.7 4.25C17.372 4.25 18.432 4.25 19.091 4.909C19.75 5.568 19.75 6.628 19.75 8.3L19.75 19.75L4.25 19.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shelf", d = "M3.25 4.25L20.75 4.25", part = "#1"),
-                        LineLayer(key = "mouth", d = "M7 21V13A5 5 0 0 1 17 13V21Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M3.25 7.3C3.25 5.628 3.25 4.568 3.909 3.909C4.568 3.25 5.628 3.25 7.3 3.25L16.7 3.25C18.372 3.25 19.432 3.25 20.091 3.909C20.75 4.568 20.75 5.628 20.75 7.3L20.75 20.75L3.25 20.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shelf", d = "M2.25 3.25L21.75 3.25", part = "#1"),
+                        LineLayer(key = "mouth", d = "M6 22V13A6 6 0 0 1 18 13V22Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "body", d = "M4.25 8.3C4.25 6.628 4.25 5.568 4.909 4.909C5.568 4.25 6.628 4.25 8.3 4.25L15.7 4.25C17.372 4.25 18.432 4.25 19.091 4.909C19.75 5.568 19.75 6.628 19.75 8.3L19.75 19.75L4.25 19.75Z"),
+                        LineTintFill(key = "body", d = "M3.25 7.3C3.25 5.628 3.25 4.568 3.909 3.909C4.568 3.25 5.628 3.25 7.3 3.25L16.7 3.25C18.372 3.25 19.432 3.25 20.091 3.909C20.75 4.568 20.75 5.628 20.75 7.3L20.75 20.75L3.25 20.75Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 21f, amp = 0.5f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 0.5f),
                 LineFx(t = LineFxType.DRAW, on = listOf(listOf("mouth"))),
             ),
         ),

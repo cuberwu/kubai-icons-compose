@@ -24,31 +24,31 @@ val Semicircle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M2.75 16C2.75 10.891 6.891 6.75 12 6.75L12 6.75C17.109 6.75 21.25 10.891 21.25 16L21.25 16C21.25 16.138 21.138 16.25 21 16.25L3 16.25C2.862 16.25 2.75 16.138 2.75 16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M1.75 17C1.75 11.339 6.339 6.75 12 6.75L12 6.75C17.661 6.75 22.25 11.339 22.25 17L22.25 17C22.25 17.138 22.138 17.25 22 17.25L2 17.25C1.862 17.25 1.75 17.138 1.75 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M2.75 16C2.75 10.891 6.891 6.75 12 6.75L12 6.75C17.109 6.75 21.25 10.891 21.25 16L21.25 16C21.25 16.138 21.138 16.25 21 16.25L3 16.25C2.862 16.25 2.75 16.138 2.75 16Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M1.75 17C1.75 11.339 6.339 6.75 12 6.75L12 6.75C17.661 6.75 22.25 11.339 22.25 17L22.25 17C22.25 17.138 22.138 17.25 22 17.25L2 17.25C1.862 17.25 1.75 17.138 1.75 17Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M3 16C3 11.029 7.029 7 12 7L12 7C16.971 7 21 11.029 21 16L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M2 17C2 11.477 6.477 7 12 7L12 7C17.523 7 22 11.477 22 17L22 17L2 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M3 16C3 11.029 7.029 7 12 7L12 7C16.971 7 21 11.029 21 16L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M2 17C2 11.477 6.477 7 12 7L12 7C17.523 7 22 11.477 22 17L22 17L2 17Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M3.25 15.75C3.25 11.056 7.056 7.25 11.75 7.25L12.25 7.25C16.944 7.25 20.75 11.056 20.75 15.75L20.75 15.75L3.25 15.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M2.25 16.75C2.25 11.503 6.503 7.25 11.75 7.25L12.25 7.25C17.497 7.25 21.75 11.503 21.75 16.75L21.75 16.75L2.25 16.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M3.25 15.75C3.25 11.056 7.056 7.25 11.75 7.25L12.25 7.25C16.944 7.25 20.75 11.056 20.75 15.75L20.75 15.75L3.25 15.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M2.25 16.75C2.25 11.503 6.503 7.25 11.75 7.25L12.25 7.25C17.497 7.25 21.75 11.503 21.75 16.75L21.75 16.75L2.25 16.75Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 17f, ms = 280f, sy = listOf(0.8f, 1.05f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 18f, ms = 280f, sy = listOf(0.8f, 1.05f)),
             ),
         ),
     ).also { _semicircle = it }

@@ -24,37 +24,37 @@ val MapPin: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 21.425L6.562 15.445A7.35 7.35 0 1 1 17.438 15.445Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M9.45 10.5A2.55 2.55 0 1 1 14.55 10.5A2.55 2.55 0 1 1 9.45 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "pin", d = "M12 22.225L5.925 15.433A8.15 8.15 0 1 1 18.075 15.433Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M9.15 10A2.85 2.85 0 1 1 14.85 10A2.85 2.85 0 1 1 9.15 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 21.425L6.562 15.445A7.35 7.35 0 1 1 17.438 15.445Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.45 10.5A2.55 2.55 0 1 1 14.55 10.5A2.55 2.55 0 1 1 9.45 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "pin", d = "M12 22.225L5.925 15.433A8.15 8.15 0 1 1 18.075 15.433Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.15 10A2.85 2.85 0 1 1 14.85 10A2.85 2.85 0 1 1 9.15 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 21.1L6.728 15.256A7.1 7.1 0 1 1 17.272 15.256Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M9.7 10.5A2.3 2.3 0 1 1 14.3 10.5A2.3 2.3 0 1 1 9.7 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "pin", d = "M12 21.9L6.092 15.245A7.9 7.9 0 1 1 17.908 15.245Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M9.4 10A2.6 2.6 0 1 1 14.6 10A2.6 2.6 0 1 1 9.4 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 21.1L6.728 15.256A7.1 7.1 0 1 1 17.272 15.256Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.7 10.5A2.3 2.3 0 1 1 14.3 10.5A2.3 2.3 0 1 1 9.7 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "pin", d = "M12 21.9L6.092 15.245A7.9 7.9 0 1 1 17.908 15.245Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.4 10A2.6 2.6 0 1 1 14.6 10A2.6 2.6 0 1 1 9.4 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 20.775L6.894 15.067A6.85 6.85 0 1 1 17.106 15.067Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M9.95 10.5A2.05 2.05 0 1 1 14.05 10.5A2.05 2.05 0 1 1 9.95 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "pin", d = "M12 21.575L6.259 15.056A7.65 7.65 0 1 1 17.741 15.056Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M9.65 10A2.35 2.35 0 1 1 14.35 10A2.35 2.35 0 1 1 9.65 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 20.775L6.894 15.067A6.85 6.85 0 1 1 17.106 15.067Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.95 10.5A2.05 2.05 0 1 1 14.05 10.5A2.05 2.05 0 1 1 9.95 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "pin", d = "M12 21.575L6.259 15.056A7.65 7.65 0 1 1 17.741 15.056Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.65 10A2.35 2.35 0 1 1 14.35 10A2.35 2.35 0 1 1 9.65 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 1f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 23f, amp = 0.65f),
             ),
         ),
     ).also { _mapPin = it }

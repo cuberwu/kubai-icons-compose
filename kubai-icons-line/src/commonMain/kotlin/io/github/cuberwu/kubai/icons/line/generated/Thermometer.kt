@@ -24,32 +24,32 @@ val Thermometer: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M10 13.25V4.75A2 2 0 0 1 14 4.75V13.25A4.25 4.25 0 1 1 10 13.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mercury", d = "M10.56 17A1.44 1.44 0 1 1 13.44 17A1.44 1.44 0 1 1 10.56 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
+                        LineLayer(key = "tube", d = "M10 12.146V3.75A2 2 0 0 1 14 3.75V12.146A5.25 5.25 0 1 1 10 12.146Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mercury", d = "M10.32 17A1.68 1.68 0 1 1 13.68 17A1.68 1.68 0 1 1 10.32 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M10 13.25V4.75A2 2 0 0 1 14 4.75V13.25A4.25 4.25 0 1 1 10 13.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mercury", d = "M10.56 17A1.44 1.44 0 1 1 13.44 17A1.44 1.44 0 1 1 10.56 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
+                        LineLayer(key = "tube", d = "M10 12.146V3.75A2 2 0 0 1 14 3.75V12.146A5.25 5.25 0 1 1 10 12.146Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mercury", d = "M10.32 17A1.68 1.68 0 1 1 13.68 17A1.68 1.68 0 1 1 10.32 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M10 13.536V5A2 2 0 0 1 14 5V13.536A4 4 0 1 1 10 13.536Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mercury", d = "M10.56 17A1.44 1.44 0 1 1 13.44 17A1.44 1.44 0 1 1 10.56 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
+                        LineLayer(key = "tube", d = "M10 12.417V4A2 2 0 0 1 14 4V12.417A5 5 0 1 1 10 12.417Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mercury", d = "M10.24 17A1.76 1.76 0 1 1 13.76 17A1.76 1.76 0 1 1 10.24 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M10 13.536V5A2 2 0 0 1 14 5V13.536A4 4 0 1 1 10 13.536Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mercury", d = "M10.56 17A1.44 1.44 0 1 1 13.44 17A1.44 1.44 0 1 1 10.56 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
+                        LineLayer(key = "tube", d = "M10 12.417V4A2 2 0 0 1 14 4V12.417A5 5 0 1 1 10 12.417Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mercury", d = "M10.24 17A1.76 1.76 0 1 1 13.76 17A1.76 1.76 0 1 1 10.24 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M10 13.828V5.25A2 2 0 0 1 14 5.25V13.828A3.75 3.75 0 1 1 10 13.828Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "mercury", d = "M10.8 17A1.2 1.2 0 1 1 13.2 17A1.2 1.2 0 1 1 10.8 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
+                        LineLayer(key = "tube", d = "M10 12.692V4.25A2 2 0 0 1 14 4.25V12.692A4.75 4.75 0 1 1 10 12.692Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "mercury", d = "M10.4 17A1.6 1.6 0 1 1 13.6 17A1.6 1.6 0 1 1 10.4 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M10 13.828V5.25A2 2 0 0 1 14 5.25V13.828A3.75 3.75 0 1 1 10 13.828Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "mercury", d = "M10.8 17A1.2 1.2 0 1 1 13.2 17A1.2 1.2 0 1 1 10.8 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
+                        LineLayer(key = "tube", d = "M10 12.692V4.25A2 2 0 0 1 14 4.25V12.692A4.75 4.75 0 1 1 10 12.692Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "mercury", d = "M10.4 17A1.6 1.6 0 1 1 13.6 17A1.6 1.6 0 1 1 10.4 17Z", k = LineLayerKind.SOLID, part = "#1", on = "tube"),
                     ),
                 ),
             ),

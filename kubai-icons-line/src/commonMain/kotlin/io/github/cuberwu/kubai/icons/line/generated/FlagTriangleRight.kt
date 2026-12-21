@@ -26,37 +26,37 @@ val FlagTriangleRight: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M6 3.75L6 20.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M6 4.991C6 4.479 6 4.184 6.206 4.035C6.413 3.885 6.693 3.976 7.179 4.135L15.785 6.947C18.379 7.794 19.406 8.13 19.406 9C19.406 9.87 18.379 10.206 15.785 11.053L7.179 13.865C6.693 14.024 6.413 14.115 6.206 13.965C6 13.816 6 13.521 6 13.009Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M5 2.75L5 21.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M5 4.038C5 3.506 5 3.205 5.214 3.056C5.427 2.906 5.71 3.01 6.209 3.193L16.53 6.972C18.817 7.809 19.78 8.161 19.78 9C19.78 9.839 18.817 10.191 16.53 11.028L6.209 14.807C5.71 14.99 5.427 15.094 5.214 14.944C5 14.795 5 14.494 5 13.962Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M6 3.75L6 20.25", part = "#0"),
-                        LineLayer(key = "cloth", d = "M6 4.991C6 4.479 6 4.184 6.206 4.035C6.413 3.885 6.693 3.976 7.179 4.135L15.785 6.947C18.379 7.794 19.406 8.13 19.406 9C19.406 9.87 18.379 10.206 15.785 11.053L7.179 13.865C6.693 14.024 6.413 14.115 6.206 13.965C6 13.816 6 13.521 6 13.009Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M5 2.75L5 21.25", part = "#0"),
+                        LineLayer(key = "cloth", d = "M5 4.038C5 3.506 5 3.205 5.214 3.056C5.427 2.906 5.71 3.01 6.209 3.193L16.53 6.972C18.817 7.809 19.78 8.161 19.78 9C19.78 9.839 18.817 10.191 16.53 11.028L6.209 14.807C5.71 14.99 5.427 15.094 5.214 14.944C5 14.795 5 14.494 5 13.962Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M6 4L6 20", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M6 5.228C6 4.721 6 4.429 6.204 4.279C6.409 4.129 6.688 4.217 7.171 4.37L15.303 6.94C17.993 7.791 19.038 8.121 19.038 9C19.038 9.879 17.993 10.209 15.303 11.06L7.171 13.63C6.688 13.783 6.409 13.871 6.204 13.721C6 13.571 6 13.279 6 12.772Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M5 3L5 21", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M5 4.277C5 3.75 5 3.45 5.212 3.301C5.424 3.151 5.706 3.252 6.202 3.429L16.117 6.966C18.471 7.805 19.448 8.154 19.448 9C19.448 9.846 18.471 10.195 16.117 11.034L6.202 14.571C5.706 14.748 5.424 14.849 5.212 14.699C5 14.55 5 14.25 5 13.723Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M6 4L6 20", part = "#0"),
-                        LineLayer(key = "cloth", d = "M6 5.228C6 4.721 6 4.429 6.204 4.279C6.409 4.129 6.688 4.217 7.171 4.37L15.303 6.94C17.993 7.791 19.038 8.121 19.038 9C19.038 9.879 17.993 10.209 15.303 11.06L7.171 13.63C6.688 13.783 6.409 13.871 6.204 13.721C6 13.571 6 13.279 6 12.772Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M5 3L5 21", part = "#0"),
+                        LineLayer(key = "cloth", d = "M5 4.277C5 3.75 5 3.45 5.212 3.301C5.424 3.151 5.706 3.252 6.202 3.429L16.117 6.966C18.471 7.805 19.448 8.154 19.448 9C19.448 9.846 18.471 10.195 16.117 11.034L6.202 14.571C5.706 14.748 5.424 14.849 5.212 14.699C5 14.55 5 14.25 5 13.723Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M6 4.25L6 19.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M6 5.466C6 4.964 6 4.673 6.202 4.523C6.405 4.374 6.683 4.458 7.163 4.605L14.798 6.934C17.593 7.787 18.657 8.111 18.657 9C18.657 9.889 17.593 10.213 14.798 11.066L7.163 13.395C6.683 13.542 6.405 13.626 6.202 13.477C6 13.327 6 13.036 6 12.534Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M5 3.25L5 20.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M5 4.515C5 3.993 5 3.695 5.21 3.545C5.42 3.396 5.702 3.494 6.195 3.665L15.689 6.959C18.117 7.802 19.109 8.146 19.109 9C19.109 9.854 18.117 10.198 15.689 11.041L6.195 14.335C5.702 14.506 5.42 14.604 5.21 14.455C5 14.305 5 14.007 5 13.485Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M6 4.25L6 19.75", part = "#0"),
-                        LineLayer(key = "cloth", d = "M6 5.466C6 4.964 6 4.673 6.202 4.523C6.405 4.374 6.683 4.458 7.163 4.605L14.798 6.934C17.593 7.787 18.657 8.111 18.657 9C18.657 9.889 17.593 10.213 14.798 11.066L7.163 13.395C6.683 13.542 6.405 13.626 6.202 13.477C6 13.327 6 13.036 6 12.534Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M5 3.25L5 20.75", part = "#0"),
+                        LineLayer(key = "cloth", d = "M5 4.515C5 3.993 5 3.695 5.21 3.545C5.42 3.396 5.702 3.494 6.195 3.665L15.689 6.959C18.117 7.802 19.109 8.146 19.109 9C19.109 9.854 18.117 10.198 15.689 11.041L6.195 14.335C5.702 14.506 5.42 14.604 5.21 14.455C5 14.305 5 14.007 5 13.485Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 6f, oy = 9f, gx = listOf(0.84f, 1.05f, 0.96f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 5f, oy = 9f, gx = listOf(0.84f, 1.05f, 0.96f)),
             ),
         ),
     ).also { _flagTriangleRight = it }

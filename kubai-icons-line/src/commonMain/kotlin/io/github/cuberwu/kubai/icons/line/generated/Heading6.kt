@@ -23,32 +23,32 @@ val Heading6: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1"),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1"),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M19.5 10A7.5 7.5 0 0 0 15 17.5M15 17.5A2.5 2.5 0 1 1 20 17.5A2.5 2.5 0 1 1 15 17.5Z", part = "#1"),
+                        LineLayer(key = "H", d = "M3 3L3 21M11 3L11 21M3 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 10A8 8 0 0 0 15 18M15 18A3 3 0 1 1 21 18A3 3 0 1 1 15 18Z", part = "#1"),
                     ),
                 ),
             ),

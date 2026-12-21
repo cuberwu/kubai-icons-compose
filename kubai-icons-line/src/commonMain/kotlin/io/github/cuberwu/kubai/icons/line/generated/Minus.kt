@@ -23,26 +23,26 @@ val Minus: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "minus", d = "M3.75 12L20.25 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M1.75 12L22.25 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "minus", d = "M3.75 12L20.25 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M1.75 12L22.25 12", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "minus", d = "M4 12L20 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M2 12L22 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "minus", d = "M4 12L20 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M2 12L22 12", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "minus", d = "M4.25 12L19.75 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M2.25 12L21.75 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "minus", d = "M4.25 12L19.75 12", part = "#0"),
+                        LineLayer(key = "minus", d = "M2.25 12L21.75 12", part = "#0"),
                     ),
                 ),
             ),

@@ -24,43 +24,43 @@ val SchoolBell: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
-                        LineLayer(key = "bell", d = "M4.75 16.25L6.75 14.5V12A5.25 5.25 0 0 1 17.25 12V14.5L19.25 16.25Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
-                        LineLayer(key = "clapper", d = "M10.8 20.25A1.2 1.2 0 1 1 13.2 20.25A1.2 1.2 0 1 1 10.8 20.25Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
+                        LineLayer(key = "bell", d = "M2.25 16.25L4.75 14V12A7.25 7.25 0 0 1 19.25 12V14L21.75 16.25Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
+                        LineLayer(key = "clapper", d = "M10.8 21A1.2 1.2 0 1 1 13.2 21A1.2 1.2 0 1 1 10.8 21Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell"),
-                        LineLayer(key = "bell", d = "M4.75 16.25L6.75 14.5V12A5.25 5.25 0 0 1 17.25 12V14.5L19.25 16.25Z", k = LineLayerKind.SHELL, part = "bell"),
-                        LineLayer(key = "clapper", d = "M10.8 20.25A1.2 1.2 0 1 1 13.2 20.25A1.2 1.2 0 1 1 10.8 20.25Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell"),
+                        LineLayer(key = "bell", d = "M2.25 16.25L4.75 14V12A7.25 7.25 0 0 1 19.25 12V14L21.75 16.25Z", k = LineLayerKind.SHELL, part = "bell"),
+                        LineLayer(key = "clapper", d = "M10.8 21A1.2 1.2 0 1 1 13.2 21A1.2 1.2 0 1 1 10.8 21Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
-                        LineLayer(key = "bell", d = "M5 16L7 14.5V12A5 5 0 0 1 17 12V14.5L19 16Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
-                        LineLayer(key = "clapper", d = "M10.4 20.25A1.6 1.6 0 1 1 13.6 20.25A1.6 1.6 0 1 1 10.4 20.25Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
+                        LineLayer(key = "bell", d = "M2.5 16L5 14V12A7 7 0 0 1 19 12V14L21.5 16Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
+                        LineLayer(key = "clapper", d = "M10.4 21A1.6 1.6 0 1 1 13.6 21A1.6 1.6 0 1 1 10.4 21Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell"),
-                        LineLayer(key = "bell", d = "M5 16L7 14.5V12A5 5 0 0 1 17 12V14.5L19 16Z", k = LineLayerKind.SHELL, part = "bell"),
-                        LineLayer(key = "clapper", d = "M10.4 20.25A1.6 1.6 0 1 1 13.6 20.25A1.6 1.6 0 1 1 10.4 20.25Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell"),
+                        LineLayer(key = "bell", d = "M2.5 16L5 14V12A7 7 0 0 1 19 12V14L21.5 16Z", k = LineLayerKind.SHELL, part = "bell"),
+                        LineLayer(key = "clapper", d = "M10.4 21A1.6 1.6 0 1 1 13.6 21A1.6 1.6 0 1 1 10.4 21Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
-                        LineLayer(key = "bell", d = "M5.25 15.75L7.25 14.5V12A4.75 4.75 0 0 1 16.75 12V14.5L18.75 15.75Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
-                        LineLayer(key = "clapper", d = "M10 20.25A2 2 0 1 1 14 20.25A2 2 0 1 1 10 20.25Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell", lit = true),
+                        LineLayer(key = "bell", d = "M2.75 15.75L5.25 14V12A6.75 6.75 0 0 1 18.75 12V14L21.25 15.75Z", k = LineLayerKind.SHELL, part = "bell", tint = true),
+                        LineLayer(key = "clapper", d = "M10 21A2 2 0 1 1 14 21A2 2 0 1 1 10 21Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 4C10 3.691 10 2.937 10.469 2.469C10.937 2 11.691 2 12 2L12 2C12.309 2 13.063 2 13.531 2.469C14 2.937 14 3.691 14 4L14 5C14 5.309 14 6.063 13.531 6.531C13.063 7 12.309 7 12 7L12 7C11.691 7 10.937 7 10.469 6.531C10 6.063 10 5.309 10 5Z", k = LineLayerKind.SOLID, part = "bell"),
-                        LineLayer(key = "bell", d = "M5.25 15.75L7.25 14.5V12A4.75 4.75 0 0 1 16.75 12V14.5L18.75 15.75Z", k = LineLayerKind.SHELL, part = "bell"),
-                        LineLayer(key = "clapper", d = "M10 20.25A2 2 0 1 1 14 20.25A2 2 0 1 1 10 20.25Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 3C10 2.691 10 1.937 10.469 1.469C10.937 1 11.691 1 12 1L12 1C12.309 1 13.063 1 13.531 1.469C14 1.937 14 2.691 14 3L14 3.5C14 3.809 14 4.563 13.531 5.031C13.063 5.5 12.309 5.5 12 5.5L12 5.5C11.691 5.5 10.937 5.5 10.469 5.031C10 4.563 10 3.809 10 3.5Z", k = LineLayerKind.SOLID, part = "bell"),
+                        LineLayer(key = "bell", d = "M2.75 15.75L5.25 14V12A6.75 6.75 0 0 1 18.75 12V14L21.25 15.75Z", k = LineLayerKind.SHELL, part = "bell"),
+                        LineLayer(key = "clapper", d = "M10 21A2 2 0 1 1 14 21A2 2 0 1 1 10 21Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 3f, deg = 12f, hz = 3f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 2f, deg = 10f, hz = 3f),
             ),
         ),
     ).also { _schoolBell = it }

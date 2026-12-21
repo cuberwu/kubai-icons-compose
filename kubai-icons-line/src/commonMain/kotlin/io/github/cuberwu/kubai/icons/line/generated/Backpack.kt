@@ -26,49 +26,49 @@ val Backpack: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M9 6.75V4.75A2 2 0 0 1 11 2.75H13A2 2 0 0 1 15 4.75V6.75", part = "#0"),
-                        LineLayer(key = "bag", d = "M4.75 14C4.75 11.242 4.75 9.24 5.995 7.995C7.24 6.75 9.242 6.75 12 6.75L12 6.75C14.758 6.75 16.76 6.75 18.005 7.995C19.25 9.24 19.25 11.242 19.25 14L19.25 16.3C19.25 18.343 19.25 19.639 18.445 20.445C17.639 21.25 16.343 21.25 14.3 21.25L9.7 21.25C7.657 21.25 6.361 21.25 5.555 20.445C4.75 19.639 4.75 18.343 4.75 16.3Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M9 6.75V3.75A2 2 0 0 1 11 1.75H13A2 2 0 0 1 15 3.75V6.75", part = "#0"),
+                        LineLayer(key = "bag", d = "M3.75 15C3.75 11.771 3.75 9.532 5.141 8.141C6.532 6.75 8.771 6.75 12 6.75L12 6.75C15.229 6.75 17.468 6.75 18.859 8.141C20.25 9.532 20.25 11.771 20.25 15L20.25 16.4C20.25 18.815 20.25 20.346 19.298 21.298C18.346 22.25 16.815 22.25 14.4 22.25L9.6 22.25C7.185 22.25 5.654 22.25 4.702 21.298C3.75 20.346 3.75 18.815 3.75 16.4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                         LineLayer(key = "strap", d = "M9 12L15 12", part = "#2", on = "bag", lit = true),
-                        LineLayer(key = "pocket", d = "M9 21.25V18A2 2 0 0 1 11 16H13A2 2 0 0 1 15 18V21.25", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M8 22.25V18.5A2.5 2.5 0 0 1 10.5 16H13.5A2.5 2.5 0 0 1 16 18.5V22.25", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M9 6.75V4.75A2 2 0 0 1 11 2.75H13A2 2 0 0 1 15 4.75V6.75", part = "#0"),
-                        LineLayer(key = "bag", d = "M4.75 14C4.75 11.242 4.75 9.24 5.995 7.995C7.24 6.75 9.242 6.75 12 6.75L12 6.75C14.758 6.75 16.76 6.75 18.005 7.995C19.25 9.24 19.25 11.242 19.25 14L19.25 16.3C19.25 18.343 19.25 19.639 18.445 20.445C17.639 21.25 16.343 21.25 14.3 21.25L9.7 21.25C7.657 21.25 6.361 21.25 5.555 20.445C4.75 19.639 4.75 18.343 4.75 16.3Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M9 6.75V3.75A2 2 0 0 1 11 1.75H13A2 2 0 0 1 15 3.75V6.75", part = "#0"),
+                        LineLayer(key = "bag", d = "M3.75 15C3.75 11.771 3.75 9.532 5.141 8.141C6.532 6.75 8.771 6.75 12 6.75L12 6.75C15.229 6.75 17.468 6.75 18.859 8.141C20.25 9.532 20.25 11.771 20.25 15L20.25 16.4C20.25 18.815 20.25 20.346 19.298 21.298C18.346 22.25 16.815 22.25 14.4 22.25L9.6 22.25C7.185 22.25 5.654 22.25 4.702 21.298C3.75 20.346 3.75 18.815 3.75 16.4Z", k = LineLayerKind.SHELL, part = "#1"),
                         LineLayer(key = "strap", d = "M9 12L15 12", part = "#2", on = "bag"),
-                        LineLayer(key = "pocket", d = "M9 22.75L9 18A2 2 0 0 1 11 16L13 16A2 2 0 0 1 15 18L15 22.75", part = "#3", on = "bag"),
+                        LineLayer(key = "pocket", d = "M8 23.75L8 18.5A2.5 2.5 0 0 1 10.5 16L13.5 16A2.5 2.5 0 0 1 16 18.5L16 23.75", part = "#3", on = "bag"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M9 7V5A2 2 0 0 1 11 3H13A2 2 0 0 1 15 5V7", part = "#0"),
-                        LineLayer(key = "bag", d = "M5 14C5 11.228 5 9.343 6.172 8.172C7.343 7 9.228 7 12 7L12 7C14.772 7 16.657 7 17.828 8.172C19 9.343 19 11.228 19 14L19 16.5C19 18.357 19 19.536 18.268 20.268C17.536 21 16.357 21 14.5 21L9.5 21C7.643 21 6.464 21 5.732 20.268C5 19.536 5 18.357 5 16.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M9 7V4A2 2 0 0 1 11 2H13A2 2 0 0 1 15 4V7", part = "#0"),
+                        LineLayer(key = "bag", d = "M4 15C4 11.757 4 9.636 5.318 8.318C6.636 7 8.757 7 12 7L12 7C15.243 7 17.364 7 18.682 8.318C20 9.636 20 11.757 20 15L20 16.6C20 18.829 20 20.243 19.121 21.121C18.243 22 16.829 22 14.6 22L9.4 22C7.171 22 5.757 22 4.879 21.121C4 20.243 4 18.829 4 16.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                         LineLayer(key = "strap", d = "M9 12L15 12", part = "#2", on = "bag", lit = true),
-                        LineLayer(key = "pocket", d = "M9 21V18A2 2 0 0 1 11 16H13A2 2 0 0 1 15 18V21", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M8 22V18.5A2.5 2.5 0 0 1 10.5 16H13.5A2.5 2.5 0 0 1 16 18.5V22", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M9 7V5A2 2 0 0 1 11 3H13A2 2 0 0 1 15 5V7", part = "#0"),
-                        LineLayer(key = "bag", d = "M5 14C5 11.228 5 9.343 6.172 8.172C7.343 7 9.228 7 12 7L12 7C14.772 7 16.657 7 17.828 8.172C19 9.343 19 11.228 19 14L19 16.5C19 18.357 19 19.536 18.268 20.268C17.536 21 16.357 21 14.5 21L9.5 21C7.643 21 6.464 21 5.732 20.268C5 19.536 5 18.357 5 16.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M9 7V4A2 2 0 0 1 11 2H13A2 2 0 0 1 15 4V7", part = "#0"),
+                        LineLayer(key = "bag", d = "M4 15C4 11.757 4 9.636 5.318 8.318C6.636 7 8.757 7 12 7L12 7C15.243 7 17.364 7 18.682 8.318C20 9.636 20 11.757 20 15L20 16.6C20 18.829 20 20.243 19.121 21.121C18.243 22 16.829 22 14.6 22L9.4 22C7.171 22 5.757 22 4.879 21.121C4 20.243 4 18.829 4 16.6Z", k = LineLayerKind.SHELL, part = "#1"),
                         LineLayer(key = "strap", d = "M9 12L15 12", part = "#2", on = "bag"),
-                        LineLayer(key = "pocket", d = "M9 23L9 18A2 2 0 0 1 11 16L13 16A2 2 0 0 1 15 18L15 23", part = "#3", on = "bag"),
+                        LineLayer(key = "pocket", d = "M8 24L8 18.5A2.5 2.5 0 0 1 10.5 16L13.5 16A2.5 2.5 0 0 1 16 18.5L16 24", part = "#3", on = "bag"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M9 7.25V5.25A2 2 0 0 1 11 3.25H13A2 2 0 0 1 15 5.25V7.25", part = "#0"),
-                        LineLayer(key = "bag", d = "M5.25 14C5.25 11.214 5.25 9.447 6.348 8.348C7.447 7.25 9.214 7.25 12 7.25L12 7.25C14.786 7.25 16.553 7.25 17.652 8.348C18.75 9.447 18.75 11.214 18.75 14L18.75 16.7C18.75 18.372 18.75 19.432 18.091 20.091C17.432 20.75 16.372 20.75 14.7 20.75L9.3 20.75C7.628 20.75 6.568 20.75 5.909 20.091C5.25 19.432 5.25 18.372 5.25 16.7Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "handle", d = "M9 7.25V4.25A2 2 0 0 1 11 2.25H13A2 2 0 0 1 15 4.25V7.25", part = "#0"),
+                        LineLayer(key = "bag", d = "M4.25 14.9C4.25 11.742 4.25 9.74 5.495 8.495C6.74 7.25 8.742 7.25 11.9 7.25L12.1 7.25C15.258 7.25 17.26 7.25 18.505 8.495C19.75 9.74 19.75 11.742 19.75 14.9L19.75 16.8C19.75 18.843 19.75 20.139 18.945 20.945C18.139 21.75 16.843 21.75 14.8 21.75L9.2 21.75C7.157 21.75 5.861 21.75 5.055 20.945C4.25 20.139 4.25 18.843 4.25 16.8Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                         LineLayer(key = "strap", d = "M9 12L15 12", part = "#2", on = "bag", lit = true),
-                        LineLayer(key = "pocket", d = "M9 20.75V18A2 2 0 0 1 11 16H13A2 2 0 0 1 15 18V20.75", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M8 21.75V18.5A2.5 2.5 0 0 1 10.5 16H13.5A2.5 2.5 0 0 1 16 18.5V21.75", part = "#3", on = "bag", lit = true, clip = listOf(LineClip(key = "bag", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M9 7.25V5.25A2 2 0 0 1 11 3.25H13A2 2 0 0 1 15 5.25V7.25", part = "#0"),
-                        LineLayer(key = "bag", d = "M5.25 14C5.25 11.214 5.25 9.447 6.348 8.348C7.447 7.25 9.214 7.25 12 7.25L12 7.25C14.786 7.25 16.553 7.25 17.652 8.348C18.75 9.447 18.75 11.214 18.75 14L18.75 16.7C18.75 18.372 18.75 19.432 18.091 20.091C17.432 20.75 16.372 20.75 14.7 20.75L9.3 20.75C7.628 20.75 6.568 20.75 5.909 20.091C5.25 19.432 5.25 18.372 5.25 16.7Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "handle", d = "M9 7.25V4.25A2 2 0 0 1 11 2.25H13A2 2 0 0 1 15 4.25V7.25", part = "#0"),
+                        LineLayer(key = "bag", d = "M4.25 14.9C4.25 11.742 4.25 9.74 5.495 8.495C6.74 7.25 8.742 7.25 11.9 7.25L12.1 7.25C15.258 7.25 17.26 7.25 18.505 8.495C19.75 9.74 19.75 11.742 19.75 14.9L19.75 16.8C19.75 18.843 19.75 20.139 18.945 20.945C18.139 21.75 16.843 21.75 14.8 21.75L9.2 21.75C7.157 21.75 5.861 21.75 5.055 20.945C4.25 20.139 4.25 18.843 4.25 16.8Z", k = LineLayerKind.SHELL, part = "#1"),
                         LineLayer(key = "strap", d = "M9 11L15 11", part = "#2", on = "bag"),
-                        LineLayer(key = "pocket", d = "M9 23.25L9 18A2 2 0 0 1 11 16L13 16A2 2 0 0 1 15 18L15 23.25", part = "#3", on = "bag"),
+                        LineLayer(key = "pocket", d = "M8 24.25L8 18.5A2.5 2.5 0 0 1 10.5 16L13.5 16A2.5 2.5 0 0 1 16 18.5L16 24.25", part = "#3", on = "bag"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 2f, deg = 7f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 1f, deg = 6f, hz = 2.4f),
             ),
         ),
     ).also { _backpack = it }

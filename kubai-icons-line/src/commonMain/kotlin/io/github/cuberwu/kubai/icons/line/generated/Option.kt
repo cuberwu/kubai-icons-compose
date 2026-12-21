@@ -23,32 +23,32 @@ val Option: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "path", d = "M3.75 4.75L9 4.75L15 21.25L20.25 21.25", part = "#0"),
-                        LineLayer(key = "bar", d = "M14.75 4.75L20.25 4.75", part = "#1", lit = true),
+                        LineLayer(key = "path", d = "M2.75 3.75L9 3.75L15 22.25L21.25 22.25", part = "#0"),
+                        LineLayer(key = "bar", d = "M14.75 3.75L21.25 3.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "path", d = "M3.75 4.75L9 4.75L15 21.25L20.25 21.25", part = "#0"),
-                        LineLayer(key = "bar", d = "M14.75 4.75L20.25 4.75", part = "#1"),
+                        LineLayer(key = "path", d = "M2.75 3.75L9 3.75L15 22.25L21.25 22.25", part = "#0"),
+                        LineLayer(key = "bar", d = "M14.75 3.75L21.25 3.75", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "path", d = "M4 5L9 5L15 21L20 21", part = "#0"),
-                        LineLayer(key = "bar", d = "M15 5L20 5", part = "#1", lit = true),
+                        LineLayer(key = "path", d = "M3 4L9 4L15 22L21 22", part = "#0"),
+                        LineLayer(key = "bar", d = "M15 4L21 4", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "path", d = "M4 5L9 5L15 21L20 21", part = "#0"),
-                        LineLayer(key = "bar", d = "M15 5L20 5", part = "#1"),
+                        LineLayer(key = "path", d = "M3 4L9 4L15 22L21 22", part = "#0"),
+                        LineLayer(key = "bar", d = "M15 4L21 4", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "path", d = "M4.25 5.25L9 5.25L15 20.75L19.75 20.75", part = "#0"),
-                        LineLayer(key = "bar", d = "M15.25 5.25L19.75 5.25", part = "#1", lit = true),
+                        LineLayer(key = "path", d = "M3.25 4.25L9 4.25L15 21.75L20.75 21.75", part = "#0"),
+                        LineLayer(key = "bar", d = "M15.25 4.25L20.75 4.25", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "path", d = "M4.25 5.25L9 5.25L15 20.75L19.75 20.75", part = "#0"),
-                        LineLayer(key = "bar", d = "M15.25 5.25L19.75 5.25", part = "#1"),
+                        LineLayer(key = "path", d = "M3.25 4.25L9 4.25L15 21.75L20.75 21.75", part = "#0"),
+                        LineLayer(key = "bar", d = "M15.25 4.25L20.75 4.25", part = "#1"),
                     ),
                 ),
             ),

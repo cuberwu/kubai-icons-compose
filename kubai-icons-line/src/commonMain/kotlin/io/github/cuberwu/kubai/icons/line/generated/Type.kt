@@ -23,38 +23,38 @@ val Type: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M4.75 7V4H19.25V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M2.75 7V3H21.25V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M4.75 7V4H19.25V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M2.75 7V3H21.25V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M5 7V4H19V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M3 7V3H21V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M5 7V4H19V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M3 7V3H21V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M5.25 7V4H18.75V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M3.25 7V3H20.75V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M5.25 7V4H18.75V7", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 4L12 20", part = "#1"),
-                        LineLayer(key = "foot", d = "M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bar", d = "M3.25 7V3H20.75V7", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 3L12 21", part = "#1"),
+                        LineLayer(key = "foot", d = "M8.5 21L15.5 21", part = "#2"),
                     ),
                 ),
             ),

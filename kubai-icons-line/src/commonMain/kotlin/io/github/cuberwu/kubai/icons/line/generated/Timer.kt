@@ -24,47 +24,47 @@ val Timer: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M15.909 3.617A9.25 9.25 0 1 1 8.091 3.617", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 2.75L12 5.75", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L7.934 7.934", part = "#2", lit = true),
+                        LineLayer(key = "dial", d = "M16.332 2.71A10.25 10.25 0 1 1 7.668 2.71", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2L12 5.5", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L7.227 7.227", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M15.909 3.617A9.25 9.25 0 1 1 8.091 3.617", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 2.75L12 5.75", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L7.934 7.934", part = "#2"),
+                        LineLayer(key = "dial", d = "M16.332 2.71A10.25 10.25 0 1 1 7.668 2.71", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2L12 5.5", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L7.227 7.227", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z"),
+                        LineTintFill(key = "dial", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M15.804 3.843A9 9 0 1 1 8.196 3.843", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 3L12 5.5", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L8.464 8.464", part = "#2", lit = true),
+                        LineLayer(key = "dial", d = "M16.226 2.937A10 10 0 1 1 7.774 2.937", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2.25L12 5.25", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L7.757 7.757", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M15.804 3.843A9 9 0 1 1 8.196 3.843", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 3L12 5.5", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L8.464 8.464", part = "#2"),
+                        LineLayer(key = "dial", d = "M16.226 2.937A10 10 0 1 1 7.774 2.937", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2.25L12 5.25", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L7.757 7.757", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z"),
+                        LineTintFill(key = "dial", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M15.698 4.07A8.75 8.75 0 1 1 8.302 4.07", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 3.25L12 5.25", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L8.995 8.995", part = "#2", lit = true),
+                        LineLayer(key = "dial", d = "M16.121 3.163A9.75 9.75 0 1 1 7.879 3.163", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2.5L12 5", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L8.111 8.111", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M15.698 4.07A8.75 8.75 0 1 1 8.302 4.07", part = "#0"),
-                        LineLayer(key = "tick", d = "M12 3.25L12 5.25", part = "#1"),
-                        LineLayer(key = "hand", d = "M12 12L8.995 8.995", part = "#2"),
+                        LineLayer(key = "dial", d = "M16.121 3.163A9.75 9.75 0 1 1 7.879 3.163", part = "#0"),
+                        LineLayer(key = "tick", d = "M12 2.5L12 5", part = "#1"),
+                        LineLayer(key = "hand", d = "M12 12L8.111 8.111", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z"),
+                        LineTintFill(key = "dial", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z"),
                     ),
                 ),
             ),

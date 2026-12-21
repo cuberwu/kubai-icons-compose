@@ -26,6 +26,38 @@ val GitFork: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
+                        LineLayer(key = "stem", d = "M12 16L12 13", part = "graph", lit = true, clip = listOf(LineClip(key = "n3", kind = LineClipKind.OUT))),
+                        LineLayer(key = "fork", d = "M6 10V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V10", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
+                        LineLayer(key = "n1", d = "M3 7A3 3 0 1 1 9 7A3 3 0 1 1 3 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M15 7A3 3 0 1 1 21 7A3 3 0 1 1 15 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M9 19A3 3 0 1 1 15 19A3 3 0 1 1 9 19Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "stem", d = "M12 16L12 13", part = "graph"),
+                        LineLayer(key = "fork", d = "M6 10V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V10", part = "graph"),
+                        LineLayer(key = "n1", d = "M3 7A3 3 0 1 1 9 7A3 3 0 1 1 3 7Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M15 7A3 3 0 1 1 21 7A3 3 0 1 1 15 7Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M9 19A3 3 0 1 1 15 19A3 3 0 1 1 9 19Z", k = LineLayerKind.SHELL, part = "graph"),
+                    ),
+                ),
+                w20 = LineSnapshot(
+                    o = listOf(
+                        LineLayer(key = "stem", d = "M12 16.25L12 13", part = "graph", lit = true, clip = listOf(LineClip(key = "n3", kind = LineClipKind.OUT))),
+                        LineLayer(key = "fork", d = "M6 9.75V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9.75", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
+                        LineLayer(key = "n1", d = "M3.25 7A2.75 2.75 0 1 1 8.75 7A2.75 2.75 0 1 1 3.25 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M15.25 7A2.75 2.75 0 1 1 20.75 7A2.75 2.75 0 1 1 15.25 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M9.25 19A2.75 2.75 0 1 1 14.75 19A2.75 2.75 0 1 1 9.25 19Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "stem", d = "M12 16.25L12 13", part = "graph"),
+                        LineLayer(key = "fork", d = "M6 9.75V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9.75", part = "graph"),
+                        LineLayer(key = "n1", d = "M3.25 7A2.75 2.75 0 1 1 8.75 7A2.75 2.75 0 1 1 3.25 7Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M15.25 7A2.75 2.75 0 1 1 20.75 7A2.75 2.75 0 1 1 15.25 7Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M9.25 19A2.75 2.75 0 1 1 14.75 19A2.75 2.75 0 1 1 9.25 19Z", k = LineLayerKind.SHELL, part = "graph"),
+                    ),
+                ),
+                w25 = LineSnapshot(
+                    o = listOf(
                         LineLayer(key = "stem", d = "M12 16.5L12 13", part = "graph", lit = true, clip = listOf(LineClip(key = "n3", kind = LineClipKind.OUT))),
                         LineLayer(key = "fork", d = "M6 9.5V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9.5", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
                         LineLayer(key = "n1", d = "M3.5 7A2.5 2.5 0 1 1 8.5 7A2.5 2.5 0 1 1 3.5 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
@@ -38,38 +70,6 @@ val GitFork: KubaiIconData
                         LineLayer(key = "n1", d = "M3.5 7A2.5 2.5 0 1 1 8.5 7A2.5 2.5 0 1 1 3.5 7Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n2", d = "M15.5 7A2.5 2.5 0 1 1 20.5 7A2.5 2.5 0 1 1 15.5 7Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n3", d = "M9.5 19A2.5 2.5 0 1 1 14.5 19A2.5 2.5 0 1 1 9.5 19Z", k = LineLayerKind.SHELL, part = "graph"),
-                    ),
-                ),
-                w20 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "stem", d = "M12 16.75L12 13", part = "graph", lit = true, clip = listOf(LineClip(key = "n3", kind = LineClipKind.OUT))),
-                        LineLayer(key = "fork", d = "M6 9.25V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9.25", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
-                        LineLayer(key = "n1", d = "M3.75 7A2.25 2.25 0 1 1 8.25 7A2.25 2.25 0 1 1 3.75 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M15.75 7A2.25 2.25 0 1 1 20.25 7A2.25 2.25 0 1 1 15.75 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M9.75 19A2.25 2.25 0 1 1 14.25 19A2.25 2.25 0 1 1 9.75 19Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "stem", d = "M12 16.75L12 13", part = "graph"),
-                        LineLayer(key = "fork", d = "M6 9.25V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9.25", part = "graph"),
-                        LineLayer(key = "n1", d = "M3.75 7A2.25 2.25 0 1 1 8.25 7A2.25 2.25 0 1 1 3.75 7Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M15.75 7A2.25 2.25 0 1 1 20.25 7A2.25 2.25 0 1 1 15.75 7Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M9.75 19A2.25 2.25 0 1 1 14.25 19A2.25 2.25 0 1 1 9.75 19Z", k = LineLayerKind.SHELL, part = "graph"),
-                    ),
-                ),
-                w25 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "stem", d = "M12 17L12 13", part = "graph", lit = true, clip = listOf(LineClip(key = "n3", kind = LineClipKind.OUT))),
-                        LineLayer(key = "fork", d = "M6 9V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
-                        LineLayer(key = "n1", d = "M4 7A2 2 0 1 1 8 7A2 2 0 1 1 4 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M16 7A2 2 0 1 1 20 7A2 2 0 1 1 16 7Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "stem", d = "M12 17L12 13", part = "graph"),
-                        LineLayer(key = "fork", d = "M6 9V10A3 3 0 0 0 9 13H15A3 3 0 0 0 18 10V9", part = "graph"),
-                        LineLayer(key = "n1", d = "M4 7A2 2 0 1 1 8 7A2 2 0 1 1 4 7Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M16 7A2 2 0 1 1 20 7A2 2 0 1 1 16 7Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SHELL, part = "graph"),
                     ),
                 ),
             ),

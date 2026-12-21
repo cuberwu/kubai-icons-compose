@@ -23,37 +23,37 @@ val Ear: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1", lit = true),
+                        LineLayer(key = "outer", d = "M5.5 9A7.25 7.25 0 1 1 20 9C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9A3 3 0 0 0 10 9V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
+                        LineLayer(key = "outer", d = "M5.5 9A7.25 7.25 0 1 1 20 9C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9A3 3 0 0 0 10 9V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1", lit = true),
+                        LineLayer(key = "outer", d = "M5.5 9.25A7.25 7.25 0 1 1 20 9.25C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.25A3 3 0 0 0 10 9.25V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
+                        LineLayer(key = "outer", d = "M5.5 9.25A7.25 7.25 0 1 1 20 9.25C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.25A3 3 0 0 0 10 9.25V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1", lit = true),
+                        LineLayer(key = "outer", d = "M5.5 9.5A7.25 7.25 0 1 1 20 9.5C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.5A3 3 0 0 0 10 9.5V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
+                        LineLayer(key = "outer", d = "M5.5 9.5A7.25 7.25 0 1 1 20 9.5C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.5A3 3 0 0 0 10 9.5V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 20f, ms = 360f, r = listOf(-8f, 2f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, ms = 360f, r = listOf(-7f, 2f)),
             ),
         ),
     ).also { _ear = it }

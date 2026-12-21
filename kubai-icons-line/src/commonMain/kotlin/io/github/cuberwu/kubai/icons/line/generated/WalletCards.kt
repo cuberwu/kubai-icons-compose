@@ -26,38 +26,38 @@ val WalletCards: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3.75 8.7C3.75 6.657 3.75 5.361 4.555 4.555C5.361 3.75 6.657 3.75 8.7 3.75L15.3 3.75C17.343 3.75 18.639 3.75 19.445 4.555C20.25 5.361 20.25 6.657 20.25 8.7L20.25 15.3C20.25 17.343 20.25 18.639 19.445 19.445C18.639 20.25 17.343 20.25 15.3 20.25L8.7 20.25C6.657 20.25 5.361 20.25 4.555 19.445C3.75 18.639 3.75 17.343 3.75 15.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "card", d = "M3.75 8L20.25 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "pocket", d = "M3.75 13H8.5C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13H20.25", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M2.75 9.5C2.75 6.714 2.75 4.947 3.848 3.848C4.947 2.75 6.714 2.75 9.5 2.75L14.5 2.75C17.286 2.75 19.053 2.75 20.152 3.848C21.25 4.947 21.25 6.714 21.25 9.5L21.25 14.5C21.25 17.286 21.25 19.053 20.152 20.152C19.053 21.25 17.286 21.25 14.5 21.25L9.5 21.25C6.714 21.25 4.947 21.25 3.848 20.152C2.75 19.053 2.75 17.286 2.75 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "card", d = "M2.75 8L21.25 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M2.75 13H8C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13H21.25", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3.75 8.7C3.75 6.657 3.75 5.361 4.555 4.555C5.361 3.75 6.657 3.75 8.7 3.75L15.3 3.75C17.343 3.75 18.639 3.75 19.445 4.555C20.25 5.361 20.25 6.657 20.25 8.7L20.25 15.3C20.25 17.343 20.25 18.639 19.445 19.445C18.639 20.25 17.343 20.25 15.3 20.25L8.7 20.25C6.657 20.25 5.361 20.25 4.555 19.445C3.75 18.639 3.75 17.343 3.75 15.3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "card", d = "M2.25 8L21.75 8", part = "#1", on = "body"),
-                        LineLayer(key = "pocket", d = "M2.25 13L8.5 13C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13L21.75 13", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M2.75 9.5C2.75 6.714 2.75 4.947 3.848 3.848C4.947 2.75 6.714 2.75 9.5 2.75L14.5 2.75C17.286 2.75 19.053 2.75 20.152 3.848C21.25 4.947 21.25 6.714 21.25 9.5L21.25 14.5C21.25 17.286 21.25 19.053 20.152 20.152C19.053 21.25 17.286 21.25 14.5 21.25L9.5 21.25C6.714 21.25 4.947 21.25 3.848 20.152C2.75 19.053 2.75 17.286 2.75 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "card", d = "M1.25 8L22.75 8", part = "#1", on = "body"),
+                        LineLayer(key = "pocket", d = "M1.25 13L8 13C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13L22.75 13", part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 15.5C20 17.357 20 18.536 19.268 19.268C18.536 20 17.357 20 15.5 20L8.5 20C6.643 20 5.464 20 4.732 19.268C4 18.536 4 17.357 4 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "card", d = "M4 8L20 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "pocket", d = "M4 13H8.5C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13H20", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M3 9.3C3 6.7 3 5.05 4.025 4.025C5.05 3 6.7 3 9.3 3L14.7 3C17.3 3 18.95 3 19.975 4.025C21 5.05 21 6.7 21 9.3L21 14.7C21 17.3 21 18.95 19.975 19.975C18.95 21 17.3 21 14.7 21L9.3 21C6.7 21 5.05 21 4.025 19.975C3 18.95 3 17.3 3 14.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "card", d = "M3 8L21 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M3 13H8C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13H21", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 15.5C20 17.357 20 18.536 19.268 19.268C18.536 20 17.357 20 15.5 20L8.5 20C6.643 20 5.464 20 4.732 19.268C4 18.536 4 17.357 4 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "card", d = "M2 8L22 8", part = "#1", on = "body"),
-                        LineLayer(key = "pocket", d = "M2 13L8.5 13C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13L22 13", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M3 9.3C3 6.7 3 5.05 4.025 4.025C5.05 3 6.7 3 9.3 3L14.7 3C17.3 3 18.95 3 19.975 4.025C21 5.05 21 6.7 21 9.3L21 14.7C21 17.3 21 18.95 19.975 19.975C18.95 21 17.3 21 14.7 21L9.3 21C6.7 21 5.05 21 4.025 19.975C3 18.95 3 17.3 3 14.7Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "card", d = "M1 8L23 8", part = "#1", on = "body"),
+                        LineLayer(key = "pocket", d = "M1 13L8 13C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13L23 13", part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M4.25 8.3C4.25 6.628 4.25 5.568 4.909 4.909C5.568 4.25 6.628 4.25 8.3 4.25L15.7 4.25C17.372 4.25 18.432 4.25 19.091 4.909C19.75 5.568 19.75 6.628 19.75 8.3L19.75 15.7C19.75 17.372 19.75 18.432 19.091 19.091C18.432 19.75 17.372 19.75 15.7 19.75L8.3 19.75C6.628 19.75 5.568 19.75 4.909 19.091C4.25 18.432 4.25 17.372 4.25 15.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "card", d = "M4.25 8L19.75 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "pocket", d = "M4.25 13H8.5C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13H19.75", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M3.25 9.1C3.25 6.685 3.25 5.154 4.202 4.202C5.154 3.25 6.685 3.25 9.1 3.25L14.9 3.25C17.315 3.25 18.846 3.25 19.798 4.202C20.75 5.154 20.75 6.685 20.75 9.1L20.75 14.9C20.75 17.315 20.75 18.846 19.798 19.798C18.846 20.75 17.315 20.75 14.9 20.75L9.1 20.75C6.685 20.75 5.154 20.75 4.202 19.798C3.25 18.846 3.25 17.315 3.25 14.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "card", d = "M3.25 8L20.75 8", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "pocket", d = "M3.25 13H8C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13H20.75", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M4.25 8.3C4.25 6.628 4.25 5.568 4.909 4.909C5.568 4.25 6.628 4.25 8.3 4.25L15.7 4.25C17.372 4.25 18.432 4.25 19.091 4.909C19.75 5.568 19.75 6.628 19.75 8.3L19.75 15.7C19.75 17.372 19.75 18.432 19.091 19.091C18.432 19.75 17.372 19.75 15.7 19.75L8.3 19.75C6.628 19.75 5.568 19.75 4.909 19.091C4.25 18.432 4.25 17.372 4.25 15.7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "card", d = "M1.75 8L22.25 8", part = "#1", on = "body"),
-                        LineLayer(key = "pocket", d = "M1.75 13L8.5 13C10 13 10.5 15 12 15C13.5 15 14 13 15.5 13L22.25 13", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M3.25 9.1C3.25 6.685 3.25 5.154 4.202 4.202C5.154 3.25 6.685 3.25 9.1 3.25L14.9 3.25C17.315 3.25 18.846 3.25 19.798 4.202C20.75 5.154 20.75 6.685 20.75 9.1L20.75 14.9C20.75 17.315 20.75 18.846 19.798 19.798C18.846 20.75 17.315 20.75 14.9 20.75L9.1 20.75C6.685 20.75 5.154 20.75 4.202 19.798C3.25 18.846 3.25 17.315 3.25 14.9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "card", d = "M0.75 8L23.25 8", part = "#1", on = "body"),
+                        LineLayer(key = "pocket", d = "M0.75 13L8 13C9.75 13 10.25 15.5 12 15.5C13.75 15.5 14.25 13 16 13L23.25 13", part = "#2", on = "body"),
                     ),
                 ),
             ),

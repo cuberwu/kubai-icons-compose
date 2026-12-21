@@ -24,6 +24,42 @@ val GitPullRequestDraft: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
+                        LineLayer(key = "main", d = "M7 9L7 15", part = "graph"),
+                        LineLayer(key = "n1", d = "M4 6A3 3 0 1 1 10 6A3 3 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M4 18A3 3 0 1 1 10 18A3 3 0 1 1 4 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M16 18A3 3 0 1 1 22 18A3 3 0 1 1 16 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", lit = true, vc = 0),
+                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", lit = true, vc = 1),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "main", d = "M7 9L7 15", part = "graph"),
+                        LineLayer(key = "n1", d = "M4 6A3 3 0 1 1 10 6A3 3 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M4 18A3 3 0 1 1 10 18A3 3 0 1 1 4 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M16 18A3 3 0 1 1 22 18A3 3 0 1 1 16 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", vc = 0),
+                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", vc = 1),
+                    ),
+                ),
+                w20 = LineSnapshot(
+                    o = listOf(
+                        LineLayer(key = "main", d = "M7 8.75L7 15.25", part = "graph"),
+                        LineLayer(key = "n1", d = "M4.25 6A2.75 2.75 0 1 1 9.75 6A2.75 2.75 0 1 1 4.25 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M4.25 18A2.75 2.75 0 1 1 9.75 18A2.75 2.75 0 1 1 4.25 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M16.25 18A2.75 2.75 0 1 1 21.75 18A2.75 2.75 0 1 1 16.25 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", lit = true, vc = 0),
+                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", lit = true, vc = 1),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "main", d = "M7 8.75L7 15.25", part = "graph"),
+                        LineLayer(key = "n1", d = "M4.25 6A2.75 2.75 0 1 1 9.75 6A2.75 2.75 0 1 1 4.25 6Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M4.25 18A2.75 2.75 0 1 1 9.75 18A2.75 2.75 0 1 1 4.25 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M16.25 18A2.75 2.75 0 1 1 21.75 18A2.75 2.75 0 1 1 16.25 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", vc = 0),
+                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", vc = 1),
+                    ),
+                ),
+                w25 = LineSnapshot(
+                    o = listOf(
                         LineLayer(key = "main", d = "M7 8.5L7 15.5", part = "graph"),
                         LineLayer(key = "n1", d = "M4.5 6A2.5 2.5 0 1 1 9.5 6A2.5 2.5 0 1 1 4.5 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
                         LineLayer(key = "n2", d = "M4.5 18A2.5 2.5 0 1 1 9.5 18A2.5 2.5 0 1 1 4.5 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
@@ -36,42 +72,6 @@ val GitPullRequestDraft: KubaiIconData
                         LineLayer(key = "n1", d = "M4.5 6A2.5 2.5 0 1 1 9.5 6A2.5 2.5 0 1 1 4.5 6Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n2", d = "M4.5 18A2.5 2.5 0 1 1 9.5 18A2.5 2.5 0 1 1 4.5 18Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n3", d = "M16.5 18A2.5 2.5 0 1 1 21.5 18A2.5 2.5 0 1 1 16.5 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", vc = 0),
-                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", vc = 1),
-                    ),
-                ),
-                w20 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "main", d = "M7 8.25L7 15.75", part = "graph"),
-                        LineLayer(key = "n1", d = "M4.75 6A2.25 2.25 0 1 1 9.25 6A2.25 2.25 0 1 1 4.75 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M4.75 18A2.25 2.25 0 1 1 9.25 18A2.25 2.25 0 1 1 4.75 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M16.75 18A2.25 2.25 0 1 1 21.25 18A2.25 2.25 0 1 1 16.75 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", lit = true, vc = 0),
-                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", lit = true, vc = 1),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "main", d = "M7 8.25L7 15.75", part = "graph"),
-                        LineLayer(key = "n1", d = "M4.75 6A2.25 2.25 0 1 1 9.25 6A2.25 2.25 0 1 1 4.75 6Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M4.75 18A2.25 2.25 0 1 1 9.25 18A2.25 2.25 0 1 1 4.75 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M16.75 18A2.25 2.25 0 1 1 21.25 18A2.25 2.25 0 1 1 16.75 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", vc = 0),
-                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", vc = 1),
-                    ),
-                ),
-                w25 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "main", d = "M7 8L7 16", part = "graph"),
-                        LineLayer(key = "n1", d = "M5 6A2 2 0 1 1 9 6A2 2 0 1 1 5 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M5 18A2 2 0 1 1 9 18A2 2 0 1 1 5 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M17 18A2 2 0 1 1 21 18A2 2 0 1 1 17 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", lit = true, vc = 0),
-                        LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", lit = true, vc = 1),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "main", d = "M7 8L7 16", part = "graph"),
-                        LineLayer(key = "n1", d = "M5 6A2 2 0 1 1 9 6A2 2 0 1 1 5 6Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M5 18A2 2 0 1 1 9 18A2 2 0 1 1 5 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M17 18A2 2 0 1 1 21 18A2 2 0 1 1 17 18Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "d1", d = "M19 10.5L19 11.5", part = "#4", vc = 0),
                         LineLayer(key = "d2", d = "M19 5.5L19 6.5", part = "#5", vc = 1),
                     ),

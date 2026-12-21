@@ -25,52 +25,52 @@ val Sofa: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M5 9V7A2 2 0 0 1 7 5H17A2 2 0 0 1 19 7V9", part = "#0"),
-                        LineLayer(key = "legs", d = "M5 17.75L5 19.25M19 17.75L19 19.25", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "back", d = "M3.75 9V6.5A2.5 2.5 0 0 1 6.25 4H17.75A2.5 2.5 0 0 1 20.25 6.5V9", part = "#0"),
+                        LineLayer(key = "legs", d = "M3.75 18.75L3.75 20.25M20.25 18.75L20.25 20.25", part = "#1"),
+                        LineLayer(key = "seat", d = "M1.75 17V11A2 2 0 0 1 5.75 11V13H18.25V11A2 2 0 0 1 22.25 11V17A1 1 0 0 1 21.25 18H2.75A1 1 0 0 1 1.75 17Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "legs", d = "M5 17.75L5 19.25M19 17.75L19 19.25", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "back", d = "M3.75 8.5C3.75 6.643 3.75 5.464 4.482 4.732C5.214 4 6.393 4 8.25 4L15.75 4C17.607 4 18.786 4 19.518 4.732C20.25 5.464 20.25 6.643 20.25 8.5L20.25 13L3.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "legs", d = "M3.75 18.75L3.75 20.25M20.25 18.75L20.25 20.25", part = "#1"),
+                        LineLayer(key = "seat", d = "M1.75 17V11A2 2 0 0 1 5.75 11V13H18.25V11A2 2 0 0 1 22.25 11V17A1 1 0 0 1 21.25 18H2.75A1 1 0 0 1 1.75 17Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z"),
+                        LineTintFill(key = "back", d = "M3.75 8.5C3.75 6.643 3.75 5.464 4.482 4.732C5.214 4 6.393 4 8.25 4L15.75 4C17.607 4 18.786 4 19.518 4.732C20.25 5.464 20.25 6.643 20.25 8.5L20.25 13L3.75 13Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M5 9V7A2 2 0 0 1 7 5H17A2 2 0 0 1 19 7V9", part = "#0"),
-                        LineLayer(key = "legs", d = "M5 18L5 19M19 18L19 19", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "back", d = "M4 9V6.5A2.5 2.5 0 0 1 6.5 4H17.5A2.5 2.5 0 0 1 20 6.5V9", part = "#0"),
+                        LineLayer(key = "legs", d = "M4 19L4 20M20 19L20 20", part = "#1"),
+                        LineLayer(key = "seat", d = "M2 17V11A2 2 0 0 1 6 11V13H18V11A2 2 0 0 1 22 11V17A1 1 0 0 1 21 18H3A1 1 0 0 1 2 17Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "legs", d = "M5 18L5 19M19 18L19 19", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "back", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 13L4 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "legs", d = "M4 19L4 20M20 19L20 20", part = "#1"),
+                        LineLayer(key = "seat", d = "M2 17V11A2 2 0 0 1 6 11V13H18V11A2 2 0 0 1 22 11V17A1 1 0 0 1 21 18H3A1 1 0 0 1 2 17Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z"),
+                        LineTintFill(key = "back", d = "M4 8.5C4 6.643 4 5.464 4.732 4.732C5.464 4 6.643 4 8.5 4L15.5 4C17.357 4 18.536 4 19.268 4.732C20 5.464 20 6.643 20 8.5L20 13L4 13Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M5 9V7A2 2 0 0 1 7 5H17A2 2 0 0 1 19 7V9", part = "#0"),
-                        LineLayer(key = "legs", d = "M5 18.25L5 18.75M19 18.25L19 18.75", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "back", d = "M4.25 9V6.5A2.5 2.5 0 0 1 6.75 4H17.25A2.5 2.5 0 0 1 19.75 6.5V9", part = "#0"),
+                        LineLayer(key = "legs", d = "M4.25 19.25L4.25 19.75M19.75 19.25L19.75 19.75", part = "#1"),
+                        LineLayer(key = "seat", d = "M2.25 17V11A2 2 0 0 1 6.25 11V13H17.75V11A2 2 0 0 1 21.75 11V17A1 1 0 0 1 20.75 18H3.25A1 1 0 0 1 2.25 17Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "legs", d = "M5 18.25L5 18.75M19 18.25L19 18.75", part = "#1"),
-                        LineLayer(key = "seat", d = "M3 16V11A2 2 0 0 1 7 11V13H17V11A2 2 0 0 1 21 11V16A1 1 0 0 1 20 17H4A1 1 0 0 1 3 16Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "back", d = "M4.25 8.5C4.25 6.643 4.25 5.464 4.982 4.732C5.714 4 6.893 4 8.75 4L15.25 4C17.107 4 18.286 4 19.018 4.732C19.75 5.464 19.75 6.643 19.75 8.5L19.75 13L4.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "legs", d = "M4.25 19.25L4.25 19.75M19.75 19.25L19.75 19.75", part = "#1"),
+                        LineLayer(key = "seat", d = "M2.25 17V11A2 2 0 0 1 6.25 11V13H17.75V11A2 2 0 0 1 21.75 11V17A1 1 0 0 1 20.75 18H3.25A1 1 0 0 1 2.25 17Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                     x = listOf(
-                        LineTintFill(key = "back", d = "M5 8.6C5 7.114 5 6.172 5.586 5.586C6.172 5 7.114 5 8.6 5L15.4 5C16.886 5 17.828 5 18.414 5.586C19 6.172 19 7.114 19 8.6L19 13L5 13Z"),
+                        LineTintFill(key = "back", d = "M4.25 8.5C4.25 6.643 4.25 5.464 4.982 4.732C5.714 4 6.893 4 8.75 4L15.25 4C17.107 4 18.286 4 19.018 4.732C19.75 5.464 19.75 6.643 19.75 8.5L19.75 13L4.25 13Z"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 20f, sy = listOf(0.9f, 1.03f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, sy = listOf(0.9f, 1.03f)),
             ),
         ),
     ).also { _sofa = it }

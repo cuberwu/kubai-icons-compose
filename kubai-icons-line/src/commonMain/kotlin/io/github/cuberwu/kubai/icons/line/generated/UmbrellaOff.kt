@@ -25,44 +25,44 @@ val UmbrellaOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M3.75 13A8.25 8.25 0 0 1 20.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13L12 19.25A2 2 0 0 1 8 19.25", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
+                        LineLayer(key = "canopy", d = "M2.75 13A9.25 9.25 0 0 1 21.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13L12 20A2.25 2.25 0 0 1 7.5 20", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.03 3.03L20.97 20.97", part = "slash", cut = LineCut(d = "M3.03 1.97L22.03 20.97", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M3.75 13A8.25 8.25 0 0 1 20.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V19.25A2 2 0 0 1 8 19.25", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
+                        LineLayer(key = "canopy", d = "M2.75 13A9.25 9.25 0 0 1 21.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V20A2.25 2.25 0 0 1 7.5 20", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.03 3.03L20.97 20.97", part = "slash", cut = LineCut(d = "M3.03 1.97L22.03 20.97", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M4 13A8 8 0 0 1 20 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13L12 19A2 2 0 0 1 8 19", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
+                        LineLayer(key = "canopy", d = "M3 13A9 9 0 0 1 21 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13L12 19.75A2.25 2.25 0 0 1 7.5 19.75", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.207 3.207L20.793 20.793", part = "slash", cut = LineCut(d = "M3.119 1.881L22.119 20.881", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M4 13A8 8 0 0 1 20 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V19A2 2 0 0 1 8 19", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
+                        LineLayer(key = "canopy", d = "M3 13A9 9 0 0 1 21 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V19.75A2.25 2.25 0 0 1 7.5 19.75", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.207 3.207L20.793 20.793", part = "slash", cut = LineCut(d = "M3.119 1.881L22.119 20.881", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M4.25 13A7.75 7.75 0 0 1 19.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13L12 18.75A2 2 0 0 1 8 18.75", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
+                        LineLayer(key = "canopy", d = "M3.25 13A8.75 8.75 0 0 1 20.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13L12 19.5A2.25 2.25 0 0 1 7.5 19.5", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.384 3.384L20.616 20.616", part = "slash", cut = LineCut(d = "M3.207 1.793L22.207 20.793", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M4.25 13A7.75 7.75 0 0 1 19.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V18.75A2 2 0 0 1 8 18.75", part = "#1"),
-                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
+                        LineLayer(key = "canopy", d = "M3.25 13A8.75 8.75 0 0 1 20.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V19.5A2.25 2.25 0 0 1 7.5 19.5", part = "#1"),
+                        LineLayer(key = "slash", d = "M3.384 3.384L20.616 20.616", part = "slash", cut = LineCut(d = "M3.207 1.793L22.207 20.793", w = 4.5f)),
                     ),
                 ),
             ),
             fx = listOf(
                 LineFx(t = LineFxType.DRAW, on = listOf(listOf("slash"))),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("canopy")), ox = 12f, oy = 4f, ms = 260f, sx = listOf(0.55f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("canopy")), ox = 12f, oy = 3f, ms = 260f, sx = listOf(0.55f)),
             ),
         ),
     ).also { _umbrellaOff = it }

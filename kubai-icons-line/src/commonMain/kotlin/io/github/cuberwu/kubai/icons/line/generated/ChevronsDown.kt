@@ -23,32 +23,32 @@ val ChevronsDown: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "c1", d = "M6 6.5L12 12.5L18 6.5", part = "#0"),
-                        LineLayer(key = "c2", d = "M6 12.5L12 18.5L18 12.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M4 5L12 13L20 5", part = "#0"),
+                        LineLayer(key = "c2", d = "M4 11L12 19L20 11", part = "#1"),
                     ),
                 ),
             ),

@@ -26,37 +26,37 @@ val IceCream: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cone", d = "M7 12L17 12L13.649 19.66C12.968 21.216 12.654 21.935 12 21.935C11.346 21.935 11.032 21.216 10.351 19.66Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "scoop", kind = LineClipKind.OUT))),
-                        LineLayer(key = "scoop", d = "M4.75 10.6A7.25 7.25 0 0 1 19.25 10.6A2.697 2.697 0 0 1 14.417 10.6A2.697 2.697 0 0 1 9.583 10.6A2.697 2.697 0 0 1 4.75 10.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "cone", d = "M6.25 12L17.75 12L13.606 20.18C12.943 21.489 12.614 22.137 12 22.137C11.386 22.137 11.057 21.489 10.394 20.18Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "scoop", d = "M3.55 10.8A8.45 8.45 0 0 1 20.45 10.8A3.279 3.279 0 0 1 14.817 10.8A3.279 3.279 0 0 1 9.183 10.8A3.279 3.279 0 0 1 3.55 10.8Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cone", d = "M7.5 12L16.5 12L13.675 19.176C12.984 20.932 12.681 21.7 12 21.7C11.319 21.7 11.016 20.932 10.325 19.176Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "scoop", d = "M4.75 10.6A7.25 7.25 0 0 1 19.25 10.6A2.697 2.697 0 0 1 14.417 10.6A2.697 2.697 0 0 1 9.583 10.6A2.697 2.697 0 0 1 4.75 10.6Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "cone", d = "M7 12L17 12L13.647 19.611C12.967 21.154 12.652 21.869 12 21.869C11.348 21.869 11.033 21.154 10.353 19.611Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "scoop", d = "M3.55 10.8A8.45 8.45 0 0 1 20.45 10.8A3.279 3.279 0 0 1 14.817 10.8A3.279 3.279 0 0 1 9.183 10.8A3.279 3.279 0 0 1 3.55 10.8Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cone", d = "M7 12L17 12L13.643 19.506C12.965 21.022 12.648 21.731 12 21.731C11.352 21.731 11.035 21.022 10.357 19.506Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "scoop", kind = LineClipKind.OUT))),
-                        LineLayer(key = "scoop", d = "M5 10.6A7 7 0 0 1 19 10.6A2.565 2.565 0 0 1 14.333 10.6A2.565 2.565 0 0 1 9.667 10.6A2.565 2.565 0 0 1 5 10.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "cone", d = "M6.25 12L17.75 12L13.598 20.015C12.939 21.288 12.608 21.926 12 21.926C11.392 21.926 11.061 21.288 10.402 20.015Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "scoop", kind = LineClipKind.OUT))),
+                        LineLayer(key = "scoop", d = "M3.8 10.8A8.2 8.2 0 0 1 20.2 10.8A3.135 3.135 0 0 1 14.733 10.8A3.135 3.135 0 0 1 9.267 10.8A3.135 3.135 0 0 1 3.8 10.8Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cone", d = "M7.5 12L16.5 12L13.67 19.031C12.981 20.744 12.675 21.502 12 21.502C11.325 21.502 11.019 20.744 10.33 19.031Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "scoop", d = "M5 10.6A7 7 0 0 1 19 10.6A2.565 2.565 0 0 1 14.333 10.6A2.565 2.565 0 0 1 9.667 10.6A2.565 2.565 0 0 1 5 10.6Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "cone", d = "M7 12L17 12L13.641 19.457C12.964 20.961 12.646 21.665 12 21.665C11.354 21.665 11.036 20.961 10.359 19.457Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "scoop", d = "M3.8 10.8A8.2 8.2 0 0 1 20.2 10.8A3.135 3.135 0 0 1 14.733 10.8A3.135 3.135 0 0 1 9.267 10.8A3.135 3.135 0 0 1 3.8 10.8Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cone", d = "M7 12L17 12L13.637 19.352C12.961 20.829 12.642 21.526 12 21.526C11.358 21.526 11.039 20.829 10.363 19.352Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "scoop", kind = LineClipKind.OUT))),
-                        LineLayer(key = "scoop", d = "M5.25 10.6A6.75 6.75 0 0 1 18.75 10.6A2.438 2.438 0 0 1 14.25 10.6A2.438 2.438 0 0 1 9.75 10.6A2.438 2.438 0 0 1 5.25 10.6Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "cone", d = "M6.25 12L17.75 12L13.59 19.849C12.934 21.088 12.602 21.714 12 21.714C11.398 21.714 11.066 21.088 10.41 19.849Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "scoop", kind = LineClipKind.OUT))),
+                        LineLayer(key = "scoop", d = "M4.05 10.8A7.95 7.95 0 0 1 19.95 10.8A2.995 2.995 0 0 1 14.65 10.8A2.995 2.995 0 0 1 9.35 10.8A2.995 2.995 0 0 1 4.05 10.8Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cone", d = "M7.5 12L16.5 12L13.664 18.887C12.977 20.556 12.67 21.303 12 21.303C11.33 21.303 11.023 20.556 10.336 18.887Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "scoop", d = "M5.25 10.6A6.75 6.75 0 0 1 18.75 10.6A2.438 2.438 0 0 1 14.25 10.6A2.438 2.438 0 0 1 9.75 10.6A2.438 2.438 0 0 1 5.25 10.6Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "cone", d = "M7 12L17 12L13.635 19.303C12.96 20.767 12.64 21.461 12 21.461C11.36 21.461 11.04 20.767 10.365 19.303Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "scoop", d = "M4.05 10.8A7.95 7.95 0 0 1 19.95 10.8A2.995 2.995 0 0 1 14.65 10.8A2.995 2.995 0 0 1 9.35 10.8A2.995 2.995 0 0 1 4.05 10.8Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("scoop")), ox = 12f, oy = 11.6f, deg = 8f, hz = 2.6f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("scoop")), ox = 12f, oy = 11.8f, deg = 8f, hz = 2.6f),
             ),
         ),
     ).also { _iceCream = it }

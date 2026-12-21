@@ -23,38 +23,38 @@ val WholeWord: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "a", d = "M4.75 10.5A2.75 2.75 0 1 1 10.25 10.5A2.75 2.75 0 1 1 4.75 10.5ZM10.25 7.75L10.25 13.25", part = "#0"),
-                        LineLayer(key = "b", d = "M13.75 10.5A2.75 2.75 0 1 1 19.25 10.5A2.75 2.75 0 1 1 13.75 10.5ZM14 3.75L14 13.25", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2", lit = true),
+                        LineLayer(key = "a", d = "M3.75 10A3.25 3.25 0 1 1 10.25 10A3.25 3.25 0 1 1 3.75 10ZM10.25 6.75L10.25 13.25", part = "#0"),
+                        LineLayer(key = "b", d = "M13.75 10A3.25 3.25 0 1 1 20.25 10A3.25 3.25 0 1 1 13.75 10ZM13.75 2.75L13.75 13.25", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "a", d = "M4.75 10.5A2.75 2.75 0 1 1 10.25 10.5A2.75 2.75 0 1 1 4.75 10.5ZM10.25 7.75L10.25 13.25", part = "#0"),
-                        LineLayer(key = "b", d = "M13.75 10.5A2.75 2.75 0 1 1 19.25 10.5A2.75 2.75 0 1 1 13.75 10.5ZM14 3.75L14 13.25", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2"),
+                        LineLayer(key = "a", d = "M3.75 10A3.25 3.25 0 1 1 10.25 10A3.25 3.25 0 1 1 3.75 10ZM10.25 6.75L10.25 13.25", part = "#0"),
+                        LineLayer(key = "b", d = "M13.75 10A3.25 3.25 0 1 1 20.25 10A3.25 3.25 0 1 1 13.75 10ZM13.75 2.75L13.75 13.25", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "a", d = "M5 10.5A2.5 2.5 0 1 1 10 10.5A2.5 2.5 0 1 1 5 10.5ZM10 8L10 13", part = "#0"),
-                        LineLayer(key = "b", d = "M14 10.5A2.5 2.5 0 1 1 19 10.5A2.5 2.5 0 1 1 14 10.5ZM14 4L14 13", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2", lit = true),
+                        LineLayer(key = "a", d = "M4 10A3 3 0 1 1 10 10A3 3 0 1 1 4 10ZM10 7L10 13", part = "#0"),
+                        LineLayer(key = "b", d = "M14 10A3 3 0 1 1 20 10A3 3 0 1 1 14 10ZM14 3L14 13", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "a", d = "M5 10.5A2.5 2.5 0 1 1 10 10.5A2.5 2.5 0 1 1 5 10.5ZM10 8L10 13", part = "#0"),
-                        LineLayer(key = "b", d = "M14 10.5A2.5 2.5 0 1 1 19 10.5A2.5 2.5 0 1 1 14 10.5ZM14 4L14 13", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2"),
+                        LineLayer(key = "a", d = "M4 10A3 3 0 1 1 10 10A3 3 0 1 1 4 10ZM10 7L10 13", part = "#0"),
+                        LineLayer(key = "b", d = "M14 10A3 3 0 1 1 20 10A3 3 0 1 1 14 10ZM14 3L14 13", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "a", d = "M5.25 10.5A2.25 2.25 0 1 1 9.75 10.5A2.25 2.25 0 1 1 5.25 10.5ZM9.75 8.25L9.75 12.75", part = "#0"),
-                        LineLayer(key = "b", d = "M14.25 10.5A2.25 2.25 0 1 1 18.75 10.5A2.25 2.25 0 1 1 14.25 10.5ZM14 4.25L14 12.75", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2", lit = true),
+                        LineLayer(key = "a", d = "M4.25 10A2.75 2.75 0 1 1 9.75 10A2.75 2.75 0 1 1 4.25 10ZM9.75 7.25L9.75 12.75", part = "#0"),
+                        LineLayer(key = "b", d = "M14.25 10A2.75 2.75 0 1 1 19.75 10A2.75 2.75 0 1 1 14.25 10ZM14.25 3.25L14.25 12.75", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "a", d = "M5.25 10.5A2.25 2.25 0 1 1 9.75 10.5A2.25 2.25 0 1 1 5.25 10.5ZM9.75 8.25L9.75 12.75", part = "#0"),
-                        LineLayer(key = "b", d = "M14.25 10.5A2.25 2.25 0 1 1 18.75 10.5A2.25 2.25 0 1 1 14.25 10.5ZM14 4.25L14 12.75", part = "#1"),
-                        LineLayer(key = "bracket", d = "M4 17V18A2 2 0 0 0 6 20H18A2 2 0 0 0 20 18V17", part = "#2"),
+                        LineLayer(key = "a", d = "M4.25 10A2.75 2.75 0 1 1 9.75 10A2.75 2.75 0 1 1 4.25 10ZM9.75 7.25L9.75 12.75", part = "#0"),
+                        LineLayer(key = "b", d = "M14.25 10A2.75 2.75 0 1 1 19.75 10A2.75 2.75 0 1 1 14.25 10ZM14.25 3.25L14.25 12.75", part = "#1"),
+                        LineLayer(key = "bracket", d = "M3 17V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V17", part = "#2"),
                     ),
                 ),
             ),

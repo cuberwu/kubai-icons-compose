@@ -26,37 +26,37 @@ val Award: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ribbon", d = "M8.225 15.096L7 21.25L12 19.5L17 21.25L15.775 15.096", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
-                        LineLayer(key = "medal", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ribbon", d = "M7.946 15.011L6.5 22.25L12 20L17.5 22.25L16.054 15.011", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
+                        LineLayer(key = "medal", d = "M4.75 9A7.25 7.25 0 1 1 19.25 9A7.25 7.25 0 1 1 4.75 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ribbon", d = "M8.225 15.096L7 21.25L12 19.5L17 21.25L15.775 15.096", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ribbon", d = "M7.946 15.011L6.5 22.25L12 20L17.5 22.25L16.054 15.011", part = "#0"),
+                        LineLayer(key = "medal", d = "M4.75 9A7.25 7.25 0 1 1 19.25 9A7.25 7.25 0 1 1 4.75 9Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ribbon", d = "M8.365 14.889L7 21L12 19.5L17 21L15.635 14.889", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
-                        LineLayer(key = "medal", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ribbon", d = "M8.086 14.803L6.5 22L12 20L17.5 22L15.914 14.803", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
+                        LineLayer(key = "medal", d = "M5 9A7 7 0 1 1 19 9A7 7 0 1 1 5 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ribbon", d = "M8.365 14.889L7 21L12 19.5L17 21L15.635 14.889", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ribbon", d = "M8.086 14.803L6.5 22L12 20L17.5 22L15.914 14.803", part = "#0"),
+                        LineLayer(key = "medal", d = "M5 9A7 7 0 1 1 19 9A7 7 0 1 1 5 9Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ribbon", d = "M8.505 14.681L7 20.75L12 19.5L17 20.75L15.495 14.681", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
-                        LineLayer(key = "medal", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "ribbon", d = "M8.225 14.596L6.5 21.75L12 20L17.5 21.75L15.775 14.596", part = "#0", lit = true, clip = listOf(LineClip(key = "medal", kind = LineClipKind.OUT))),
+                        LineLayer(key = "medal", d = "M5.25 9A6.75 6.75 0 1 1 18.75 9A6.75 6.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ribbon", d = "M8.505 14.681L7 20.75L12 19.5L17 20.75L15.495 14.681", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "ribbon", d = "M8.225 14.596L6.5 21.75L12 20L17.5 21.75L15.775 14.596", part = "#0"),
+                        LineLayer(key = "medal", d = "M5.25 9A6.75 6.75 0 1 1 18.75 9A6.75 6.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 9.5f, r = listOf(-9f, 6f), s = listOf(1.08f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 9f, r = listOf(-6f, 5f), s = listOf(1.03f)),
             ),
         ),
     ).also { _award = it }

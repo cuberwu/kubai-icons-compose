@@ -2,7 +2,6 @@
 package io.github.cuberwu.kubai.icons.duotone
 
 import io.github.cuberwu.kubai.icons.DuotoneBody
-import io.github.cuberwu.kubai.icons.DuotoneCut
 import io.github.cuberwu.kubai.icons.DuotoneLayer
 import io.github.cuberwu.kubai.icons.DuotoneMove
 import io.github.cuberwu.kubai.icons.DuotoneTone
@@ -23,10 +22,15 @@ val CombinationLock: KubaiIconData
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M4.75 7V5a3.25 3.25 0 0 1 6.5 0V7", sw = 1.5f, part = "#0"),
                 DuotoneLayer(n = "1", d = "M2 10.1C2 8.614 2 7.672 2.586 7.086C3.172 6.5 4.114 6.5 5.6 6.5L10.4 6.5C11.886 6.5 12.828 6.5 13.414 7.086C14 7.672 14 8.614 14 10.1L14 11.4C14 12.886 14 13.828 13.414 14.414C12.828 15 11.886 15 10.4 15L5.6 15C4.114 15 3.172 15 2.586 14.414C2 13.828 2 12.886 2 11.4Z", tone = DuotoneTone.LIGHT, gap = 1f, part = "#1"),
-                DuotoneLayer(n = "2", d = "M5.5 10.75A2.5 2.5 0 1 1 10.5 10.75A2.5 2.5 0 1 1 5.5 10.75Z", part = "#2", cut = listOf(DuotoneCut(d = "M7.125 10.75A0.875 0.875 0 1 1 8.875 10.75A0.875 0.875 0 1 1 7.125 10.75ZM7.5 8.25L8.5 8.25L8.5 9.75L7.5 9.75Z"))),
+                DuotoneLayer(n = "2", d = "M4.375 10.75A0.875 0.875 0 1 1 6.125 10.75A0.875 0.875 0 1 1 4.375 10.75Z", part = "#2"),
+                DuotoneLayer(n = "3", d = "M7.125 10.75A0.875 0.875 0 1 1 8.875 10.75A0.875 0.875 0 1 1 7.125 10.75Z", part = "#3"),
+                DuotoneLayer(n = "4", d = "M9.875 10.75A0.875 0.875 0 1 1 11.625 10.75A0.875 0.875 0 1 1 9.875 10.75Z", part = "#4"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(y = listOf(-0.5f, -0.5f), r = listOf(10f, 10f), ox = 11.25f, oy = 6.5f),
+                "0" to DuotoneMove(y = listOf(0f, 0f, 0f, -0.5f), r = listOf(0f, 0f, 0f, 10f), ox = 11.25f, oy = 6.5f),
+                "2" to DuotoneMove(a = listOf(0.2f, 1f, 1f, 1f)),
+                "3" to DuotoneMove(a = listOf(0.2f, 0.2f, 1f, 1f)),
+                "4" to DuotoneMove(a = listOf(0.2f, 0.2f, 0.2f, 1f)),
             ),
         ),
     ).also { _combinationLock = it }

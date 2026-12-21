@@ -23,32 +23,32 @@ val TrendingDown: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M1.75 6.75L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M1.75 5.75L9 13L13 9L21.25 17.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 17.25L21.25 17.25L21.25 11.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M1.75 6.75L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M1.75 5.75L9 13L13 9L21.25 17.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 17.25L21.25 17.25L21.25 11.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M2 7L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M2 6L9 13L13 9L21 17", part = "#0"),
+                        LineLayer(key = "head", d = "M15 17L21 17L21 11", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M2 7L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M2 6L9 13L13 9L21 17", part = "#0"),
+                        LineLayer(key = "head", d = "M15 17L21 17L21 11", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M2.25 7.25L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M2.25 6.25L9 13L13 9L20.75 16.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 16.75L20.75 16.75L20.75 10.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M2.25 7.25L9 14L13 10L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M14 17L20 17L20 11", part = "#1"),
+                        LineLayer(key = "line", d = "M2.25 6.25L9 13L13 9L20.75 16.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 16.75L20.75 16.75L20.75 10.75", part = "#1"),
                     ),
                 ),
             ),

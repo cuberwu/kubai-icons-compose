@@ -24,47 +24,47 @@ val Presentation: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M2.75 3L21.25 3M5.75 3V12.25A2.75 2.75 0 0 0 8.5 15H15.5A2.75 2.75 0 0 0 18.25 12.25V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 21.25L12 15L16 21.25", part = "#1"),
-                        LineLayer(key = "chart", d = "M8.75 11L11.025 8.5L12.975 10.5L15.25 7.5", part = "#2", lit = true),
+                        LineLayer(key = "board", d = "M1.75 1.75L22.25 1.75M4.75 1.75V11.75A3.25 3.25 0 0 0 8 15H16A3.25 3.25 0 0 0 19.25 11.75V1.75", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 22.25L12 15L16.5 22.25", part = "#1"),
+                        LineLayer(key = "chart", d = "M8.25 11L10.875 7.5L13.125 10L15.75 6.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M2.75 3L21.25 3M5.75 3V12.25A2.75 2.75 0 0 0 8.5 15H15.5A2.75 2.75 0 0 0 18.25 12.25V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 21.25L12 15L16 21.25", part = "#1"),
-                        LineLayer(key = "chart", d = "M8.75 11L11.025 8.5L12.975 10.5L15.25 7.5", part = "#2"),
+                        LineLayer(key = "board", d = "M1.75 1.75L22.25 1.75M4.75 1.75V11.75A3.25 3.25 0 0 0 8 15H16A3.25 3.25 0 0 0 19.25 11.75V1.75", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 22.25L12 15L16.5 22.25", part = "#1"),
+                        LineLayer(key = "chart", d = "M8.25 11L10.875 7.5L13.125 10L15.75 6.5", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "board", d = "M5.75 3L18.25 3L18.25 10.05C18.25 12.093 18.25 13.389 17.445 14.195C16.639 15 15.343 15 13.3 15L10.7 15C8.657 15 7.361 15 6.555 14.195C5.75 13.389 5.75 12.093 5.75 10.05Z"),
+                        LineTintFill(key = "board", d = "M4.75 1.75L19.25 1.75L19.25 9.15C19.25 11.565 19.25 13.096 18.298 14.048C17.346 15 15.815 15 13.4 15L10.6 15C8.185 15 6.654 15 5.702 14.048C4.75 13.096 4.75 11.565 4.75 9.15Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M3 3L21 3M6 3V12.5A2.5 2.5 0 0 0 8.5 15H15.5A2.5 2.5 0 0 0 18 12.5V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 21L12 15L16 21", part = "#1"),
-                        LineLayer(key = "chart", d = "M9.5 11L11.25 8.5L12.75 10.5L14.5 7.5", part = "#2", lit = true),
+                        LineLayer(key = "board", d = "M2 2L22 2M5 2V12A3 3 0 0 0 8 15H16A3 3 0 0 0 19 12V2", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 22L12 15L16.5 22", part = "#1"),
+                        LineLayer(key = "chart", d = "M9 11L11.1 7.5L12.9 10L15 6.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M3 3L21 3M6 3V12.5A2.5 2.5 0 0 0 8.5 15H15.5A2.5 2.5 0 0 0 18 12.5V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 21L12 15L16 21", part = "#1"),
-                        LineLayer(key = "chart", d = "M9.5 11L11.25 8.5L12.75 10.5L14.5 7.5", part = "#2"),
+                        LineLayer(key = "board", d = "M2 2L22 2M5 2V12A3 3 0 0 0 8 15H16A3 3 0 0 0 19 12V2", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 22L12 15L16.5 22", part = "#1"),
+                        LineLayer(key = "chart", d = "M9 11L11.1 7.5L12.9 10L15 6.5", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "board", d = "M6 3L18 3L18 10.5C18 12.357 18 13.536 17.268 14.268C16.536 15 15.357 15 13.5 15L10.5 15C8.643 15 7.464 15 6.732 14.268C6 13.536 6 12.357 6 10.5Z"),
+                        LineTintFill(key = "board", d = "M5 2L19 2L19 9.6C19 11.829 19 13.243 18.121 14.121C17.243 15 15.829 15 13.6 15L10.4 15C8.171 15 6.757 15 5.879 14.121C5 13.243 5 11.829 5 9.6Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M2.5 3L21.5 3M6.25 3V12.75A2.25 2.25 0 0 0 8.5 15H15.5A2.25 2.25 0 0 0 17.75 12.75V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 20.75L12 15L16 20.75", part = "#1"),
-                        LineLayer(key = "chart", d = "M10 11L11.4 8.5L12.6 10.5L14 7.5", part = "#2", lit = true),
+                        LineLayer(key = "board", d = "M2.25 2.25L21.75 2.25M5.25 2.25V12.25A2.75 2.75 0 0 0 8 15H16A2.75 2.75 0 0 0 18.75 12.25V2.25", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 21.75L12 15L16.5 21.75", part = "#1"),
+                        LineLayer(key = "chart", d = "M9.5 11L11.25 7.5L12.75 10L14.5 6.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M2.5 3L21.5 3M6.25 3V12.75A2.25 2.25 0 0 0 8.5 15H15.5A2.25 2.25 0 0 0 17.75 12.75V3", part = "#0"),
-                        LineLayer(key = "stand", d = "M8 20.75L12 15L16 20.75", part = "#1"),
-                        LineLayer(key = "chart", d = "M10 11L11.4 8.5L12.6 10.5L14 7.5", part = "#2"),
+                        LineLayer(key = "board", d = "M2.25 2.25L21.75 2.25M5.25 2.25V12.25A2.75 2.75 0 0 0 8 15H16A2.75 2.75 0 0 0 18.75 12.25V2.25", part = "#0"),
+                        LineLayer(key = "stand", d = "M7.5 21.75L12 15L16.5 21.75", part = "#1"),
+                        LineLayer(key = "chart", d = "M9.5 11L11.25 7.5L12.75 10L14.5 6.5", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "board", d = "M6.25 3L17.75 3L17.75 10.95C17.75 12.622 17.75 13.682 17.091 14.341C16.432 15 15.372 15 13.7 15L10.3 15C8.628 15 7.568 15 6.909 14.341C6.25 13.682 6.25 12.622 6.25 10.95Z"),
+                        LineTintFill(key = "board", d = "M5.25 2.25L18.75 2.25L18.75 10.05C18.75 12.093 18.75 13.389 17.945 14.195C17.139 15 15.843 15 13.8 15L10.2 15C8.157 15 6.861 15 6.055 14.195C5.25 13.389 5.25 12.093 5.25 10.05Z"),
                     ),
                 ),
             ),

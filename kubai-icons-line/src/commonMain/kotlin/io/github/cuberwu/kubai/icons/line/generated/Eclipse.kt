@@ -26,32 +26,32 @@ val Eclipse: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sun", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "moon", d = "M21.21 11.145A7.5 7.5 0 0 1 12.855 2.79", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
+                        LineLayer(key = "sun", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M22.205 11.043A8.05 8.05 0 0 1 12.957 1.795", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "sun", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "moon", d = "M19.663 11.173A7.5 7.5 0 0 1 12.827 4.337", part = "#1", on = "sun"),
+                        LineLayer(key = "sun", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M20.661 11.146A8.05 8.05 0 0 1 12.854 3.339", part = "#1", on = "sun"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sun", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "moon", d = "M20.962 11.171A7.5 7.5 0 0 1 12.829 3.038", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
+                        LineLayer(key = "sun", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M21.958 11.08A8.05 8.05 0 0 1 12.92 2.042", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "sun", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "moon", d = "M18.921 11.072A7.5 7.5 0 0 1 12.928 5.079", part = "#1", on = "sun"),
+                        LineLayer(key = "sun", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M19.914 11.089A8.05 8.05 0 0 1 12.911 4.086", part = "#1", on = "sun"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sun", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "moon", d = "M20.712 11.189A7.5 7.5 0 0 1 12.811 3.288", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
+                        LineLayer(key = "sun", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M21.709 11.109A8.05 8.05 0 0 1 12.891 2.291", part = "#1", on = "sun", lit = true, clip = listOf(LineClip(key = "sun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "sun", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "moon", d = "M18.095 10.869A7.5 7.5 0 0 1 13.131 5.905", part = "#1", on = "sun"),
+                        LineLayer(key = "sun", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M19.125 10.952A8.05 8.05 0 0 1 13.048 4.875", part = "#1", on = "sun"),
                     ),
                 ),
             ),

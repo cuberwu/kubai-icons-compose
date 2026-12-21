@@ -23,32 +23,32 @@ val CurrencyBitcoin: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 2.75L10 6M14 2.75L14 6M10 18L10 21.25M14 18L14 21.25", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 2.75L10 5M14 2.75L14 5M10 19L10 21.25M14 19L14 21.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 2.75L10 6M14 2.75L14 6M10 18L10 21.25M14 18L14 21.25", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 2.75L10 5M14 2.75L14 5M10 19L10 21.25M14 19L14 21.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 3L10 6M14 3L14 6M10 18L10 21M14 18L14 21", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 3L10 5M14 3L14 5M10 19L10 21M14 19L14 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 3L10 6M14 3L14 6M10 18L10 21M14 18L14 21", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 3L10 5M14 3L14 5M10 19L10 21M14 19L14 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 3.25L10 6M14 3.25L14 6M10 18L10 20.75M14 18L14 20.75", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 3.25L10 5M14 3.25L14 5M10 19L10 20.75M14 19L14 20.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "b", d = "M6 6H14A3 3 0 0 1 14 12H8M8 12H15A3 3 0 0 1 15 18H6M8 6V18", part = "#0"),
-                        LineLayer(key = "ticks", d = "M10 3.25L10 6M14 3.25L14 6M10 18L10 20.75M14 18L14 20.75", part = "#1"),
+                        LineLayer(key = "b", d = "M5 5H14.5A3.5 3.5 0 0 1 14.5 12H8M8 12H15.5A3.5 3.5 0 0 1 15.5 19H5M8 5V19", part = "#0"),
+                        LineLayer(key = "ticks", d = "M10 3.25L10 5M14 3.25L14 5M10 19L10 20.75M14 19L14 20.75", part = "#1"),
                     ),
                 ),
             ),

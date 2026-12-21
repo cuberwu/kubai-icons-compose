@@ -26,35 +26,35 @@ val Protractor: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M2.75 16.25V16A9.25 9.25 0 0 1 21.25 16V16.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M9 17A3 3 0 0 1 15 17", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "ticks", d = "M4.423 10.694L6.061 11.842M12 6.75L12 8.75M19.577 10.694L17.939 11.842", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M1.75 17.25V17A10.25 10.25 0 0 1 22.25 17V17.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M8.75 17.25A3.25 3.25 0 0 1 15.25 17.25", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticks", d = "M3.604 11.121L5.406 12.383M12 6.75L12 8.95M20.396 11.121L18.594 12.383", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M2.75 16.25V16A9.25 9.25 0 0 1 21.25 16V16.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.75 18.5V17A2.25 2.25 0 0 1 14.25 17V18.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M1.75 17.25V17A10.25 10.25 0 0 1 22.25 17V17.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.5 19.5V18A2.5 2.5 0 0 1 14.5 18V19.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3 16V16A9 9 0 0 1 21 16V16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M8.75 17A3.25 3.25 0 0 1 15.25 17", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "ticks", d = "M4.628 10.838L6.266 11.985M12 7L12 9M19.372 10.838L17.734 11.985", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M2 17V17A10 10 0 0 1 22 17V17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M8.5 17A3.5 3.5 0 0 1 15.5 17", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticks", d = "M3.808 11.264L5.611 12.526M12 7L12 9.2M20.192 11.264L18.389 12.526", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3 16V16A9 9 0 0 1 21 16V16Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.75 19V17A2.25 2.25 0 0 1 14.25 17V19Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M2 17V17A10 10 0 0 1 22 17V17Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.5 20V18A2.5 2.5 0 0 1 14.5 18V20Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M3.25 15.75V16A8.75 8.75 0 0 1 20.75 16V15.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M8.5 17A3.5 3.5 0 0 1 15.5 17", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
-                        LineLayer(key = "ticks", d = "M4.832 10.981L6.471 12.128M12 7.25L12 9.25M19.168 10.981L17.529 12.128", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "body", d = "M2.25 16.75V17A9.75 9.75 0 0 1 21.75 17V16.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M8.25 16.75A3.75 3.75 0 0 1 15.75 16.75", part = "#1", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticks", d = "M4.013 11.408L5.815 12.669M12 7.25L12 9.45M19.987 11.408L18.185 12.669", part = "#2", on = "body", lit = true, clip = listOf(LineClip(key = "body", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M3.25 15.75V16A8.75 8.75 0 0 1 20.75 16V15.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.75 19.5V17A2.25 2.25 0 0 1 14.25 17V19.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M2.25 16.75V17A9.75 9.75 0 0 1 21.75 17V16.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.5 20.5V18A2.5 2.5 0 0 1 14.5 18V20.5Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                     ),
                 ),
             ),

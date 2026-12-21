@@ -25,38 +25,38 @@ val MapPinPlus: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M11.742 18.113L10 20.025L5.009 14.545A6.75 6.75 0 1 1 16.385 12.189", part = "#0"),
-                        LineLayer(key = "hole", d = "M7.75 10A2.25 2.25 0 1 1 12.25 10A2.25 2.25 0 1 1 7.75 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
-                        LineLayer(key = "badge", d = "M18 14.75L18 21.25M14.75 18L21.25 18", part = "badge"),
+                        LineLayer(key = "pin", d = "M10 21.025L4.364 14.061A7.25 7.25 0 1 1 15.636 14.061Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M7.5 9.5A2.5 2.5 0 1 1 12.5 9.5A2.5 2.5 0 1 1 7.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "badge", d = "M19 15.75L19 22.25M15.75 19L22.25 19", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M11.37 18.52L10 20.025L5.009 14.545A6.75 6.75 0 1 1 16.581 11.503A6.65 6.65 0 0 0 11.37 18.52Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M7.75 10A2.25 2.25 0 1 1 12.25 10A2.25 2.25 0 1 1 7.75 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "badge", d = "M18 14.75L18 21.25M14.75 18L21.25 18", part = "badge", cutD = "M12.1 18A5.9 5.9 0 1 1 23.9 18A5.9 5.9 0 1 1 12.1 18Z"),
+                        LineLayer(key = "pin", d = "M12.421 18.034L10 21.025L4.364 14.061A7.25 7.25 0 1 1 16.419 12.871A6.65 6.65 0 0 0 12.421 18.034Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M7.5 9.5A2.5 2.5 0 1 1 12.5 9.5A2.5 2.5 0 1 1 7.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "badge", d = "M19 15.75L19 22.25M15.75 19L22.25 19", part = "badge", cutD = "M13.1 19A5.9 5.9 0 1 1 24.9 19A5.9 5.9 0 1 1 13.1 19Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M10 19.7L5.175 14.356A6.5 6.5 0 1 1 16.288 11.648", part = "#0"),
-                        LineLayer(key = "hole", d = "M8 10A2 2 0 1 1 12 10A2 2 0 1 1 8 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
-                        LineLayer(key = "badge", d = "M18 15L18 21M15 18L21 18", part = "badge"),
+                        LineLayer(key = "pin", d = "M12.029 18.165L10 20.7L4.536 13.875A7 7 0 1 1 15.464 13.875", part = "#0"),
+                        LineLayer(key = "hole", d = "M7.75 9.5A2.25 2.25 0 1 1 12.25 9.5A2.25 2.25 0 1 1 7.75 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "badge", d = "M19 16L19 22M16 19L22 19", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M10.886 18.718L10 19.7L5.175 14.356A6.5 6.5 0 1 1 16.418 11.027A7.15 7.15 0 0 0 10.886 18.718Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M8 10A2 2 0 1 1 12 10A2 2 0 1 1 8 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "badge", d = "M18 15L18 21M15 18L21 18", part = "badge", cutD = "M11.85 18A6.15 6.15 0 1 1 24.15 18A6.15 6.15 0 1 1 11.85 18Z"),
+                        LineLayer(key = "pin", d = "M11.879 18.352L10 20.7L4.536 13.875A7 7 0 1 1 16.398 12.34A7.15 7.15 0 0 0 11.879 18.352Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M7.75 9.5A2.25 2.25 0 1 1 12.25 9.5A2.25 2.25 0 1 1 7.75 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "badge", d = "M19 16L19 22M16 19L22 19", part = "badge", cutD = "M12.85 19A6.15 6.15 0 1 1 25.15 19A6.15 6.15 0 1 1 12.85 19Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M10 19.375L5.342 14.167A6.25 6.25 0 1 1 16.144 11.148", part = "#0"),
-                        LineLayer(key = "hole", d = "M8.25 10A1.75 1.75 0 1 1 11.75 10A1.75 1.75 0 1 1 8.25 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
-                        LineLayer(key = "badge", d = "M18 15.25L18 20.75M15.25 18L20.75 18", part = "badge"),
+                        LineLayer(key = "pin", d = "M11.826 18.068L10 20.375L4.708 13.69A6.75 6.75 0 1 1 15.292 13.69", part = "#0"),
+                        LineLayer(key = "hole", d = "M8 9.5A2 2 0 1 1 12 9.5A2 2 0 1 1 8 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin", lit = true),
+                        LineLayer(key = "badge", d = "M19 16.25L19 21.75M16.25 19L21.75 19", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M10.406 18.921L10 19.375L5.342 14.167A6.25 6.25 0 1 1 16.225 10.559A7.65 7.65 0 0 0 10.406 18.921Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M8.836 10A1.1637084989847608 1.1637084989847608 0 1 1 11.164 10A1.1637084989847608 1.1637084989847608 0 1 1 8.836 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "badge", d = "M18 15.25L18 20.75M15.25 18L20.75 18", part = "badge", cutD = "M11.6 18A6.4 6.4 0 1 1 24.4 18A6.4 6.4 0 1 1 11.6 18Z"),
+                        LineLayer(key = "pin", d = "M11.358 18.66L10 20.375L4.708 13.69A6.75 6.75 0 1 1 16.335 11.829A7.65 7.65 0 0 0 11.358 18.66Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M8 9.5A2 2 0 1 1 12 9.5A2 2 0 1 1 8 9.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "badge", d = "M19 16.25L19 21.75M16.25 19L21.75 19", part = "badge", cutD = "M12.6 19A6.4 6.4 0 1 1 25.4 19A6.4 6.4 0 1 1 12.6 19Z"),
                     ),
                 ),
             ),

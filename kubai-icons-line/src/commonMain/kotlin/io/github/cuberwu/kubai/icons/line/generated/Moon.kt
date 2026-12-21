@@ -24,26 +24,26 @@ val Moon: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M11.653 2.009A9.3 9.3 0 1 0 21.941 12.297A8 8 0 0 1 11.653 2.009Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M11.408 1.755A9.85 9.85 0 1 0 22.245 12.592A8.36 8.36 0 0 1 11.408 1.755Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M11.653 2.009A9.3 9.3 0 1 0 21.941 12.297A8 8 0 0 1 11.653 2.009Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M11.408 1.755A9.85 9.85 0 1 0 22.245 12.592A8.36 8.36 0 0 1 11.408 1.755Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M11.56 2.272A9.05 9.05 0 1 0 21.678 12.39A8 8 0 0 1 11.56 2.272Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M11.31 2.018A9.6 9.6 0 1 0 21.982 12.69A8.36 8.36 0 0 1 11.31 2.018Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M11.56 2.272A9.05 9.05 0 1 0 21.678 12.39A8 8 0 0 1 11.56 2.272Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M11.31 2.018A9.6 9.6 0 1 0 21.982 12.69A8.36 8.36 0 0 1 11.31 2.018Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M11.477 2.535A8.8 8.8 0 1 0 21.415 12.473A8 8 0 0 1 11.477 2.535Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "moon", d = "M11.222 2.281A9.35 9.35 0 1 0 21.719 12.778A8.36 8.36 0 0 1 11.222 2.281Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M11.477 2.535A8.8 8.8 0 1 0 21.415 12.473A8 8 0 0 1 11.477 2.535Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "moon", d = "M11.222 2.281A9.35 9.35 0 1 0 21.719 12.778A8.36 8.36 0 0 1 11.222 2.281Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),

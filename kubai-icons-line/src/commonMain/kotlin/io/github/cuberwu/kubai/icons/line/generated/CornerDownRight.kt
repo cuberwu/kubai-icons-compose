@@ -23,31 +23,31 @@ val CornerDownRight: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M4 3.75L4 10A5 5 0 0 0 9 15L20.25 15M15.25 10L20.25 15L15.25 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 2.75L3 9.5A5.5 5.5 0 0 0 8.5 15L21.25 15M15.75 9.5L21.25 15L15.75 20.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M4 3.75L4 10A5 5 0 0 0 9 15L20.25 15M15.25 10L20.25 15L15.25 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 2.75L3 9.5A5.5 5.5 0 0 0 8.5 15L21.25 15M15.75 9.5L21.25 15L15.75 20.5", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M4 4L4 10A5 5 0 0 0 9 15L20 15M15 10L20 15L15 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 3L3 9.5A5.5 5.5 0 0 0 8.5 15L21 15M15.5 9.5L21 15L15.5 20.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M4 4L4 10A5 5 0 0 0 9 15L20 15M15 10L20 15L15 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 3L3 9.5A5.5 5.5 0 0 0 8.5 15L21 15M15.5 9.5L21 15L15.5 20.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M4 4.25L4 10A5 5 0 0 0 9 15L19.75 15M14.75 10L19.75 15L14.75 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 3.25L3 9.5A5.5 5.5 0 0 0 8.5 15L20.75 15M15.25 9.5L20.75 15L15.25 20.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M4 4.25L4 10A5 5 0 0 0 9 15L19.75 15M14.75 10L19.75 15L14.75 20", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 3.25L3 9.5A5.5 5.5 0 0 0 8.5 15L20.75 15M15.25 9.5L20.75 15L15.25 20.5", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, x = listOf(1.4f, -0.25f)),
+                LineFx(t = LineFxType.KEYS, x = listOf(1.2f, -0.25f)),
             ),
         ),
     ).also { _cornerDownRight = it }

@@ -24,37 +24,37 @@ val AmericanFootball: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3.025 20.975A14.5 14.5 0 0 1 20.975 3.025A14.5 14.5 0 0 1 3.025 20.975Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M2.525 21.475A15.5 15.5 0 0 1 21.475 2.525A15.5 15.5 0 0 1 2.525 21.475Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3.025 20.975A14.5 14.5 0 0 1 20.975 3.025A14.5 14.5 0 0 1 3.025 20.975Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2.525 21.475A15.5 15.5 0 0 1 21.475 2.525A15.5 15.5 0 0 1 2.525 21.475Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3.2 20.8A14.5 14.5 0 0 1 20.8 3.2A14.5 14.5 0 0 1 3.2 20.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M2.7 21.3A15.5 15.5 0 0 1 21.3 2.7A15.5 15.5 0 0 1 2.7 21.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3.2 20.8A14.5 14.5 0 0 1 20.8 3.2A14.5 14.5 0 0 1 3.2 20.8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2.7 21.3A15.5 15.5 0 0 1 21.3 2.7A15.5 15.5 0 0 1 2.7 21.3Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3.375 20.625A14.5 14.5 0 0 1 20.625 3.375A14.5 14.5 0 0 1 3.375 20.625Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M2.875 21.125A15.5 15.5 0 0 1 21.125 2.875A15.5 15.5 0 0 1 2.875 21.125Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3.375 20.625A14.5 14.5 0 0 1 20.625 3.375A14.5 14.5 0 0 1 3.375 20.625Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "laces", d = "M9 15L15 9M9.51 12.51L11.49 14.49M12.51 9.51L14.49 11.49", part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2.875 21.125A15.5 15.5 0 0 1 21.125 2.875A15.5 15.5 0 0 1 2.875 21.125Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "laces", d = "M8.75 15.25L15.25 8.75M9.339 12.539L11.461 14.661M12.539 9.339L14.661 11.461", part = "#1", on = "ball"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 12f, ms = 360f, x = listOf(0.6f, -0.15f), y = listOf(-0.6f, 0.15f), r = listOf(-6f, 2f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 12f, ms = 360f, x = listOf(0.4f, -0.1f), y = listOf(-0.4f, 0.1f), r = listOf(-5f, 2f)),
             ),
         ),
     ).also { _americanFootball = it }

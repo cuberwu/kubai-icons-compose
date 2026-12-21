@@ -23,38 +23,38 @@ val Fingerprint: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M4 15V12A8 8 0 0 1 15.771 4.944M18.511 7.352A8 8 0 0 1 20 12V17", part = "#0"),
-                        LineLayer(key = "middle", d = "M8 20V12A4 4 0 0 1 16 12V18", part = "#1"),
-                        LineLayer(key = "core", d = "M12 12L12 20", part = "#2"),
+                        LineLayer(key = "outer", d = "M3 16.5V12A9 9 0 0 1 16.242 4.062M19.325 6.771A9 9 0 0 1 21 12V18", part = "#0"),
+                        LineLayer(key = "middle", d = "M7 21V12A5 5 0 0 1 17 12V19", part = "#1"),
+                        LineLayer(key = "core", d = "M12 12L12 21", part = "#2"),
                     ),
                 ),
             ),

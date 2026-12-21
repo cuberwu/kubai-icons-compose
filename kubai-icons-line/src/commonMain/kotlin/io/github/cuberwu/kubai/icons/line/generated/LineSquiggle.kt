@@ -23,26 +23,26 @@ val LineSquiggle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "wave", d = "M4 12Q6 7 8 12T12 12T16 12T20 12", part = "#0"),
+                        LineLayer(key = "wave", d = "M3 12Q5.25 6.5 7.5 12T12 12T16.5 12T21 12", part = "#0"),
                     ),
                 ),
             ),

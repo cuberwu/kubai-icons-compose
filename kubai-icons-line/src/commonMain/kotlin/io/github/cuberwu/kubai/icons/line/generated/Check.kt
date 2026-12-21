@@ -23,26 +23,26 @@ val Check: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "check", d = "M3.75 11.788L9.543 17.58L20.25 5.82", part = "#0"),
+                        LineLayer(key = "check", d = "M2.74 11.787L9.241 18.288L21.24 5.112", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "check", d = "M3.75 11.788L9.543 17.58L20.25 5.82", part = "#0"),
+                        LineLayer(key = "check", d = "M2.74 11.787L9.241 18.288L21.24 5.112", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "check", d = "M4 11.785L9.617 17.402L20 5.998", part = "#0"),
+                        LineLayer(key = "check", d = "M2.991 11.784L9.316 18.11L20.991 5.29", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "check", d = "M4 11.785L9.617 17.402L20 5.998", part = "#0"),
+                        LineLayer(key = "check", d = "M2.991 11.784L9.316 18.11L20.991 5.29", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "check", d = "M4.25 11.782L9.691 17.224L19.75 6.176", part = "#0"),
+                        LineLayer(key = "check", d = "M3.241 11.782L9.391 17.932L20.741 5.468", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "check", d = "M4.25 11.782L9.691 17.224L19.75 6.176", part = "#0"),
+                        LineLayer(key = "check", d = "M3.241 11.782L9.391 17.932L20.741 5.468", part = "#0"),
                     ),
                 ),
             ),

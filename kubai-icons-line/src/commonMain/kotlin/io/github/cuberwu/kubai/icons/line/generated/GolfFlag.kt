@@ -26,43 +26,43 @@ val GolfFlag: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hole", d = "M3.75 18.5A8.25 1.75 0 1 0 20.25 18.5A8.25 1.75 0 1 0 3.75 18.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "pole", d = "M11 3.75L11 16.75", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
-                        LineLayer(key = "flag", d = "M11 4.999C11 4.483 11 4.188 11.208 4.038C11.415 3.888 11.696 3.982 12.185 4.145L13.83 4.693C16.068 5.439 17.026 5.759 17.059 6.587C17.092 7.416 16.162 7.81 13.991 8.731L12.251 9.469C11.735 9.688 11.448 9.81 11.224 9.662C11 9.513 11 9.202 11 8.641Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "hole", d = "M2.75 19.25A9.25 2 0 1 0 21.25 19.25A9.25 2 0 1 0 2.75 19.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "pole", d = "M11 2.75L11 17.25", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
+                        LineLayer(key = "flag", d = "M11 4.02C11 3.496 11 3.197 11.211 3.048C11.422 2.898 11.704 2.997 12.198 3.171L15.042 4.17C17.192 4.926 18.13 5.255 18.158 6.074C18.187 6.892 17.275 7.286 15.184 8.191L12.257 9.456C11.738 9.681 11.451 9.805 11.225 9.657C11 9.509 11 9.196 11 8.63Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hole", d = "M3.75 18.5A8.25 1.75 0 1 0 20.25 18.5A8.25 1.75 0 1 0 3.75 18.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pole", d = "M11 3.75L11 16.75", part = "#1"),
-                        LineLayer(key = "flag", d = "M11 4.999C11 4.483 11 4.188 11.208 4.038C11.415 3.888 11.696 3.982 12.185 4.145L13.83 4.693C16.068 5.439 17.026 5.759 17.059 6.587C17.092 7.416 16.162 7.81 13.991 8.731L12.251 9.469C11.735 9.688 11.448 9.81 11.224 9.662C11 9.513 11 9.202 11 8.641Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "hole", d = "M2.75 19.25A9.25 2 0 1 0 21.25 19.25A9.25 2 0 1 0 2.75 19.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pole", d = "M11 2.75L11 17.25", part = "#1"),
+                        LineLayer(key = "flag", d = "M11 4.02C11 3.496 11 3.197 11.211 3.048C11.422 2.898 11.704 2.997 12.198 3.171L15.042 4.17C17.192 4.926 18.13 5.255 18.158 6.074C18.187 6.892 17.275 7.286 15.184 8.191L12.257 9.456C11.738 9.681 11.451 9.805 11.225 9.657C11 9.509 11 9.196 11 8.63Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hole", d = "M4 18.5A8 1.5 0 1 0 20 18.5A8 1.5 0 1 0 4 18.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "pole", d = "M11 4L11 17", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
-                        LineLayer(key = "flag", d = "M11 5.224C11 4.719 11 4.427 11.204 4.277C11.408 4.127 11.686 4.214 12.168 4.365L13.483 4.776C15.761 5.488 16.73 5.791 16.775 6.622C16.821 7.453 15.891 7.86 13.705 8.817L12.261 9.448C11.74 9.676 11.453 9.802 11.226 9.654C11 9.506 11 9.192 11 8.624Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "hole", d = "M3 19.25A9 1.75 0 1 0 21 19.25A9 1.75 0 1 0 3 19.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "pole", d = "M11 3L11 17.5", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
+                        LineLayer(key = "flag", d = "M11 4.249C11 3.733 11 3.438 11.208 3.288C11.415 3.138 11.696 3.232 12.185 3.395L14.717 4.239C16.897 4.966 17.844 5.281 17.884 6.102C17.924 6.923 17.012 7.328 14.911 8.262L12.266 9.438C11.743 9.67 11.455 9.798 11.228 9.65C11 9.502 11 9.187 11 8.615Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hole", d = "M4 18.5A8 1.5 0 1 0 20 18.5A8 1.5 0 1 0 4 18.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pole", d = "M11 4L11 17", part = "#1"),
-                        LineLayer(key = "flag", d = "M11 5.224C11 4.719 11 4.427 11.204 4.277C11.408 4.127 11.686 4.214 12.168 4.365L13.483 4.776C15.761 5.488 16.73 5.791 16.775 6.622C16.821 7.453 15.891 7.86 13.705 8.817L12.261 9.448C11.74 9.676 11.453 9.802 11.226 9.654C11 9.506 11 9.192 11 8.624Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "hole", d = "M3 19.25A9 1.75 0 1 0 21 19.25A9 1.75 0 1 0 3 19.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pole", d = "M11 3L11 17.5", part = "#1"),
+                        LineLayer(key = "flag", d = "M11 4.249C11 3.733 11 3.438 11.208 3.288C11.415 3.138 11.696 3.232 12.185 3.395L14.717 4.239C16.897 4.966 17.844 5.281 17.884 6.102C17.924 6.923 17.012 7.328 14.911 8.262L12.266 9.438C11.743 9.67 11.455 9.798 11.228 9.65C11 9.502 11 9.187 11 8.615Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hole", d = "M4.25 18.5A7.75 1.25 0 1 0 19.75 18.5A7.75 1.25 0 1 0 4.25 18.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "pole", d = "M11 4.25L11 17.25", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
-                        LineLayer(key = "flag", d = "M11 5.448C11 4.954 11 4.666 11.2 4.516C11.4 4.366 11.676 4.446 12.151 4.584L13.126 4.867C15.448 5.541 16.429 5.826 16.488 6.66C16.547 7.495 15.616 7.915 13.413 8.91L12.27 9.426C11.746 9.663 11.458 9.793 11.229 9.646C11 9.498 11 9.181 11 8.606Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "hole", d = "M3.25 19.25A8.75 1.5 0 1 0 20.75 19.25A8.75 1.5 0 1 0 3.25 19.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "pole", d = "M11 3.25L11 17.75", part = "#1", lit = true, clip = listOf(LineClip(key = "flag", kind = LineClipKind.OUT))),
+                        LineLayer(key = "flag", d = "M11 4.476C11 3.97 11 3.678 11.204 3.528C11.408 3.378 11.687 3.466 12.17 3.618L14.384 4.314C16.599 5.01 17.556 5.31 17.607 6.133C17.658 6.956 16.746 7.373 14.634 8.339L12.274 9.418C11.748 9.658 11.46 9.79 11.23 9.642C11 9.495 11 9.177 11 8.599Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hole", d = "M4.25 18.5A7.75 1.25 0 1 0 19.75 18.5A7.75 1.25 0 1 0 4.25 18.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pole", d = "M11 4.25L11 17.25", part = "#1"),
-                        LineLayer(key = "flag", d = "M11 5.448C11 4.954 11 4.666 11.2 4.516C11.4 4.366 11.676 4.446 12.151 4.584L13.126 4.867C15.448 5.541 16.429 5.826 16.488 6.66C16.547 7.495 15.616 7.915 13.413 8.91L12.27 9.426C11.746 9.663 11.458 9.793 11.229 9.646C11 9.498 11 9.181 11 8.606Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "hole", d = "M3.25 19.25A8.75 1.5 0 1 0 20.75 19.25A8.75 1.5 0 1 0 3.25 19.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pole", d = "M11 3.25L11 17.75", part = "#1"),
+                        LineLayer(key = "flag", d = "M11 4.476C11 3.97 11 3.678 11.204 3.528C11.408 3.378 11.687 3.466 12.17 3.618L14.384 4.314C16.599 5.01 17.556 5.31 17.607 6.133C17.658 6.956 16.746 7.373 14.634 8.339L12.274 9.418C11.748 9.658 11.46 9.79 11.23 9.642C11 9.495 11 9.177 11 8.599Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("flag")), ox = 11f, oy = 6.5f, gx = listOf(0.84f, 1.05f, 0.96f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("flag")), ox = 11f, oy = 6f, gx = listOf(0.84f, 1.05f, 0.96f)),
             ),
         ),
     ).also { _golfFlag = it }

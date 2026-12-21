@@ -24,43 +24,43 @@ val Hurricane: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arm0", d = "M4.243 4.81A8 8 0 0 1 15.75 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M19.757 19.19A8 8 0 0 1 8.25 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arm0", d = "M2.945 3.686A9.25 9.25 0 0 1 16.25 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.055 20.314A9.25 9.25 0 0 1 7.75 12", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arm0", d = "M4.243 4.81A8 8 0 0 1 15.75 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M19.757 19.19A8 8 0 0 1 8.25 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arm0", d = "M2.945 3.686A9.25 9.25 0 0 1 16.25 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.055 20.314A9.25 9.25 0 0 1 7.75 12", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M8.5 12A3.5 3.5 0 1 1 15.5 12A3.5 3.5 0 1 1 8.5 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arm0", d = "M3.993 4.81A8 8 0 0 1 15.5 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M20.007 19.19A8 8 0 0 1 8.5 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arm0", d = "M2.695 3.686A9.25 9.25 0 0 1 16 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.305 20.314A9.25 9.25 0 0 1 8 12", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M8.5 12A3.5 3.5 0 1 1 15.5 12A3.5 3.5 0 1 1 8.5 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arm0", d = "M3.993 4.81A8 8 0 0 1 15.5 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M20.007 19.19A8 8 0 0 1 8.5 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arm0", d = "M2.695 3.686A9.25 9.25 0 0 1 16 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.305 20.314A9.25 9.25 0 0 1 8 12", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M8.75 12A3.25 3.25 0 1 1 15.25 12A3.25 3.25 0 1 1 8.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "arm0", d = "M3.743 4.81A8 8 0 0 1 15.25 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M20.257 19.19A8 8 0 0 1 8.75 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "arm0", d = "M2.445 3.686A9.25 9.25 0 0 1 15.75 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.555 20.314A9.25 9.25 0 0 1 8.25 12", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M8.75 12A3.25 3.25 0 1 1 15.25 12A3.25 3.25 0 1 1 8.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "arm0", d = "M3.743 4.81A8 8 0 0 1 15.25 12", part = "#1"),
-                        LineLayer(key = "arm1", d = "M20.257 19.19A8 8 0 0 1 8.75 12", part = "#2"),
+                        LineLayer(key = "eye", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "arm0", d = "M2.445 3.686A9.25 9.25 0 0 1 15.75 12", part = "#1"),
+                        LineLayer(key = "arm1", d = "M21.555 20.314A9.25 9.25 0 0 1 8.25 12", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, deg = -180f, dip = 0.05f),
+                LineFx(t = LineFxType.ROTATE, deg = -180f, dip = 0.15f),
             ),
         ),
     ).also { _hurricane = it }

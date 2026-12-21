@@ -24,32 +24,32 @@ val Umbrella: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M3.75 13A8.25 8.25 0 0 1 20.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13V19.25A2 2 0 0 1 8 19.25", part = "#1"),
+                        LineLayer(key = "canopy", d = "M2.75 13A9.25 9.25 0 0 1 21.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13V20A2.25 2.25 0 0 1 7.5 20", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M3.75 13A8.25 8.25 0 0 1 20.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V19.25A2 2 0 0 1 8 19.25", part = "#1"),
+                        LineLayer(key = "canopy", d = "M2.75 13A9.25 9.25 0 0 1 21.25 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V20A2.25 2.25 0 0 1 7.5 20", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M4 13A8 8 0 0 1 20 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13V19A2 2 0 0 1 8 19", part = "#1"),
+                        LineLayer(key = "canopy", d = "M3 13A9 9 0 0 1 21 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13V19.75A2.25 2.25 0 0 1 7.5 19.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M4 13A8 8 0 0 1 20 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V19A2 2 0 0 1 8 19", part = "#1"),
+                        LineLayer(key = "canopy", d = "M3 13A9 9 0 0 1 21 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V19.75A2.25 2.25 0 0 1 7.5 19.75", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "canopy", d = "M4.25 13A7.75 7.75 0 0 1 19.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M12 13V18.75A2 2 0 0 1 8 18.75", part = "#1"),
+                        LineLayer(key = "canopy", d = "M3.25 13A8.75 8.75 0 0 1 20.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M12 13V19.5A2.25 2.25 0 0 1 7.5 19.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "canopy", d = "M4.25 13A7.75 7.75 0 0 1 19.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M12 13V18.75A2 2 0 0 1 8 18.75", part = "#1"),
+                        LineLayer(key = "canopy", d = "M3.25 13A8.75 8.75 0 0 1 20.75 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M12 13V19.5A2.25 2.25 0 0 1 7.5 19.5", part = "#1"),
                     ),
                 ),
             ),

@@ -27,38 +27,38 @@ val CreditCardOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M2.75 10.7C2.75 8.657 2.75 7.361 3.555 6.555C4.361 5.75 5.657 5.75 7.7 5.75L16.3 5.75C18.343 5.75 19.639 5.75 20.445 6.555C21.25 7.361 21.25 8.657 21.25 10.7L21.25 13.3C21.25 15.343 21.25 16.639 20.445 17.445C19.639 18.25 18.343 18.25 16.3 18.25L7.7 18.25C5.657 18.25 4.361 18.25 3.555 17.445C2.75 16.639 2.75 15.343 2.75 13.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stripe", d = "M2.75 10L21.25 10", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "card", d = "M1.75 10.05C1.75 7.45 1.75 5.8 2.775 4.775C3.8 3.75 5.45 3.75 8.05 3.75L15.95 3.75C18.55 3.75 20.2 3.75 21.225 4.775C22.25 5.8 22.25 7.45 22.25 10.05L22.25 13.95C22.25 16.55 22.25 18.2 21.225 19.225C20.2 20.25 18.55 20.25 15.95 20.25L8.05 20.25C5.45 20.25 3.8 20.25 2.775 19.225C1.75 18.2 1.75 16.55 1.75 13.95Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stripe", d = "M1.75 8L22.25 8", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M2.75 10.7C2.75 8.657 2.75 7.361 3.555 6.555C4.361 5.75 5.657 5.75 7.7 5.75L16.3 5.75C18.343 5.75 19.639 5.75 20.445 6.555C21.25 7.361 21.25 8.657 21.25 10.7L21.25 13.3C21.25 15.343 21.25 16.639 20.445 17.445C19.639 18.25 18.343 18.25 16.3 18.25L7.7 18.25C5.657 18.25 4.361 18.25 3.555 17.445C2.75 16.639 2.75 15.343 2.75 13.3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stripe", d = "M1.25 10L22.75 10", part = "#1", on = "card"),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "card", d = "M1.75 10.05C1.75 7.45 1.75 5.8 2.775 4.775C3.8 3.75 5.45 3.75 8.05 3.75L15.95 3.75C18.55 3.75 20.2 3.75 21.225 4.775C22.25 5.8 22.25 7.45 22.25 10.05L22.25 13.95C22.25 16.55 22.25 18.2 21.225 19.225C20.2 20.25 18.55 20.25 15.95 20.25L8.05 20.25C5.45 20.25 3.8 20.25 2.775 19.225C1.75 18.2 1.75 16.55 1.75 13.95Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stripe", d = "M0.25 8L23.75 8", part = "#1", on = "card"),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M3 10.5C3 8.643 3 7.464 3.732 6.732C4.464 6 5.643 6 7.5 6L16.5 6C18.357 6 19.536 6 20.268 6.732C21 7.464 21 8.643 21 10.5L21 13.5C21 15.357 21 16.536 20.268 17.268C19.536 18 18.357 18 16.5 18L7.5 18C5.643 18 4.464 18 3.732 17.268C3 16.536 3 15.357 3 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stripe", d = "M3 10L21 10", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "card", d = "M2 9.85C2 7.435 2 5.904 2.952 4.952C3.904 4 5.435 4 7.85 4L16.15 4C18.565 4 20.096 4 21.048 4.952C22 5.904 22 7.435 22 9.85L22 14.15C22 16.565 22 18.096 21.048 19.048C20.096 20 18.565 20 16.15 20L7.85 20C5.435 20 3.904 20 2.952 19.048C2 18.096 2 16.565 2 14.15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stripe", d = "M2 8L22 8", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M3 10.5C3 8.643 3 7.464 3.732 6.732C4.464 6 5.643 6 7.5 6L16.5 6C18.357 6 19.536 6 20.268 6.732C21 7.464 21 8.643 21 10.5L21 13.5C21 15.357 21 16.536 20.268 17.268C19.536 18 18.357 18 16.5 18L7.5 18C5.643 18 4.464 18 3.732 17.268C3 16.536 3 15.357 3 13.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stripe", d = "M1 10L23 10", part = "#1", on = "card"),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "card", d = "M2 9.85C2 7.435 2 5.904 2.952 4.952C3.904 4 5.435 4 7.85 4L16.15 4C18.565 4 20.096 4 21.048 4.952C22 5.904 22 7.435 22 9.85L22 14.15C22 16.565 22 18.096 21.048 19.048C20.096 20 18.565 20 16.15 20L7.85 20C5.435 20 3.904 20 2.952 19.048C2 18.096 2 16.565 2 14.15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stripe", d = "M0 8L24 8", part = "#1", on = "card"),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M3.25 10.3C3.25 8.628 3.25 7.568 3.909 6.909C4.568 6.25 5.628 6.25 7.3 6.25L16.7 6.25C18.372 6.25 19.432 6.25 20.091 6.909C20.75 7.568 20.75 8.628 20.75 10.3L20.75 13.7C20.75 15.372 20.75 16.432 20.091 17.091C19.432 17.75 18.372 17.75 16.7 17.75L7.3 17.75C5.628 17.75 4.568 17.75 3.909 17.091C3.25 16.432 3.25 15.372 3.25 13.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stripe", d = "M3.25 10L20.75 10", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "card", d = "M2.25 9.65C2.25 7.421 2.25 6.007 3.129 5.129C4.007 4.25 5.421 4.25 7.65 4.25L16.35 4.25C18.579 4.25 19.993 4.25 20.871 5.129C21.75 6.007 21.75 7.421 21.75 9.65L21.75 14.35C21.75 16.579 21.75 17.993 20.871 18.871C19.993 19.75 18.579 19.75 16.35 19.75L7.65 19.75C5.421 19.75 4.007 19.75 3.129 18.871C2.25 17.993 2.25 16.579 2.25 14.35Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stripe", d = "M2.25 8L21.75 8", part = "#1", on = "card", lit = true, clip = listOf(LineClip(key = "card", kind = LineClipKind.IN))),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M3.25 10.3C3.25 8.628 3.25 7.568 3.909 6.909C4.568 6.25 5.628 6.25 7.3 6.25L16.7 6.25C18.372 6.25 19.432 6.25 20.091 6.909C20.75 7.568 20.75 8.628 20.75 10.3L20.75 13.7C20.75 15.372 20.75 16.432 20.091 17.091C19.432 17.75 18.372 17.75 16.7 17.75L7.3 17.75C5.628 17.75 4.568 17.75 3.909 17.091C3.25 16.432 3.25 15.372 3.25 13.7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stripe", d = "M0.75 10L23.25 10", part = "#1", on = "card"),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "card", d = "M2.25 9.65C2.25 7.421 2.25 6.007 3.129 5.129C4.007 4.25 5.421 4.25 7.65 4.25L16.35 4.25C18.579 4.25 19.993 4.25 20.871 5.129C21.75 6.007 21.75 7.421 21.75 9.65L21.75 14.35C21.75 16.579 21.75 17.993 20.871 18.871C19.993 19.75 18.579 19.75 16.35 19.75L7.65 19.75C5.421 19.75 4.007 19.75 3.129 18.871C2.25 17.993 2.25 16.579 2.25 14.35Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stripe", d = "M-0.25 8L24.25 8", part = "#1", on = "card"),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                 ),
             ),

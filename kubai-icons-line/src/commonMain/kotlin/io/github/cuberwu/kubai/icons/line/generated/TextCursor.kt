@@ -23,26 +23,26 @@ val TextCursor: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "beam", d = "M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8", part = "#0"),
+                        LineLayer(key = "beam", d = "M18 3H16A4 4 0 0 0 12 7V17A4 4 0 0 0 16 21H18M6 3H8A4 4 0 0 1 12 7V17A4 4 0 0 1 8 21H6", part = "#0"),
                     ),
                 ),
             ),

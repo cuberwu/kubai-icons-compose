@@ -24,37 +24,37 @@ val Whistle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9 5.75H20A1.25 1.25 0 0 1 21.25 7V9A1.25 1.25 0 0 1 20 10.25H15A6.25 6.25 0 1 1 9 5.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pea", d = "M6.75 12A2.25 2.25 0 1 1 11.25 12A2.25 2.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M9 5.75H20.75A1.5 1.5 0 0 1 22.25 7.25V9.75A1.5 1.5 0 0 1 20.75 11.25H16.036A7.25 7.25 0 1 1 9 5.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pea", d = "M6.25 13A2.75 2.75 0 1 1 11.75 13A2.75 2.75 0 1 1 6.25 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
                         LineLayer(key = "sound", d = "M15.335 1.921L15.665 2.579M19 1.75L19 2.5M22.665 1.921L22.335 2.579", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9 5.75H20A1.25 1.25 0 0 1 21.25 7V9A1.25 1.25 0 0 1 20 10.25H15A6.25 6.25 0 1 1 9 5.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pea", d = "M6.75 12A2.25 2.25 0 1 1 11.25 12A2.25 2.25 0 1 1 6.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M9 5.75H20.75A1.5 1.5 0 0 1 22.25 7.25V9.75A1.5 1.5 0 0 1 20.75 11.25H16.036A7.25 7.25 0 1 1 9 5.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pea", d = "M6.25 13A2.75 2.75 0 1 1 11.75 13A2.75 2.75 0 1 1 6.25 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                         LineLayer(key = "sound", d = "M15.335 1.921L15.665 2.579M19 1.75L19 2.5M22.665 1.921L22.335 2.579", part = "#2", ghost = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9 6H20A1 1 0 0 1 21 7V9A1 1 0 0 1 20 10H14.657A6 6 0 1 1 9 6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pea", d = "M7 12A2 2 0 1 1 11 12A2 2 0 1 1 7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M9 6H20.75A1.25 1.25 0 0 1 22 7.25V9.75A1.25 1.25 0 0 1 20.75 11H15.708A7 7 0 1 1 9 6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pea", d = "M6.5 13A2.5 2.5 0 1 1 11.5 13A2.5 2.5 0 1 1 6.5 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
                         LineLayer(key = "sound", d = "M15.447 2.144L15.553 2.356M19 2L19 2.25M22.553 2.144L22.447 2.356", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9 6H20A1 1 0 0 1 21 7V9A1 1 0 0 1 20 10H14.657A6 6 0 1 1 9 6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pea", d = "M7 12A2 2 0 1 1 11 12A2 2 0 1 1 7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M9 6H20.75A1.25 1.25 0 0 1 22 7.25V9.75A1.25 1.25 0 0 1 20.75 11H15.708A7 7 0 1 1 9 6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pea", d = "M6.5 13A2.5 2.5 0 1 1 11.5 13A2.5 2.5 0 1 1 6.5 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                         LineLayer(key = "sound", d = "M15.447 2.144L15.553 2.356M19 2L19 2.25M22.553 2.144L22.447 2.356", part = "#2", ghost = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9 6.25H20A0.75 0.75 0 0 1 20.75 7V9A0.75 0.75 0 0 1 20 9.75H14.292A5.75 5.75 0 1 1 9 6.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pea", d = "M7.25 12A1.75 1.75 0 1 1 10.75 12A1.75 1.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M9 6.25H20.75A1 1 0 0 1 21.75 7.25V9.75A1 1 0 0 1 20.75 10.75H15.364A6.75 6.75 0 1 1 9 6.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pea", d = "M6.75 13A2.25 2.25 0 1 1 11.25 13A2.25 2.25 0 1 1 6.75 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body", lit = true),
                         LineLayer(key = "sound", d = "M15.559 2.368L15.441 2.132M19 2.25L19 2M22.441 2.368L22.559 2.132", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9 6.25H20A0.75 0.75 0 0 1 20.75 7V9A0.75 0.75 0 0 1 20 9.75H14.292A5.75 5.75 0 1 1 9 6.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pea", d = "M7.25 12A1.75 1.75 0 1 1 10.75 12A1.75 1.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
+                        LineLayer(key = "body", d = "M9 6.25H20.75A1 1 0 0 1 21.75 7.25V9.75A1 1 0 0 1 20.75 10.75H15.364A6.75 6.75 0 1 1 9 6.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pea", d = "M6.75 13A2.25 2.25 0 1 1 11.25 13A2.25 2.25 0 1 1 6.75 13Z", k = LineLayerKind.SHELL, part = "#1", on = "body"),
                         LineLayer(key = "sound", d = "M15.559 2.368L15.441 2.132M19 2.25L19 2M22.441 2.368L22.559 2.132", part = "#2", ghost = true),
                     ),
                 ),

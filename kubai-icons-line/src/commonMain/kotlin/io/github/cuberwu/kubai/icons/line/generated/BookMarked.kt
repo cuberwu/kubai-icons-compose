@@ -26,43 +26,43 @@ val BookMarked: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cover", d = "M4.75 7.7C4.75 5.657 4.75 4.361 5.555 3.555C6.361 2.75 7.657 2.75 9.7 2.75L16.1 2.75C17.4 2.75 18.225 2.75 18.737 3.263C19.25 3.775 19.25 4.6 19.25 5.9L19.25 18.1C19.25 19.4 19.25 20.225 18.737 20.737C18.225 21.25 17.4 21.25 16.1 21.25L8.8 21.25C7.128 21.25 6.068 21.25 5.409 20.591C4.75 19.932 4.75 18.872 4.75 17.2Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pages", d = "M19.25 16.75H7A2.25 2.25 0 0 0 4.75 19", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon", d = "M10 2.75V11L12 9L14 11V2.75", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "cover", d = "M3.75 7.6C3.75 5.185 3.75 3.654 4.702 2.702C5.654 1.75 7.185 1.75 9.6 1.75L16.2 1.75C17.872 1.75 18.932 1.75 19.591 2.409C20.25 3.068 20.25 4.128 20.25 5.8L20.25 18.2C20.25 19.872 20.25 20.932 19.591 21.591C18.932 22.25 17.872 22.25 16.2 22.25L8.7 22.25C6.657 22.25 5.361 22.25 4.555 21.445C3.75 20.639 3.75 19.343 3.75 17.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pages", d = "M20.25 16.75H6.5A2.75 2.75 0 0 0 3.75 19.5", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon", d = "M10 1.75V11.5L12 9.5L14 11.5V1.75", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cover", d = "M4.75 7.7C4.75 5.657 4.75 4.361 5.555 3.555C6.361 2.75 7.657 2.75 9.7 2.75L16.1 2.75C17.4 2.75 18.225 2.75 18.737 3.263C19.25 3.775 19.25 4.6 19.25 5.9L19.25 18.1C19.25 19.4 19.25 20.225 18.737 20.737C18.225 21.25 17.4 21.25 16.1 21.25L8.8 21.25C7.128 21.25 6.068 21.25 5.409 20.591C4.75 19.932 4.75 18.872 4.75 17.2Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pages", d = "M3.25 16.75L20.75 16.75", part = "#1", on = "cover"),
-                        LineLayer(key = "ribbon", d = "M9.25 0L14.75 0L14.75 9.763C14.75 10.897 14.75 11.501 14.287 11.693C13.824 11.885 13.397 11.457 12.595 10.656L12.595 10.656C12.374 10.434 12.207 10.268 12 10.268C11.793 10.268 11.626 10.434 11.405 10.656L11.405 10.656C10.603 11.457 10.176 11.885 9.713 11.693C9.25 11.501 9.25 10.897 9.25 9.763Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
+                        LineLayer(key = "cover", d = "M3.75 7.6C3.75 5.185 3.75 3.654 4.702 2.702C5.654 1.75 7.185 1.75 9.6 1.75L16.2 1.75C17.872 1.75 18.932 1.75 19.591 2.409C20.25 3.068 20.25 4.128 20.25 5.8L20.25 18.2C20.25 19.872 20.25 20.932 19.591 21.591C18.932 22.25 17.872 22.25 16.2 22.25L8.7 22.25C6.657 22.25 5.361 22.25 4.555 21.445C3.75 20.639 3.75 19.343 3.75 17.3Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pages", d = "M2.25 16.75L21.75 16.75", part = "#1", on = "cover"),
+                        LineLayer(key = "ribbon", d = "M9.25 -1L14.75 -1L14.75 10.263C14.75 11.397 14.75 12.001 14.287 12.193C13.824 12.385 13.397 11.957 12.595 11.156L12.595 11.156C12.374 10.934 12.207 10.768 12 10.768C11.793 10.768 11.626 10.934 11.405 11.156L11.405 11.156C10.603 11.957 10.176 12.385 9.713 12.193C9.25 12.001 9.25 11.397 9.25 10.263Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cover", d = "M5 7.5C5 5.643 5 4.464 5.732 3.732C6.464 3 7.643 3 9.5 3L16.3 3C17.415 3 18.121 3 18.561 3.439C19 3.879 19 4.585 19 5.7L19 18.3C19 19.415 19 20.121 18.561 20.561C18.121 21 17.415 21 16.3 21L8.6 21C7.114 21 6.172 21 5.586 20.414C5 19.828 5 18.886 5 17.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pages", d = "M19 17H7A2 2 0 0 0 5 19", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon", d = "M10 3V11L12 9L14 11V3", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "cover", d = "M4 7.4C4 5.171 4 3.757 4.879 2.879C5.757 2 7.171 2 9.4 2L16.4 2C17.886 2 18.828 2 19.414 2.586C20 3.172 20 4.114 20 5.6L20 18.4C20 19.886 20 20.828 19.414 21.414C18.828 22 17.886 22 16.4 22L8.5 22C6.643 22 5.464 22 4.732 21.268C4 20.536 4 19.357 4 17.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pages", d = "M20 17H6.5A2.5 2.5 0 0 0 4 19.5", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon", d = "M10 2V11.5L12 9.5L14 11.5V2", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cover", d = "M5 7.5C5 5.643 5 4.464 5.732 3.732C6.464 3 7.643 3 9.5 3L16.3 3C17.415 3 18.121 3 18.561 3.439C19 3.879 19 4.585 19 5.7L19 18.3C19 19.415 19 20.121 18.561 20.561C18.121 21 17.415 21 16.3 21L8.6 21C7.114 21 6.172 21 5.586 20.414C5 19.828 5 18.886 5 17.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pages", d = "M3 17L21 17", part = "#1", on = "cover"),
-                        LineLayer(key = "ribbon", d = "M9 0L15 0L15 9.899C15 10.862 15 11.668 14.383 11.924C13.765 12.18 13.196 11.61 12.515 10.929L12.515 10.929C12.374 10.788 12.207 10.621 12 10.621C11.793 10.621 11.626 10.788 11.485 10.929L11.485 10.929C10.804 11.61 10.235 12.18 9.617 11.924C9 11.668 9 10.862 9 9.899Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
+                        LineLayer(key = "cover", d = "M4 7.4C4 5.171 4 3.757 4.879 2.879C5.757 2 7.171 2 9.4 2L16.4 2C17.886 2 18.828 2 19.414 2.586C20 3.172 20 4.114 20 5.6L20 18.4C20 19.886 20 20.828 19.414 21.414C18.828 22 17.886 22 16.4 22L8.5 22C6.643 22 5.464 22 4.732 21.268C4 20.536 4 19.357 4 17.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pages", d = "M2 17L22 17", part = "#1", on = "cover"),
+                        LineLayer(key = "ribbon", d = "M9 -1L15 -1L15 10.399C15 11.362 15 12.168 14.383 12.424C13.765 12.68 13.196 12.11 12.515 11.429L12.515 11.429C12.374 11.288 12.207 11.121 12 11.121C11.793 11.121 11.626 11.288 11.485 11.429L11.485 11.429C10.804 12.11 10.235 12.68 9.617 12.424C9 12.168 9 11.362 9 10.399Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cover", d = "M5.25 7.3C5.25 5.628 5.25 4.568 5.909 3.909C6.568 3.25 7.628 3.25 9.3 3.25L16.5 3.25C17.429 3.25 18.018 3.25 18.384 3.616C18.75 3.982 18.75 4.571 18.75 5.5L18.75 18.5C18.75 19.429 18.75 20.018 18.384 20.384C18.018 20.75 17.429 20.75 16.5 20.75L8.4 20.75C7.1 20.75 6.275 20.75 5.763 20.237C5.25 19.725 5.25 18.9 5.25 17.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pages", d = "M18.75 17.25H7A1.75 1.75 0 0 0 5.25 19", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
-                        LineLayer(key = "ribbon", d = "M10 3.25V11L12 9L14 11V3.25", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "cover", d = "M4.25 7.2C4.25 5.157 4.25 3.861 5.055 3.055C5.861 2.25 7.157 2.25 9.2 2.25L16.6 2.25C17.9 2.25 18.725 2.25 19.237 2.763C19.75 3.275 19.75 4.1 19.75 5.4L19.75 18.6C19.75 19.9 19.75 20.725 19.237 21.237C18.725 21.75 17.9 21.75 16.6 21.75L8.3 21.75C6.628 21.75 5.568 21.75 4.909 21.091C4.25 20.432 4.25 19.372 4.25 17.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pages", d = "M19.75 17.25H6.5A2.25 2.25 0 0 0 4.25 19.5", part = "#1", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
+                        LineLayer(key = "ribbon", d = "M10 2.25V11.5L12 9.5L14 11.5V2.25", part = "#2", on = "cover", lit = true, clip = listOf(LineClip(key = "cover", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "cover", d = "M5.25 7.3C5.25 5.628 5.25 4.568 5.909 3.909C6.568 3.25 7.628 3.25 9.3 3.25L16.5 3.25C17.429 3.25 18.018 3.25 18.384 3.616C18.75 3.982 18.75 4.571 18.75 5.5L18.75 18.5C18.75 19.429 18.75 20.018 18.384 20.384C18.018 20.75 17.429 20.75 16.5 20.75L8.4 20.75C7.1 20.75 6.275 20.75 5.763 20.237C5.25 19.725 5.25 18.9 5.25 17.6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pages", d = "M2.75 17.25L21.25 17.25", part = "#1", on = "cover"),
-                        LineLayer(key = "ribbon", d = "M8.75 0L15.25 0L15.25 10.075C15.25 10.828 15.25 11.835 14.478 12.155C13.707 12.474 12.994 11.762 12.462 11.23L12.462 11.23C12.374 11.141 12.207 10.975 12 10.975C11.793 10.975 11.626 11.141 11.538 11.23L11.538 11.23C11.006 11.762 10.293 12.474 9.522 12.155C8.75 11.835 8.75 10.828 8.75 10.075Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
+                        LineLayer(key = "cover", d = "M4.25 7.2C4.25 5.157 4.25 3.861 5.055 3.055C5.861 2.25 7.157 2.25 9.2 2.25L16.6 2.25C17.9 2.25 18.725 2.25 19.237 2.763C19.75 3.275 19.75 4.1 19.75 5.4L19.75 18.6C19.75 19.9 19.75 20.725 19.237 21.237C18.725 21.75 17.9 21.75 16.6 21.75L8.3 21.75C6.628 21.75 5.568 21.75 4.909 21.091C4.25 20.432 4.25 19.372 4.25 17.7Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pages", d = "M1.75 17.25L22.25 17.25", part = "#1", on = "cover"),
+                        LineLayer(key = "ribbon", d = "M8.75 -1L15.25 -1L15.25 10.575C15.25 11.328 15.25 12.335 14.478 12.655C13.707 12.974 12.994 12.262 12.462 11.73L12.462 11.73C12.374 11.641 12.207 11.475 12 11.475C11.793 11.475 11.626 11.641 11.538 11.73L11.538 11.73C11.006 12.262 10.293 12.974 9.522 12.655C8.75 12.335 8.75 11.328 8.75 10.575Z", k = LineLayerKind.SOLID, part = "#2", on = "cover"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("ribbon")), ox = 12f, oy = 3.25f, ms = 200f, gy = listOf(0.5f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("ribbon")), ox = 12f, oy = 2.25f, ms = 200f, gy = listOf(0.5f)),
             ),
         ),
     ).also { _bookMarked = it }

@@ -24,37 +24,37 @@ val Key: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.25 15.5A5.25 5.25 0 1 1 13.75 15.5A5.25 5.25 0 1 1 3.25 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M12.212 11.788L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M2.75 15.6A5.65 5.65 0 1 1 14.05 15.6A5.65 5.65 0 1 1 2.75 15.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M12.395 11.605L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.25 15.5A5.25 5.25 0 1 1 13.75 15.5A5.25 5.25 0 1 1 3.25 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M12.212 11.788L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M2.75 15.6A5.65 5.65 0 1 1 14.05 15.6A5.65 5.65 0 1 1 2.75 15.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M12.395 11.605L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.5 15.5A5 5 0 1 1 13.5 15.5A5 5 0 1 1 3.5 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M12.036 11.964L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M3 15.6A5.4 5.4 0 1 1 13.8 15.6A5.4 5.4 0 1 1 3 15.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M12.218 11.782L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.5 15.5A5 5 0 1 1 13.5 15.5A5 5 0 1 1 3.5 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M12.036 11.964L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M3 15.6A5.4 5.4 0 1 1 13.8 15.6A5.4 5.4 0 1 1 3 15.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M12.218 11.782L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.75 15.5A4.75 4.75 0 1 1 13.25 15.5A4.75 4.75 0 1 1 3.75 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M11.859 12.141L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M3.25 15.6A5.15 5.15 0 1 1 13.55 15.6A5.15 5.15 0 1 1 3.25 15.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M12.042 11.958L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.75 15.5A4.75 4.75 0 1 1 13.25 15.5A4.75 4.75 0 1 1 3.75 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M11.859 12.141L21.511 2.489M19.107 4.893L20.698 6.484M16.985 7.015L18.576 8.606", part = "#1"),
+                        LineLayer(key = "bow", d = "M3.25 15.6A5.15 5.15 0 1 1 13.55 15.6A5.15 5.15 0 1 1 3.25 15.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M12.042 11.958L21.729 2.271M19.572 4.428L21.269 6.125M17.31 6.69L19.007 8.388", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(1.1f, 0f), y = listOf(-1.1f, 0f)),
+                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(0.9f, 0f), y = listOf(-0.9f, 0f)),
             ),
         ),
     ).also { _key = it }

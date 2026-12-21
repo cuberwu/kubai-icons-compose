@@ -26,46 +26,46 @@ val Basketball: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seams", d = "M12 2.75L12 21.25M2.75 12L21.25 12M6.054 4.914A13.875 13.875 0 0 1 6.054 19.086M17.946 4.914A13.875 13.875 0 0 0 17.946 19.086", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
+                        LineLayer(key = "ball", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seams", d = "M12 2L12 22M2 12L22 12M5.411 4.148A13.203 13.203 0 0 1 5.411 19.852M18.589 4.148A13.203 13.203 0 0 0 18.589 19.852", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seams", d = "M12 1.25L12 22.75", part = "#1", on = "ball"),
-                        LineLayer(key = "seams1", d = "M1.25 12L22.75 12", part = "#2", on = "ball"),
-                        LineLayer(key = "seams2", d = "M4.326 4.404A9.689 9.689 0 0 1 4.326 19.596", part = "#3", on = "ball"),
-                        LineLayer(key = "seams3", d = "M19.674 4.404A9.689 9.689 0 0 0 19.674 19.596", part = "#4", on = "ball"),
+                        LineLayer(key = "ball", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seams", d = "M12 0.25L12 23.75", part = "#1", on = "ball"),
+                        LineLayer(key = "seams1", d = "M0.25 12L23.75 12", part = "#2", on = "ball"),
+                        LineLayer(key = "seams2", d = "M3.518 3.817A9.711 9.711 0 0 1 3.518 20.183", part = "#3", on = "ball"),
+                        LineLayer(key = "seams3", d = "M20.482 3.817A9.711 9.711 0 0 0 20.482 20.183", part = "#4", on = "ball"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seams", d = "M12 3L12 21M3 12L21 12M6.215 5.106A14.206 14.206 0 0 1 6.215 18.894M17.785 5.106A14.206 14.206 0 0 0 17.785 18.894", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
+                        LineLayer(key = "ball", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seams", d = "M12 2.25L12 21.75M2.25 12L21.75 12M5.572 4.34A13.299 13.299 0 0 1 5.572 19.66M18.428 4.34A13.299 13.299 0 0 0 18.428 19.66", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seams", d = "M12 1L12 23", part = "#1", on = "ball"),
-                        LineLayer(key = "seams1", d = "M1 12L23 12", part = "#2", on = "ball"),
-                        LineLayer(key = "seams2", d = "M4.145 4.235A9.748 9.748 0 0 1 4.145 19.765", part = "#3", on = "ball"),
-                        LineLayer(key = "seams3", d = "M19.855 4.235A9.748 9.748 0 0 0 19.855 19.765", part = "#4", on = "ball"),
+                        LineLayer(key = "ball", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seams", d = "M12 0L12 24", part = "#1", on = "ball"),
+                        LineLayer(key = "seams1", d = "M0 12L24 12", part = "#2", on = "ball"),
+                        LineLayer(key = "seams2", d = "M3.294 3.698A9.676 9.676 0 0 1 3.294 20.302", part = "#3", on = "ball"),
+                        LineLayer(key = "seams3", d = "M20.706 3.698A9.676 9.676 0 0 0 20.706 20.302", part = "#4", on = "ball"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seams", d = "M12 3.25L12 20.75M3.25 12L20.75 12M6.376 5.297A14.642 14.642 0 0 1 6.376 18.703M17.624 5.297A14.642 14.642 0 0 0 17.624 18.703", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
+                        LineLayer(key = "ball", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seams", d = "M12 2.5L12 21.5M2.5 12L21.5 12M5.733 4.531A13.436 13.436 0 0 1 5.733 19.469M18.267 4.531A13.436 13.436 0 0 0 18.267 19.469", part = "#1", on = "ball", lit = true, clip = listOf(LineClip(key = "ball", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seams", d = "M12 0.75L12 23.25", part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seams", d = "M12 -0.25L12 24.25", part = "#1", on = "ball"),
                         LineLayer(key = "seams1", d = "M7 12L17 12", part = "#2", on = "ball"),
-                        LineLayer(key = "seams2", d = "M2.046 6.709A5.302 5.302 0 0 1 2.046 17.291", part = "#3", on = "ball"),
-                        LineLayer(key = "seams3", d = "M21.954 6.709A5.302 5.302 0 0 0 21.954 17.291", part = "#4", on = "ball"),
+                        LineLayer(key = "seams2", d = "M1.636 5.496A6.625 6.625 0 0 1 1.636 18.504", part = "#3", on = "ball"),
+                        LineLayer(key = "seams3", d = "M22.364 5.496A6.625 6.625 0 0 0 22.364 18.504", part = "#4", on = "ball"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 1.2f, dir = "down"),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 23f, amp = 0.9f, dir = "down"),
             ),
         ),
     ).also { _basketball = it }

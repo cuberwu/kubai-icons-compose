@@ -24,43 +24,43 @@ val Snowman: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9.074 9.477A4 4 0 1 1 14.926 9.477A6.25 6.25 0 1 1 9.074 9.477Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "b0", d = "M10.92 13.25A1.08 1.08 0 1 1 13.08 13.25A1.08 1.08 0 1 1 10.92 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "b1", d = "M10.92 17A1.08 1.08 0 1 1 13.08 17A1.08 1.08 0 1 1 10.92 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M8.278 8.779A4.5 4.5 0 1 1 15.722 8.779A7.25 7.25 0 1 1 8.278 8.779Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "b0", d = "M10.92 13.5A1.08 1.08 0 1 1 13.08 13.5A1.08 1.08 0 1 1 10.92 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "b1", d = "M10.92 17.5A1.08 1.08 0 1 1 13.08 17.5A1.08 1.08 0 1 1 10.92 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9.074 9.477A4 4 0 1 1 14.926 9.477A6.25 6.25 0 1 1 9.074 9.477Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "b0", d = "M10.92 13.25A1.08 1.08 0 1 1 13.08 13.25A1.08 1.08 0 1 1 10.92 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "b1", d = "M10.92 17A1.08 1.08 0 1 1 13.08 17A1.08 1.08 0 1 1 10.92 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M8.278 8.779A4.5 4.5 0 1 1 15.722 8.779A7.25 7.25 0 1 1 8.278 8.779Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "b0", d = "M10.92 13.5A1.08 1.08 0 1 1 13.08 13.5A1.08 1.08 0 1 1 10.92 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "b1", d = "M10.92 17.5A1.08 1.08 0 1 1 13.08 17.5A1.08 1.08 0 1 1 10.92 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9.5 9.545A3.75 3.75 0 1 1 14.5 9.545A6 6 0 1 1 9.5 9.545Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "b0", d = "M10.88 13.25A1.12 1.12 0 1 1 13.12 13.25A1.12 1.12 0 1 1 10.88 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "b1", d = "M10.88 17A1.12 1.12 0 1 1 13.12 17A1.12 1.12 0 1 1 10.88 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M8.644 8.857A4.25 4.25 0 1 1 15.356 8.857A7 7 0 1 1 8.644 8.857Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "b0", d = "M10.88 13.5A1.12 1.12 0 1 1 13.12 13.5A1.12 1.12 0 1 1 10.88 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "b1", d = "M10.88 17.5A1.12 1.12 0 1 1 13.12 17.5A1.12 1.12 0 1 1 10.88 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9.5 9.545A3.75 3.75 0 1 1 14.5 9.545A6 6 0 1 1 9.5 9.545Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "b0", d = "M10.88 13.25A1.12 1.12 0 1 1 13.12 13.25A1.12 1.12 0 1 1 10.88 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "b1", d = "M10.88 17A1.12 1.12 0 1 1 13.12 17A1.12 1.12 0 1 1 10.88 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M8.644 8.857A4.25 4.25 0 1 1 15.356 8.857A7 7 0 1 1 8.644 8.857Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "b0", d = "M10.88 13.5A1.12 1.12 0 1 1 13.12 13.5A1.12 1.12 0 1 1 10.88 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "b1", d = "M10.88 17.5A1.12 1.12 0 1 1 13.12 17.5A1.12 1.12 0 1 1 10.88 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M9.988 9.614A3.5 3.5 0 1 1 14.012 9.614A5.75 5.75 0 1 1 9.988 9.614Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "b0", d = "M11 13.25A1 1 0 1 1 13 13.25A1 1 0 1 1 11 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "b1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M9.036 8.936A4 4 0 1 1 14.964 8.936A6.75 6.75 0 1 1 9.036 8.936Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "b0", d = "M11 13.5A1 1 0 1 1 13 13.5A1 1 0 1 1 11 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "b1", d = "M11 17.5A1 1 0 1 1 13 17.5A1 1 0 1 1 11 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M9.988 9.614A3.5 3.5 0 1 1 14.012 9.614A5.75 5.75 0 1 1 9.988 9.614Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "b0", d = "M11 13.25A1 1 0 1 1 13 13.25A1 1 0 1 1 11 13.25Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "b1", d = "M11 17A1 1 0 1 1 13 17A1 1 0 1 1 11 17Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M9.036 8.936A4 4 0 1 1 14.964 8.936A6.75 6.75 0 1 1 9.036 8.936Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "b0", d = "M11 13.5A1 1 0 1 1 13 13.5A1 1 0 1 1 11 13.5Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "b1", d = "M11 17.5A1 1 0 1 1 13 17.5A1 1 0 1 1 11 17.5Z", k = LineLayerKind.SOLID, part = "#2", on = "body"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 6f, hz = 2f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 6f, hz = 2f),
             ),
         ),
     ).also { _snowman = it }

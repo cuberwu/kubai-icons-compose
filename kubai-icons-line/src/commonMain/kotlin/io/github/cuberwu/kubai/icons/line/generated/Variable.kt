@@ -23,38 +23,38 @@ val Variable: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2", lit = true),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2"),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2", lit = true),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2"),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2", lit = true),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lp", d = "M8 20A10 10 0 0 1 8 4", part = "#0"),
-                        LineLayer(key = "rp", d = "M16 4A10 10 0 0 1 16 20", part = "#1"),
-                        LineLayer(key = "x", d = "M9 9L15 15M15 9L9 15", part = "#2"),
+                        LineLayer(key = "lp", d = "M7.675 21A11 11 0 0 1 7.675 3", part = "#0"),
+                        LineLayer(key = "rp", d = "M16.325 3A11 11 0 0 1 16.325 21", part = "#1"),
+                        LineLayer(key = "x", d = "M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5", part = "#2"),
                     ),
                 ),
             ),

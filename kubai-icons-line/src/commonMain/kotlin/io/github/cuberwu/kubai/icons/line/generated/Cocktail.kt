@@ -26,43 +26,43 @@ val Cocktail: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M5.673 6.84C4.363 5.564 3.781 4.997 4.034 4.373C4.287 3.75 5.101 3.75 6.929 3.75L17.071 3.75C18.899 3.75 19.713 3.75 19.966 4.373C20.219 4.997 19.637 5.564 18.327 6.84L13.507 11.533C12.885 12.138 12.488 12.525 12 12.525C11.512 12.525 11.115 12.138 10.493 11.533Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "drink", d = "M5.838 7L18.162 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 13L12 20.25M8.75 20.25L15.25 20.25", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.651 5.792C3.453 4.536 2.906 3.963 3.166 3.356C3.426 2.75 4.218 2.75 5.953 2.75L18.047 2.75C19.782 2.75 20.574 2.75 20.834 3.356C21.094 3.963 20.547 4.536 19.349 5.792L13.694 11.724C12.994 12.457 12.557 12.916 12 12.916C11.443 12.916 11.006 12.457 10.306 11.724Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drink", d = "M5.802 7L18.198 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 13.5L12 21.25M7.75 21.25L16.25 21.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M5.673 6.84C4.363 5.564 3.781 4.997 4.034 4.373C4.287 3.75 5.101 3.75 6.929 3.75L17.071 3.75C18.899 3.75 19.713 3.75 19.966 4.373C20.219 4.997 19.637 5.564 18.327 6.84L13.507 11.533C12.885 12.138 12.488 12.525 12 12.525C11.512 12.525 11.115 12.138 10.493 11.533Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "drink", d = "M7.988 7L16.012 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 13L12 20.25M8.75 20.25L15.25 20.25", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.651 5.792C3.453 4.536 2.906 3.963 3.166 3.356C3.426 2.75 4.218 2.75 5.953 2.75L18.047 2.75C19.782 2.75 20.574 2.75 20.834 3.356C21.094 3.963 20.547 4.536 19.349 5.792L13.694 11.724C12.994 12.457 12.557 12.916 12 12.916C11.443 12.916 11.006 12.457 10.306 11.724Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drink", d = "M7.902 7L16.098 7", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 13.5L12 21.25M7.75 21.25L16.25 21.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M5.926 7.09C4.615 5.815 4.032 5.247 4.285 4.624C4.539 4 5.352 4 7.181 4L16.819 4C18.648 4 19.461 4 19.715 4.624C19.968 5.247 19.385 5.815 18.074 7.09L13.506 11.534C12.885 12.139 12.487 12.526 12 12.526C11.513 12.526 11.115 12.139 10.494 11.534Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "drink", d = "M5.833 7L18.167 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 13L12 20M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.897 6.041C3.701 4.786 3.154 4.212 3.414 3.606C3.674 3 4.466 3 6.2 3L17.8 3C19.534 3 20.326 3 20.586 3.606C20.846 4.212 20.299 4.786 19.103 6.041L13.694 11.721C12.995 12.455 12.557 12.915 12 12.915C11.443 12.915 11.005 12.455 10.306 11.721Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drink", d = "M5.81 7L18.19 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 13.5L12 21M8 21L16 21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M5.926 7.09C4.615 5.815 4.032 5.247 4.285 4.624C4.539 4 5.352 4 7.181 4L16.819 4C18.648 4 19.461 4 19.715 4.624C19.968 5.247 19.385 5.815 18.074 7.09L13.506 11.534C12.885 12.139 12.487 12.526 12 12.526C11.513 12.526 11.115 12.139 10.494 11.534Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "drink", d = "M8.733 7L15.267 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 13L12 20M9 20L15 20", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.897 6.041C3.701 4.786 3.154 4.212 3.414 3.606C3.674 3 4.466 3 6.2 3L17.8 3C19.534 3 20.326 3 20.586 3.606C20.846 4.212 20.299 4.786 19.103 6.041L13.694 11.721C12.995 12.455 12.557 12.915 12 12.915C11.443 12.915 11.005 12.455 10.306 11.721Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drink", d = "M8.61 7L15.39 7", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 13.5L12 21M8 21L16 21", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M6.179 7.341C4.867 6.065 4.283 5.498 4.537 4.874C4.79 4.25 5.604 4.25 7.434 4.25L16.566 4.25C18.396 4.25 19.21 4.25 19.463 4.874C19.717 5.498 19.133 6.065 17.821 7.341L13.506 11.536C12.884 12.14 12.487 12.526 12 12.526C11.513 12.526 11.116 12.14 10.494 11.536Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "drink", d = "M5.829 7L18.171 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 13L12 19.75M9.25 19.75L14.75 19.75", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5.142 6.291C3.948 5.035 3.402 4.462 3.662 3.856C3.922 3.25 4.714 3.25 6.446 3.25L17.554 3.25C19.286 3.25 20.078 3.25 20.338 3.856C20.598 4.462 20.052 5.035 18.858 6.291L13.695 11.718C12.996 12.453 12.558 12.914 12 12.914C11.442 12.914 11.004 12.453 10.305 11.718Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drink", d = "M5.817 7L18.183 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 13.5L12 20.75M8.25 20.75L15.75 20.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M6.179 7.341C4.867 6.065 4.283 5.498 4.537 4.874C4.79 4.25 5.604 4.25 7.434 4.25L16.566 4.25C18.396 4.25 19.21 4.25 19.463 4.874C19.717 5.498 19.133 6.065 17.821 7.341L13.506 11.536C12.884 12.14 12.487 12.526 12 12.526C11.513 12.526 11.116 12.14 10.494 11.536Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "drink", d = "M9.429 7L14.571 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 13L12 19.75M9.25 19.75L14.75 19.75", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5.142 6.291C3.948 5.035 3.402 4.462 3.662 3.856C3.922 3.25 4.714 3.25 6.446 3.25L17.554 3.25C19.286 3.25 20.078 3.25 20.338 3.856C20.598 4.462 20.052 5.035 18.858 6.291L13.695 11.718C12.996 12.453 12.558 12.914 12 12.914C11.442 12.914 11.004 12.453 10.305 11.718Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drink", d = "M9.267 7L14.733 7", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 13.5L12 20.75M8.25 20.75L15.75 20.75", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("bowl"), listOf("drink"), listOf("stem")), ox = 12f, oy = 21f, deg = 6f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("bowl"), listOf("drink"), listOf("stem")), ox = 12f, oy = 22f, deg = 6f, hz = 2.4f),
             ),
         ),
     ).also { _cocktail = it }

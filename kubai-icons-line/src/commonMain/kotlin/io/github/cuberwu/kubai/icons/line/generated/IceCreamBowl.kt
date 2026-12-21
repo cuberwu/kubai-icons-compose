@@ -26,32 +26,32 @@ val IceCreamBowl: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "scoop", d = "M6.75 8.5A5.25 5.25 0 1 1 17.25 8.5A5.25 5.25 0 1 1 6.75 8.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 7.75 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "scoop", d = "M6.25 8A5.75 5.75 0 1 1 17.75 8A5.75 5.75 0 1 1 6.25 8Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bowl", d = "M1.75 12H22.25A10.25 8.75 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "scoop", d = "M6.75 8.5A5.25 5.25 0 1 1 17.25 8.5A5.25 5.25 0 1 1 6.75 8.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 7.75 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "scoop", d = "M6.25 8A5.75 5.75 0 1 1 17.75 8A5.75 5.75 0 1 1 6.25 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bowl", d = "M1.75 12H22.25A10.25 8.75 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "scoop", d = "M7 8.5A5 5 0 1 1 17 8.5A5 5 0 1 1 7 8.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bowl", d = "M3 12H21A9 7.5 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "scoop", d = "M6.5 8A5.5 5.5 0 1 1 17.5 8A5.5 5.5 0 1 1 6.5 8Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bowl", d = "M2 12H22A10 8.5 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "scoop", d = "M7 8.5A5 5 0 1 1 17 8.5A5 5 0 1 1 7 8.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bowl", d = "M3 12H21A9 7.5 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "scoop", d = "M6.5 8A5.5 5.5 0 1 1 17.5 8A5.5 5.5 0 1 1 6.5 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bowl", d = "M2 12H22A10 8.5 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "scoop", d = "M7.25 8.5A4.75 4.75 0 1 1 16.75 8.5A4.75 4.75 0 1 1 7.25 8.5Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bowl", d = "M3.25 12H20.75A8.75 7.25 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "scoop", d = "M6.75 8A5.25 5.25 0 1 1 17.25 8A5.25 5.25 0 1 1 6.75 8Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bowl", d = "M2.25 12H21.75A9.75 8.25 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "scoop", d = "M7.25 8.5A4.75 4.75 0 1 1 16.75 8.5A4.75 4.75 0 1 1 7.25 8.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bowl", d = "M3.25 12H20.75A8.75 7.25 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "scoop", d = "M6.75 8A5.25 5.25 0 1 1 17.25 8A5.25 5.25 0 1 1 6.75 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bowl", d = "M2.25 12H21.75A9.75 8.25 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
             ),

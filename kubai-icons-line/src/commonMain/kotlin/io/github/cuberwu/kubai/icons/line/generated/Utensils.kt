@@ -24,44 +24,44 @@ val Utensils: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "fork", d = "M3 2.75V8A4 4 0 0 0 11 8V2.75M7 2.75L7 21.25", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V2.75A5 5 0 0 0 16 7.75V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knife", d = "M21 14L21 21.25", part = "#2"),
+                        LineLayer(key = "fork", d = "M1.75 1.75V9A4 4 0 0 0 9.75 9V1.75M5.75 1.75L5.75 22.25", part = "#0"),
+                        LineLayer(key = "blade", d = "M22.25 15V1.75A6 6 0 0 0 16.25 7.75V13A2 2 0 0 0 18.25 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knife", d = "M22.25 15L22.25 22.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "fork", d = "M3 2.75V8A4 4 0 0 0 11 8V2.75M7 2.75L7 21.25", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V2.75A5 5 0 0 0 16 7.75V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knife", d = "M21 14L21 21.25", part = "#2"),
+                        LineLayer(key = "fork", d = "M1.75 1.75V9A4 4 0 0 0 9.75 9V1.75M5.75 1.75L5.75 22.25", part = "#0"),
+                        LineLayer(key = "blade", d = "M22.25 15V1.75A6 6 0 0 0 16.25 7.75V13A2 2 0 0 0 18.25 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knife", d = "M22.25 15L22.25 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "fork", d = "M3 3V8A4 4 0 0 0 11 8V3M7 3L7 21", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V3A5 5 0 0 0 16 8V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knife", d = "M21 14L21 21", part = "#2"),
+                        LineLayer(key = "fork", d = "M2 2V9A4 4 0 0 0 10 9V2M6 2L6 22", part = "#0"),
+                        LineLayer(key = "blade", d = "M22 15V2A6 6 0 0 0 16 8V13A2 2 0 0 0 18 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knife", d = "M22 15L22 22", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "fork", d = "M3 3V8A4 4 0 0 0 11 8V3M7 3L7 21", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V3A5 5 0 0 0 16 8V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knife", d = "M21 14L21 21", part = "#2"),
+                        LineLayer(key = "fork", d = "M2 2V9A4 4 0 0 0 10 9V2M6 2L6 22", part = "#0"),
+                        LineLayer(key = "blade", d = "M22 15V2A6 6 0 0 0 16 8V13A2 2 0 0 0 18 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knife", d = "M22 15L22 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "fork", d = "M3 3.25V8A4 4 0 0 0 11 8V3.25M7 3.25L7 20.75", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V3.25A5 5 0 0 0 16 8.25V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knife", d = "M21 14L21 20.75", part = "#2"),
+                        LineLayer(key = "fork", d = "M2.25 2.25V9A4 4 0 0 0 10.25 9V2.25M6.25 2.25L6.25 21.75", part = "#0"),
+                        LineLayer(key = "blade", d = "M21.75 15V2.25A6 6 0 0 0 15.75 8.25V13A2 2 0 0 0 17.75 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knife", d = "M21.75 15L21.75 21.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "fork", d = "M3 3.25V8A4 4 0 0 0 11 8V3.25M7 3.25L7 20.75", part = "#0"),
-                        LineLayer(key = "blade", d = "M21 14V3.25A5 5 0 0 0 16 8.25V12A2 2 0 0 0 18 14Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knife", d = "M21 14L21 20.75", part = "#2"),
+                        LineLayer(key = "fork", d = "M2.25 2.25V9A4 4 0 0 0 10.25 9V2.25M6.25 2.25L6.25 21.75", part = "#0"),
+                        LineLayer(key = "blade", d = "M21.75 15V2.25A6 6 0 0 0 15.75 8.25V13A2 2 0 0 0 17.75 15Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knife", d = "M21.75 15L21.75 21.75", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("fork")), ox = 7f, oy = 22f, ms = 300f, r = listOf(7f, -2f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("blade"), listOf("knife")), ox = 21f, oy = 22f, ms = 300f, r = listOf(-7f, 2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("fork")), ox = 6f, oy = 23f, ms = 300f, r = listOf(7f, -2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("blade"), listOf("knife")), ox = 22f, oy = 23f, ms = 300f, r = listOf(-7f, 2f)),
             ),
         ),
     ).also { _utensils = it }

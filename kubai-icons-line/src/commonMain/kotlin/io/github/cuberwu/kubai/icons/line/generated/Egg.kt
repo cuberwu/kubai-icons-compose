@@ -24,37 +24,37 @@ val Egg: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shell", d = "M5.25 14.5A6.75 6.75 0 0 0 18.75 14.5A6.75 11.75 0 0 0 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shine", d = "M9.303 12.392A3.5 3.5 0 0 1 11.271 9.828", part = "#1", on = "shell", lit = true),
+                        LineLayer(key = "shell", d = "M4.75 15A7.25 7.25 0 0 0 19.25 15A7.25 13.25 0 0 0 4.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shine", d = "M9.161 13.205A4 4 0 0 1 11.41 10.275", part = "#1", on = "shell", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shell", d = "M5.25 14.5A6.75 6.75 0 0 0 18.75 14.5A6.75 11.75 0 0 0 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shine", d = "M9.303 12.392A3.5 3.5 0 0 1 11.271 9.828", part = "#1", on = "shell"),
+                        LineLayer(key = "shell", d = "M4.75 15A7.25 7.25 0 0 0 19.25 15A7.25 13.25 0 0 0 4.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shine", d = "M9.161 13.205A4 4 0 0 1 11.41 10.275", part = "#1", on = "shell"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shell", d = "M5.5 14.5A6.5 6.5 0 0 0 18.5 14.5A6.5 11.5 0 0 0 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shine", d = "M9.303 12.392A3.5 3.5 0 0 1 11.271 9.828", part = "#1", on = "shell", lit = true),
+                        LineLayer(key = "shell", d = "M5 15A7 7 0 0 0 19 15A7 13 0 0 0 5 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shine", d = "M9.161 13.205A4 4 0 0 1 11.41 10.275", part = "#1", on = "shell", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shell", d = "M5.5 14.5A6.5 6.5 0 0 0 18.5 14.5A6.5 11.5 0 0 0 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shine", d = "M9.303 12.392A3.5 3.5 0 0 1 11.271 9.828", part = "#1", on = "shell"),
+                        LineLayer(key = "shell", d = "M5 15A7 7 0 0 0 19 15A7 13 0 0 0 5 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shine", d = "M9.161 13.205A4 4 0 0 1 11.41 10.275", part = "#1", on = "shell"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shell", d = "M5.75 14.5A6.25 6.25 0 0 0 18.25 14.5A6.25 11.25 0 0 0 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shine", d = "M9.894 12.496A2.9 2.9 0 0 1 11.524 10.372", part = "#1", on = "shell", lit = true),
+                        LineLayer(key = "shell", d = "M5.25 15A6.75 6.75 0 0 0 18.75 15A6.75 12.75 0 0 0 5.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shine", d = "M9.752 13.31A3.4 3.4 0 0 1 11.663 10.819", part = "#1", on = "shell", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shell", d = "M5.75 14.5A6.25 6.25 0 0 0 18.25 14.5A6.25 11.25 0 0 0 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shine", d = "M9.894 12.496A2.9 2.9 0 0 1 11.524 10.372", part = "#1", on = "shell"),
+                        LineLayer(key = "shell", d = "M5.25 15A6.75 6.75 0 0 0 18.75 15A6.75 12.75 0 0 0 5.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shine", d = "M9.752 13.31A3.4 3.4 0 0 1 11.663 10.819", part = "#1", on = "shell"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 7f, hz = 2.2f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 6f, hz = 2.2f),
             ),
         ),
     ).also { _egg = it }

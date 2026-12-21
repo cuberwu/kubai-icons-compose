@@ -24,32 +24,32 @@ val PersonRunning: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M13.4 4.1A2.1 2.1 0 1 1 17.6 4.1A2.1 2.1 0 1 1 13.4 4.1Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.65 3.35A2.35 2.35 0 1 1 18.35 3.35A2.35 2.35 0 1 1 13.65 3.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 22.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M13.4 4.1A2.1 2.1 0 1 1 17.6 4.1A2.1 2.1 0 1 1 13.4 4.1Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.65 3.35A2.35 2.35 0 1 1 18.35 3.35A2.35 2.35 0 1 1 13.65 3.35Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M13.25 4.25A2.25 2.25 0 1 1 17.75 4.25A2.25 2.25 0 1 1 13.25 4.25Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.5 3.5A2.5 2.5 0 1 1 18.5 3.5A2.5 2.5 0 1 1 13.5 3.5Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 22", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M13.25 4.25A2.25 2.25 0 1 1 17.75 4.25A2.25 2.25 0 1 1 13.25 4.25Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.5 3.5A2.5 2.5 0 1 1 18.5 3.5A2.5 2.5 0 1 1 13.5 3.5Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M13.1 4.4A2.4 2.4 0 1 1 17.9 4.4A2.4 2.4 0 1 1 13.1 4.4Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.35 3.65A2.65 2.65 0 1 1 18.65 3.65A2.65 2.65 0 1 1 13.35 3.65Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 21.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M13.1 4.4A2.4 2.4 0 1 1 17.9 4.4A2.4 2.4 0 1 1 13.1 4.4Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "body", d = "M6.5 10.5L9 8.5L13 9L15.5 11.5L18.5 10M13 9L10.5 14.5M5.5 17.5L8.5 18L10.5 14.5L14.5 17L13.5 21", part = "#1"),
+                        LineLayer(key = "head", d = "M13.35 3.65A2.65 2.65 0 1 1 18.65 3.65A2.65 2.65 0 1 1 13.35 3.65Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "body", d = "M5.95 10.35L8.7 8.15L13.1 8.7L15.85 11.45L19.15 10M13.1 8.7L10.35 14.75M4.85 17.85L8.15 18.4L10.35 14.75L14.75 17.5L13.65 21.75", part = "#1"),
                     ),
                 ),
             ),

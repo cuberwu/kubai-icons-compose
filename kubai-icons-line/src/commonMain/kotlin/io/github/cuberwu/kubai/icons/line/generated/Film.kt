@@ -26,43 +26,43 @@ val Film: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3.75 10.5C3.75 7.714 3.75 5.947 4.848 4.848C5.947 3.75 7.714 3.75 10.5 3.75L13.5 3.75C16.286 3.75 18.053 3.75 19.152 4.848C20.25 5.947 20.25 7.714 20.25 10.5L20.25 13.5C20.25 16.286 20.25 18.053 19.152 19.152C18.053 20.25 16.286 20.25 13.5 20.25L10.5 20.25C7.714 20.25 5.947 20.25 4.848 19.152C3.75 18.053 3.75 16.286 3.75 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rails", d = "M8 3.75L8 20.25M16 3.75L16 20.25", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
-                        LineLayer(key = "holes", d = "M3.75 8L8 8M16 8L20.25 8M3.75 12L8 12M16 12L20.25 12M3.75 16L8 16M16 16L20.25 16", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M2.75 10.4C2.75 7.242 2.75 5.24 3.995 3.995C5.24 2.75 7.242 2.75 10.4 2.75L13.6 2.75C16.758 2.75 18.76 2.75 20.005 3.995C21.25 5.24 21.25 7.242 21.25 10.4L21.25 13.6C21.25 16.758 21.25 18.76 20.005 20.005C18.76 21.25 16.758 21.25 13.6 21.25L10.4 21.25C7.242 21.25 5.24 21.25 3.995 20.005C2.75 18.76 2.75 16.758 2.75 13.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rails", d = "M7 2.75L7 21.25M17 2.75L17 21.25", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "holes", d = "M2.75 7L7 7M17 7L21.25 7M2.75 12L7 12M17 12L21.25 12M2.75 17L7 17M17 17L21.25 17", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3.75 10.5C3.75 7.714 3.75 5.947 4.848 4.848C5.947 3.75 7.714 3.75 10.5 3.75L13.5 3.75C16.286 3.75 18.053 3.75 19.152 4.848C20.25 5.947 20.25 7.714 20.25 10.5L20.25 13.5C20.25 16.286 20.25 18.053 19.152 19.152C18.053 20.25 16.286 20.25 13.5 20.25L10.5 20.25C7.714 20.25 5.947 20.25 4.848 19.152C3.75 18.053 3.75 16.286 3.75 13.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rails", d = "M8 5.25L8 18.75M16 5.25L16 18.75", part = "#1", on = "frame"),
-                        LineLayer(key = "holes", d = "M2.25 8L8 8M16 8L21.75 8M2.25 12L8 12M16 12L21.75 12M2.25 16L8 16M16 16L21.75 16", part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M2.75 10.4C2.75 7.242 2.75 5.24 3.995 3.995C5.24 2.75 7.242 2.75 10.4 2.75L13.6 2.75C16.758 2.75 18.76 2.75 20.005 3.995C21.25 5.24 21.25 7.242 21.25 10.4L21.25 13.6C21.25 16.758 21.25 18.76 20.005 20.005C18.76 21.25 16.758 21.25 13.6 21.25L10.4 21.25C7.242 21.25 5.24 21.25 3.995 20.005C2.75 18.76 2.75 16.758 2.75 13.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rails", d = "M7 4.25L7 19.75M17 4.25L17 19.75", part = "#1", on = "frame"),
+                        LineLayer(key = "holes", d = "M1.25 7L7 7M17 7L22.75 7M1.25 12L7 12M17 12L22.75 12M1.25 17L7 17M17 17L22.75 17", part = "#2", on = "frame"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4 10.3C4 7.7 4 6.05 5.025 5.025C6.05 4 7.7 4 10.3 4L13.7 4C16.3 4 17.95 4 18.975 5.025C20 6.05 20 7.7 20 10.3L20 13.7C20 16.3 20 17.95 18.975 18.975C17.95 20 16.3 20 13.7 20L10.3 20C7.7 20 6.05 20 5.025 18.975C4 17.95 4 16.3 4 13.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rails", d = "M8 4L8 20M16 4L16 20", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
-                        LineLayer(key = "holes", d = "M4 8L8 8M16 8L20 8M4 12L8 12M16 12L20 12M4 16L8 16M16 16L20 16", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M3 10.2C3 7.228 3 5.343 4.172 4.172C5.343 3 7.228 3 10.2 3L13.8 3C16.772 3 18.657 3 19.828 4.172C21 5.343 21 7.228 21 10.2L21 13.8C21 16.772 21 18.657 19.828 19.828C18.657 21 16.772 21 13.8 21L10.2 21C7.228 21 5.343 21 4.172 19.828C3 18.657 3 16.772 3 13.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rails", d = "M7 3L7 21M17 3L17 21", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "holes", d = "M3 7L7 7M17 7L21 7M3 12L7 12M17 12L21 12M3 17L7 17M17 17L21 17", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4 10.3C4 7.7 4 6.05 5.025 5.025C6.05 4 7.7 4 10.3 4L13.7 4C16.3 4 17.95 4 18.975 5.025C20 6.05 20 7.7 20 10.3L20 13.7C20 16.3 20 17.95 18.975 18.975C17.95 20 16.3 20 13.7 20L10.3 20C7.7 20 6.05 20 5.025 18.975C4 17.95 4 16.3 4 13.7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rails", d = "M8 6L8 18M16 6L16 18", part = "#1", on = "frame"),
-                        LineLayer(key = "holes", d = "M2 8L8 8M16 8L22 8M2 12L8 12M16 12L22 12M2 16L8 16M16 16L22 16", part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M3 10.2C3 7.228 3 5.343 4.172 4.172C5.343 3 7.228 3 10.2 3L13.8 3C16.772 3 18.657 3 19.828 4.172C21 5.343 21 7.228 21 10.2L21 13.8C21 16.772 21 18.657 19.828 19.828C18.657 21 16.772 21 13.8 21L10.2 21C7.228 21 5.343 21 4.172 19.828C3 18.657 3 16.772 3 13.8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rails", d = "M7 5L7 19M17 5L17 19", part = "#1", on = "frame"),
+                        LineLayer(key = "holes", d = "M1 7L7 7M17 7L23 7M1 12L7 12M17 12L23 12M1 17L7 17M17 17L23 17", part = "#2", on = "frame"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4.25 10.1C4.25 7.685 4.25 6.154 5.202 5.202C6.154 4.25 7.685 4.25 10.1 4.25L13.9 4.25C16.315 4.25 17.846 4.25 18.798 5.202C19.75 6.154 19.75 7.685 19.75 10.1L19.75 13.9C19.75 16.315 19.75 17.846 18.798 18.798C17.846 19.75 16.315 19.75 13.9 19.75L10.1 19.75C7.685 19.75 6.154 19.75 5.202 18.798C4.25 17.846 4.25 16.315 4.25 13.9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rails", d = "M8 4.25L8 19.75M16 4.25L16 19.75", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
-                        LineLayer(key = "holes", d = "M4.25 8L8 8M16 8L19.75 8M4.25 12L8 12M16 12L19.75 12M4.25 16L8 16M16 16L19.75 16", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "frame", d = "M3.25 10C3.25 7.214 3.25 5.447 4.348 4.348C5.447 3.25 7.214 3.25 10 3.25L14 3.25C16.786 3.25 18.553 3.25 19.652 4.348C20.75 5.447 20.75 7.214 20.75 10L20.75 14C20.75 16.786 20.75 18.553 19.652 19.652C18.553 20.75 16.786 20.75 14 20.75L10 20.75C7.214 20.75 5.447 20.75 4.348 19.652C3.25 18.553 3.25 16.786 3.25 14Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rails", d = "M7 3.25L7 20.75M17 3.25L17 20.75", part = "#1", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
+                        LineLayer(key = "holes", d = "M3.25 7L7 7M17 7L20.75 7M3.25 12L7 12M17 12L20.75 12M3.25 17L7 17M17 17L20.75 17", part = "#2", on = "frame", lit = true, clip = listOf(LineClip(key = "frame", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4.25 10.1C4.25 7.685 4.25 6.154 5.202 5.202C6.154 4.25 7.685 4.25 10.1 4.25L13.9 4.25C16.315 4.25 17.846 4.25 18.798 5.202C19.75 6.154 19.75 7.685 19.75 10.1L19.75 13.9C19.75 16.315 19.75 17.846 18.798 18.798C17.846 19.75 16.315 19.75 13.9 19.75L10.1 19.75C7.685 19.75 6.154 19.75 5.202 18.798C4.25 17.846 4.25 16.315 4.25 13.9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rails", d = "M8 6.75L8 17.25M16 6.75L16 17.25", part = "#1", on = "frame"),
-                        LineLayer(key = "holes", d = "M1.75 9L8 9M16 9L22.25 9M1.75 15L8 15M16 15L22.25 15", part = "#2", on = "frame"),
+                        LineLayer(key = "frame", d = "M3.25 10C3.25 7.214 3.25 5.447 4.348 4.348C5.447 3.25 7.214 3.25 10 3.25L14 3.25C16.786 3.25 18.553 3.25 19.652 4.348C20.75 5.447 20.75 7.214 20.75 10L20.75 14C20.75 16.786 20.75 18.553 19.652 19.652C18.553 20.75 16.786 20.75 14 20.75L10 20.75C7.214 20.75 5.447 20.75 4.348 19.652C3.25 18.553 3.25 16.786 3.25 14Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rails", d = "M7 5.75L7 18.25M17 5.75L17 18.25", part = "#1", on = "frame"),
+                        LineLayer(key = "holes", d = "M0.75 8.5L7 8.5M17 8.5L23.25 8.5M0.75 15.5L7 15.5M17 15.5L23.25 15.5", part = "#2", on = "frame"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("holes")), ms = 260f, y = listOf(1.6f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("holes")), ms = 260f, y = listOf(1.2f)),
             ),
         ),
     ).also { _film = it }

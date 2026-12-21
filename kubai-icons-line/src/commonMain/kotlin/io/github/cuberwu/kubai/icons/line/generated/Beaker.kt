@@ -26,38 +26,38 @@ val Beaker: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beaker", d = "M6.75 2.75L17.25 2.75L17.25 16.3C17.25 18.343 17.25 19.639 16.445 20.445C15.639 21.25 14.343 21.25 12.3 21.25L11.7 21.25C9.657 21.25 8.361 21.25 7.555 20.445C6.75 19.639 6.75 18.343 6.75 16.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M4.75 2.75L19.25 2.75", part = "#1"),
-                        LineLayer(key = "liquid", d = "M6.75 14L17.25 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
+                        LineLayer(key = "beaker", d = "M5.75 1.75L18.25 1.75L18.25 16.4C18.25 18.815 18.25 20.346 17.298 21.298C16.346 22.25 14.815 22.25 12.4 22.25L11.6 22.25C9.185 22.25 7.654 22.25 6.702 21.298C5.75 20.346 5.75 18.815 5.75 16.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M3.75 1.75L20.25 1.75", part = "#1"),
+                        LineLayer(key = "liquid", d = "M5.75 14L18.25 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "beaker", d = "M6.75 2.75L17.25 2.75L17.25 16.3C17.25 18.343 17.25 19.639 16.445 20.445C15.639 21.25 14.343 21.25 12.3 21.25L11.7 21.25C9.657 21.25 8.361 21.25 7.555 20.445C6.75 19.639 6.75 18.343 6.75 16.3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M4.75 2.75L19.25 2.75", part = "#1"),
-                        LineLayer(key = "liquid", d = "M5.25 14L18.75 14", part = "#2", on = "beaker"),
+                        LineLayer(key = "beaker", d = "M5.75 1.75L18.25 1.75L18.25 16.4C18.25 18.815 18.25 20.346 17.298 21.298C16.346 22.25 14.815 22.25 12.4 22.25L11.6 22.25C9.185 22.25 7.654 22.25 6.702 21.298C5.75 20.346 5.75 18.815 5.75 16.4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M3.75 1.75L20.25 1.75", part = "#1"),
+                        LineLayer(key = "liquid", d = "M4.25 14L19.75 14", part = "#2", on = "beaker"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beaker", d = "M7 3L17 3L17 16.5C17 18.357 17 19.536 16.268 20.268C15.536 21 14.357 21 12.5 21L11.5 21C9.643 21 8.464 21 7.732 20.268C7 19.536 7 18.357 7 16.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5 3L19 3", part = "#1"),
-                        LineLayer(key = "liquid", d = "M7 14L17 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
+                        LineLayer(key = "beaker", d = "M6 2L18 2L18 16.6C18 18.829 18 20.243 17.121 21.121C16.243 22 14.829 22 12.6 22L11.4 22C9.171 22 7.757 22 6.879 21.121C6 20.243 6 18.829 6 16.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4 2L20 2", part = "#1"),
+                        LineLayer(key = "liquid", d = "M6 14L18 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "beaker", d = "M7 3L17 3L17 16.5C17 18.357 17 19.536 16.268 20.268C15.536 21 14.357 21 12.5 21L11.5 21C9.643 21 8.464 21 7.732 20.268C7 19.536 7 18.357 7 16.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M5 3L19 3", part = "#1"),
-                        LineLayer(key = "liquid", d = "M5 14L19 14", part = "#2", on = "beaker"),
+                        LineLayer(key = "beaker", d = "M6 2L18 2L18 16.6C18 18.829 18 20.243 17.121 21.121C16.243 22 14.829 22 12.6 22L11.4 22C9.171 22 7.757 22 6.879 21.121C6 20.243 6 18.829 6 16.6Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M4 2L20 2", part = "#1"),
+                        LineLayer(key = "liquid", d = "M4 14L20 14", part = "#2", on = "beaker"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "beaker", d = "M7.25 3.25L16.75 3.25L16.75 16.7C16.75 18.372 16.75 19.432 16.091 20.091C15.432 20.75 14.372 20.75 12.7 20.75L11.3 20.75C9.628 20.75 8.568 20.75 7.909 20.091C7.25 19.432 7.25 18.372 7.25 16.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M5.25 3.25L18.75 3.25", part = "#1"),
-                        LineLayer(key = "liquid", d = "M7.25 14L16.75 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
+                        LineLayer(key = "beaker", d = "M6.25 2.25L17.75 2.25L17.75 16.8C17.75 18.843 17.75 20.139 16.945 20.945C16.139 21.75 14.843 21.75 12.8 21.75L11.2 21.75C9.157 21.75 7.861 21.75 7.055 20.945C6.25 20.139 6.25 18.843 6.25 16.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M4.25 2.25L19.75 2.25", part = "#1"),
+                        LineLayer(key = "liquid", d = "M6.25 14L17.75 14", part = "#2", on = "beaker", lit = true, clip = listOf(LineClip(key = "beaker", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "beaker", d = "M7.25 3.25L16.75 3.25L16.75 16.7C16.75 18.372 16.75 19.432 16.091 20.091C15.432 20.75 14.372 20.75 12.7 20.75L11.3 20.75C9.628 20.75 8.568 20.75 7.909 20.091C7.25 19.432 7.25 18.372 7.25 16.7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M5.25 3.25L18.75 3.25", part = "#1"),
-                        LineLayer(key = "liquid", d = "M4.75 14L19.25 14", part = "#2", on = "beaker"),
+                        LineLayer(key = "beaker", d = "M6.25 2.25L17.75 2.25L17.75 16.8C17.75 18.843 17.75 20.139 16.945 20.945C16.139 21.75 14.843 21.75 12.8 21.75L11.2 21.75C9.157 21.75 7.861 21.75 7.055 20.945C6.25 20.139 6.25 18.843 6.25 16.8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M4.25 2.25L19.75 2.25", part = "#1"),
+                        LineLayer(key = "liquid", d = "M3.75 14L20.25 14", part = "#2", on = "beaker"),
                     ),
                 ),
             ),

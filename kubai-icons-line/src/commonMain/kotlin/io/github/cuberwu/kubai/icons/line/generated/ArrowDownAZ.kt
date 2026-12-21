@@ -23,38 +23,38 @@ val ArrowDownAZ: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M7 3.75L7 20.25M4 17.25L7 20.25L10 17.25", part = "#0", lit = true),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 2.75L6 21.25M3 18.25L6 21.25L9 18.25", part = "#0", lit = true),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M7 3.75L7 20.25M4 17.25L7 20.25L10 17.25", part = "#0"),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 2.75L6 21.25M3 18.25L6 21.25L9 18.25", part = "#0"),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M7 4L7 20M4 17L7 20L10 17", part = "#0", lit = true),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 3L6 21M3 18L6 21L9 18", part = "#0", lit = true),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M7 4L7 20M4 17L7 20L10 17", part = "#0"),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 3L6 21M3 18L6 21L9 18", part = "#0"),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M7 4.25L7 19.75M4 16.75L7 19.75L10 16.75", part = "#0", lit = true),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 3.25L6 20.75M3 17.75L6 20.75L9 17.75", part = "#0", lit = true),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M7 4.25L7 19.75M4 16.75L7 19.75L10 16.75", part = "#0"),
-                        LineLayer(key = "top", d = "M14 10L17 4L20 10M16 8L18 8", part = "#1"),
-                        LineLayer(key = "bottom", d = "M14 14H20L14 20H20", part = "#2"),
+                        LineLayer(key = "arrow", d = "M6 3.25L6 20.75M3 17.75L6 20.75L9 17.75", part = "#0"),
+                        LineLayer(key = "top", d = "M14 10L17.5 3L21 10M16.5 8L18.5 8", part = "#1"),
+                        LineLayer(key = "bottom", d = "M14 14H21L14 21H21", part = "#2"),
                     ),
                 ),
             ),

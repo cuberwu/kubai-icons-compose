@@ -23,32 +23,32 @@ val Strikethrough: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M4.75 12L19.25 12", part = "#1", lit = true),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M2.75 12L21.25 12", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M4.75 12L19.25 12", part = "#1"),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M2.75 12L21.25 12", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M5 12L19 12", part = "#1", lit = true),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M3 12L21 12", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M5 12L19 12", part = "#1"),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M3 12L21 12", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M5.25 12L18.75 12", part = "#1", lit = true),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M3.25 12L20.75 12", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "S", d = "M17 4H10A4 4 0 0 0 10 12H14A4 4 0 0 1 14 20H7", part = "#0"),
-                        LineLayer(key = "strike", d = "M5.25 12L18.75 12", part = "#1"),
+                        LineLayer(key = "S", d = "M18 3H9.5A4.5 4.5 0 0 0 9.5 12H14.5A4.5 4.5 0 0 1 14.5 21H6", part = "#0"),
+                        LineLayer(key = "strike", d = "M3.25 12L20.75 12", part = "#1"),
                     ),
                 ),
             ),

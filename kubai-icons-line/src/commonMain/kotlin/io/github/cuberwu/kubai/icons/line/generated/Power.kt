@@ -24,41 +24,41 @@ val Power: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M17.306 4.423A9.25 9.25 0 1 1 6.694 4.423", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 2.75L12 10.65", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.879 3.604A10.25 10.25 0 1 1 6.121 3.604", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2L12 10.6", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M17.306 4.423A9.25 9.25 0 1 1 6.694 4.423", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 2.75L12 10.65", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.879 3.604A10.25 10.25 0 1 1 6.121 3.604", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2L12 10.6", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z"),
+                        LineTintFill(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M17.162 4.628A9 9 0 1 1 6.838 4.628", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 3L12 10.4", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.736 3.808A10 10 0 1 1 6.264 3.808", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2.25L12 10.35", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M17.162 4.628A9 9 0 1 1 6.838 4.628", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 3L12 10.4", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.736 3.808A10 10 0 1 1 6.264 3.808", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2.25L12 10.35", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z"),
+                        LineTintFill(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M17.019 4.832A8.75 8.75 0 1 1 6.981 4.832", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 3.25L12 10.15", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.592 4.013A9.75 9.75 0 1 1 6.408 4.013", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2.5L12 10.1", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M17.019 4.832A8.75 8.75 0 1 1 6.981 4.832", part = "#0"),
-                        LineLayer(key = "stem", d = "M12 3.25L12 10.15", part = "#1"),
+                        LineLayer(key = "ring", d = "M17.592 4.013A9.75 9.75 0 1 1 6.408 4.013", part = "#0"),
+                        LineLayer(key = "stem", d = "M12 2.5L12 10.1", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z"),
+                        LineTintFill(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z"),
                     ),
                 ),
             ),

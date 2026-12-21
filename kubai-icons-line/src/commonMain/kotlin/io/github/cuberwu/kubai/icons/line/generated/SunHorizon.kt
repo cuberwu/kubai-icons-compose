@@ -24,53 +24,53 @@ val SunHorizon: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "horizon", d = "M2.75 20L21.25 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8 16A4 4 0 0 1 16 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.95 16L2.75 16M6.308 10.308L5.459 9.459M12 7.95L12 6.75M17.692 10.308L18.541 9.459M20.05 16L21.25 16", part = "#2", lit = true),
+                        LineLayer(key = "horizon", d = "M1.75 21L22.25 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M7.65 17A4.35 4.35 0 0 1 16.35 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M3.4 17L1.75 17M5.919 10.919L4.752 9.752M12 8.4L12 6.75M18.081 10.919L19.248 9.752M20.6 17L22.25 17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "horizon", d = "M2.75 20L21.25 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8 16A4 4 0 0 1 16 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.95 16L2.75 16M6.308 10.308L5.459 9.459M12 7.95L12 6.75M17.692 10.308L18.541 9.459M20.05 16L21.25 16", part = "#2"),
+                        LineLayer(key = "horizon", d = "M1.75 21L22.25 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M7.65 17A4.35 4.35 0 0 1 16.35 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M3.4 17L1.75 17M5.919 10.919L4.752 9.752M12 8.4L12 6.75M18.081 10.919L19.248 9.752M20.6 17L22.25 17", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "sun", d = "M8 16A4 4 0 0 1 16 16Z"),
+                        LineTintFill(key = "sun", d = "M7.65 17A4.35 4.35 0 0 1 16.35 17Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "horizon", d = "M3 20L21 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8.25 16A3.75 3.75 0 0 1 15.75 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.7 16L3 16M6.131 10.131L5.636 9.636M12 7.7L12 7M17.869 10.131L18.364 9.636M20.3 16L21 16", part = "#2", lit = true),
+                        LineLayer(key = "horizon", d = "M2 21L22 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M7.9 17A4.1 4.1 0 0 1 16.1 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M3.15 17L2 17M5.742 10.742L4.929 9.929M12 8.15L12 7M18.258 10.742L19.071 9.929M20.85 17L22 17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "horizon", d = "M3 20L21 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8.25 16A3.75 3.75 0 0 1 15.75 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.7 16L3 16M6.131 10.131L5.636 9.636M12 7.7L12 7M17.869 10.131L18.364 9.636M20.3 16L21 16", part = "#2"),
+                        LineLayer(key = "horizon", d = "M2 21L22 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M7.9 17A4.1 4.1 0 0 1 16.1 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M3.15 17L2 17M5.742 10.742L4.929 9.929M12 8.15L12 7M18.258 10.742L19.071 9.929M20.85 17L22 17", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "sun", d = "M8.25 16A3.75 3.75 0 0 1 15.75 16Z"),
+                        LineTintFill(key = "sun", d = "M7.9 17A4.1 4.1 0 0 1 16.1 17Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "horizon", d = "M3.25 20L20.75 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8.5 16A3.5 3.5 0 0 1 15.5 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.45 16L3.25 16M5.954 9.954L5.813 9.813M12 7.45L12 7.25M18.046 9.954L18.187 9.813M20.55 16L20.75 16", part = "#2", lit = true),
+                        LineLayer(key = "horizon", d = "M2.25 21L21.75 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M8.15 17A3.85 3.85 0 0 1 15.85 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M2.9 17L2.25 17M5.565 10.565L5.106 10.106M12 7.9L12 7.25M18.435 10.565L18.894 10.106M21.1 17L21.75 17", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "horizon", d = "M3.25 20L20.75 20", part = "#0"),
-                        LineLayer(key = "sun", d = "M8.5 16A3.5 3.5 0 0 1 15.5 16", part = "#1"),
-                        LineLayer(key = "rays", d = "M3.45 16L3.25 16M5.954 9.954L5.813 9.813M12 7.45L12 7.25M18.046 9.954L18.187 9.813M20.55 16L20.75 16", part = "#2"),
+                        LineLayer(key = "horizon", d = "M2.25 21L21.75 21", part = "#0"),
+                        LineLayer(key = "sun", d = "M8.15 17A3.85 3.85 0 0 1 15.85 17", part = "#1"),
+                        LineLayer(key = "rays", d = "M2.9 17L2.25 17M5.565 10.565L5.106 10.106M12 7.9L12 7.25M18.435 10.565L18.894 10.106M21.1 17L21.75 17", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "sun", d = "M8.5 16A3.5 3.5 0 0 1 15.5 16Z"),
+                        LineTintFill(key = "sun", d = "M8.15 17A3.85 3.85 0 0 1 15.85 17Z"),
                     ),
                 ),
             ),
             fx = listOf(
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("sun")), ms = 320f, y = listOf(-1f, 0.2f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("rays")), ox = 12f, oy = 16f, ms = 320f, y = listOf(-1f, 0.2f), s = listOf(1.06f, 1f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("rays")), ox = 12f, oy = 17f, ms = 320f, y = listOf(-1f, 0.2f), s = listOf(1.06f, 1f)),
             ),
         ),
     ).also { _sunHorizon = it }

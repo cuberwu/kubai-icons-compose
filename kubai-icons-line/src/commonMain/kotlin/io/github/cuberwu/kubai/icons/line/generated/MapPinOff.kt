@@ -25,35 +25,35 @@ val MapPinOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 21.425L6.562 15.445A7.35 7.35 0 1 1 17.438 15.445Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "pin", d = "M12 22.225L5.925 15.433A8.15 8.15 0 1 1 18.075 15.433Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 21.425L6.562 15.445A7.35 7.35 0 1 1 17.438 15.445Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.45 10.5A2.55 2.55 0 1 1 14.55 10.5A2.55 2.55 0 1 1 9.45 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "pin", d = "M12 22.225L5.925 15.433A8.15 8.15 0 1 1 18.075 15.433Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.15 10A2.85 2.85 0 1 1 14.85 10A2.85 2.85 0 1 1 9.15 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 21.1L6.728 15.256A7.1 7.1 0 1 1 17.272 15.256Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "pin", d = "M12 21.9L6.092 15.245A7.9 7.9 0 1 1 17.908 15.245Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 21.1L6.728 15.256A7.1 7.1 0 1 1 17.272 15.256Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.7 10.5A2.3 2.3 0 1 1 14.3 10.5A2.3 2.3 0 1 1 9.7 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "pin", d = "M12 21.9L6.092 15.245A7.9 7.9 0 1 1 17.908 15.245Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.4 10A2.6 2.6 0 1 1 14.6 10A2.6 2.6 0 1 1 9.4 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pin", d = "M12 20.775L6.894 15.067A6.85 6.85 0 1 1 17.106 15.067Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "pin", d = "M12 21.575L6.259 15.056A7.65 7.65 0 1 1 17.741 15.056Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "pin", d = "M12 20.775L6.894 15.067A6.85 6.85 0 1 1 17.106 15.067Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.95 10.5A2.05 2.05 0 1 1 14.05 10.5A2.05 2.05 0 1 1 9.95 10.5Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "pin", d = "M12 21.575L6.259 15.056A7.65 7.65 0 1 1 17.741 15.056Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.65 10A2.35 2.35 0 1 1 14.35 10A2.35 2.35 0 1 1 9.65 10Z", k = LineLayerKind.SHELL, part = "#1", on = "pin"),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                 ),
             ),

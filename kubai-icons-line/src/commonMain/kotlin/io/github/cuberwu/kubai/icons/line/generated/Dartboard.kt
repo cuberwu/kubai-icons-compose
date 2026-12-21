@@ -24,46 +24,46 @@ val Dartboard: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M2.75 13A8.25 8.25 0 1 1 19.25 13A8.25 8.25 0 1 1 2.75 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M7.25 13A3.75 3.75 0 1 1 14.75 13A3.75 3.75 0 1 1 7.25 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 2.75M20 4L21.25 4", part = "#2", lit = true, gap = true),
+                        LineLayer(key = "board", d = "M1.75 13.5A8.75 8.75 0 1 1 19.25 13.5A8.75 8.75 0 1 1 1.75 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M6.5 13.5A4 4 0 1 1 14.5 13.5A4 4 0 1 1 6.5 13.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 1.75M21 3L22.25 3", part = "#2", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M2.75 13A8.25 8.25 0 1 1 19.25 13A8.25 8.25 0 1 1 2.75 13Z", part = "#0"),
-                        LineLayer(key = "inner", d = "M7.25 13A3.75 3.75 0 1 1 14.75 13A3.75 3.75 0 1 1 7.25 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M9.92 13A1.08 1.08 0 1 1 12.08 13A1.08 1.08 0 1 1 9.92 13Z", k = LineLayerKind.SOLID, part = "#2"),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 2.75M20 4L21.25 4", part = "#3", gap = true),
+                        LineLayer(key = "board", d = "M1.75 13.5A8.75 8.75 0 1 1 19.25 13.5A8.75 8.75 0 1 1 1.75 13.5Z", part = "#0"),
+                        LineLayer(key = "inner", d = "M6.5 13.5A4 4 0 1 1 14.5 13.5A4 4 0 1 1 6.5 13.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M9.42 13.5A1.08 1.08 0 1 1 11.58 13.5A1.08 1.08 0 1 1 9.42 13.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 1.75M21 3L22.25 3", part = "#3", gap = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M3 13A8 8 0 1 1 19 13A8 8 0 1 1 3 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M7.5 13A3.5 3.5 0 1 1 14.5 13A3.5 3.5 0 1 1 7.5 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 3M20 4L21 4", part = "#2", lit = true, gap = true),
+                        LineLayer(key = "board", d = "M2 13.5A8.5 8.5 0 1 1 19 13.5A8.5 8.5 0 1 1 2 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M6.75 13.5A3.75 3.75 0 1 1 14.25 13.5A3.75 3.75 0 1 1 6.75 13.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 2M21 3L22 3", part = "#2", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M3 13A8 8 0 1 1 19 13A8 8 0 1 1 3 13Z", part = "#0"),
-                        LineLayer(key = "inner", d = "M7.5 13A3.5 3.5 0 1 1 14.5 13A3.5 3.5 0 1 1 7.5 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M9.56 13A1.44 1.44 0 1 1 12.44 13A1.44 1.44 0 1 1 9.56 13Z", k = LineLayerKind.SOLID, part = "#2"),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 3M20 4L21 4", part = "#3", gap = true),
+                        LineLayer(key = "board", d = "M2 13.5A8.5 8.5 0 1 1 19 13.5A8.5 8.5 0 1 1 2 13.5Z", part = "#0"),
+                        LineLayer(key = "inner", d = "M6.75 13.5A3.75 3.75 0 1 1 14.25 13.5A3.75 3.75 0 1 1 6.75 13.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M9.06 13.5A1.44 1.44 0 1 1 11.94 13.5A1.44 1.44 0 1 1 9.06 13.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 2M21 3L22 3", part = "#3", gap = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "board", d = "M3.25 13A7.75 7.75 0 1 1 18.75 13A7.75 7.75 0 1 1 3.25 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M7.75 13A3.25 3.25 0 1 1 14.25 13A3.25 3.25 0 1 1 7.75 13Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 3.25M20 4L20.75 4", part = "#2", lit = true, gap = true),
+                        LineLayer(key = "board", d = "M2.25 13.5A8.25 8.25 0 1 1 18.75 13.5A8.25 8.25 0 1 1 2.25 13.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M7 13.5A3.5 3.5 0 1 1 14 13.5A3.5 3.5 0 1 1 7 13.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 2.25M21 3L21.75 3", part = "#2", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "board", d = "M3.25 13A7.75 7.75 0 1 1 18.75 13A7.75 7.75 0 1 1 3.25 13Z", part = "#0"),
-                        LineLayer(key = "inner", d = "M7.75 13A3.25 3.25 0 1 1 14.25 13A3.25 3.25 0 1 1 7.75 13Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "eye", d = "M9.2 13A1.8 1.8 0 1 1 12.8 13A1.8 1.8 0 1 1 9.2 13Z", k = LineLayerKind.SOLID, part = "#2"),
-                        LineLayer(key = "dart", d = "M12 12L20 4M20 4L20 3.25M20 4L20.75 4", part = "#3", gap = true),
+                        LineLayer(key = "board", d = "M2.25 13.5A8.25 8.25 0 1 1 18.75 13.5A8.25 8.25 0 1 1 2.25 13.5Z", part = "#0"),
+                        LineLayer(key = "inner", d = "M7 13.5A3.5 3.5 0 1 1 14 13.5A3.5 3.5 0 1 1 7 13.5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "eye", d = "M8.7 13.5A1.8 1.8 0 1 1 12.3 13.5A1.8 1.8 0 1 1 8.7 13.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "dart", d = "M11.5 12.5L21 3M21 3L21 2.25M21 3L21.75 3", part = "#3", gap = true),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.FROM, on = listOf(listOf("dart")), hz = 2f, x = listOf(1.2f), y = listOf(-1.2f)),
+                LineFx(t = LineFxType.FROM, on = listOf(listOf("dart")), hz = 2f, x = listOf(1f), y = listOf(-1f)),
             ),
         ),
     ).also { _dartboard = it }

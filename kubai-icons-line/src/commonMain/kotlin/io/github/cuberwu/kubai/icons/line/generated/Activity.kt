@@ -23,26 +23,26 @@ val Activity: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pulse", d = "M2.75 12L7 12L9.5 4L14.5 20L17 12L21.25 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M1.75 12L6.5 12L9.25 4L14.75 20L17.5 12L22.25 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pulse", d = "M2.75 12L7 12L9.5 4L14.5 20L17 12L21.25 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M1.75 12L6.5 12L9.25 4L14.75 20L17.5 12L22.25 12", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pulse", d = "M3 12L7 12L9.5 4L14.5 20L17 12L21 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M2 12L6.5 12L9.25 4L14.75 20L17.5 12L22 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pulse", d = "M3 12L7 12L9.5 4L14.5 20L17 12L21 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M2 12L6.5 12L9.25 4L14.75 20L17.5 12L22 12", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pulse", d = "M3.25 12L7 12L9.5 4L14.5 20L17 12L20.75 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M2.25 12L6.5 12L9.25 4L14.75 20L17.5 12L21.75 12", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pulse", d = "M3.25 12L7 12L9.5 4L14.5 20L17 12L20.75 12", part = "#0"),
+                        LineLayer(key = "pulse", d = "M2.25 12L6.5 12L9.25 4L14.75 20L17.5 12L21.75 12", part = "#0"),
                     ),
                 ),
             ),

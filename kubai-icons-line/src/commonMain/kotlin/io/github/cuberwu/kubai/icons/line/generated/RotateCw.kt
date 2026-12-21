@@ -24,41 +24,41 @@ val RotateCw: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M19.72 13.072A8 8 0 1 1 16.339 5.822", part = "#0"),
-                        LineLayer(key = "head", d = "M15.207 2.51L16.339 5.822L13.027 6.953", part = "#1"),
+                        LineLayer(key = "arc", d = "M18.741 7.915A8.5 8.5 0 1 1 16.625 5.787", part = "#0"),
+                        LineLayer(key = "head", d = "M15.361 2.151L16.625 5.787L12.989 7.052", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M19.72 13.072A8 8 0 1 1 16.339 5.822", part = "#0"),
-                        LineLayer(key = "head", d = "M15.207 2.51L16.339 5.822L13.027 6.953", part = "#1"),
+                        LineLayer(key = "arc", d = "M18.741 7.915A8.5 8.5 0 1 1 16.625 5.787", part = "#0"),
+                        LineLayer(key = "head", d = "M15.361 2.151L16.625 5.787L12.989 7.052", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M3.75 12.375A8 8 0 1 1 19.75 12.375A8 8 0 1 1 3.75 12.375Z"),
+                        LineTintFill(key = "arc", d = "M3.25 12.75A8.5 8.5 0 1 1 20.25 12.75A8.5 8.5 0 1 1 3.25 12.75Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M19.471 13.05A7.75 7.75 0 1 1 16.195 6.027", part = "#0"),
-                        LineLayer(key = "head", d = "M15.047 2.72L16.195 6.027L12.889 7.175", part = "#1"),
+                        LineLayer(key = "arc", d = "M18.985 8.785A8.25 8.25 0 1 1 16.482 5.992", part = "#0"),
+                        LineLayer(key = "head", d = "M15.2 2.362L16.482 5.992L12.852 7.274", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M19.471 13.05A7.75 7.75 0 1 1 16.195 6.027", part = "#0"),
-                        LineLayer(key = "head", d = "M15.047 2.72L16.195 6.027L12.889 7.175", part = "#1"),
+                        LineLayer(key = "arc", d = "M18.985 8.785A8.25 8.25 0 1 1 16.482 5.992", part = "#0"),
+                        LineLayer(key = "head", d = "M15.2 2.362L16.482 5.992L12.852 7.274", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M4 12.375A7.75 7.75 0 1 1 19.5 12.375A7.75 7.75 0 1 1 4 12.375Z"),
+                        LineTintFill(key = "arc", d = "M3.5 12.75A8.25 8.25 0 1 1 20 12.75A8.25 8.25 0 1 1 3.5 12.75Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M19.221 13.029A7.5 7.5 0 1 1 16.052 6.231", part = "#0"),
-                        LineLayer(key = "head", d = "M14.886 2.931L16.052 6.231L12.752 7.397", part = "#1"),
+                        LineLayer(key = "arc", d = "M19.15 9.71A8 8 0 1 1 16.339 6.197", part = "#0"),
+                        LineLayer(key = "head", d = "M15.038 2.573L16.339 6.197L12.715 7.498", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M19.221 13.029A7.5 7.5 0 1 1 16.052 6.231", part = "#0"),
-                        LineLayer(key = "head", d = "M14.886 2.931L16.052 6.231L12.752 7.397", part = "#1"),
+                        LineLayer(key = "arc", d = "M19.15 9.71A8 8 0 1 1 16.339 6.197", part = "#0"),
+                        LineLayer(key = "head", d = "M15.038 2.573L16.339 6.197L12.715 7.498", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "arc", d = "M4.25 12.375A7.5 7.5 0 1 1 19.25 12.375A7.5 7.5 0 1 1 4.25 12.375Z"),
+                        LineTintFill(key = "arc", d = "M3.75 12.75A8 8 0 1 1 19.75 12.75A8 8 0 1 1 3.75 12.75Z"),
                     ),
                 ),
             ),

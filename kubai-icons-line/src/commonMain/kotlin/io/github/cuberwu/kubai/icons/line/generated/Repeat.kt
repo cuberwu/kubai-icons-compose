@@ -24,41 +24,41 @@ val Repeat: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "top", d = "M4 12.4C4 10.171 4 8.757 4.879 7.879C5.757 7 7.171 7 9.4 7L20 7L20 11.6C20 13.829 20 15.243 19.121 16.121C18.243 17 16.829 17 14.6 17L4 17Z"),
+                        LineTintFill(key = "top", d = "M3 12.3C3 9.7 3 8.05 4.025 7.025C5.05 6 6.7 6 9.3 6L21 6L21 11.7C21 14.3 21 15.95 19.975 16.975C18.95 18 17.3 18 14.7 18L3 18Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "top", d = "M4 12.4C4 10.171 4 8.757 4.879 7.879C5.757 7 7.171 7 9.4 7L20 7L20 11.6C20 13.829 20 15.243 19.121 16.121C18.243 17 16.829 17 14.6 17L4 17Z"),
+                        LineTintFill(key = "top", d = "M3 12.3C3 9.7 3 8.05 4.025 7.025C5.05 6 6.7 6 9.3 6L21 6L21 11.7C21 14.3 21 15.95 19.975 16.975C18.95 18 17.3 18 14.7 18L3 18Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "top", d = "M4 11V10A3 3 0 0 1 7 7H20M17 4L20 7L17 10", part = "#0"),
-                        LineLayer(key = "bottom", d = "M20 13V14A3 3 0 0 1 17 17H4M7 14L4 17L7 20", part = "#1"),
+                        LineLayer(key = "top", d = "M3 11V9.5A3.5 3.5 0 0 1 6.5 6H20.5M17.5 3L20.5 6L17.5 9", part = "#0"),
+                        LineLayer(key = "bottom", d = "M21 13V14.5A3.5 3.5 0 0 1 17.5 18H3.5M6.5 15L3.5 18L6.5 21", part = "#1"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "top", d = "M4 12.4C4 10.171 4 8.757 4.879 7.879C5.757 7 7.171 7 9.4 7L20 7L20 11.6C20 13.829 20 15.243 19.121 16.121C18.243 17 16.829 17 14.6 17L4 17Z"),
+                        LineTintFill(key = "top", d = "M3 12.3C3 9.7 3 8.05 4.025 7.025C5.05 6 6.7 6 9.3 6L21 6L21 11.7C21 14.3 21 15.95 19.975 16.975C18.95 18 17.3 18 14.7 18L3 18Z"),
                     ),
                 ),
             ),

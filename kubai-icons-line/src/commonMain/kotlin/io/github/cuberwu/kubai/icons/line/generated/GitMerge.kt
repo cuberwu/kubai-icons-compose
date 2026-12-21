@@ -26,6 +26,38 @@ val GitMerge: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
+                        LineLayer(key = "main", d = "M7 9L7 15", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
+                        LineLayer(key = "merge", d = "M16 12H10L10 12A3 3 0 0 1 7 9", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n3", kind = LineClipKind.OUT))),
+                        LineLayer(key = "n1", d = "M4 6A3 3 0 1 1 10 6A3 3 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M4 18A3 3 0 1 1 10 18A3 3 0 1 1 4 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M16 12A3 3 0 1 1 22 12A3 3 0 1 1 16 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "main", d = "M7 9L7 15", part = "graph"),
+                        LineLayer(key = "merge", d = "M16 12H10L10 12A3 3 0 0 1 7 9", part = "graph"),
+                        LineLayer(key = "n1", d = "M4 6A3 3 0 1 1 10 6A3 3 0 1 1 4 6Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M4 18A3 3 0 1 1 10 18A3 3 0 1 1 4 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M16 12A3 3 0 1 1 22 12A3 3 0 1 1 16 12Z", k = LineLayerKind.SHELL, part = "graph"),
+                    ),
+                ),
+                w20 = LineSnapshot(
+                    o = listOf(
+                        LineLayer(key = "main", d = "M7 8.75L7 15.25", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
+                        LineLayer(key = "merge", d = "M16.25 12H10.25L10.25 12A3.25 3.25 0 0 1 7 8.75", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n3", kind = LineClipKind.OUT))),
+                        LineLayer(key = "n1", d = "M4.25 6A2.75 2.75 0 1 1 9.75 6A2.75 2.75 0 1 1 4.25 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n2", d = "M4.25 18A2.75 2.75 0 1 1 9.75 18A2.75 2.75 0 1 1 4.25 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                        LineLayer(key = "n3", d = "M16.25 12A2.75 2.75 0 1 1 21.75 12A2.75 2.75 0 1 1 16.25 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
+                    ),
+                    f = listOf(
+                        LineLayer(key = "main", d = "M7 8.75L7 15.25", part = "graph"),
+                        LineLayer(key = "merge", d = "M16.25 12H10.25L10.25 12A3.25 3.25 0 0 1 7 8.75", part = "graph"),
+                        LineLayer(key = "n1", d = "M4.25 6A2.75 2.75 0 1 1 9.75 6A2.75 2.75 0 1 1 4.25 6Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n2", d = "M4.25 18A2.75 2.75 0 1 1 9.75 18A2.75 2.75 0 1 1 4.25 18Z", k = LineLayerKind.SHELL, part = "graph"),
+                        LineLayer(key = "n3", d = "M16.25 12A2.75 2.75 0 1 1 21.75 12A2.75 2.75 0 1 1 16.25 12Z", k = LineLayerKind.SHELL, part = "graph"),
+                    ),
+                ),
+                w25 = LineSnapshot(
+                    o = listOf(
                         LineLayer(key = "main", d = "M7 8.5L7 15.5", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
                         LineLayer(key = "merge", d = "M16.5 12H10.5L10.5 12A3.5 3.5 0 0 1 7 8.5", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n3", kind = LineClipKind.OUT))),
                         LineLayer(key = "n1", d = "M4.5 6A2.5 2.5 0 1 1 9.5 6A2.5 2.5 0 1 1 4.5 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
@@ -38,38 +70,6 @@ val GitMerge: KubaiIconData
                         LineLayer(key = "n1", d = "M4.5 6A2.5 2.5 0 1 1 9.5 6A2.5 2.5 0 1 1 4.5 6Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n2", d = "M4.5 18A2.5 2.5 0 1 1 9.5 18A2.5 2.5 0 1 1 4.5 18Z", k = LineLayerKind.SHELL, part = "graph"),
                         LineLayer(key = "n3", d = "M16.5 12A2.5 2.5 0 1 1 21.5 12A2.5 2.5 0 1 1 16.5 12Z", k = LineLayerKind.SHELL, part = "graph"),
-                    ),
-                ),
-                w20 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "main", d = "M7 8.25L7 15.75", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
-                        LineLayer(key = "merge", d = "M16.75 12H10.75L10.75 12A3.75 3.75 0 0 1 7 8.25", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n3", kind = LineClipKind.OUT))),
-                        LineLayer(key = "n1", d = "M4.75 6A2.25 2.25 0 1 1 9.25 6A2.25 2.25 0 1 1 4.75 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M4.75 18A2.25 2.25 0 1 1 9.25 18A2.25 2.25 0 1 1 4.75 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M16.75 12A2.25 2.25 0 1 1 21.25 12A2.25 2.25 0 1 1 16.75 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "main", d = "M7 8.25L7 15.75", part = "graph"),
-                        LineLayer(key = "merge", d = "M16.75 12H10.75L10.75 12A3.75 3.75 0 0 1 7 8.25", part = "graph"),
-                        LineLayer(key = "n1", d = "M4.75 6A2.25 2.25 0 1 1 9.25 6A2.25 2.25 0 1 1 4.75 6Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M4.75 18A2.25 2.25 0 1 1 9.25 18A2.25 2.25 0 1 1 4.75 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M16.75 12A2.25 2.25 0 1 1 21.25 12A2.25 2.25 0 1 1 16.75 12Z", k = LineLayerKind.SHELL, part = "graph"),
-                    ),
-                ),
-                w25 = LineSnapshot(
-                    o = listOf(
-                        LineLayer(key = "main", d = "M7 8L7 16", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n2", kind = LineClipKind.OUT))),
-                        LineLayer(key = "merge", d = "M17 12H11L11 12A4 4 0 0 1 7 8", part = "graph", lit = true, clip = listOf(LineClip(key = "n1", kind = LineClipKind.OUT), LineClip(key = "n3", kind = LineClipKind.OUT))),
-                        LineLayer(key = "n1", d = "M5 6A2 2 0 1 1 9 6A2 2 0 1 1 5 6Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n2", d = "M5 18A2 2 0 1 1 9 18A2 2 0 1 1 5 18Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                        LineLayer(key = "n3", d = "M17 12A2 2 0 1 1 21 12A2 2 0 1 1 17 12Z", k = LineLayerKind.SHELL, part = "graph", tint = true),
-                    ),
-                    f = listOf(
-                        LineLayer(key = "main", d = "M7 8L7 16", part = "graph"),
-                        LineLayer(key = "merge", d = "M17 12H11L11 12A4 4 0 0 1 7 8", part = "graph"),
-                        LineLayer(key = "n1", d = "M5 6A2 2 0 1 1 9 6A2 2 0 1 1 5 6Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n2", d = "M5 18A2 2 0 1 1 9 18A2 2 0 1 1 5 18Z", k = LineLayerKind.SHELL, part = "graph"),
-                        LineLayer(key = "n3", d = "M17 12A2 2 0 1 1 21 12A2 2 0 1 1 17 12Z", k = LineLayerKind.SHELL, part = "graph"),
                     ),
                 ),
             ),

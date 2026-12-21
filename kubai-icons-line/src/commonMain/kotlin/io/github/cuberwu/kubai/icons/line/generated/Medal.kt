@@ -24,43 +24,43 @@ val Medal: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "straps", d = "M6.5 2.75L9.471 8.242M17.5 2.75L14.529 8.242", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.25 14.5A6.75 6.75 0 1 1 18.75 14.5A6.75 6.75 0 1 1 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "inner", d = "M9 14.5A3 3 0 1 1 15 14.5A3 3 0 1 1 9 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
+                        LineLayer(key = "straps", d = "M6 1.75L9.34 8.267M18 1.75L14.66 8.267", part = "#0"),
+                        LineLayer(key = "medal", d = "M4.9 14.85A7.1 7.1 0 1 1 19.1 14.85A7.1 7.1 0 1 1 4.9 14.85Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "inner", d = "M8.75 14.85A3.25 3.25 0 1 1 15.25 14.85A3.25 3.25 0 1 1 8.75 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "straps", d = "M6.5 2.75L9.471 8.242M17.5 2.75L14.529 8.242", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.25 14.5A6.75 6.75 0 1 1 18.75 14.5A6.75 6.75 0 1 1 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "inner", d = "M9 14.5A3 3 0 1 1 15 14.5A3 3 0 1 1 9 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
+                        LineLayer(key = "straps", d = "M6 1.75L9.34 8.267M18 1.75L14.66 8.267", part = "#0"),
+                        LineLayer(key = "medal", d = "M4.9 14.85A7.1 7.1 0 1 1 19.1 14.85A7.1 7.1 0 1 1 4.9 14.85Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "inner", d = "M8.75 14.85A3.25 3.25 0 1 1 15.25 14.85A3.25 3.25 0 1 1 8.75 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "straps", d = "M6.5 3L9.565 8.473M17.5 3L14.435 8.473", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.5 14.5A6.5 6.5 0 1 1 18.5 14.5A6.5 6.5 0 1 1 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "inner", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
+                        LineLayer(key = "straps", d = "M6 2L9.434 8.499M18 2L14.566 8.499", part = "#0"),
+                        LineLayer(key = "medal", d = "M5.15 14.85A6.85 6.85 0 1 1 18.85 14.85A6.85 6.85 0 1 1 5.15 14.85Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "inner", d = "M9.25 14.85A2.75 2.75 0 1 1 14.75 14.85A2.75 2.75 0 1 1 9.25 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "straps", d = "M6.5 3L9.565 8.473M17.5 3L14.435 8.473", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.5 14.5A6.5 6.5 0 1 1 18.5 14.5A6.5 6.5 0 1 1 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "inner", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
+                        LineLayer(key = "straps", d = "M6 2L9.434 8.499M18 2L14.566 8.499", part = "#0"),
+                        LineLayer(key = "medal", d = "M5.15 14.85A6.85 6.85 0 1 1 18.85 14.85A6.85 6.85 0 1 1 5.15 14.85Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "inner", d = "M9.25 14.85A2.75 2.75 0 1 1 14.75 14.85A2.75 2.75 0 1 1 9.25 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "straps", d = "M6.5 3.25L9.659 8.705M17.5 3.25L14.341 8.705", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.75 14.5A6.25 6.25 0 1 1 18.25 14.5A6.25 6.25 0 1 1 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "inner", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
+                        LineLayer(key = "straps", d = "M6 2.25L9.528 8.731M18 2.25L14.472 8.731", part = "#0"),
+                        LineLayer(key = "medal", d = "M5.4 14.85A6.6 6.6 0 1 1 18.6 14.85A6.6 6.6 0 1 1 5.4 14.85Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "inner", d = "M9.75 14.85A2.25 2.25 0 1 1 14.25 14.85A2.25 2.25 0 1 1 9.75 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "straps", d = "M6.5 3.25L9.659 8.705M17.5 3.25L14.341 8.705", part = "#0"),
-                        LineLayer(key = "medal", d = "M5.75 14.5A6.25 6.25 0 1 1 18.25 14.5A6.25 6.25 0 1 1 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "inner", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
+                        LineLayer(key = "straps", d = "M6 2.25L9.528 8.731M18 2.25L14.472 8.731", part = "#0"),
+                        LineLayer(key = "medal", d = "M5.4 14.85A6.6 6.6 0 1 1 18.6 14.85A6.6 6.6 0 1 1 5.4 14.85Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "inner", d = "M9.75 14.85A2.25 2.25 0 1 1 14.25 14.85A2.25 2.25 0 1 1 9.75 14.85Z", k = LineLayerKind.SHELL, part = "#2", on = "medal"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 2f, deg = 9f, hz = 2f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 1f, deg = 8f, hz = 2f),
             ),
         ),
     ).also { _medal = it }

@@ -24,44 +24,44 @@ val Bell: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.75 10C5.75 6.548 8.548 3.75 12 3.75L12 3.75C15.452 3.75 18.25 6.548 18.25 10L18.25 15L5.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M3.75 15L20.25 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.35C10 18.279 10 18.043 10.146 17.896C10.293 17.75 10.528 17.75 10.6 17.75L13.4 17.75C13.472 17.75 13.707 17.75 13.854 17.896C14 18.043 14 18.279 14 18.35L14 18.75C14 19.855 13.105 20.75 12 20.75L12 20.75C10.895 20.75 10 19.855 10 18.75Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "body", d = "M4.75 10C4.75 5.996 7.996 2.75 12 2.75L12 2.75C16.004 2.75 19.25 5.996 19.25 10L19.25 16L4.75 16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M2.75 16L21.25 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.35C10 19.279 10 19.043 10.146 18.896C10.293 18.75 10.528 18.75 10.6 18.75L13.4 18.75C13.472 18.75 13.707 18.75 13.854 18.896C14 19.043 14 19.279 14 19.35L14 19.75C14 20.855 13.105 21.75 12 21.75L12 21.75C10.895 21.75 10 20.855 10 19.75Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.75 10C5.75 6.548 8.548 3.75 12 3.75L12 3.75C15.452 3.75 18.25 6.548 18.25 10L18.25 15L5.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M3.75 15L20.25 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.35C10 18.279 10 18.043 10.146 17.896C10.293 17.75 10.528 17.75 10.6 17.75L13.4 17.75C13.472 17.75 13.707 17.75 13.854 17.896C14 18.043 14 18.279 14 18.35L14 18.75C14 19.855 13.105 20.75 12 20.75L12 20.75C10.895 20.75 10 19.855 10 18.75Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "body", d = "M4.75 10C4.75 5.996 7.996 2.75 12 2.75L12 2.75C16.004 2.75 19.25 5.996 19.25 10L19.25 16L4.75 16Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M2.75 16L21.25 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.35C10 19.279 10 19.043 10.146 18.896C10.293 18.75 10.528 18.75 10.6 18.75L13.4 18.75C13.472 18.75 13.707 18.75 13.854 18.896C14 19.043 14 19.279 14 19.35L14 19.75C14 20.855 13.105 21.75 12 21.75L12 21.75C10.895 21.75 10 20.855 10 19.75Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M6 10C6 6.686 8.686 4 12 4L12 4C15.314 4 18 6.686 18 10L18 15L6 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M4 15L20 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.6C10 18.529 10 18.293 10.146 18.146C10.293 18 10.528 18 10.6 18L13.4 18C13.472 18 13.707 18 13.854 18.146C14 18.293 14 18.529 14 18.6L14 19C14 20.105 13.105 21 12 21L12 21C10.895 21 10 20.105 10 19Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "body", d = "M5 10C5 6.134 8.134 3 12 3L12 3C15.866 3 19 6.134 19 10L19 16L5 16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M3 16L21 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.6C10 19.529 10 19.293 10.146 19.146C10.293 19 10.528 19 10.6 19L13.4 19C13.472 19 13.707 19 13.854 19.146C14 19.293 14 19.529 14 19.6L14 20C14 21.105 13.105 22 12 22L12 22C10.895 22 10 21.105 10 20Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M6 10C6 6.686 8.686 4 12 4L12 4C15.314 4 18 6.686 18 10L18 15L6 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M4 15L20 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.6C10 18.529 10 18.293 10.146 18.146C10.293 18 10.528 18 10.6 18L13.4 18C13.472 18 13.707 18 13.854 18.146C14 18.293 14 18.529 14 18.6L14 19C14 20.105 13.105 21 12 21L12 21C10.895 21 10 20.105 10 19Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "body", d = "M5 10C5 6.134 8.134 3 12 3L12 3C15.866 3 19 6.134 19 10L19 16L5 16Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M3 16L21 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.6C10 19.529 10 19.293 10.146 19.146C10.293 19 10.528 19 10.6 19L13.4 19C13.472 19 13.707 19 13.854 19.146C14 19.293 14 19.529 14 19.6L14 20C14 21.105 13.105 22 12 22L12 22C10.895 22 10 21.105 10 20Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M6.25 10C6.25 6.824 8.824 4.25 12 4.25L12 4.25C15.176 4.25 17.75 6.824 17.75 10L17.75 15L6.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M4.25 15L19.75 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.85C10 18.779 10 18.543 10.146 18.396C10.293 18.25 10.528 18.25 10.6 18.25L13.4 18.25C13.472 18.25 13.707 18.25 13.854 18.396C14 18.543 14 18.779 14 18.85L14 19.25C14 20.355 13.105 21.25 12 21.25L12 21.25C10.895 21.25 10 20.355 10 19.25Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "body", d = "M5.25 10C5.25 6.272 8.272 3.25 12 3.25L12 3.25C15.728 3.25 18.75 6.272 18.75 10L18.75 16L5.25 16Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M3.25 16L20.75 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.85C10 19.779 10 19.543 10.146 19.396C10.293 19.25 10.528 19.25 10.6 19.25L13.4 19.25C13.472 19.25 13.707 19.25 13.854 19.396C14 19.543 14 19.779 14 19.85L14 20.25C14 21.355 13.105 22.25 12 22.25L12 22.25C10.895 22.25 10 21.355 10 20.25Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M6.25 10C6.25 6.824 8.824 4.25 12 4.25L12 4.25C15.176 4.25 17.75 6.824 17.75 10L17.75 15L6.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M4.25 15L19.75 15", part = "#1"),
-                        LineLayer(key = "clapper", d = "M10 18.85C10 18.779 10 18.543 10.146 18.396C10.293 18.25 10.528 18.25 10.6 18.25L13.4 18.25C13.472 18.25 13.707 18.25 13.854 18.396C14 18.543 14 18.779 14 18.85L14 19.25C14 20.355 13.105 21.25 12 21.25L12 21.25C10.895 21.25 10 20.355 10 19.25Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "body", d = "M5.25 10C5.25 6.272 8.272 3.25 12 3.25L12 3.25C15.728 3.25 18.75 6.272 18.75 10L18.75 16L5.25 16Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M3.25 16L20.75 16", part = "#1"),
+                        LineLayer(key = "clapper", d = "M10 19.85C10 19.779 10 19.543 10.146 19.396C10.293 19.25 10.528 19.25 10.6 19.25L13.4 19.25C13.472 19.25 13.707 19.25 13.854 19.396C14 19.543 14 19.779 14 19.85L14 20.25C14 21.355 13.105 22.25 12 22.25L12 22.25C10.895 22.25 10 21.355 10 20.25Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("body"), listOf("rim")), ox = 12f, oy = 3f, deg = 8f),
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("clapper")), ox = 12f, oy = 3f, deg = 11f, delay = 50f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("body"), listOf("rim")), ox = 12f, oy = 2f, deg = 8f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("clapper")), ox = 12f, oy = 2f, deg = 11f, delay = 50f),
             ),
         ),
     ).also { _bell = it }

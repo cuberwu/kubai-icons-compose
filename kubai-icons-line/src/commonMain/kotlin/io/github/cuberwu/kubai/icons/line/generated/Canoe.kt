@@ -24,38 +24,38 @@ val Canoe: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hull", d = "M2.75 12Q12 14 21.25 12Q12 26 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar", lit = true),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
+                        LineLayer(key = "hull", d = "M1.75 12Q12 14 22.25 12Q12 27 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar", lit = true),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hull", d = "M2.75 12Q12 14 21.25 12Q12 26 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar"),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar"),
+                        LineLayer(key = "hull", d = "M1.75 12Q12 14 22.25 12Q12 27 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar"),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hull", d = "M3 12Q12 14 21 12Q12 26 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar", lit = true),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
+                        LineLayer(key = "hull", d = "M2 12Q12 14 22 12Q12 27 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar", lit = true),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hull", d = "M3 12Q12 14 21 12Q12 26 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar"),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar"),
+                        LineLayer(key = "hull", d = "M2 12Q12 14 22 12Q12 27 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar"),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hull", d = "M3.25 12Q12 14 20.75 12Q12 26 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar", lit = true),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
+                        LineLayer(key = "hull", d = "M2.25 12Q12 14 21.75 12Q12 27 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar", lit = true),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hull", d = "M3.25 12Q12 14 20.75 12Q12 26 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "oar", d = "M6 8.5L15 4.5", part = "oar"),
-                        LineLayer(key = "blade", d = "M14.888 4.569C14.888 4.569 14.669 4.077 14.862 3.574C15.055 3.071 15.547 2.852 15.547 2.852L18.196 1.673C18.196 1.673 18.688 1.454 19.191 1.647C19.693 1.84 19.912 2.331 19.912 2.331L19.912 2.331C19.912 2.331 20.131 2.823 19.938 3.326C19.745 3.829 19.253 4.048 19.253 4.048L16.604 5.227C16.604 5.227 16.112 5.446 15.609 5.253C15.107 5.06 14.888 4.569 14.888 4.569Z", k = LineLayerKind.SOLID, part = "oar"),
+                        LineLayer(key = "hull", d = "M2.25 12Q12 14 21.75 12Q12 27 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "oar", d = "M7 8.5L15.46 4.72", part = "oar"),
+                        LineLayer(key = "blade", d = "M15.459 4.72C15.156 4.039 15.462 3.241 16.144 2.938L19.158 1.596C19.839 1.292 20.637 1.599 20.941 2.28L20.941 2.28C21.244 2.961 20.938 3.759 20.256 4.062L17.242 5.404C16.561 5.708 15.763 5.401 15.459 4.72Z", k = LineLayerKind.SOLID, part = "oar"),
                     ),
                 ),
             ),

@@ -26,43 +26,43 @@ val Tree: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "crown", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "trunk", d = "M12 21.25L12 16.25", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 16.25L12 11.5M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
+                        LineLayer(key = "crown", d = "M4.25 9.5A7.75 7.75 0 1 1 19.75 9.5A7.75 7.75 0 1 1 4.25 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "trunk", d = "M12 22.25L12 17.25", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 17.25L12 11.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "crown", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "trunk", d = "M12 21.25L12 16.25", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 16.25L12 12M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown"),
+                        LineLayer(key = "crown", d = "M4.25 9.5A7.75 7.75 0 1 1 19.75 9.5A7.75 7.75 0 1 1 4.25 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "trunk", d = "M12 22.25L12 17.25", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 17.25L12 12.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "crown", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "trunk", d = "M12 21L12 16", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 16L12 11.5M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
+                        LineLayer(key = "crown", d = "M4.5 9.5A7.5 7.5 0 1 1 19.5 9.5A7.5 7.5 0 1 1 4.5 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "trunk", d = "M12 22L12 17", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 17L12 11.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "crown", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "trunk", d = "M12 21L12 16", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 16L12 12M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown"),
+                        LineLayer(key = "crown", d = "M4.5 9.5A7.5 7.5 0 1 1 19.5 9.5A7.5 7.5 0 1 1 4.5 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "trunk", d = "M12 22L12 17", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 17L12 12.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "crown", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "trunk", d = "M12 20.75L12 15.75", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 15.75L12 11.5M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
+                        LineLayer(key = "crown", d = "M4.75 9.5A7.25 7.25 0 1 1 19.25 9.5A7.25 7.25 0 1 1 4.75 9.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "trunk", d = "M12 21.75L12 16.75", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 16.75L12 11.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown", lit = true, clip = listOf(LineClip(key = "crown", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "crown", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "trunk", d = "M12 20.75L12 15.75", part = "#1"),
-                        LineLayer(key = "branches", d = "M12 15.75L12 12M12 14L9.5 11.5M12 13L14.5 10.5", part = "#2", on = "crown"),
+                        LineLayer(key = "crown", d = "M4.75 9.5A7.25 7.25 0 1 1 19.25 9.5A7.25 7.25 0 1 1 4.75 9.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "trunk", d = "M12 21.75L12 16.75", part = "#1"),
+                        LineLayer(key = "branches", d = "M12 16.75L12 12.5M12 14.5L9.25 11.75M12 13.5L14.75 10.75", part = "#2", on = "crown"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 4f, hz = 2f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 4f, hz = 2f),
             ),
         ),
     ).also { _tree = it }

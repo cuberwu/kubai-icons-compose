@@ -24,43 +24,43 @@ val ZoomOut: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lens", d = "M3.75 10A6.25 6.25 0 1 1 16.25 10A6.25 6.25 0 1 1 3.75 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M14.419 14.419L20.25 20.25", part = "#1"),
-                        LineLayer(key = "minus", d = "M6.75 10L13.25 10", part = "#2", on = "lens", lit = true),
+                        LineLayer(key = "lens", d = "M2.25 11A8.75 8.75 0 1 1 19.75 11A8.75 8.75 0 1 1 2.25 11Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M17.187 17.187L21.25 21.25", part = "#1"),
+                        LineLayer(key = "minus", d = "M5.75 11L16.25 11", part = "#2", on = "lens", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lens", d = "M3.75 10A6.25 6.25 0 1 1 16.25 10A6.25 6.25 0 1 1 3.75 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M14.419 14.419L20.25 20.25", part = "#1"),
-                        LineLayer(key = "minus", d = "M6.75 10L13.25 10", part = "#2", on = "lens"),
+                        LineLayer(key = "lens", d = "M2.25 11A8.75 8.75 0 1 1 19.75 11A8.75 8.75 0 1 1 2.25 11Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M17.187 17.187L21.25 21.25", part = "#1"),
+                        LineLayer(key = "minus", d = "M5.75 11L16.25 11", part = "#2", on = "lens"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lens", d = "M4 10A6 6 0 1 1 16 10A6 6 0 1 1 4 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M14.243 14.243L20 20", part = "#1"),
-                        LineLayer(key = "minus", d = "M7.5 10L12.5 10", part = "#2", on = "lens", lit = true),
+                        LineLayer(key = "lens", d = "M2.5 11A8.5 8.5 0 1 1 19.5 11A8.5 8.5 0 1 1 2.5 11Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M17.01 17.01L21 21", part = "#1"),
+                        LineLayer(key = "minus", d = "M6.5 11L15.5 11", part = "#2", on = "lens", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lens", d = "M4 10A6 6 0 1 1 16 10A6 6 0 1 1 4 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M14.243 14.243L20 20", part = "#1"),
-                        LineLayer(key = "minus", d = "M7.5 10L12.5 10", part = "#2", on = "lens"),
+                        LineLayer(key = "lens", d = "M2.5 11A8.5 8.5 0 1 1 19.5 11A8.5 8.5 0 1 1 2.5 11Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M17.01 17.01L21 21", part = "#1"),
+                        LineLayer(key = "minus", d = "M6.5 11L15.5 11", part = "#2", on = "lens"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lens", d = "M4.25 10A5.75 5.75 0 1 1 15.75 10A5.75 5.75 0 1 1 4.25 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "handle", d = "M14.066 14.066L19.75 19.75", part = "#1"),
-                        LineLayer(key = "minus", d = "M8 10L12 10", part = "#2", on = "lens", lit = true),
+                        LineLayer(key = "lens", d = "M2.75 11A8.25 8.25 0 1 1 19.25 11A8.25 8.25 0 1 1 2.75 11Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "handle", d = "M16.834 16.834L20.75 20.75", part = "#1"),
+                        LineLayer(key = "minus", d = "M7 11L15 11", part = "#2", on = "lens", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "lens", d = "M4.25 10A5.75 5.75 0 1 1 15.75 10A5.75 5.75 0 1 1 4.25 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "handle", d = "M14.066 14.066L19.75 19.75", part = "#1"),
-                        LineLayer(key = "minus", d = "M8 10L12 10", part = "#2", on = "lens"),
+                        LineLayer(key = "lens", d = "M2.75 11A8.25 8.25 0 1 1 19.25 11A8.25 8.25 0 1 1 2.75 11Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "handle", d = "M16.834 16.834L20.75 20.75", part = "#1"),
+                        LineLayer(key = "minus", d = "M7 11L15 11", part = "#2", on = "lens"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("lens"), listOf("minus")), ox = 10f, oy = 10f, s = listOf(0.86f, 1.02f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("lens"), listOf("minus")), ox = 11f, oy = 11f, s = listOf(0.86f, 1.02f)),
             ),
         ),
     ).also { _zoomOut = it }

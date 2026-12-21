@@ -26,43 +26,43 @@ val PaintBucket: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M3.75 8.75A5.25 5.25 0 0 1 14.25 8.75", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bucket", d = "M3.954 11.097C3.87 10.128 3.818 9.528 4.174 9.139C4.531 8.75 5.133 8.75 6.106 8.75L11.894 8.75C12.867 8.75 13.469 8.75 13.826 9.139C14.182 9.528 14.13 10.128 14.046 11.097L13.618 16.016C13.468 17.74 13.369 18.883 12.623 19.566C11.878 20.25 10.73 20.25 9 20.25L9 20.25C7.27 20.25 6.122 20.25 5.377 19.566C4.631 18.883 4.532 17.74 4.382 16.016Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "drop", d = "M18.5 12.975L16.649 17.492A2 2 0 1 0 20.351 17.492Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M3.15 7.75A5.45 5.45 0 0 1 14.05 7.75", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bucket", d = "M3.356 10.28C3.271 9.236 3.218 8.588 3.604 8.169C3.991 7.75 4.641 7.75 5.688 7.75L11.512 7.75C12.559 7.75 13.209 7.75 13.596 8.169C13.982 8.588 13.929 9.236 13.844 10.28L13.303 16.914C13.176 18.482 13.073 19.741 12.254 20.495C11.436 21.25 10.173 21.25 8.6 21.25L8.6 21.25C7.027 21.25 5.764 21.25 4.946 20.495C4.127 19.741 4.024 18.482 3.897 16.914Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "drop", d = "M19 13.475L16.945 18.084A2.25 2.25 0 1 0 21.055 18.084Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M3.75 8.75A5.25 5.25 0 0 1 14.25 8.75", part = "#0"),
-                        LineLayer(key = "bucket", d = "M3.954 11.097C3.87 10.128 3.818 9.528 4.174 9.139C4.531 8.75 5.133 8.75 6.106 8.75L11.894 8.75C12.867 8.75 13.469 8.75 13.826 9.139C14.182 9.528 14.13 10.128 14.046 11.097L13.618 16.016C13.468 17.74 13.369 18.883 12.623 19.566C11.878 20.25 10.73 20.25 9 20.25L9 20.25C7.27 20.25 6.122 20.25 5.377 19.566C4.631 18.883 4.532 17.74 4.382 16.016Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "drop", d = "M18.5 12.975L16.649 17.492A2 2 0 1 0 20.351 17.492Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handle", d = "M3.15 7.75A5.45 5.45 0 0 1 14.05 7.75", part = "#0"),
+                        LineLayer(key = "bucket", d = "M3.356 10.28C3.271 9.236 3.218 8.588 3.604 8.169C3.991 7.75 4.641 7.75 5.688 7.75L11.512 7.75C12.559 7.75 13.209 7.75 13.596 8.169C13.982 8.588 13.929 9.236 13.844 10.28L13.303 16.914C13.176 18.482 13.073 19.741 12.254 20.495C11.436 21.25 10.173 21.25 8.6 21.25L8.6 21.25C7.027 21.25 5.764 21.25 4.946 20.495C4.127 19.741 4.024 18.482 3.897 16.914Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "drop", d = "M19 13.475L16.945 18.084A2.25 2.25 0 1 0 21.055 18.084Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M4 9A5 5 0 0 1 14 9", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bucket", d = "M4.214 11.356C4.126 10.383 4.071 9.782 4.428 9.391C4.785 9 5.389 9 6.365 9L11.635 9C12.611 9 13.215 9 13.572 9.391C13.929 9.782 13.874 10.383 13.786 11.356L13.362 16.016C13.227 17.501 13.124 18.64 12.379 19.32C11.634 20 10.49 20 9 20L9 20C7.51 20 6.366 20 5.621 19.32C4.876 18.64 4.773 17.501 4.638 16.016Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "drop", d = "M18.5 13.3L16.863 17.631A1.75 1.75 0 1 0 20.137 17.631Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M3.4 8A5.2 5.2 0 0 1 13.8 8", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bucket", d = "M3.615 10.537C3.526 9.49 3.471 8.841 3.857 8.42C4.244 8 4.895 8 5.946 8L11.254 8C12.305 8 12.956 8 13.343 8.42C13.729 8.841 13.674 9.49 13.585 10.537L13.046 16.915C12.933 18.242 12.827 19.497 12.009 20.248C11.192 21 9.932 21 8.6 21L8.6 21C7.268 21 6.008 21 5.191 20.248C4.373 19.497 4.267 18.242 4.154 16.915Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "drop", d = "M19 13.8L17.154 18.231A2 2 0 1 0 20.846 18.231Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M4 9A5 5 0 0 1 14 9", part = "#0"),
-                        LineLayer(key = "bucket", d = "M4.214 11.356C4.126 10.383 4.071 9.782 4.428 9.391C4.785 9 5.389 9 6.365 9L11.635 9C12.611 9 13.215 9 13.572 9.391C13.929 9.782 13.874 10.383 13.786 11.356L13.362 16.016C13.227 17.501 13.124 18.64 12.379 19.32C11.634 20 10.49 20 9 20L9 20C7.51 20 6.366 20 5.621 19.32C4.876 18.64 4.773 17.501 4.638 16.016Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "drop", d = "M18.5 13.3L16.863 17.631A1.75 1.75 0 1 0 20.137 17.631Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handle", d = "M3.4 8A5.2 5.2 0 0 1 13.8 8", part = "#0"),
+                        LineLayer(key = "bucket", d = "M3.615 10.537C3.526 9.49 3.471 8.841 3.857 8.42C4.244 8 4.895 8 5.946 8L11.254 8C12.305 8 12.956 8 13.343 8.42C13.729 8.841 13.674 9.49 13.585 10.537L13.046 16.915C12.933 18.242 12.827 19.497 12.009 20.248C11.192 21 9.932 21 8.6 21L8.6 21C7.268 21 6.008 21 5.191 20.248C4.373 19.497 4.267 18.242 4.154 16.915Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "drop", d = "M19 13.8L17.154 18.231A2 2 0 1 0 20.846 18.231Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M4.25 9.25A4.75 4.75 0 0 1 13.75 9.25", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
-                        LineLayer(key = "bucket", d = "M4.475 11.615C4.382 10.639 4.325 10.035 4.682 9.643C5.039 9.25 5.645 9.25 6.625 9.25L11.375 9.25C12.355 9.25 12.961 9.25 13.318 9.643C13.675 10.035 13.618 10.639 13.525 11.615L13.106 16.017C12.987 17.262 12.879 18.397 12.135 19.074C11.391 19.75 10.251 19.75 9 19.75L9 19.75C7.749 19.75 6.609 19.75 5.865 19.074C5.121 18.397 5.013 17.262 4.894 16.017Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "drop", d = "M18.5 13.625L17.081 17.764A1.5 1.5 0 1 0 19.919 17.764Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M3.65 8.25A4.95 4.95 0 0 1 13.55 8.25", part = "#0", lit = true, clip = listOf(LineClip(key = "bucket", kind = LineClipKind.OUT))),
+                        LineLayer(key = "bucket", d = "M3.874 10.795C3.782 9.745 3.724 9.094 4.111 8.672C4.497 8.25 5.15 8.25 6.205 8.25L10.995 8.25C12.05 8.25 12.703 8.25 13.089 8.672C13.476 9.094 13.418 9.745 13.326 10.795L12.787 16.915C12.692 18.002 12.582 19.253 11.765 20.002C10.948 20.75 9.691 20.75 8.6 20.75L8.6 20.75C7.509 20.75 6.252 20.75 5.435 20.002C4.618 19.253 4.508 18.002 4.413 16.915Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "drop", d = "M19 14.125L17.367 18.372A1.75 1.75 0 1 0 20.633 18.372Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M4.25 9.25A4.75 4.75 0 0 1 13.75 9.25", part = "#0"),
-                        LineLayer(key = "bucket", d = "M4.475 11.615C4.382 10.639 4.325 10.035 4.682 9.643C5.039 9.25 5.645 9.25 6.625 9.25L11.375 9.25C12.355 9.25 12.961 9.25 13.318 9.643C13.675 10.035 13.618 10.639 13.525 11.615L13.106 16.017C12.987 17.262 12.879 18.397 12.135 19.074C11.391 19.75 10.251 19.75 9 19.75L9 19.75C7.749 19.75 6.609 19.75 5.865 19.074C5.121 18.397 5.013 17.262 4.894 16.017Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "drop", d = "M18.5 13.625L17.081 17.764A1.5 1.5 0 1 0 19.919 17.764Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handle", d = "M3.65 8.25A4.95 4.95 0 0 1 13.55 8.25", part = "#0"),
+                        LineLayer(key = "bucket", d = "M3.874 10.795C3.782 9.745 3.724 9.094 4.111 8.672C4.497 8.25 5.15 8.25 6.205 8.25L10.995 8.25C12.05 8.25 12.703 8.25 13.089 8.672C13.476 9.094 13.418 9.745 13.326 10.795L12.787 16.915C12.692 18.002 12.582 19.253 11.765 20.002C10.948 20.75 9.691 20.75 8.6 20.75L8.6 20.75C7.509 20.75 6.252 20.75 5.435 20.002C4.618 19.253 4.508 18.002 4.413 16.915Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "drop", d = "M19 14.125L17.367 18.372A1.75 1.75 0 1 0 20.633 18.372Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("handle"), listOf("bucket")), ox = 14f, oy = 21f, ms = 300f, r = listOf(12f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("handle"), listOf("bucket")), ox = 14f, oy = 22f, ms = 300f, r = listOf(12f)),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("drop")), ms = 420f, y = listOf(-3f, 0f), a = listOf(0f, 1f)),
             ),
         ),

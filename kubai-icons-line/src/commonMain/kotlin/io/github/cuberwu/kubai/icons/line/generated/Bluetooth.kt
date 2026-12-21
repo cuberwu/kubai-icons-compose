@@ -23,38 +23,38 @@ val Bluetooth: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 6.75L17 17.25L12 22.25L12 1.75L17 6.75L7 17.25", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 6.75L17 17.25L12 22.25L12 1.75L17 6.75L7 17.25", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 7L17 17L12 22L12 2L17 7L7 17", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 7L17 17L12 22L12 2L17 7L7 17", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 7.25L17 16.75L12 21.75L12 2.25L17 7.25L7 16.75", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "wr", d = "M20.157 8.196A9 9 0 0 1 20.157 15.804", part = "#1", ghost = true),
-                        LineLayer(key = "wl", d = "M3.843 15.804A9 9 0 0 1 3.843 8.196", part = "#2", ghost = true),
+                        LineLayer(key = "rune", d = "M7 7.25L17 16.75L12 21.75L12 2.25L17 7.25L7 16.75", part = "#0"),
+                        LineLayer(key = "wr", d = "M21.063 7.774A10 10 0 0 1 21.063 16.226", part = "#1", ghost = true),
+                        LineLayer(key = "wl", d = "M2.937 16.226A10 10 0 0 1 2.937 7.774", part = "#2", ghost = true),
                     ),
                 ),
             ),

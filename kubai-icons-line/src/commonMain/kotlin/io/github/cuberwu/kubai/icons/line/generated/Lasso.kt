@@ -24,43 +24,43 @@ val Lasso: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M3.833 12.434A9.25 6.25 0 1 1 7.657 15.018", part = "rope"),
-                        LineLayer(key = "knot", d = "M3.9 15.6A1.5 1.5 0 1 1 6.9 15.6A1.5 1.5 0 1 1 3.9 15.6Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
-                        LineLayer(key = "tail", d = "M5.4 17.1Q5.4 20 8 21.25", part = "rope"),
+                        LineLayer(key = "loop", d = "M2.95 12.713A10.25 6.95 0 1 1 7.188 15.586", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.3 15.95A1.75 1.75 0 1 1 6.8 15.95A1.75 1.75 0 1 1 3.3 15.95Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
+                        LineLayer(key = "tail", d = "M5.05 17.7Q5.05 20.8 7.9 22.25", part = "rope"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M3.833 12.434A9.25 6.25 0 1 1 7.657 15.018", part = "rope"),
-                        LineLayer(key = "knot", d = "M3.9 15.6A1.5 1.5 0 1 1 6.9 15.6A1.5 1.5 0 1 1 3.9 15.6Z", k = LineLayerKind.SHELL, part = "rope"),
-                        LineLayer(key = "tail", d = "M5.4 17.1Q5.4 20 8 21.25", part = "rope"),
+                        LineLayer(key = "loop", d = "M2.95 12.713A10.25 6.95 0 1 1 7.188 15.586", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.3 15.95A1.75 1.75 0 1 1 6.8 15.95A1.75 1.75 0 1 1 3.3 15.95Z", k = LineLayerKind.SHELL, part = "rope"),
+                        LineLayer(key = "tail", d = "M5.05 17.7Q5.05 20.8 7.9 22.25", part = "rope"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M4.053 12.317A9 6 0 1 1 7.775 14.798", part = "rope"),
-                        LineLayer(key = "knot", d = "M4.15 15.6A1.25 1.25 0 1 1 6.65 15.6A1.25 1.25 0 1 1 4.15 15.6Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
-                        LineLayer(key = "tail", d = "M5.4 16.85Q5.4 20 8 21", part = "rope"),
+                        LineLayer(key = "loop", d = "M3.171 12.595A10 6.7 0 1 1 7.305 15.366", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.55 15.95A1.5 1.5 0 1 1 6.55 15.95A1.5 1.5 0 1 1 3.55 15.95Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
+                        LineLayer(key = "tail", d = "M5.05 17.45Q5.05 20.8 7.9 22", part = "rope"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M4.053 12.317A9 6 0 1 1 7.775 14.798", part = "rope"),
-                        LineLayer(key = "knot", d = "M4.15 15.6A1.25 1.25 0 1 1 6.65 15.6A1.25 1.25 0 1 1 4.15 15.6Z", k = LineLayerKind.SHELL, part = "rope"),
-                        LineLayer(key = "tail", d = "M5.4 16.85Q5.4 20 8 21", part = "rope"),
+                        LineLayer(key = "loop", d = "M3.171 12.595A10 6.7 0 1 1 7.305 15.366", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.55 15.95A1.5 1.5 0 1 1 6.55 15.95A1.5 1.5 0 1 1 3.55 15.95Z", k = LineLayerKind.SHELL, part = "rope"),
+                        LineLayer(key = "tail", d = "M5.05 17.45Q5.05 20.8 7.9 22", part = "rope"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M4.274 12.199A8.75 5.75 0 1 1 7.892 14.577", part = "rope"),
-                        LineLayer(key = "knot", d = "M4.4 15.6A1 1 0 1 1 6.4 15.6A1 1 0 1 1 4.4 15.6Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
-                        LineLayer(key = "tail", d = "M5.4 16.6Q5.4 20 8 20.75", part = "rope"),
+                        LineLayer(key = "loop", d = "M3.391 12.478A9.75 6.45 0 1 1 7.423 15.145", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.8 15.95A1.25 1.25 0 1 1 6.3 15.95A1.25 1.25 0 1 1 3.8 15.95Z", k = LineLayerKind.SHELL, part = "rope", tint = true),
+                        LineLayer(key = "tail", d = "M5.05 17.2Q5.05 20.8 7.9 21.75", part = "rope"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M4.274 12.199A8.75 5.75 0 1 1 7.892 14.577", part = "rope"),
-                        LineLayer(key = "knot", d = "M4.4 15.6A1 1 0 1 1 6.4 15.6A1 1 0 1 1 4.4 15.6Z", k = LineLayerKind.SHELL, part = "rope"),
-                        LineLayer(key = "tail", d = "M5.4 16.6Q5.4 20 8 20.75", part = "rope"),
+                        LineLayer(key = "loop", d = "M3.391 12.478A9.75 6.45 0 1 1 7.423 15.145", part = "rope"),
+                        LineLayer(key = "knot", d = "M3.8 15.95A1.25 1.25 0 1 1 6.3 15.95A1.25 1.25 0 1 1 3.8 15.95Z", k = LineLayerKind.SHELL, part = "rope"),
+                        LineLayer(key = "tail", d = "M5.05 17.2Q5.05 20.8 7.9 21.75", part = "rope"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 5.4f, oy = 15.6f, deg = 7f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 5.05f, oy = 15.95f, deg = 7f, hz = 2.4f),
             ),
         ),
     ).also { _lasso = it }

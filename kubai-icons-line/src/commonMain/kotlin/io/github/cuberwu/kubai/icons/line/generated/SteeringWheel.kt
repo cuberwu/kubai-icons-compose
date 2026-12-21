@@ -26,38 +26,38 @@ val SteeringWheel: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rim", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hub", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "spokes", d = "M12 14.25L12 21.25M9.784 11.609L2.891 10.394M14.216 11.609L21.109 10.394", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
+                        LineLayer(key = "rim", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hub", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "spokes", d = "M12 14.5L12 22.25M9.538 11.566L1.906 10.22M14.462 11.566L22.094 10.22", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rim", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", part = "#0"),
-                        LineLayer(key = "hub", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "spokes", d = "M12 14.25L12 21.25M9.784 11.609L2.891 10.394M14.216 11.609L21.109 10.394", part = "#2"),
+                        LineLayer(key = "rim", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", part = "#0"),
+                        LineLayer(key = "hub", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "spokes", d = "M12 14.5L12 22.25M9.538 11.566L1.906 10.22M14.462 11.566L22.094 10.22", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rim", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hub", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "spokes", d = "M12 14L12 21M10.03 11.653L3.137 10.437M13.97 11.653L20.863 10.437", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
+                        LineLayer(key = "rim", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hub", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "spokes", d = "M12 14.25L12 22M9.784 11.609L2.152 10.264M14.216 11.609L21.848 10.264", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rim", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", part = "#0"),
-                        LineLayer(key = "hub", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "spokes", d = "M12 14L12 21M10.03 11.653L3.137 10.437M13.97 11.653L20.863 10.437", part = "#2"),
+                        LineLayer(key = "rim", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", part = "#0"),
+                        LineLayer(key = "hub", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "spokes", d = "M12 14.25L12 22M9.784 11.609L2.152 10.264M14.216 11.609L21.848 10.264", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rim", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hub", d = "M10.25 12A1.75 1.75 0 1 1 13.75 12A1.75 1.75 0 1 1 10.25 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "spokes", d = "M12 13.75L12 20.75M10.277 11.696L3.383 10.481M13.723 11.696L20.617 10.481", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
+                        LineLayer(key = "rim", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hub", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "spokes", d = "M12 14L12 21.75M10.03 11.653L2.398 10.307M13.97 11.653L21.602 10.307", part = "#2", lit = true, clip = listOf(LineClip(key = "rim", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "rim", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", part = "#0"),
-                        LineLayer(key = "hub", d = "M10.25 12A1.75 1.75 0 1 1 13.75 12A1.75 1.75 0 1 1 10.25 12Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "spokes", d = "M12 13.75L12 20.75M10.277 11.696L3.383 10.481M13.723 11.696L20.617 10.481", part = "#2"),
+                        LineLayer(key = "rim", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", part = "#0"),
+                        LineLayer(key = "hub", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "spokes", d = "M12 14L12 21.75M10.03 11.653L2.398 10.307M13.97 11.653L21.602 10.307", part = "#2"),
                     ),
                 ),
             ),

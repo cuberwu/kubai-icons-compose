@@ -26,38 +26,38 @@ val ChartPyramid: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 5.102C11.062 3.833 11.393 3.197 12 3.197C12.607 3.197 12.938 3.833 13.597 5.102L19.075 15.648C20.062 17.548 20.591 18.567 20.08 19.409C19.569 20.25 18.42 20.25 16.28 20.25L7.72 20.25C5.58 20.25 4.431 20.25 3.92 19.409C3.409 18.567 3.938 17.548 4.925 15.648Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M7.859 10L16.141 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M5.262 15L18.738 15", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "pyramid", d = "M10.414 4.189C11.069 2.97 11.402 2.349 12 2.349C12.598 2.349 12.931 2.97 13.586 4.189L20.255 16.61C21.283 18.525 21.831 19.547 21.322 20.398C20.813 21.25 19.653 21.25 17.479 21.25L6.521 21.25C4.347 21.25 3.187 21.25 2.678 20.398C2.169 19.547 2.717 18.525 3.745 16.61Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M7.294 10L16.706 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M4.073 16L19.927 16", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 5.102C11.062 3.833 11.393 3.197 12 3.197C12.607 3.197 12.938 3.833 13.597 5.102L19.075 15.648C20.062 17.548 20.591 18.567 20.08 19.409C19.569 20.25 18.42 20.25 16.28 20.25L7.72 20.25C5.58 20.25 4.431 20.25 3.92 19.409C3.409 18.567 3.938 17.548 4.925 15.648Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M9.559 10L14.441 10", part = "#1", on = "pyramid"),
-                        LineLayer(key = "d1", d = "M6.962 15L17.038 15", part = "#2", on = "pyramid"),
+                        LineLayer(key = "pyramid", d = "M10.414 4.189C11.069 2.97 11.402 2.349 12 2.349C12.598 2.349 12.931 2.97 13.586 4.189L20.255 16.61C21.283 18.525 21.831 19.547 21.322 20.398C20.813 21.25 19.653 21.25 17.479 21.25L6.521 21.25C4.347 21.25 3.187 21.25 2.678 20.398C2.169 19.547 2.717 18.525 3.745 16.61Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M9.044 10L14.956 10", part = "#1", on = "pyramid"),
+                        LineLayer(key = "d1", d = "M5.823 16L18.177 16", part = "#2", on = "pyramid"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 5.645C11.062 4.375 11.393 3.739 12 3.739C12.607 3.739 12.938 4.375 13.597 5.645L18.663 15.398C19.65 17.298 20.18 18.317 19.668 19.159C19.157 20 18.009 20 15.868 20L8.132 20C5.991 20 4.843 20 4.332 19.159C3.82 18.317 4.35 17.298 5.337 15.398Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M8.14 10L15.86 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M5.543 15L18.457 15", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "pyramid", d = "M10.414 4.718C11.069 3.498 11.402 2.878 12 2.878C12.598 2.878 12.931 3.498 13.586 4.718L19.837 16.36C20.865 18.275 21.413 19.297 20.904 20.148C20.395 21 19.235 21 17.061 21L6.939 21C4.765 21 3.605 21 3.096 20.148C2.587 19.297 3.135 18.275 4.163 16.36Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M7.578 10L16.422 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M4.356 16L19.644 16", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 5.645C11.062 4.375 11.393 3.739 12 3.739C12.607 3.739 12.938 4.375 13.597 5.645L18.663 15.398C19.65 17.298 20.18 18.317 19.668 19.159C19.157 20 18.009 20 15.868 20L8.132 20C5.991 20 4.843 20 4.332 19.159C3.82 18.317 4.35 17.298 5.337 15.398Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M10.44 10L13.56 10", part = "#1", on = "pyramid"),
-                        LineLayer(key = "d1", d = "M7.843 15L16.157 15", part = "#2", on = "pyramid"),
+                        LineLayer(key = "pyramid", d = "M10.414 4.718C11.069 3.498 11.402 2.878 12 2.878C12.598 2.878 12.931 3.498 13.586 4.718L19.837 16.36C20.865 18.275 21.413 19.297 20.904 20.148C20.395 21 19.235 21 17.061 21L6.939 21C4.765 21 3.605 21 3.096 20.148C2.587 19.297 3.135 18.275 4.163 16.36Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M9.878 10L14.122 10", part = "#1", on = "pyramid"),
+                        LineLayer(key = "d1", d = "M6.656 16L17.344 16", part = "#2", on = "pyramid"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 6.187C11.062 4.918 11.393 4.281 12 4.281C12.607 4.281 12.938 4.918 13.597 6.187L18.252 15.148C19.238 17.048 19.768 18.067 19.257 18.909C18.746 19.75 17.597 19.75 15.456 19.75L8.544 19.75C6.403 19.75 5.254 19.75 4.743 18.909C4.232 18.067 4.762 17.048 5.748 15.148Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M8.422 10L15.578 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M5.825 15L18.175 15", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "pyramid", d = "M10.414 5.246C11.069 4.027 11.402 3.406 12 3.406C12.598 3.406 12.931 4.027 13.586 5.246L19.419 16.11C20.447 18.025 20.995 19.047 20.486 19.898C19.977 20.75 18.817 20.75 16.643 20.75L7.357 20.75C5.183 20.75 4.023 20.75 3.514 19.898C3.005 19.047 3.553 18.025 4.581 16.11Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M7.862 10L16.138 10", part = "#1", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M4.64 16L19.36 16", part = "#2", on = "pyramid", lit = true, clip = listOf(LineClip(key = "pyramid", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pyramid", d = "M10.403 6.187C11.062 4.918 11.393 4.281 12 4.281C12.607 4.281 12.938 4.918 13.597 6.187L18.252 15.148C19.238 17.048 19.768 18.067 19.257 18.909C18.746 19.75 17.597 19.75 15.456 19.75L8.544 19.75C6.403 19.75 5.254 19.75 4.743 18.909C4.232 18.067 4.762 17.048 5.748 15.148Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M11.272 10L12.728 10", part = "#1", on = "pyramid"),
-                        LineLayer(key = "d1", d = "M8.675 15L15.325 15", part = "#2", on = "pyramid"),
+                        LineLayer(key = "pyramid", d = "M10.414 5.246C11.069 4.027 11.402 3.406 12 3.406C12.598 3.406 12.931 4.027 13.586 5.246L19.419 16.11C20.447 18.025 20.995 19.047 20.486 19.898C19.977 20.75 18.817 20.75 16.643 20.75L7.357 20.75C5.183 20.75 4.023 20.75 3.514 19.898C3.005 19.047 3.553 18.025 4.581 16.11Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M10.712 10L13.288 10", part = "#1", on = "pyramid"),
+                        LineLayer(key = "d1", d = "M7.49 16L16.51 16", part = "#2", on = "pyramid"),
                     ),
                 ),
             ),

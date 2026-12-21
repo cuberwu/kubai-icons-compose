@@ -24,32 +24,32 @@ val Tickets: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M6.75 7.75V5A2.25 2.25 0 0 1 9 2.75H19A2.25 2.25 0 0 1 21.25 5V16", part = "#0", lit = true),
-                        LineLayer(key = "front", d = "M5 10.75H15A2.25 2.25 0 0 1 17.25 13V13.75A2.25 2.25 0 0 0 17.25 18.25V19A2.25 2.25 0 0 1 15 21.25H5A2.25 2.25 0 0 1 2.75 19V18.25A2.25 2.25 0 0 0 2.75 13.75V13A2.25 2.25 0 0 1 5 10.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "back", d = "M5.75 5.75V4.5A2.75 2.75 0 0 1 8.5 1.75H19.5A2.75 2.75 0 0 1 22.25 4.5V15", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M4.5 8.75H15.5A2.75 2.75 0 0 1 18.25 11.5V13A2.5 2.5 0 0 0 18.25 18V19.5A2.75 2.75 0 0 1 15.5 22.25H4.5A2.75 2.75 0 0 1 1.75 19.5V18A2.5 2.5 0 0 0 1.75 13V11.5A2.75 2.75 0 0 1 4.5 8.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M6.75 7.75V5A2.25 2.25 0 0 1 9 2.75H19A2.25 2.25 0 0 1 21.25 5V16", part = "#0"),
-                        LineLayer(key = "front", d = "M5 10.75H15A2.25 2.25 0 0 1 17.25 13V13.75A2.25 2.25 0 0 0 17.25 18.25V19A2.25 2.25 0 0 1 15 21.25H5A2.25 2.25 0 0 1 2.75 19V18.25A2.25 2.25 0 0 0 2.75 13.75V13A2.25 2.25 0 0 1 5 10.75Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "back", d = "M5.75 5.75V4.5A2.75 2.75 0 0 1 8.5 1.75H19.5A2.75 2.75 0 0 1 22.25 4.5V15", part = "#0"),
+                        LineLayer(key = "front", d = "M4.5 8.75H15.5A2.75 2.75 0 0 1 18.25 11.5V13A2.5 2.5 0 0 0 18.25 18V19.5A2.75 2.75 0 0 1 15.5 22.25H4.5A2.75 2.75 0 0 1 1.75 19.5V18A2.5 2.5 0 0 0 1.75 13V11.5A2.75 2.75 0 0 1 4.5 8.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M7 7.5V5A2 2 0 0 1 9 3H19A2 2 0 0 1 21 5V16", part = "#0", lit = true),
-                        LineLayer(key = "front", d = "M5 11H15A2 2 0 0 1 17 13V13.75A2.25 2.25 0 0 0 17 18.25V19A2 2 0 0 1 15 21H5A2 2 0 0 1 3 19V18.25A2.25 2.25 0 0 0 3 13.75V13A2 2 0 0 1 5 11Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "back", d = "M6 5.5V4.5A2.5 2.5 0 0 1 8.5 2H19.5A2.5 2.5 0 0 1 22 4.5V15", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M4.5 9H15.5A2.5 2.5 0 0 1 18 11.5V13A2.5 2.5 0 0 0 18 18V19.5A2.5 2.5 0 0 1 15.5 22H4.5A2.5 2.5 0 0 1 2 19.5V18A2.5 2.5 0 0 0 2 13V11.5A2.5 2.5 0 0 1 4.5 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M7 7.5V5A2 2 0 0 1 9 3H19A2 2 0 0 1 21 5V16", part = "#0"),
-                        LineLayer(key = "front", d = "M5 11H15A2 2 0 0 1 17 13V13.75A2.25 2.25 0 0 0 17 18.25V19A2 2 0 0 1 15 21H5A2 2 0 0 1 3 19V18.25A2.25 2.25 0 0 0 3 13.75V13A2 2 0 0 1 5 11Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "back", d = "M6 5.5V4.5A2.5 2.5 0 0 1 8.5 2H19.5A2.5 2.5 0 0 1 22 4.5V15", part = "#0"),
+                        LineLayer(key = "front", d = "M4.5 9H15.5A2.5 2.5 0 0 1 18 11.5V13A2.5 2.5 0 0 0 18 18V19.5A2.5 2.5 0 0 1 15.5 22H4.5A2.5 2.5 0 0 1 2 19.5V18A2.5 2.5 0 0 0 2 13V11.5A2.5 2.5 0 0 1 4.5 9Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M7.25 7.5V5A1.75 1.75 0 0 1 9 3.25H19A1.75 1.75 0 0 1 20.75 5V16", part = "#0", lit = true),
-                        LineLayer(key = "front", d = "M5 11.25H15A1.75 1.75 0 0 1 16.75 13V13.75A2.25 2.25 0 0 0 16.75 18.25V19A1.75 1.75 0 0 1 15 20.75H5A1.75 1.75 0 0 1 3.25 19V18.25A2.25 2.25 0 0 0 3.25 13.75V13A1.75 1.75 0 0 1 5 11.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "back", d = "M6.25 5.5V4.5A2.25 2.25 0 0 1 8.5 2.25H19.5A2.25 2.25 0 0 1 21.75 4.5V15", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M4.5 9.25H15.5A2.25 2.25 0 0 1 17.75 11.5V13A2.5 2.5 0 0 0 17.75 18V19.5A2.25 2.25 0 0 1 15.5 21.75H4.5A2.25 2.25 0 0 1 2.25 19.5V18A2.5 2.5 0 0 0 2.25 13V11.5A2.25 2.25 0 0 1 4.5 9.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M7.25 7.5V5A1.75 1.75 0 0 1 9 3.25H19A1.75 1.75 0 0 1 20.75 5V16", part = "#0"),
-                        LineLayer(key = "front", d = "M5 11.25H15A1.75 1.75 0 0 1 16.75 13V13.75A2.25 2.25 0 0 0 16.75 18.25V19A1.75 1.75 0 0 1 15 20.75H5A1.75 1.75 0 0 1 3.25 19V18.25A2.25 2.25 0 0 0 3.25 13.75V13A1.75 1.75 0 0 1 5 11.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "back", d = "M6.25 5.5V4.5A2.25 2.25 0 0 1 8.5 2.25H19.5A2.25 2.25 0 0 1 21.75 4.5V15", part = "#0"),
+                        LineLayer(key = "front", d = "M4.5 9.25H15.5A2.25 2.25 0 0 1 17.75 11.5V13A2.5 2.5 0 0 0 17.75 18V19.5A2.25 2.25 0 0 1 15.5 21.75H4.5A2.25 2.25 0 0 1 2.25 19.5V18A2.5 2.5 0 0 0 2.25 13V11.5A2.25 2.25 0 0 1 4.5 9.25Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),

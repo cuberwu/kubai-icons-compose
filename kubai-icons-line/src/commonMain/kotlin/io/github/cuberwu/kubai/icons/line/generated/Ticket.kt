@@ -26,32 +26,32 @@ val Ticket: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 5.75H18.75A2.5 2.5 0 0 1 21.25 8.25V9.25A2.75 2.75 0 0 0 21.25 14.75V15.75A2.5 2.5 0 0 1 18.75 18.25H5.25A2.5 2.5 0 0 1 2.75 15.75V14.75A2.75 2.75 0 0 0 2.75 9.25V8.25A2.5 2.5 0 0 1 5.25 5.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "perf", d = "M15 5.75L15 7.75M15 11.5L15 12.5M15 16.25L15 18.25", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticket", d = "M4.5 4.75H19.5A2.75 2.75 0 0 1 22.25 7.5V9A3 3 0 0 0 22.25 15V16.5A2.75 2.75 0 0 1 19.5 19.25H4.5A2.75 2.75 0 0 1 1.75 16.5V15A3 3 0 0 0 1.75 9V7.5A2.75 2.75 0 0 1 4.5 4.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "perf", d = "M16 4.75L16 6.75M16 11.5L16 12.5M16 17.25L16 19.25", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 5.75H18.75A2.5 2.5 0 0 1 21.25 8.25V9.25A2.75 2.75 0 0 0 21.25 14.75V15.75A2.5 2.5 0 0 1 18.75 18.25H5.25A2.5 2.5 0 0 1 2.75 15.75V14.75A2.75 2.75 0 0 0 2.75 9.25V8.25A2.5 2.5 0 0 1 5.25 5.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "perf", d = "M15 4.25L15 7.917M15 10.917L15 13.083M15 16.083L15 19.75", part = "#1", on = "ticket"),
+                        LineLayer(key = "ticket", d = "M4.5 4.75H19.5A2.75 2.75 0 0 1 22.25 7.5V9A3 3 0 0 0 22.25 15V16.5A2.75 2.75 0 0 1 19.5 19.25H4.5A2.75 2.75 0 0 1 1.75 16.5V15A3 3 0 0 0 1.75 9V7.5A2.75 2.75 0 0 1 4.5 4.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "perf", d = "M16 3.25L16 7.583M16 10.583L16 13.417M16 16.417L16 20.75", part = "#1", on = "ticket"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 6H18.75A2.25 2.25 0 0 1 21 8.25V9.25A2.75 2.75 0 0 0 21 14.75V15.75A2.25 2.25 0 0 1 18.75 18H5.25A2.25 2.25 0 0 1 3 15.75V14.75A2.75 2.75 0 0 0 3 9.25V8.25A2.25 2.25 0 0 1 5.25 6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "perf", d = "M15 6L15 8M15 11.5L15 12.5M15 16L15 18", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticket", d = "M4.5 5H19.5A2.5 2.5 0 0 1 22 7.5V9A3 3 0 0 0 22 15V16.5A2.5 2.5 0 0 1 19.5 19H4.5A2.5 2.5 0 0 1 2 16.5V15A3 3 0 0 0 2 9V7.5A2.5 2.5 0 0 1 4.5 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "perf", d = "M16 5L16 7M16 11.5L16 12.5M16 17L16 19", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 6H18.75A2.25 2.25 0 0 1 21 8.25V9.25A2.75 2.75 0 0 0 21 14.75V15.75A2.25 2.25 0 0 1 18.75 18H5.25A2.25 2.25 0 0 1 3 15.75V14.75A2.75 2.75 0 0 0 3 9.25V8.25A2.25 2.25 0 0 1 5.25 6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "perf", d = "M15 4L15 7.333M15 11.333L15 12.667M15 16.667L15 20", part = "#1", on = "ticket"),
+                        LineLayer(key = "ticket", d = "M4.5 5H19.5A2.5 2.5 0 0 1 22 7.5V9A3 3 0 0 0 22 15V16.5A2.5 2.5 0 0 1 19.5 19H4.5A2.5 2.5 0 0 1 2 16.5V15A3 3 0 0 0 2 9V7.5A2.5 2.5 0 0 1 4.5 5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "perf", d = "M16 3L16 7M16 11L16 13M16 17L16 21", part = "#1", on = "ticket"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 6.25H18.75A2 2 0 0 1 20.75 8.25V9.25A2.75 2.75 0 0 0 20.75 14.75V15.75A2 2 0 0 1 18.75 17.75H5.25A2 2 0 0 1 3.25 15.75V14.75A2.75 2.75 0 0 0 3.25 9.25V8.25A2 2 0 0 1 5.25 6.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "perf", d = "M15 6.25L15 8.25M15 11.5L15 12.5M15 15.75L15 17.75", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
+                        LineLayer(key = "ticket", d = "M4.5 5.25H19.5A2.25 2.25 0 0 1 21.75 7.5V9A3 3 0 0 0 21.75 15V16.5A2.25 2.25 0 0 1 19.5 18.75H4.5A2.25 2.25 0 0 1 2.25 16.5V15A3 3 0 0 0 2.25 9V7.5A2.25 2.25 0 0 1 4.5 5.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "perf", d = "M16 5.25L16 7.25M16 11.5L16 12.5M16 16.75L16 18.75", part = "#1", on = "ticket", lit = true, clip = listOf(LineClip(key = "ticket", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ticket", d = "M5.25 6.25H18.75A2 2 0 0 1 20.75 8.25V9.25A2.75 2.75 0 0 0 20.75 14.75V15.75A2 2 0 0 1 18.75 17.75H5.25A2 2 0 0 1 3.25 15.75V14.75A2.75 2.75 0 0 0 3.25 9.25V8.25A2 2 0 0 1 5.25 6.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "perf", d = "M15 3.75L15 6.75M15 11.75L15 12.25M15 17.25L15 20.25", part = "#1", on = "ticket"),
+                        LineLayer(key = "ticket", d = "M4.5 5.25H19.5A2.25 2.25 0 0 1 21.75 7.5V9A3 3 0 0 0 21.75 15V16.5A2.25 2.25 0 0 1 19.5 18.75H4.5A2.25 2.25 0 0 1 2.25 16.5V15A3 3 0 0 0 2.25 9V7.5A2.25 2.25 0 0 1 4.5 5.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "perf", d = "M16 2.75L16 6.417M16 11.417L16 12.583M16 17.583L16 21.25", part = "#1", on = "ticket"),
                     ),
                 ),
             ),

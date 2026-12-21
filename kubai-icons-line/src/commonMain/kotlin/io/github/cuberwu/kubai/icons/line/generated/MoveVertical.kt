@@ -23,31 +23,31 @@ val MoveVertical: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 2.75L12 21.25M16 17.25L12 21.25L8 17.25M8 6.75L12 2.75L16 6.75", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 1.75L12 22.25M16.5 17.75L12 22.25L7.5 17.75M7.5 6.25L12 1.75L16.5 6.25", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 2.75L12 21.25M16 17.25L12 21.25L8 17.25M8 6.75L12 2.75L16 6.75", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 1.75L12 22.25M16.5 17.75L12 22.25L7.5 17.75M7.5 6.25L12 1.75L16.5 6.25", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 3L12 21M16 17L12 21L8 17M8 7L12 3L16 7", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2L12 22M16.5 17.5L12 22L7.5 17.5M7.5 6.5L12 2L16.5 6.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 3L12 21M16 17L12 21L8 17M8 7L12 3L16 7", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2L12 22M16.5 17.5L12 22L7.5 17.5M7.5 6.5L12 2L16.5 6.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 3.25L12 20.75M16 16.75L12 20.75L8 16.75M8 7.25L12 3.25L16 7.25", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2.25L12 21.75M16.5 17.25L12 21.75L7.5 17.25M7.5 6.75L12 2.25L16.5 6.75", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 3.25L12 20.75M16 16.75L12 20.75L8 16.75M8 7.25L12 3.25L16 7.25", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 2.25L12 21.75M16.5 17.25L12 21.75L7.5 17.25M7.5 6.75L12 2.25L16.5 6.75", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, x = listOf(0f, 0f, 0f), y = listOf(1.1f, -1.1f, 0f)),
+                LineFx(t = LineFxType.KEYS, x = listOf(0f, 0f, 0f), y = listOf(0.9f, -0.9f, 0f)),
             ),
         ),
     ).also { _moveVertical = it }
