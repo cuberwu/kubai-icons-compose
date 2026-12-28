@@ -2,6 +2,7 @@
 package io.github.cuberwu.kubai.icons.duotone
 
 import io.github.cuberwu.kubai.icons.DuotoneBody
+import io.github.cuberwu.kubai.icons.DuotoneCut
 import io.github.cuberwu.kubai.icons.DuotoneLayer
 import io.github.cuberwu.kubai.icons.DuotoneMove
 import io.github.cuberwu.kubai.icons.DuotoneTone
@@ -21,7 +22,7 @@ val SquarePen: KubaiIconData
             key = "square",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M2 8.5C2 6.643 2 5.464 2.732 4.732C3.464 4 4.643 4 6.5 4L7.5 4C9.357 4 10.536 4 11.268 4.732C12 5.464 12 6.643 12 8.5L12 9.5C12 11.357 12 12.536 11.268 13.268C10.536 14 9.357 14 7.5 14L6.5 14C4.643 14 3.464 14 2.732 13.268C2 12.536 2 11.357 2 9.5Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M8.764 7.236C8.764 7.236 8.764 7.236 8.764 7.236C8.764 7.236 8.764 7.236 8.764 7.236L9.824 8.297L13.36 4.762C13.673 4.448 14.007 4.115 14.007 3.701C14.007 3.287 13.674 2.954 13.36 2.64L13.36 2.64C13.046 2.326 12.713 1.993 12.299 1.993C11.885 1.993 11.552 2.327 11.238 2.64L7.703 6.176Z", gap = 1f, part = "#1"),
+                DuotoneLayer(n = "1", d = "M7.15 9.75C6.779 9.75 6.543 9.75 6.396 9.604C6.25 9.457 6.25 9.222 6.25 8.85L6.25 7.373C6.25 7.219 6.25 7.108 6.288 7.016C6.326 6.924 6.405 6.845 6.514 6.736L10.387 2.863C10.913 2.337 11.246 2.004 11.66 2.004C12.074 2.004 12.407 2.337 12.933 2.863L13.137 3.067C13.663 3.593 13.996 3.926 13.996 4.34C13.996 4.754 13.663 5.087 13.137 5.613L9.264 9.486C9.155 9.595 9.076 9.674 8.984 9.712C8.892 9.75 8.781 9.75 8.627 9.75Z", gap = 1f, part = "#1", cut = listOf(DuotoneCut(d = "M9.2 3.35L12.65 6.8", sw = 1f))),
             ),
             moves = mapOf(
                 "1" to DuotoneMove(r = listOf(-7f, 5f, -3f, 1f, 0f), ox = 7.35f, oy = 8.65f),

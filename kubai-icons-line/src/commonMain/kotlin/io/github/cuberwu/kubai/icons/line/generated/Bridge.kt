@@ -26,32 +26,32 @@ val Bridge: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rail", d = "M2.75 5L21.25 5M7 6L7 9.75M12 6L12 9.75M17 6L17 9.75", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
-                        LineLayer(key = "span", d = "M4.5 9.75H19.5A1.75 1.75 0 0 1 21.25 11.5V18.5A0.75 0.75 0 0 1 20.5 19.25H17A5 5 0 0 0 7 19.25H3.5A0.75 0.75 0 0 1 2.75 18.5V11.5A1.75 1.75 0 0 1 4.5 9.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "rail", d = "M1.75 3.75L22.25 3.75M6 3.75L6 8.75M12 3.75L12 8.75M18 3.75L18 8.75", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
+                        LineLayer(key = "span", d = "M6.5 20.25L2.5 20.25C2.301 20.25 2.11 20.171 1.97 20.03C1.829 19.89 1.75 19.699 1.75 19.5L1.75 11C1.75 10.403 1.987 9.831 2.409 9.409C2.831 8.987 3.403 8.75 4 8.75L20 8.75C20.597 8.75 21.169 8.987 21.591 9.409C22.013 9.831 22.25 10.403 22.25 11L22.25 19.5C22.25 19.699 22.171 19.89 22.03 20.03C21.89 20.171 21.699 20.25 21.5 20.25L17.5 20.25A5.5 5.5 0 0 0 6.5 20.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rail", d = "M2.75 5L21.25 5M7 6L7 9.75M12 6L12 9.75M17 6L17 9.75", part = "#0"),
-                        LineLayer(key = "span", d = "M4.5 9.75H19.5A1.75 1.75 0 0 1 21.25 11.5V18.5A0.75 0.75 0 0 1 20.5 19.25H17A5 5 0 0 0 7 19.25H3.5A0.75 0.75 0 0 1 2.75 18.5V11.5A1.75 1.75 0 0 1 4.5 9.75Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "rail", d = "M1.75 3.75L22.25 3.75M6 3.75L6 8.75M12 3.75L12 8.75M18 3.75L18 8.75", part = "#0"),
+                        LineLayer(key = "span", d = "M6.5 20.25L2.5 20.25C2.301 20.25 2.11 20.171 1.97 20.03C1.829 19.89 1.75 19.699 1.75 19.5L1.75 11C1.75 10.403 1.987 9.831 2.409 9.409C2.831 8.987 3.403 8.75 4 8.75L20 8.75C20.597 8.75 21.169 8.987 21.591 9.409C22.013 9.831 22.25 10.403 22.25 11L22.25 19.5C22.25 19.699 22.171 19.89 22.03 20.03C21.89 20.171 21.699 20.25 21.5 20.25L17.5 20.25A5.5 5.5 0 0 0 6.5 20.25Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rail", d = "M3 5L21 5M7 6L7 10M12 6L12 10M17 6L17 10", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
-                        LineLayer(key = "span", d = "M4.5 10H19.5A1.5 1.5 0 0 1 21 11.5V18.5A0.5 0.5 0 0 1 20.5 19H17A5 5 0 0 0 7 19H3.5A0.5 0.5 0 0 1 3 18.5V11.5A1.5 1.5 0 0 1 4.5 10Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "rail", d = "M2 4L22 4M6 4L6 9M12 4L12 9M18 4L18 9", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
+                        LineLayer(key = "span", d = "M6.5 20L2.5 20C2.367 20 2.24 19.947 2.146 19.854C2.053 19.76 2 19.633 2 19.5L2 11C2 10.47 2.211 9.961 2.586 9.586C2.961 9.211 3.47 9 4 9L20 9C20.53 9 21.039 9.211 21.414 9.586C21.789 9.961 22 10.47 22 11L22 19.5C22 19.633 21.947 19.76 21.854 19.854C21.76 19.947 21.633 20 21.5 20L17.5 20A5.5 5.5 0 0 0 6.5 20Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rail", d = "M3 5L21 5M7 6L7 10M12 6L12 10M17 6L17 10", part = "#0"),
-                        LineLayer(key = "span", d = "M4.5 10H19.5A1.5 1.5 0 0 1 21 11.5V18.5A0.5 0.5 0 0 1 20.5 19H17A5 5 0 0 0 7 19H3.5A0.5 0.5 0 0 1 3 18.5V11.5A1.5 1.5 0 0 1 4.5 10Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "rail", d = "M2 4L22 4M6 4L6 9M12 4L12 9M18 4L18 9", part = "#0"),
+                        LineLayer(key = "span", d = "M6.5 20L2.5 20C2.367 20 2.24 19.947 2.146 19.854C2.053 19.76 2 19.633 2 19.5L2 11C2 10.47 2.211 9.961 2.586 9.586C2.961 9.211 3.47 9 4 9L20 9C20.53 9 21.039 9.211 21.414 9.586C21.789 9.961 22 10.47 22 11L22 19.5C22 19.633 21.947 19.76 21.854 19.854C21.76 19.947 21.633 20 21.5 20L17.5 20A5.5 5.5 0 0 0 6.5 20Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rail", d = "M3.25 5L20.75 5M7 6L7 10.25M12 6L12 10.25M17 6L17 10.25", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
-                        LineLayer(key = "span", d = "M4.5 10.25H19.5A1.25 1.25 0 0 1 20.75 11.5V18.5A0.25 0.25 0 0 1 20.5 18.75H17A5 5 0 0 0 7 18.75H3.5A0.25 0.25 0 0 1 3.25 18.5V11.5A1.25 1.25 0 0 1 4.5 10.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "rail", d = "M2.25 4.25L21.75 4.25M6 4.25L6 9.25M12 4.25L12 9.25M18 4.25L18 9.25", part = "#0", lit = true, clip = listOf(LineClip(key = "span", kind = LineClipKind.OUT))),
+                        LineLayer(key = "span", d = "M6.5 19.75L2.5 19.75C2.434 19.75 2.37 19.724 2.323 19.677C2.276 19.63 2.25 19.566 2.25 19.5L2.25 11C2.25 10.536 2.434 10.091 2.763 9.763C3.091 9.434 3.536 9.25 4 9.25L20 9.25C20.464 9.25 20.909 9.434 21.237 9.763C21.566 10.091 21.75 10.536 21.75 11L21.75 19.5C21.75 19.566 21.724 19.63 21.677 19.677C21.63 19.724 21.566 19.75 21.5 19.75L17.5 19.75A5.5 5.5 0 0 0 6.5 19.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rail", d = "M3.25 5L20.75 5M7 6L7 10.25M12 6L12 10.25M17 6L17 10.25", part = "#0"),
-                        LineLayer(key = "span", d = "M4.5 10.25H19.5A1.25 1.25 0 0 1 20.75 11.5V18.5A0.25 0.25 0 0 1 20.5 18.75H17A5 5 0 0 0 7 18.75H3.5A0.25 0.25 0 0 1 3.25 18.5V11.5A1.25 1.25 0 0 1 4.5 10.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "rail", d = "M2.25 4.25L21.75 4.25M6 4.25L6 9.25M12 4.25L12 9.25M18 4.25L18 9.25", part = "#0"),
+                        LineLayer(key = "span", d = "M6.5 19.75L2.5 19.75C2.434 19.75 2.37 19.724 2.323 19.677C2.276 19.63 2.25 19.566 2.25 19.5L2.25 11C2.25 10.536 2.434 10.091 2.763 9.763C3.091 9.434 3.536 9.25 4 9.25L20 9.25C20.464 9.25 20.909 9.434 21.237 9.763C21.566 10.091 21.75 10.536 21.75 11L21.75 19.5C21.75 19.566 21.724 19.63 21.677 19.677C21.63 19.724 21.566 19.75 21.5 19.75L17.5 19.75A5.5 5.5 0 0 0 6.5 19.75Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),

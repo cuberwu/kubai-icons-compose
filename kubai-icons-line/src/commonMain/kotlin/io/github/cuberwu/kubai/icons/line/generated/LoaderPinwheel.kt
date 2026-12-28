@@ -25,32 +25,32 @@ val LoaderPinwheel: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M21.25 12A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 2.75 12M16.625 20.011A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 7.375 3.989M7.375 20.011A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 16.625 3.989", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M22.25 12A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 1.75 12M17.125 20.877A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 6.875 3.123M6.875 20.877A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 17.125 3.123", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M21.25 12A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 2.75 12M16.625 20.011A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 7.375 3.989M7.375 20.011A4.625 4.625 0 0 1 12 12A4.625 4.625 0 0 0 16.625 3.989", part = "#1"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M22.25 12A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 1.75 12M17.125 20.877A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 6.875 3.123M6.875 20.877A5.125 5.125 0 0 1 12 12A5.125 5.125 0 0 0 17.125 3.123", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M21 12A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 3 12M16.5 19.794A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 7.5 4.206M7.5 19.794A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 16.5 4.206", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M22 12A5 5 0 0 1 12 12A5 5 0 0 0 2 12M17 20.66A5 5 0 0 1 12 12A5 5 0 0 0 7 3.34M7 20.66A5 5 0 0 1 12 12A5 5 0 0 0 17 3.34", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M21 12A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 3 12M16.5 19.794A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 7.5 4.206M7.5 19.794A4.5 4.5 0 0 1 12 12A4.5 4.5 0 0 0 16.5 4.206", part = "#1"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M22 12A5 5 0 0 1 12 12A5 5 0 0 0 2 12M17 20.66A5 5 0 0 1 12 12A5 5 0 0 0 7 3.34M7 20.66A5 5 0 0 1 12 12A5 5 0 0 0 17 3.34", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M20.75 12A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 3.25 12M16.375 19.578A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 7.625 4.422M7.625 19.578A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 16.375 4.422", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M21.75 12A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 2.25 12M16.875 20.444A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 7.125 3.556M7.125 20.444A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 16.875 3.556", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", part = "#0"),
-                        LineLayer(key = "blades", d = "M20.75 12A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 3.25 12M16.375 19.578A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 7.625 4.422M7.625 19.578A4.375 4.375 0 0 1 12 12A4.375 4.375 0 0 0 16.375 4.422", part = "#1"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", part = "#0"),
+                        LineLayer(key = "blades", d = "M21.75 12A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 2.25 12M16.875 20.444A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 7.125 3.556M7.125 20.444A4.875 4.875 0 0 1 12 12A4.875 4.875 0 0 0 16.875 3.556", part = "#1"),
                     ),
                 ),
             ),

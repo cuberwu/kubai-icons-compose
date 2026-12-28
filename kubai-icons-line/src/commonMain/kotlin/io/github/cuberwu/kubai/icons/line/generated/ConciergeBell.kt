@@ -26,43 +26,43 @@ val ConciergeBell: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M2.75 19L21.25 19", part = "#0", lit = true),
-                        LineLayer(key = "dome", d = "M4.75 15A7.25 7.25 0 0 1 19.25 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knob", d = "M12 7.75L12 5M10.75 5L13.25 5", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
+                        LineLayer(key = "base", d = "M1.75 20.25L22.25 20.25", part = "#0", lit = true),
+                        LineLayer(key = "dome", d = "M3.75 16A8.25 8.25 0 0 1 20.25 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knob", d = "M12 7.75L12 3.75M10.25 3.75L13.75 3.75", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M2.75 19L21.25 19", part = "#0"),
-                        LineLayer(key = "dome", d = "M4.75 15A7.25 7.25 0 0 1 19.25 15Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knob", d = "M12 7.75L12 5M10.75 5L13.25 5", part = "#2"),
+                        LineLayer(key = "base", d = "M1.75 20.25L22.25 20.25", part = "#0"),
+                        LineLayer(key = "dome", d = "M3.75 16A8.25 8.25 0 0 1 20.25 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knob", d = "M12 7.75L12 3.75M10.25 3.75L13.75 3.75", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M3 19L21 19", part = "#0", lit = true),
-                        LineLayer(key = "dome", d = "M5 15A7 7 0 0 1 19 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knob", d = "M12 8L12 5M11 5L13 5", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
+                        LineLayer(key = "base", d = "M2 20L22 20", part = "#0", lit = true),
+                        LineLayer(key = "dome", d = "M4 16A8 8 0 0 1 20 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knob", d = "M12 8L12 4M10.5 4L13.5 4", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M3 19L21 19", part = "#0"),
-                        LineLayer(key = "dome", d = "M5 15A7 7 0 0 1 19 15Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knob", d = "M12 8L12 5M11 5L13 5", part = "#2"),
+                        LineLayer(key = "base", d = "M2 20L22 20", part = "#0"),
+                        LineLayer(key = "dome", d = "M4 16A8 8 0 0 1 20 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knob", d = "M12 8L12 4M10.5 4L13.5 4", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "base", d = "M3.25 19L20.75 19", part = "#0", lit = true),
-                        LineLayer(key = "dome", d = "M5.25 15A6.75 6.75 0 0 1 18.75 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "knob", d = "M12 8.25L12 5M11.25 5L12.75 5", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
+                        LineLayer(key = "base", d = "M2.25 19.75L21.75 19.75", part = "#0", lit = true),
+                        LineLayer(key = "dome", d = "M4.25 16A7.75 7.75 0 0 1 19.75 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "knob", d = "M12 8.25L12 4.25M10.75 4.25L13.25 4.25", part = "#2", lit = true, clip = listOf(LineClip(key = "dome", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "base", d = "M3.25 19L20.75 19", part = "#0"),
-                        LineLayer(key = "dome", d = "M5.25 15A6.75 6.75 0 0 1 18.75 15Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "knob", d = "M12 8.25L12 5M11.25 5L12.75 5", part = "#2"),
+                        LineLayer(key = "base", d = "M2.25 19.75L21.75 19.75", part = "#0"),
+                        LineLayer(key = "dome", d = "M4.25 16A7.75 7.75 0 0 1 19.75 16Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "knob", d = "M12 8.25L12 4.25M10.75 4.25L13.25 4.25", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("knob")), ox = 12f, oy = 8f, ms = 220f, gy = listOf(0.65f, 1.05f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("knob")), ox = 12f, oy = 7f, ms = 220f, gy = listOf(0.65f, 1.05f)),
                 LineFx(t = LineFxType.SHAKE, on = listOf(listOf("dome"), listOf("knob")), ms = 420f, x = listOf(0.5f)),
             ),
         ),

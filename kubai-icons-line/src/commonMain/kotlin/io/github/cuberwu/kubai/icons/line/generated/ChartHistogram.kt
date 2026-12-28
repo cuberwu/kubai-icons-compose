@@ -26,40 +26,40 @@ val ChartHistogram: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cols", d = "M3.75 20.25L3.75 13.1C3.75 12.543 3.75 12.189 3.97 11.97C4.189 11.75 4.543 11.75 5.1 11.75L9 11.75L9 5.1C9 4.543 9 4.189 9.22 3.97C9.439 3.75 9.793 3.75 10.35 3.75L13.65 3.75C14.207 3.75 14.561 3.75 14.78 3.97C15 4.189 15 4.543 15 5.1L15 8.75L18.9 8.75C19.457 8.75 19.811 8.75 20.03 8.97C20.25 9.189 20.25 9.543 20.25 10.1L20.25 20.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "div", d = "M9 11.75L9 20.25M15 8.75L15 20.25", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
+                        LineLayer(key = "cols", d = "M2.75 21.25L2.75 13.1C2.75 12.543 2.75 12.189 2.97 11.97C3.189 11.75 3.543 11.75 4.1 11.75L9 11.75L9 4.1C9 3.543 9 3.189 9.22 2.97C9.439 2.75 9.793 2.75 10.35 2.75L13.65 2.75C14.207 2.75 14.561 2.75 14.78 2.97C15 3.189 15 3.543 15 4.1L15 7.75L19.9 7.75C20.457 7.75 20.811 7.75 21.03 7.97C21.25 8.189 21.25 8.543 21.25 9.1L21.25 21.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "div", d = "M9 11.75L9 21.25M15 7.75L15 21.25", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "c0", d = "M3.75 12.65C3.75 12.278 3.75 12.043 3.896 11.896C4.043 11.75 4.279 11.75 4.65 11.75L6.35 11.75C6.721 11.75 6.957 11.75 7.104 11.896C7.25 12.043 7.25 12.278 7.25 12.65L7.25 20.25L3.75 20.25Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c1", d = "M10.75 4.65C10.75 4.279 10.75 4.043 10.896 3.896C11.043 3.75 11.278 3.75 11.65 3.75L12.35 3.75C12.722 3.75 12.957 3.75 13.104 3.896C13.25 4.043 13.25 4.279 13.25 4.65L13.25 20.25L10.75 20.25Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c2", d = "M16.75 9.65C16.75 9.278 16.75 9.043 16.896 8.896C17.043 8.75 17.279 8.75 17.65 8.75L19.35 8.75C19.721 8.75 19.957 8.75 20.104 8.896C20.25 9.043 20.25 9.278 20.25 9.65L20.25 20.25L16.75 20.25Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c0", d = "M2.75 12.65C2.75 12.278 2.75 12.043 2.896 11.896C3.043 11.75 3.279 11.75 3.65 11.75L6.35 11.75C6.721 11.75 6.957 11.75 7.104 11.896C7.25 12.043 7.25 12.278 7.25 12.65L7.25 21.25L2.75 21.25Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c1", d = "M10.75 3.65C10.75 3.279 10.75 3.043 10.896 2.896C11.043 2.75 11.278 2.75 11.65 2.75L12.35 2.75C12.722 2.75 12.957 2.75 13.104 2.896C13.25 3.043 13.25 3.279 13.25 3.65L13.25 21.25L10.75 21.25Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c2", d = "M16.75 8.65C16.75 8.278 16.75 8.043 16.896 7.896C17.043 7.75 17.279 7.75 17.65 7.75L20.35 7.75C20.721 7.75 20.957 7.75 21.104 7.896C21.25 8.043 21.25 8.278 21.25 8.65L21.25 21.25L16.75 21.25Z", k = LineLayerKind.SHELL, part = "cols"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cols", d = "M4 20L4 13.35C4 12.793 4 12.439 4.22 12.22C4.439 12 4.793 12 5.35 12L9 12L9 5.35C9 4.793 9 4.439 9.22 4.22C9.439 4 9.793 4 10.35 4L13.65 4C14.207 4 14.561 4 14.78 4.22C15 4.439 15 4.793 15 5.35L15 9L18.65 9C19.207 9 19.561 9 19.78 9.22C20 9.439 20 9.793 20 10.35L20 20Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "div", d = "M9 12L9 20M15 9L15 20", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
+                        LineLayer(key = "cols", d = "M3 21L3 13.35C3 12.793 3 12.439 3.22 12.22C3.439 12 3.793 12 4.35 12L9 12L9 4.35C9 3.793 9 3.439 9.22 3.22C9.439 3 9.793 3 10.35 3L13.65 3C14.207 3 14.561 3 14.78 3.22C15 3.439 15 3.793 15 4.35L15 8L19.65 8C20.207 8 20.561 8 20.78 8.22C21 8.439 21 8.793 21 9.35L21 21Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "div", d = "M9 12L9 21M15 8L15 21", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "c0", d = "M4 12.45C4 12.264 4 12.146 4.073 12.073C4.146 12 4.264 12 4.45 12L6.55 12C6.736 12 6.854 12 6.927 12.073C7 12.146 7 12.264 7 12.45L7 20L4 20Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c1", d = "M11 4.45C11 4.264 11 4.146 11.073 4.073C11.146 4 11.264 4 11.45 4L12.55 4C12.736 4 12.854 4 12.927 4.073C13 4.146 13 4.264 13 4.45L13 20L11 20Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c2", d = "M17 9.45C17 9.264 17 9.146 17.073 9.073C17.146 9 17.264 9 17.45 9L19.55 9C19.736 9 19.854 9 19.927 9.073C20 9.146 20 9.264 20 9.45L20 20L17 20Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c0", d = "M3 12.45C3 12.264 3 12.146 3.073 12.073C3.146 12 3.264 12 3.45 12L6.55 12C6.736 12 6.854 12 6.927 12.073C7 12.146 7 12.264 7 12.45L7 21L3 21Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c1", d = "M11 3.45C11 3.264 11 3.146 11.073 3.073C11.146 3 11.264 3 11.45 3L12.55 3C12.736 3 12.854 3 12.927 3.073C13 3.146 13 3.264 13 3.45L13 21L11 21Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c2", d = "M17 8.45C17 8.264 17 8.146 17.073 8.073C17.146 8 17.264 8 17.45 8L20.55 8C20.736 8 20.854 8 20.927 8.073C21 8.146 21 8.264 21 8.45L21 21L17 21Z", k = LineLayerKind.SHELL, part = "cols"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cols", d = "M4.25 19.75L4.25 13.6C4.25 13.043 4.25 12.689 4.47 12.47C4.689 12.25 5.043 12.25 5.6 12.25L9 12.25L9 5.6C9 5.043 9 4.689 9.22 4.47C9.439 4.25 9.793 4.25 10.35 4.25L13.65 4.25C14.207 4.25 14.561 4.25 14.78 4.47C15 4.689 15 5.043 15 5.6L15 9.25L18.4 9.25C18.957 9.25 19.311 9.25 19.53 9.47C19.75 9.689 19.75 10.043 19.75 10.6L19.75 19.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "div", d = "M9 12.25L9 19.75M15 9.25L15 19.75", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
+                        LineLayer(key = "cols", d = "M3.25 20.75L3.25 13.6C3.25 13.043 3.25 12.689 3.47 12.47C3.689 12.25 4.043 12.25 4.6 12.25L9 12.25L9 4.6C9 4.043 9 3.689 9.22 3.47C9.439 3.25 9.793 3.25 10.35 3.25L13.65 3.25C14.207 3.25 14.561 3.25 14.78 3.47C15 3.689 15 4.043 15 4.6L15 8.25L19.4 8.25C19.957 8.25 20.311 8.25 20.53 8.47C20.75 8.689 20.75 9.043 20.75 9.6L20.75 20.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "div", d = "M9 12.25L9 20.75M15 8.25L15 20.75", part = "#1", on = "cols", lit = true, clip = listOf(LineClip(key = "cols", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "c0", d = "M4.25 12.25L6.75 12.25L6.75 19.75L4.25 19.75Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c1", d = "M11.25 4.25L12.75 4.25L12.75 19.75L11.25 19.75Z", k = LineLayerKind.SHELL, part = "cols"),
-                        LineLayer(key = "c2", d = "M17.25 9.25L19.75 9.25L19.75 19.75L17.25 19.75Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c0", d = "M3.25 12.25L6.75 12.25L6.75 20.75L3.25 20.75Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c1", d = "M11.25 3.25L12.75 3.25L12.75 20.75L11.25 20.75Z", k = LineLayerKind.SHELL, part = "cols"),
+                        LineLayer(key = "c2", d = "M17.25 8.25L20.75 8.25L20.75 20.75L17.25 20.75Z", k = LineLayerKind.SHELL, part = "cols"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, ms = 420f, sy = listOf(0.3f, 1.05f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 22f, ms = 420f, sy = listOf(0.3f, 1.05f)),
             ),
         ),
     ).also { _chartHistogram = it }

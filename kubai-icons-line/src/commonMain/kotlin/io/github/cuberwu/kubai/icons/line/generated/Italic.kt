@@ -23,31 +23,31 @@ val Italic: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L18.25 4M14 4L10 20M5.75 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L18.25 4M14 4L10 20M5.75 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L18 4M14 4L10 20M6 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L18 4M14 4L10 20M6 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "I", d = "M10 4L17.75 4M14 4L10 20M6.25 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "I", d = "M10 4L17.75 4M14 4L10 20M6.25 20L14 20", part = "#0"),
+                        LineLayer(key = "I", d = "M10 3L19 3M15 3L9 21M5 21L14 21", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 20f, ms = 260f, r = listOf(9f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, ms = 260f, r = listOf(7f)),
             ),
         ),
     ).also { _italic = it }

@@ -24,32 +24,32 @@ val Bowling: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "holes", d = "M10.66 8A0.84 0.84 0 1 1 12.34 8A0.84 0.84 0 1 1 10.66 8ZM14.66 9A0.84 0.84 0 1 1 16.34 9A0.84 0.84 0 1 1 14.66 9ZM12.16 12A0.84 0.84 0 1 1 13.84 12A0.84 0.84 0 1 1 12.16 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "holes", d = "M10.6 7.75A0.9 0.9 0 1 1 12.4 7.75A0.9 0.9 0 1 1 10.6 7.75ZM14.85 8.75A0.9 0.9 0 1 1 16.65 8.75A0.9 0.9 0 1 1 14.85 8.75ZM12.1 12A0.9 0.9 0 1 1 13.9 12A0.9 0.9 0 1 1 12.1 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "holes", d = "M10.66 8A0.84 0.84 0 1 1 12.34 8A0.84 0.84 0 1 1 10.66 8ZM14.66 9A0.84 0.84 0 1 1 16.34 9A0.84 0.84 0 1 1 14.66 9ZM12.16 12A0.84 0.84 0 1 1 13.84 12A0.84 0.84 0 1 1 12.16 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "holes", d = "M10.6 7.75A0.9 0.9 0 1 1 12.4 7.75A0.9 0.9 0 1 1 10.6 7.75ZM14.85 8.75A0.9 0.9 0 1 1 16.65 8.75A0.9 0.9 0 1 1 14.85 8.75ZM12.1 12A0.9 0.9 0 1 1 13.9 12A0.9 0.9 0 1 1 12.1 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "holes", d = "M10.38 8A1.12 1.12 0 1 1 12.62 8A1.12 1.12 0 1 1 10.38 8ZM14.38 9A1.12 1.12 0 1 1 16.62 9A1.12 1.12 0 1 1 14.38 9ZM11.88 12A1.12 1.12 0 1 1 14.12 12A1.12 1.12 0 1 1 11.88 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "holes", d = "M10.3 7.75A1.2 1.2 0 1 1 12.7 7.75A1.2 1.2 0 1 1 10.3 7.75ZM14.55 8.75A1.2 1.2 0 1 1 16.95 8.75A1.2 1.2 0 1 1 14.55 8.75ZM11.8 12A1.2 1.2 0 1 1 14.2 12A1.2 1.2 0 1 1 11.8 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "holes", d = "M10.38 8A1.12 1.12 0 1 1 12.62 8A1.12 1.12 0 1 1 10.38 8ZM14.38 9A1.12 1.12 0 1 1 16.62 9A1.12 1.12 0 1 1 14.38 9ZM11.88 12A1.12 1.12 0 1 1 14.12 12A1.12 1.12 0 1 1 11.88 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "holes", d = "M10.3 7.75A1.2 1.2 0 1 1 12.7 7.75A1.2 1.2 0 1 1 10.3 7.75ZM14.55 8.75A1.2 1.2 0 1 1 16.95 8.75A1.2 1.2 0 1 1 14.55 8.75ZM11.8 12A1.2 1.2 0 1 1 14.2 12A1.2 1.2 0 1 1 11.8 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ball", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "holes", d = "M10.5 8A1 1 0 1 1 12.5 8A1 1 0 1 1 10.5 8ZM14.5 9A1 1 0 1 1 16.5 9A1 1 0 1 1 14.5 9ZM12 12A1 1 0 1 1 14 12A1 1 0 1 1 12 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
+                        LineLayer(key = "ball", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "holes", d = "M10.4 7.75A1.1 1.1 0 1 1 12.6 7.75A1.1 1.1 0 1 1 10.4 7.75ZM14.65 8.75A1.1 1.1 0 1 1 16.85 8.75A1.1 1.1 0 1 1 14.65 8.75ZM11.9 12A1.1 1.1 0 1 1 14.1 12A1.1 1.1 0 1 1 11.9 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "ball", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "holes", d = "M10.5 8A1 1 0 1 1 12.5 8A1 1 0 1 1 10.5 8ZM14.5 9A1 1 0 1 1 16.5 9A1 1 0 1 1 14.5 9ZM12 12A1 1 0 1 1 14 12A1 1 0 1 1 12 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
+                        LineLayer(key = "ball", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "holes", d = "M10.4 7.75A1.1 1.1 0 1 1 12.6 7.75A1.1 1.1 0 1 1 10.4 7.75ZM14.65 8.75A1.1 1.1 0 1 1 16.85 8.75A1.1 1.1 0 1 1 14.65 8.75ZM11.9 12A1.1 1.1 0 1 1 14.1 12A1.1 1.1 0 1 1 11.9 12Z", k = LineLayerKind.SOLID, part = "#1", on = "ball"),
                     ),
                 ),
             ),

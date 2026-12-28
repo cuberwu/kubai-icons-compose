@@ -26,43 +26,43 @@ val Coins: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M8.75 9A6.25 6.25 0 1 1 21.25 9A6.25 6.25 0 1 1 8.75 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "front", d = "M2.75 14.5A6.75 6.75 0 1 1 16.25 14.5A6.75 6.75 0 1 1 2.75 14.5Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
-                        LineLayer(key = "front-in", d = "M6.5 14.5A3 3 0 1 1 12.5 14.5A3 3 0 1 1 6.5 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true),
+                        LineLayer(key = "back", d = "M8.35 8.7A6.95 6.95 0 1 1 22.25 8.7A6.95 6.95 0 1 1 8.35 8.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "front", d = "M1.75 14.75A7.5 7.5 0 1 1 16.75 14.75A7.5 7.5 0 1 1 1.75 14.75Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
+                        LineLayer(key = "front-in", d = "M5.875 14.75A3.375 3.375 0 1 1 12.625 14.75A3.375 3.375 0 1 1 5.875 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M19.715 14.174A7 7 0 1 0 9.826 4.285A0.75 0.75 0 0 0 10.313 5.537A9 9 0 0 1 18.463 13.687A0.75 0.75 0 0 0 19.715 14.174Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "front", d = "M2.75 14.5A6.75 6.75 0 1 1 16.25 14.5A6.75 6.75 0 1 1 2.75 14.5Z", k = LineLayerKind.SHELL, part = "front", occ = true),
-                        LineLayer(key = "front-in", d = "M6.5 14.5A3 3 0 1 1 12.5 14.5A3 3 0 1 1 6.5 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
+                        LineLayer(key = "back", d = "M20.205 14.636A7.7 7.7 0 1 0 9.364 3.795A0.75 0.75 0 0 0 9.893 5.021A9.75 9.75 0 0 1 18.979 14.107A0.75 0.75 0 0 0 20.205 14.636Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "front", d = "M1.75 14.75A7.5 7.5 0 1 1 16.75 14.75A7.5 7.5 0 1 1 1.75 14.75Z", k = LineLayerKind.SHELL, part = "front", occ = true),
+                        LineLayer(key = "front-in", d = "M5.875 14.75A3.375 3.375 0 1 1 12.625 14.75A3.375 3.375 0 1 1 5.875 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M9 9A6 6 0 1 1 21 9A6 6 0 1 1 9 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "front", d = "M3 14.5A6.5 6.5 0 1 1 16 14.5A6.5 6.5 0 1 1 3 14.5Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
-                        LineLayer(key = "front-in", d = "M6.75 14.5A2.75 2.75 0 1 1 12.25 14.5A2.75 2.75 0 1 1 6.75 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true),
+                        LineLayer(key = "back", d = "M8.6 8.7A6.7 6.7 0 1 1 22 8.7A6.7 6.7 0 1 1 8.6 8.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "front", d = "M2 14.75A7.25 7.25 0 1 1 16.5 14.75A7.25 7.25 0 1 1 2 14.75Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
+                        LineLayer(key = "front-in", d = "M6.125 14.75A3.125 3.125 0 1 1 12.375 14.75A3.125 3.125 0 1 1 6.125 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M20.383 13.475A7 7 0 0 0 10.525 3.617A1 1 0 0 0 11.002 5.373A9.25 9.25 0 0 1 18.627 12.998A1 1 0 0 0 20.383 13.475Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "front", d = "M3 14.5A6.5 6.5 0 1 1 16 14.5A6.5 6.5 0 1 1 3 14.5Z", k = LineLayerKind.SHELL, part = "front", occ = true),
-                        LineLayer(key = "front-in", d = "M6.75 14.5A2.75 2.75 0 1 1 12.25 14.5A2.75 2.75 0 1 1 6.75 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
+                        LineLayer(key = "back", d = "M20.881 14.005A7.7 7.7 0 0 0 9.995 3.119A1 1 0 0 0 10.554 4.835A10 10 0 0 1 19.165 13.446A1 1 0 0 0 20.881 14.005Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "front", d = "M2 14.75A7.25 7.25 0 1 1 16.5 14.75A7.25 7.25 0 1 1 2 14.75Z", k = LineLayerKind.SHELL, part = "front", occ = true),
+                        LineLayer(key = "front-in", d = "M6.125 14.75A3.125 3.125 0 1 1 12.375 14.75A3.125 3.125 0 1 1 6.125 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M9.25 9A5.75 5.75 0 1 1 20.75 9A5.75 5.75 0 1 1 9.25 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "front", d = "M3.25 14.5A6.25 6.25 0 1 1 15.75 14.5A6.25 6.25 0 1 1 3.25 14.5Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
-                        LineLayer(key = "front-in", d = "M7 14.5A2.5 2.5 0 1 1 12 14.5A2.5 2.5 0 1 1 7 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true, clip = listOf(LineClip(key = "back", kind = LineClipKind.OUT))),
+                        LineLayer(key = "back", d = "M8.85 8.7A6.45 6.45 0 1 1 21.75 8.7A6.45 6.45 0 1 1 8.85 8.7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "front", d = "M2.25 14.75A7 7 0 1 1 16.25 14.75A7 7 0 1 1 2.25 14.75Z", k = LineLayerKind.SHELL, part = "front", tint = true, occ = true),
+                        LineLayer(key = "front-in", d = "M6.5 14.75A2.75 2.75 0 1 1 12 14.75A2.75 2.75 0 1 1 6.5 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front", lit = true, clip = listOf(LineClip(key = "back", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M21.015 12.58A7 7 0 0 0 11.42 2.985A1.25 1.25 0 0 0 11.761 5.273A9.5 9.5 0 0 1 18.727 12.239A1.25 1.25 0 0 0 21.015 12.58Z", k = LineLayerKind.SOLID, part = "#0"),
-                        LineLayer(key = "front", d = "M3.25 14.5A6.25 6.25 0 1 1 15.75 14.5A6.25 6.25 0 1 1 3.25 14.5Z", k = LineLayerKind.SHELL, part = "front", occ = true),
-                        LineLayer(key = "front-in", d = "M7 14.5A2.5 2.5 0 1 1 12 14.5A2.5 2.5 0 1 1 7 14.5Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
+                        LineLayer(key = "back", d = "M21.537 13.216A7.7 7.7 0 0 0 10.784 2.463A1.25 1.25 0 0 0 11.271 4.701A10.25 10.25 0 0 1 19.299 12.729A1.25 1.25 0 0 0 21.537 13.216Z", k = LineLayerKind.SOLID, part = "#0"),
+                        LineLayer(key = "front", d = "M2.25 14.75A7 7 0 1 1 16.25 14.75A7 7 0 1 1 2.25 14.75Z", k = LineLayerKind.SHELL, part = "front", occ = true),
+                        LineLayer(key = "front-in", d = "M6.5 14.75A2.75 2.75 0 1 1 12 14.75A2.75 2.75 0 1 1 6.5 14.75Z", k = LineLayerKind.SHELL, part = "front", on = "front"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("back"), listOf("front", "front-in")), by = true, ox = 12f, oy = 22f, amp = 1.1f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("back"), listOf("front", "front-in")), by = true, ox = 12f, oy = 23f, amp = 0.7f),
             ),
         ),
     ).also { _coins = it }

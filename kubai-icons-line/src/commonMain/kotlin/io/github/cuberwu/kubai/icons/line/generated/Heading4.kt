@@ -23,32 +23,32 @@ val Heading4: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M1.75 6L1.75 18M11 6L11 18M1.75 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20.25 18V9L15.25 15H22.25", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1"),
+                        LineLayer(key = "H", d = "M1.75 6L1.75 18M11 6L11 18M1.75 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20.25 18V9L15.25 15H22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M2 6L2 18M11 6L11 18M2 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 18V9L15 15H22", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1"),
+                        LineLayer(key = "H", d = "M2 6L2 18M11 6L11 18M2 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M20 18V9L15 15H22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1", lit = true),
+                        LineLayer(key = "H", d = "M2.25 6L2.25 18M11 6L11 18M2.25 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M19.75 18V9L14.75 15H21.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "H", d = "M4 4L4 20M11 4L11 20M4 12L11 12", part = "#0"),
-                        LineLayer(key = "num", d = "M15 10V16H20M20 10V20", part = "#1"),
+                        LineLayer(key = "H", d = "M2.25 6L2.25 18M11 6L11 18M2.25 12L11 12", part = "#0"),
+                        LineLayer(key = "num", d = "M19.75 18V9L14.75 15H21.75", part = "#1"),
                     ),
                 ),
             ),

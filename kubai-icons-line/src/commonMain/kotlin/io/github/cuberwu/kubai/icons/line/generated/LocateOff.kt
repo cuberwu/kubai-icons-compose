@@ -28,36 +28,36 @@ val LocateOff: KubaiIconData
                 w15 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M5.75 12A6.25 6.25 0 1 1 18.25 12A6.25 6.25 0 1 1 5.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 5.75M12 18.25L12 21.25M2.75 12L5.75 12M18.25 12L21.25 12", part = "#1", lit = true),
+                        LineLayer(key = "ticks", d = "M12 2L12 5.75M12 18.25L12 22M2 12L5.75 12M18.25 12L22 12", part = "#1", lit = true),
                         LineLayer(key = "slash", d = "M4.13 4.13L19.87 19.87", part = "slash", cut = LineCut(d = "M4.13 3.07L20.93 19.87", w = 3f)),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M5.75 12A6.25 6.25 0 1 1 18.25 12A6.25 6.25 0 1 1 5.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 2.75L12 5.75M12 18.25L12 21.25M2.75 12L5.75 12M18.25 12L21.25 12", part = "#1"),
+                        LineLayer(key = "ticks", d = "M12 2L12 5.75M12 18.25L12 22M2 12L5.75 12M18.25 12L22 12", part = "#1"),
                         LineLayer(key = "slash", d = "M4.13 4.13L19.87 19.87", part = "slash", cut = LineCut(d = "M4.13 3.07L20.93 19.87", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M6 12A6 6 0 1 1 18 12A6 6 0 1 1 6 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 3L12 6M12 18L12 21M3 12L6 12M18 12L21 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.OUT))),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 6M12 18L12 21.75M2.25 12L6 12M18 12L21.75 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.OUT))),
                         LineLayer(key = "slash", d = "M4.307 4.307L19.693 19.693", part = "slash", cut = LineCut(d = "M4.219 2.981L21.019 19.781", w = 3.75f)),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M6 12A6 6 0 1 1 18 12A6 6 0 1 1 6 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3L12 6M12 18L12 21M3 12L6 12M18 12L21 12", part = "#1"),
+                        LineLayer(key = "ticks", d = "M12 2.25L12 6M12 18L12 21.75M2.25 12L6 12M18 12L21.75 12", part = "#1"),
                         LineLayer(key = "slash", d = "M4.307 4.307L19.693 19.693", part = "slash", cut = LineCut(d = "M4.219 2.981L21.019 19.781", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 6.25M12 17.75L12 20.75M3.25 12L6.25 12M17.75 12L20.75 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.OUT))),
+                        LineLayer(key = "ticks", d = "M12 2.5L12 6.25M12 17.75L12 21.5M2.5 12L6.25 12M17.75 12L21.5 12", part = "#1", lit = true, clip = listOf(LineClip(key = "ring", kind = LineClipKind.OUT))),
                         LineLayer(key = "slash", d = "M4.484 4.484L19.516 19.516", part = "slash", cut = LineCut(d = "M4.307 2.893L21.107 19.693", w = 4.5f)),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "ticks", d = "M12 3.25L12 6.25M12 17.75L12 20.75M3.25 12L6.25 12M17.75 12L20.75 12", part = "#1"),
+                        LineLayer(key = "ticks", d = "M12 2.5L12 6.25M12 17.75L12 21.5M2.5 12L6.25 12M17.75 12L21.5 12", part = "#1"),
                         LineLayer(key = "slash", d = "M4.484 4.484L19.516 19.516", part = "slash", cut = LineCut(d = "M4.307 2.893L21.107 19.693", w = 4.5f)),
                     ),
                 ),

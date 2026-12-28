@@ -24,31 +24,31 @@ val AtSign: KubaiIconData
                 w15 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M16.25 7.75V13A2.5 2.5 0 0 0 21.25 13V12A9.25 9.25 0 1 0 16.625 20.011", part = "#1"),
+                        LineLayer(key = "tail", d = "M16.25 7.75V12A3 3 0 0 0 22.25 12A10.25 10.25 0 1 0 17.125 20.877", part = "#1"),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M16.25 7.75V13A2.5 2.5 0 0 0 21.25 13V12A9.25 9.25 0 1 0 16.625 20.011", part = "#1"),
+                        LineLayer(key = "tail", d = "M16.25 7.75V12A3 3 0 0 0 22.25 12A10.25 10.25 0 1 0 17.125 20.877", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M16 8V13A2.5 2.5 0 0 0 21 13V12A9 9 0 1 0 16.5 19.794", part = "#1"),
+                        LineLayer(key = "tail", d = "M16 8V12A3 3 0 0 0 22 12A10 10 0 1 0 17 20.66", part = "#1"),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M16 8V13A2.5 2.5 0 0 0 21 13V12A9 9 0 1 0 16.5 19.794", part = "#1"),
+                        LineLayer(key = "tail", d = "M16 8V12A3 3 0 0 0 22 12A10 10 0 1 0 17 20.66", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
                         LineLayer(key = "ring", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M15.75 8.25V13A2.5 2.5 0 0 0 20.75 13V12A8.75 8.75 0 1 0 16.375 19.578", part = "#1"),
+                        LineLayer(key = "tail", d = "M15.75 8.25V12A3 3 0 0 0 21.75 12A9.75 9.75 0 1 0 16.875 20.444", part = "#1"),
                     ),
                     f = listOf(
                         LineLayer(key = "ring", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", part = "#0"),
-                        LineLayer(key = "tail", d = "M15.75 8.25V13A2.5 2.5 0 0 0 20.75 13V12A8.75 8.75 0 1 0 16.375 19.578", part = "#1"),
+                        LineLayer(key = "tail", d = "M15.75 8.25V12A3 3 0 0 0 21.75 12A9.75 9.75 0 1 0 16.875 20.444", part = "#1"),
                     ),
                 ),
             ),

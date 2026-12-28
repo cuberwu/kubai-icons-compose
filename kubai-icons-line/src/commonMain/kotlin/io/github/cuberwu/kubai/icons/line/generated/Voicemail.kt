@@ -24,38 +24,38 @@ val Voicemail: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "r1", d = "M2.75 12.5A3.75 3.75 0 1 1 10.25 12.5A3.75 3.75 0 1 1 2.75 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tape", d = "M6.5 16.25L17.5 16.25", part = "#1"),
-                        LineLayer(key = "r2", d = "M13.75 12.5A3.75 3.75 0 1 1 21.25 12.5A3.75 3.75 0 1 1 13.75 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "r1", d = "M1.75 12A4.25 4.25 0 1 1 10.25 12A4.25 4.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tape", d = "M6 16.25L18 16.25", part = "#1"),
+                        LineLayer(key = "r2", d = "M13.75 12A4.25 4.25 0 1 1 22.25 12A4.25 4.25 0 1 1 13.75 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "r1", d = "M2.75 12.5A3.75 3.75 0 1 1 10.25 12.5A3.75 3.75 0 1 1 2.75 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tape", d = "M6.5 16.25L17.5 16.25", part = "#1"),
-                        LineLayer(key = "r2", d = "M13.75 12.5A3.75 3.75 0 1 1 21.25 12.5A3.75 3.75 0 1 1 13.75 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "r1", d = "M1.75 12A4.25 4.25 0 1 1 10.25 12A4.25 4.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tape", d = "M6 16.25L18 16.25", part = "#1"),
+                        LineLayer(key = "r2", d = "M13.75 12A4.25 4.25 0 1 1 22.25 12A4.25 4.25 0 1 1 13.75 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "r1", d = "M3 12.5A3.5 3.5 0 1 1 10 12.5A3.5 3.5 0 1 1 3 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tape", d = "M6.5 16L17.5 16", part = "#1"),
-                        LineLayer(key = "r2", d = "M14 12.5A3.5 3.5 0 1 1 21 12.5A3.5 3.5 0 1 1 14 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "r1", d = "M2 12A4 4 0 1 1 10 12A4 4 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tape", d = "M6 16L18 16", part = "#1"),
+                        LineLayer(key = "r2", d = "M14 12A4 4 0 1 1 22 12A4 4 0 1 1 14 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "r1", d = "M3 12.5A3.5 3.5 0 1 1 10 12.5A3.5 3.5 0 1 1 3 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tape", d = "M6.5 16L17.5 16", part = "#1"),
-                        LineLayer(key = "r2", d = "M14 12.5A3.5 3.5 0 1 1 21 12.5A3.5 3.5 0 1 1 14 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "r1", d = "M2 12A4 4 0 1 1 10 12A4 4 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tape", d = "M6 16L18 16", part = "#1"),
+                        LineLayer(key = "r2", d = "M14 12A4 4 0 1 1 22 12A4 4 0 1 1 14 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "r1", d = "M3.25 12.5A3.25 3.25 0 1 1 9.75 12.5A3.25 3.25 0 1 1 3.25 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tape", d = "M6.5 15.75L17.5 15.75", part = "#1"),
-                        LineLayer(key = "r2", d = "M14.25 12.5A3.25 3.25 0 1 1 20.75 12.5A3.25 3.25 0 1 1 14.25 12.5Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "r1", d = "M2.25 12A3.75 3.75 0 1 1 9.75 12A3.75 3.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tape", d = "M6 15.75L18 15.75", part = "#1"),
+                        LineLayer(key = "r2", d = "M14.25 12A3.75 3.75 0 1 1 21.75 12A3.75 3.75 0 1 1 14.25 12Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "r1", d = "M3.25 12.5A3.25 3.25 0 1 1 9.75 12.5A3.25 3.25 0 1 1 3.25 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tape", d = "M6.5 15.75L17.5 15.75", part = "#1"),
-                        LineLayer(key = "r2", d = "M14.25 12.5A3.25 3.25 0 1 1 20.75 12.5A3.25 3.25 0 1 1 14.25 12.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "r1", d = "M2.25 12A3.75 3.75 0 1 1 9.75 12A3.75 3.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tape", d = "M6 15.75L18 15.75", part = "#1"),
+                        LineLayer(key = "r2", d = "M14.25 12A3.75 3.75 0 1 1 21.75 12A3.75 3.75 0 1 1 14.25 12Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),

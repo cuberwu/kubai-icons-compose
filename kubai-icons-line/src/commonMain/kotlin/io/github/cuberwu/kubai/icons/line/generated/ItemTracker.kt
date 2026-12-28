@@ -24,43 +24,43 @@ val ItemTracker: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M10 5.75A2 2 0 1 1 14 5.75A2 2 0 1 1 10 5.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tag", d = "M5.25 14.5A6.75 6.75 0 1 1 18.75 14.5A6.75 6.75 0 1 1 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dot", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
+                        LineLayer(key = "loop", d = "M9.75 4.25A2.25 2.25 0 1 1 14.25 4.25A2.25 2.25 0 1 1 9.75 4.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tag", d = "M4.25 14.25A7.75 7.75 0 1 1 19.75 14.25A7.75 7.75 0 1 1 4.25 14.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dot", d = "M9.75 14.25A2.25 2.25 0 1 1 14.25 14.25A2.25 2.25 0 1 1 9.75 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M10 5.75A2 2 0 1 1 14 5.75A2 2 0 1 1 10 5.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tag", d = "M5.25 14.5A6.75 6.75 0 1 1 18.75 14.5A6.75 6.75 0 1 1 5.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "dot", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
+                        LineLayer(key = "loop", d = "M9.75 4.25A2.25 2.25 0 1 1 14.25 4.25A2.25 2.25 0 1 1 9.75 4.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tag", d = "M4.25 14.25A7.75 7.75 0 1 1 19.75 14.25A7.75 7.75 0 1 1 4.25 14.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "dot", d = "M9.75 14.25A2.25 2.25 0 1 1 14.25 14.25A2.25 2.25 0 1 1 9.75 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M10.25 6.25A1.75 1.75 0 1 1 13.75 6.25A1.75 1.75 0 1 1 10.25 6.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tag", d = "M5.5 14.5A6.5 6.5 0 1 1 18.5 14.5A6.5 6.5 0 1 1 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dot", d = "M10.25 14.5A1.75 1.75 0 1 1 13.75 14.5A1.75 1.75 0 1 1 10.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
+                        LineLayer(key = "loop", d = "M10 4.75A2 2 0 1 1 14 4.75A2 2 0 1 1 10 4.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tag", d = "M4.5 14.25A7.5 7.5 0 1 1 19.5 14.25A7.5 7.5 0 1 1 4.5 14.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dot", d = "M10 14.25A2 2 0 1 1 14 14.25A2 2 0 1 1 10 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M10.25 6.25A1.75 1.75 0 1 1 13.75 6.25A1.75 1.75 0 1 1 10.25 6.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tag", d = "M5.5 14.5A6.5 6.5 0 1 1 18.5 14.5A6.5 6.5 0 1 1 5.5 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "dot", d = "M10.25 14.5A1.75 1.75 0 1 1 13.75 14.5A1.75 1.75 0 1 1 10.25 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
+                        LineLayer(key = "loop", d = "M10 4.75A2 2 0 1 1 14 4.75A2 2 0 1 1 10 4.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tag", d = "M4.5 14.25A7.5 7.5 0 1 1 19.5 14.25A7.5 7.5 0 1 1 4.5 14.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "dot", d = "M10 14.25A2 2 0 1 1 14 14.25A2 2 0 1 1 10 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M10.5 6.75A1.5 1.5 0 1 1 13.5 6.75A1.5 1.5 0 1 1 10.5 6.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tag", d = "M5.75 14.5A6.25 6.25 0 1 1 18.25 14.5A6.25 6.25 0 1 1 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "dot", d = "M10.912 14.5A1.0875 1.0875 0 1 1 13.088 14.5A1.0875 1.0875 0 1 1 10.912 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
+                        LineLayer(key = "loop", d = "M10.25 5.25A1.75 1.75 0 1 1 13.75 5.25A1.75 1.75 0 1 1 10.25 5.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tag", d = "M4.75 14.25A7.25 7.25 0 1 1 19.25 14.25A7.25 7.25 0 1 1 4.75 14.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "dot", d = "M10.7 14.25A1.2999999999999998 1.2999999999999998 0 1 1 13.3 14.25A1.2999999999999998 1.2999999999999998 0 1 1 10.7 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M10.5 6.75A1.5 1.5 0 1 1 13.5 6.75A1.5 1.5 0 1 1 10.5 6.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tag", d = "M5.75 14.5A6.25 6.25 0 1 1 18.25 14.5A6.25 6.25 0 1 1 5.75 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "dot", d = "M10.912 14.5A1.0875 1.0875 0 1 1 13.088 14.5A1.0875 1.0875 0 1 1 10.912 14.5Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
+                        LineLayer(key = "loop", d = "M10.25 5.25A1.75 1.75 0 1 1 13.75 5.25A1.75 1.75 0 1 1 10.25 5.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tag", d = "M4.75 14.25A7.25 7.25 0 1 1 19.25 14.25A7.25 7.25 0 1 1 4.75 14.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "dot", d = "M10.7 14.25A1.2999999999999998 1.2999999999999998 0 1 1 13.3 14.25A1.2999999999999998 1.2999999999999998 0 1 1 10.7 14.25Z", k = LineLayerKind.SHELL, part = "#2", on = "tag"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("tag"), listOf("dot")), ox = 12f, oy = 7f, deg = 12f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("tag"), listOf("dot")), ox = 12f, oy = 6.5f, deg = 12f),
             ),
         ),
     ).also { _itemTracker = it }

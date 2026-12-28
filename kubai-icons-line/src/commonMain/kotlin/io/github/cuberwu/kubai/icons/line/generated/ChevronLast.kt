@@ -23,32 +23,32 @@ val ChevronLast: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0", lit = true),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0", lit = true),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0"),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0"),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0", lit = true),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0", lit = true),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0"),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0"),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0", lit = true),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0", lit = true),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M17 6L17 18", part = "#0"),
-                        LineLayer(key = "chev", d = "M7 18L13 12L7 6", part = "#1"),
+                        LineLayer(key = "bar", d = "M17 5L17 19", part = "#0"),
+                        LineLayer(key = "chev", d = "M5 20L13 12L5 4", part = "#1"),
                     ),
                 ),
             ),

@@ -21,7 +21,7 @@ val CornerUpLeft: KubaiIconData
             key = "square",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M2 6.5C2 4.643 2 3.464 2.732 2.732C3.464 2 4.643 2 6.5 2L9.5 2C11.357 2 12.536 2 13.268 2.732C14 3.464 14 4.643 14 6.5L14 9.5C14 11.357 14 12.536 13.268 13.268C12.536 14 11.357 14 9.5 14L6.5 14C4.643 14 3.464 14 2.732 13.268C2 12.536 2 11.357 2 9.5Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M11.1875 11.1875V8.4375A2 2 0 0 0 9.1875 6.4375H4.8125M6.4375 8.0625L4.8125 6.4375L6.4375 4.8125", sw = 1.5f, part = "#1"),
+                DuotoneLayer(n = "1", d = "M11.25 11.25V9.5A2.25 2.25 0 0 0 9 7.25H4.75M7.25 9.75L4.75 7.25L7.25 4.75", sw = 1.5f, part = "#1"),
             ),
             moves = mapOf(
                 "1" to DuotoneMove(x = listOf(-0.75f, 0f)),

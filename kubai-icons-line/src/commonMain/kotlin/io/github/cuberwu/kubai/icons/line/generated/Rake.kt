@@ -23,32 +23,32 @@ val Rake: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M3.149 20.851L14.179 9.821", part = "rake"),
-                        LineLayer(key = "head", d = "M10.22 5.861L18.139 13.78M10.22 5.861L12.765 3.315M12.859 8.501L15.405 5.955M15.499 11.141L18.045 8.595M18.139 13.78L20.685 11.235", part = "rake"),
+                        LineLayer(key = "handle", d = "M1.954 22.046L15.026 8.974", part = "rake"),
+                        LineLayer(key = "head", d = "M10.677 4.625L19.375 13.323M10.677 4.625L13.471 1.832M13.577 7.524L16.37 4.731M16.476 10.423L19.269 7.63M19.375 13.323L22.168 10.529", part = "rake"),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M3.149 20.851L14.179 9.821", part = "rake"),
-                        LineLayer(key = "head", d = "M10.22 5.861L18.139 13.78M10.22 5.861L12.765 3.315M12.859 8.501L15.405 5.955M15.499 11.141L18.045 8.595M18.139 13.78L20.685 11.235", part = "rake"),
+                        LineLayer(key = "handle", d = "M1.954 22.046L15.026 8.974", part = "rake"),
+                        LineLayer(key = "head", d = "M10.677 4.625L19.375 13.323M10.677 4.625L13.471 1.832M13.577 7.524L16.37 4.731M16.476 10.423L19.269 7.63M19.375 13.323L22.168 10.529", part = "rake"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M3.349 20.651L14.379 9.621", part = "rake"),
-                        LineLayer(key = "head", d = "M10.42 5.661L18.339 13.58M10.42 5.661L12.965 3.115M13.059 8.301L15.605 5.755M15.699 10.941L18.245 8.395M18.339 13.58L20.885 11.035", part = "rake"),
+                        LineLayer(key = "handle", d = "M2.154 21.846L14.775 9.225", part = "rake"),
+                        LineLayer(key = "head", d = "M10.427 4.876L19.124 13.573M10.427 4.876L13.22 2.083M13.326 7.775L16.119 4.982M16.225 10.674L19.018 7.881M19.124 13.573L21.917 10.78", part = "rake"),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M3.349 20.651L14.379 9.621", part = "rake"),
-                        LineLayer(key = "head", d = "M10.42 5.661L18.339 13.58M10.42 5.661L12.965 3.115M13.059 8.301L15.605 5.755M15.699 10.941L18.245 8.395M18.339 13.58L20.885 11.035", part = "rake"),
+                        LineLayer(key = "handle", d = "M2.154 21.846L14.775 9.225", part = "rake"),
+                        LineLayer(key = "head", d = "M10.427 4.876L19.124 13.573M10.427 4.876L13.22 2.083M13.326 7.775L16.119 4.982M16.225 10.674L19.018 7.881M19.124 13.573L21.917 10.78", part = "rake"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M3.549 20.451L14.579 9.421", part = "rake"),
-                        LineLayer(key = "head", d = "M10.62 5.461L18.539 13.38M10.62 5.461L13.165 2.915M13.259 8.101L15.805 5.555M15.899 10.741L18.445 8.195M18.539 13.38L21.085 10.835", part = "rake"),
+                        LineLayer(key = "handle", d = "M2.354 21.646L14.525 9.475", part = "rake"),
+                        LineLayer(key = "head", d = "M10.176 5.127L18.873 13.824M10.176 5.127L12.969 2.334M13.075 8.026L15.868 5.233M15.974 10.925L18.767 8.132M18.873 13.824L21.666 11.031", part = "rake"),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M3.549 20.451L14.579 9.421", part = "rake"),
-                        LineLayer(key = "head", d = "M10.62 5.461L18.539 13.38M10.62 5.461L13.165 2.915M13.259 8.101L15.805 5.555M15.899 10.741L18.445 8.195M18.539 13.38L21.085 10.835", part = "rake"),
+                        LineLayer(key = "handle", d = "M2.354 21.646L14.525 9.475", part = "rake"),
+                        LineLayer(key = "head", d = "M10.176 5.127L18.873 13.824M10.176 5.127L12.969 2.334M13.075 8.026L15.868 5.233M15.974 10.925L18.767 8.132M18.873 13.824L21.666 11.031", part = "rake"),
                     ),
                 ),
             ),

@@ -23,37 +23,37 @@ val IterationCcw: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M17.02 8.753A6.75 6.75 0 1 0 10.5 17.25L20.25 17.25", part = "#0"),
-                        LineLayer(key = "head", d = "M17.25 14.25L20.25 17.25L17.25 20.25", part = "#1"),
+                        LineLayer(key = "loop", d = "M17.003 8.124A7.25 7.25 0 1 0 10 17.25L21.25 17.25", part = "#0"),
+                        LineLayer(key = "head", d = "M16.75 12.75L21.25 17.25L16.75 21.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M17.02 8.753A6.75 6.75 0 1 0 10.5 17.25L20.25 17.25", part = "#0"),
-                        LineLayer(key = "head", d = "M17.25 14.25L20.25 17.25L17.25 20.25", part = "#1"),
+                        LineLayer(key = "loop", d = "M17.003 8.124A7.25 7.25 0 1 0 10 17.25L21.25 17.25", part = "#0"),
+                        LineLayer(key = "head", d = "M16.75 12.75L21.25 17.25L16.75 21.75", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M16.779 8.818A6.5 6.5 0 1 0 10.5 17L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M17 14L20 17L17 20", part = "#1"),
+                        LineLayer(key = "loop", d = "M16.761 8.188A7 7 0 1 0 10 17L21 17", part = "#0"),
+                        LineLayer(key = "head", d = "M16.5 12.5L21 17L16.5 21.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M16.779 8.818A6.5 6.5 0 1 0 10.5 17L20 17", part = "#0"),
-                        LineLayer(key = "head", d = "M17 14L20 17L17 20", part = "#1"),
+                        LineLayer(key = "loop", d = "M16.761 8.188A7 7 0 1 0 10 17L21 17", part = "#0"),
+                        LineLayer(key = "head", d = "M16.5 12.5L21 17L16.5 21.5", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "loop", d = "M16.537 8.882A6.25 6.25 0 1 0 10.5 16.75L19.75 16.75", part = "#0"),
-                        LineLayer(key = "head", d = "M16.75 13.75L19.75 16.75L16.75 19.75", part = "#1"),
+                        LineLayer(key = "loop", d = "M16.52 8.253A6.75 6.75 0 1 0 10 16.75L20.75 16.75", part = "#0"),
+                        LineLayer(key = "head", d = "M16.25 12.25L20.75 16.75L16.25 21.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "loop", d = "M16.537 8.882A6.25 6.25 0 1 0 10.5 16.75L19.75 16.75", part = "#0"),
-                        LineLayer(key = "head", d = "M16.75 13.75L19.75 16.75L16.75 19.75", part = "#1"),
+                        LineLayer(key = "loop", d = "M16.52 8.253A6.75 6.75 0 1 0 10 16.75L20.75 16.75", part = "#0"),
+                        LineLayer(key = "head", d = "M16.25 12.25L20.75 16.75L16.25 21.25", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 10.5f, oy = 10.5f, ms = 380f, r = listOf(-16f, 3f)),
+                LineFx(t = LineFxType.KEYS, ox = 10f, oy = 10f, ms = 380f, r = listOf(-16f, 3f)),
             ),
         ),
     ).also { _iterationCcw = it }

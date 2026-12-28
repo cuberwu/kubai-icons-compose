@@ -26,43 +26,43 @@ val PencilCase: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pouch", d = "M2.75 12.5C2.75 10.714 2.75 8.947 3.848 7.848C4.947 6.75 6.714 6.75 8.5 6.75L15.5 6.75C17.286 6.75 19.053 6.75 20.152 7.848C21.25 8.947 21.25 10.714 21.25 12.5L21.25 12.5C21.25 14.286 21.25 16.053 20.152 17.152C19.053 18.25 17.286 18.25 15.5 18.25L8.5 18.25C6.714 18.25 4.947 18.25 3.848 17.152C2.75 16.053 2.75 14.286 2.75 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "zip", d = "M2.75 11L21.25 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch", lit = true),
+                        LineLayer(key = "pouch", d = "M1.75 12C1.75 10.242 1.75 8.24 2.995 6.995C4.24 5.75 6.242 5.75 8 5.75L16 5.75C17.758 5.75 19.76 5.75 21.005 6.995C22.25 8.24 22.25 10.242 22.25 12L22.25 12C22.25 13.758 22.25 15.76 21.005 17.005C19.76 18.25 17.758 18.25 16 18.25L8 18.25C6.242 18.25 4.24 18.25 2.995 17.005C1.75 15.76 1.75 13.758 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "zip", d = "M1.75 11L22.25 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
+                        LineLayer(key = "pull", d = "M17 11L17 14", part = "#2", on = "pouch", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pouch", d = "M2.75 12.5C2.75 10.714 2.75 8.947 3.848 7.848C4.947 6.75 6.714 6.75 8.5 6.75L15.5 6.75C17.286 6.75 19.053 6.75 20.152 7.848C21.25 8.947 21.25 10.714 21.25 12.5L21.25 12.5C21.25 14.286 21.25 16.053 20.152 17.152C19.053 18.25 17.286 18.25 15.5 18.25L8.5 18.25C6.714 18.25 4.947 18.25 3.848 17.152C2.75 16.053 2.75 14.286 2.75 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "zip", d = "M1.25 11L22.75 11", part = "#1", on = "pouch"),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch"),
+                        LineLayer(key = "pouch", d = "M1.75 12C1.75 10.242 1.75 8.24 2.995 6.995C4.24 5.75 6.242 5.75 8 5.75L16 5.75C17.758 5.75 19.76 5.75 21.005 6.995C22.25 8.24 22.25 10.242 22.25 12L22.25 12C22.25 13.758 22.25 15.76 21.005 17.005C19.76 18.25 17.758 18.25 16 18.25L8 18.25C6.242 18.25 4.24 18.25 2.995 17.005C1.75 15.76 1.75 13.758 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "zip", d = "M0.25 11L23.75 11", part = "#1", on = "pouch"),
+                        LineLayer(key = "pull", d = "M17 11L17 14", part = "#2", on = "pouch"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pouch", d = "M3 12.5C3 10.7 3 9.05 4.025 8.025C5.05 7 6.7 7 8.5 7L15.5 7C17.3 7 18.95 7 19.975 8.025C21 9.05 21 10.7 21 12.5L21 12.5C21 14.3 21 15.95 19.975 16.975C18.95 18 17.3 18 15.5 18L8.5 18C6.7 18 5.05 18 4.025 16.975C3 15.95 3 14.3 3 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "zip", d = "M3 11L21 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch", lit = true),
+                        LineLayer(key = "pouch", d = "M2 12C2 10.228 2 8.343 3.172 7.172C4.343 6 6.228 6 8 6L16 6C17.772 6 19.657 6 20.828 7.172C22 8.343 22 10.228 22 12L22 12C22 13.772 22 15.657 20.828 16.828C19.657 18 17.772 18 16 18L8 18C6.228 18 4.343 18 3.172 16.828C2 15.657 2 13.772 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "zip", d = "M2 11L22 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
+                        LineLayer(key = "pull", d = "M17 11L17 14", part = "#2", on = "pouch", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pouch", d = "M3 12.5C3 10.7 3 9.05 4.025 8.025C5.05 7 6.7 7 8.5 7L15.5 7C17.3 7 18.95 7 19.975 8.025C21 9.05 21 10.7 21 12.5L21 12.5C21 14.3 21 15.95 19.975 16.975C18.95 18 17.3 18 15.5 18L8.5 18C6.7 18 5.05 18 4.025 16.975C3 15.95 3 14.3 3 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "zip", d = "M1 11L23 11", part = "#1", on = "pouch"),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch"),
+                        LineLayer(key = "pouch", d = "M2 12C2 10.228 2 8.343 3.172 7.172C4.343 6 6.228 6 8 6L16 6C17.772 6 19.657 6 20.828 7.172C22 8.343 22 10.228 22 12L22 12C22 13.772 22 15.657 20.828 16.828C19.657 18 17.772 18 16 18L8 18C6.228 18 4.343 18 3.172 16.828C2 15.657 2 13.772 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "zip", d = "M0 11L24 11", part = "#1", on = "pouch"),
+                        LineLayer(key = "pull", d = "M17 11L17 14", part = "#2", on = "pouch"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pouch", d = "M3.25 12.5C3.25 10.685 3.25 9.154 4.202 8.202C5.154 7.25 6.685 7.25 8.5 7.25L15.5 7.25C17.315 7.25 18.846 7.25 19.798 8.202C20.75 9.154 20.75 10.685 20.75 12.5L20.75 12.5C20.75 14.315 20.75 15.846 19.798 16.798C18.846 17.75 17.315 17.75 15.5 17.75L8.5 17.75C6.685 17.75 5.154 17.75 4.202 16.798C3.25 15.846 3.25 14.315 3.25 12.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "zip", d = "M3.25 11L20.75 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch", lit = true),
+                        LineLayer(key = "pouch", d = "M2.25 12C2.25 10.214 2.25 8.447 3.348 7.348C4.447 6.25 6.214 6.25 8 6.25L16 6.25C17.786 6.25 19.553 6.25 20.652 7.348C21.75 8.447 21.75 10.214 21.75 12L21.75 12C21.75 13.786 21.75 15.553 20.652 16.652C19.553 17.75 17.786 17.75 16 17.75L8 17.75C6.214 17.75 4.447 17.75 3.348 16.652C2.25 15.553 2.25 13.786 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "zip", d = "M2.25 11L21.75 11", part = "#1", on = "pouch", lit = true, clip = listOf(LineClip(key = "pouch", kind = LineClipKind.IN))),
+                        LineLayer(key = "pull", d = "M17 11L17 13.475", part = "#2", on = "pouch", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pouch", d = "M3.25 12.5C3.25 10.685 3.25 9.154 4.202 8.202C5.154 7.25 6.685 7.25 8.5 7.25L15.5 7.25C17.315 7.25 18.846 7.25 19.798 8.202C20.75 9.154 20.75 10.685 20.75 12.5L20.75 12.5C20.75 14.315 20.75 15.846 19.798 16.798C18.846 17.75 17.315 17.75 15.5 17.75L8.5 17.75C6.685 17.75 5.154 17.75 4.202 16.798C3.25 15.846 3.25 14.315 3.25 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "zip", d = "M0.75 11L23.25 11", part = "#1", on = "pouch"),
-                        LineLayer(key = "pull", d = "M16 11L16 14.5", part = "#2", on = "pouch"),
+                        LineLayer(key = "pouch", d = "M2.25 12C2.25 10.214 2.25 8.447 3.348 7.348C4.447 6.25 6.214 6.25 8 6.25L16 6.25C17.786 6.25 19.553 6.25 20.652 7.348C21.75 8.447 21.75 10.214 21.75 12L21.75 12C21.75 13.786 21.75 15.553 20.652 16.652C19.553 17.75 17.786 17.75 16 17.75L8 17.75C6.214 17.75 4.447 17.75 3.348 16.652C2.25 15.553 2.25 13.786 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "zip", d = "M-0.25 11L24.25 11", part = "#1", on = "pouch"),
+                        LineLayer(key = "pull", d = "M17 11L17 13.475", part = "#2", on = "pouch"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("pull")), ms = 520f, x = listOf(-7f, 0f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("pull")), ms = 520f, x = listOf(-8f, 0f)),
             ),
         ),
     ).also { _pencilCase = it }

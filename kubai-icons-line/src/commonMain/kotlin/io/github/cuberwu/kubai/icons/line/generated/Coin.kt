@@ -24,37 +24,37 @@ val Coin: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "coin", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "coin-in", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
+                        LineLayer(key = "coin", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "coin-in", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "coin", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "coin-in", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
+                        LineLayer(key = "coin", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "coin-in", d = "M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "coin", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "coin-in", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
+                        LineLayer(key = "coin", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "coin-in", d = "M7.5 12A4.5 4.5 0 1 1 16.5 12A4.5 4.5 0 1 1 7.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "coin", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "coin-in", d = "M8 12A4 4 0 1 1 16 12A4 4 0 1 1 8 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
+                        LineLayer(key = "coin", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "coin-in", d = "M7.5 12A4.5 4.5 0 1 1 16.5 12A4.5 4.5 0 1 1 7.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "coin", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "coin-in", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
+                        LineLayer(key = "coin", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "coin-in", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "coin", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "coin-in", d = "M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
+                        LineLayer(key = "coin", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "coin-in", d = "M7.75 12A4.25 4.25 0 1 1 16.25 12A4.25 4.25 0 1 1 7.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "coin"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 22f, amp = 1.3f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 23f, amp = 0.5f),
             ),
         ),
     ).also { _coin = it }

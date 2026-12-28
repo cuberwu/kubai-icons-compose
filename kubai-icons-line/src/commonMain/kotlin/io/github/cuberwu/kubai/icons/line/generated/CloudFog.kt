@@ -24,38 +24,38 @@ val CloudFog: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 13.25A3.016 3.016 0 0 1 8.1 7.231A4.345 4.345 0 1 1 16.619 8.299A2.499 2.499 0 0 1 16.135 13.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "f0", d = "M4.75 17L16.25 17", part = "#1", lit = true),
-                        LineLayer(key = "f1", d = "M8.75 21L20.25 21", part = "#2", lit = true),
+                        LineLayer(key = "cloud", d = "M15.896 13.25H9.857A5.679 5.679 0 1 1 15.236 5.75H15.896A3.75 3.75 0 0 1 15.896 13.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "f0", d = "M3.75 18L16.25 18", part = "#1", lit = true),
+                        LineLayer(key = "f1", d = "M7.75 22.25L20.25 22.25", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 13.25A3.016 3.016 0 0 1 8.1 7.231A4.345 4.345 0 1 1 16.619 8.299A2.499 2.499 0 0 1 16.135 13.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "f0", d = "M4.75 17L16.25 17", part = "#1"),
-                        LineLayer(key = "f1", d = "M8.75 21L20.25 21", part = "#2"),
+                        LineLayer(key = "cloud", d = "M15.896 13.25H9.857A5.679 5.679 0 1 1 15.236 5.75H15.896A3.75 3.75 0 0 1 15.896 13.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "f0", d = "M3.75 18L16.25 18", part = "#1"),
+                        LineLayer(key = "f1", d = "M7.75 22.25L20.25 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 13A2.766 2.766 0 0 1 8.365 7.468A4.095 4.095 0 1 1 16.288 8.507A2.249 2.249 0 0 1 16.135 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "f0", d = "M5 17L16 17", part = "#1", lit = true),
-                        LineLayer(key = "f1", d = "M9 21L20 21", part = "#2", lit = true),
+                        LineLayer(key = "cloud", d = "M15.896 13H9.857A5.429 5.429 0 1 1 15.053 6H15.896A3.5 3.5 0 0 1 15.896 13Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "f0", d = "M4 18L16 18", part = "#1", lit = true),
+                        LineLayer(key = "f1", d = "M8 22L20 22", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 13A2.766 2.766 0 0 1 8.365 7.468A4.095 4.095 0 1 1 16.288 8.507A2.249 2.249 0 0 1 16.135 13Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "f0", d = "M5 17L16 17", part = "#1"),
-                        LineLayer(key = "f1", d = "M9 21L20 21", part = "#2"),
+                        LineLayer(key = "cloud", d = "M15.896 13H9.857A5.429 5.429 0 1 1 15.053 6H15.896A3.5 3.5 0 0 1 15.896 13Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "f0", d = "M4 18L16 18", part = "#1"),
+                        LineLayer(key = "f1", d = "M8 22L20 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 12.75A2.516 2.516 0 1 1 8.651 7.732A3.845 3.845 0 1 1 15.907 8.765A1.999 1.999 0 1 1 16.135 12.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "f0", d = "M5.25 17L15.75 17", part = "#1", lit = true),
-                        LineLayer(key = "f1", d = "M9.25 21L19.75 21", part = "#2", lit = true),
+                        LineLayer(key = "cloud", d = "M15.896 12.75H9.857A5.179 5.179 0 1 1 14.864 6.25H15.896A3.25 3.25 0 0 1 15.896 12.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "f0", d = "M4.25 18L15.75 18", part = "#1", lit = true),
+                        LineLayer(key = "f1", d = "M8.25 21.75L19.75 21.75", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "cloud", d = "M8.382 12.75A2.516 2.516 0 1 1 8.651 7.732A3.845 3.845 0 1 1 15.907 8.765A1.999 1.999 0 1 1 16.135 12.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "f0", d = "M5.25 17L15.75 17", part = "#1"),
-                        LineLayer(key = "f1", d = "M9.25 21L19.75 21", part = "#2"),
+                        LineLayer(key = "cloud", d = "M15.896 12.75H9.857A5.179 5.179 0 1 1 14.864 6.25H15.896A3.25 3.25 0 0 1 15.896 12.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "f0", d = "M4.25 18L15.75 18", part = "#1"),
+                        LineLayer(key = "f1", d = "M8.25 21.75L19.75 21.75", part = "#2"),
                     ),
                 ),
             ),

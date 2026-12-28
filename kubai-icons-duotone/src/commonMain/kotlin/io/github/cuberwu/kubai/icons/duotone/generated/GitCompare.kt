@@ -20,18 +20,18 @@ val GitCompare: KubaiIconData
         body = DuotoneBody(
             key = "square",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M12.5 12.5V6A2 2 0 0 0 10.5 4H8.75", tone = DuotoneTone.LIGHT, sw = 2f, part = "right"),
-                DuotoneLayer(n = "1", d = "M9.75 2.75L8.5 4L9.75 5.25", sw = 1.5f, part = "right"),
-                DuotoneLayer(n = "2", d = "M3.5 3.5V10A2 2 0 0 0 5.5 12H7.25", tone = DuotoneTone.LIGHT, sw = 2f, part = "left"),
-                DuotoneLayer(n = "3", d = "M6.25 13.25L7.5 12L6.25 10.75", sw = 1.5f, part = "left"),
+                DuotoneLayer(n = "0", d = "M12.5 12.5V6.9A2.25 2.25 0 0 0 10.25 4.65H9.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "right"),
+                DuotoneLayer(n = "1", d = "M9.85 5.403C9.85 6.33 9.85 6.779 9.51 6.942C9.17 7.106 8.82 6.826 8.095 6.246L7.418 5.704C6.874 5.269 6.551 5.01 6.551 4.65C6.551 4.29 6.874 4.031 7.418 3.596L8.095 3.054C8.82 2.474 9.17 2.194 9.51 2.358C9.85 2.521 9.85 2.97 9.85 3.897Z", part = "right"),
+                DuotoneLayer(n = "2", d = "M3.5 3.5V9.1A2.25 2.25 0 0 0 5.75 11.35H6.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "left"),
+                DuotoneLayer(n = "3", d = "M6.15 10.597C6.15 9.67 6.15 9.221 6.49 9.058C6.83 8.894 7.18 9.174 7.905 9.754L8.582 10.296C9.126 10.731 9.449 10.99 9.449 11.35C9.449 11.71 9.126 11.969 8.582 12.404L7.905 12.946C7.18 13.526 6.83 13.806 6.49 13.642C6.15 13.479 6.15 13.03 6.15 12.103Z", part = "left"),
                 DuotoneLayer(n = "4", d = "M11 12.5A1.5 1.5 0 1 1 14 12.5A1.5 1.5 0 1 1 11 12.5Z", gap = 1f, part = "#4"),
                 DuotoneLayer(n = "5", d = "M2 3.5A1.5 1.5 0 1 1 5 3.5A1.5 1.5 0 1 1 2 3.5Z", gap = 1f, part = "#5"),
             ),
             moves = mapOf(
                 "0" to DuotoneMove(w = listOf(0f, 1f, 1f, 1f)),
-                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f, 1f), a = listOf(0f, 0f, 1f, 1f), ox = 8.5f, oy = 4f),
+                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f, 1f), a = listOf(0f, 0f, 1f, 1f), ox = 9.85f, oy = 4.65f),
                 "2" to DuotoneMove(w = listOf(1f, 0f, 1f, 1f)),
-                "3" to DuotoneMove(s = listOf(1f, 0.4f, 0.4f, 1f), a = listOf(1f, 0f, 0f, 1f), ox = 7.5f, oy = 12f),
+                "3" to DuotoneMove(s = listOf(1f, 0.4f, 0.4f, 1f), a = listOf(1f, 0f, 0f, 1f), ox = 6.15f, oy = 11.35f),
             ),
         ),
     ).also { _gitCompare = it }

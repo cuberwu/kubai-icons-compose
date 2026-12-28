@@ -21,8 +21,8 @@ val Forward: KubaiIconData
             key = "landscape",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M1 7.4C1 5.171 1 3.757 1.879 2.879C2.757 2 4.171 2 6.4 2L9.6 2C11.829 2 13.243 2 14.121 2.879C15 3.757 15 5.171 15 7.4L15 8.6C15 10.829 15 12.243 14.121 13.121C13.243 14 11.829 14 9.6 14L1 14Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M5 11.25V9.5A2.5 2.5 0 0 1 7.5 7H10.5", sw = 1.5f, part = "arrow"),
-                DuotoneLayer(n = "2", d = "M9 5L11 7L9 9", sw = 1.5f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M4.75 11.25V9.75A2.5 2.5 0 0 1 7.25 7.25H11", sw = 1.5f, part = "arrow"),
+                DuotoneLayer(n = "2", d = "M8.75 4.75L11.25 7.25L8.75 9.75", sw = 1.5f, part = "arrow"),
             ),
             moves = mapOf(
                 "1" to DuotoneMove(x = listOf(0.75f, 0f)),

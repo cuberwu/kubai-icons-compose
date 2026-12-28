@@ -23,26 +23,26 @@ val Asterisk: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M12 3.75L12 20.25M4.855 7.875L19.145 16.125M19.145 7.875L4.855 16.125", part = "#0"),
+                        LineLayer(key = "star", d = "M12 2.75L12 21.25M3.989 7.375L20.011 16.625M20.011 7.375L3.989 16.625", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M12 3.75L12 20.25M4.855 7.875L19.145 16.125M19.145 7.875L4.855 16.125", part = "#0"),
+                        LineLayer(key = "star", d = "M12 2.75L12 21.25M3.989 7.375L20.011 16.625M20.011 7.375L3.989 16.625", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M12 4L12 20M5.072 8L18.928 16M18.928 8L5.072 16", part = "#0"),
+                        LineLayer(key = "star", d = "M12 3L12 21M4.206 7.5L19.794 16.5M19.794 7.5L4.206 16.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M12 4L12 20M5.072 8L18.928 16M18.928 8L5.072 16", part = "#0"),
+                        LineLayer(key = "star", d = "M12 3L12 21M4.206 7.5L19.794 16.5M19.794 7.5L4.206 16.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "star", d = "M12 4.25L12 19.75M5.288 8.125L18.712 15.875M18.712 8.125L5.288 15.875", part = "#0"),
+                        LineLayer(key = "star", d = "M12 3.25L12 20.75M4.422 7.625L19.578 16.375M19.578 7.625L4.422 16.375", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "star", d = "M12 4.25L12 19.75M5.288 8.125L18.712 15.875M18.712 8.125L5.288 15.875", part = "#0"),
+                        LineLayer(key = "star", d = "M12 3.25L12 20.75M4.422 7.625L19.578 16.375M19.578 7.625L4.422 16.375", part = "#0"),
                     ),
                 ),
             ),

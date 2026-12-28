@@ -23,38 +23,38 @@ val ArrowsToAxisHorizontal: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M12 3.75L12 20.25", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M2.75 12L9 12M5 8L9 12L5 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21.25 12L15 12M19 16L15 12L19 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 2.75L12 21.25", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M1.75 12L9 12M4.5 7.5L9 12L4.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22.25 12L15 12M19.5 16.5L15 12L19.5 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M12 3.75L12 20.25", part = "#0"),
-                        LineLayer(key = "a1", d = "M2.75 12L9 12M5 8L9 12L5 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21.25 12L15 12M19 16L15 12L19 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 2.75L12 21.25", part = "#0"),
+                        LineLayer(key = "a1", d = "M1.75 12L9 12M4.5 7.5L9 12L4.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22.25 12L15 12M19.5 16.5L15 12L19.5 7.5", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M12 4L12 20", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M3 12L8.5 12M4.5 8L8.5 12L4.5 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21 12L15.5 12M19.5 16L15.5 12L19.5 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 3L12 21", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M2 12L8.5 12M4 7.5L8.5 12L4 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22 12L15.5 12M20 16.5L15.5 12L20 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M12 4L12 20", part = "#0"),
-                        LineLayer(key = "a1", d = "M3 12L8.5 12M4.5 8L8.5 12L4.5 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21 12L15.5 12M19.5 16L15.5 12L19.5 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 3L12 21", part = "#0"),
+                        LineLayer(key = "a1", d = "M2 12L8.5 12M4 7.5L8.5 12L4 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22 12L15.5 12M20 16.5L15.5 12L20 7.5", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M12 4.25L12 19.75", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M3.25 12L8.25 12M4.25 8L8.25 12L4.25 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M20.75 12L15.75 12M19.75 16L15.75 12L19.75 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 3.25L12 20.75", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M2.25 12L8.25 12M3.75 7.5L8.25 12L3.75 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M21.75 12L15.75 12M20.25 16.5L15.75 12L20.25 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M12 4.25L12 19.75", part = "#0"),
-                        LineLayer(key = "a1", d = "M3.25 12L8.25 12M4.25 8L8.25 12L4.25 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M20.75 12L15.75 12M19.75 16L15.75 12L19.75 8", part = "#2"),
+                        LineLayer(key = "axis", d = "M12 3.25L12 20.75", part = "#0"),
+                        LineLayer(key = "a1", d = "M2.25 12L8.25 12M3.75 7.5L8.25 12L3.75 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M21.75 12L15.75 12M20.25 16.5L15.75 12L20.25 7.5", part = "#2"),
                     ),
                 ),
             ),

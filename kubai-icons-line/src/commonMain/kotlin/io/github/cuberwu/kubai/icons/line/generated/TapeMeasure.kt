@@ -24,38 +24,38 @@ val TapeMeasure: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M12 19.25H22.25V14", part = "case"),
-                        LineLayer(key = "case", d = "M3.75 12C3.75 9.714 3.75 7.947 4.848 6.848C5.947 5.75 7.714 5.75 10 5.75L10 5.75C12.286 5.75 14.053 5.75 15.152 6.848C16.25 7.947 16.25 9.714 16.25 12L16.25 13C16.25 15.286 16.25 17.053 15.152 18.152C14.053 19.25 12.286 19.25 10 19.25L10 19.25C7.714 19.25 5.947 19.25 4.848 18.152C3.75 17.053 3.75 15.286 3.75 13Z", k = LineLayerKind.SHELL, part = "case", tint = true),
-                        LineLayer(key = "hub", d = "M7 12.5A3 3 0 1 1 13 12.5A3 3 0 1 1 7 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
+                        LineLayer(key = "tape", d = "M12 20.25H22.25V14", part = "case"),
+                        LineLayer(key = "case", d = "M2.75 11.5C2.75 9.242 2.75 7.24 3.995 5.995C5.24 4.75 7.242 4.75 9.5 4.75L9.5 4.75C11.758 4.75 13.76 4.75 15.005 5.995C16.25 7.24 16.25 9.242 16.25 11.5L16.25 13.5C16.25 15.758 16.25 17.76 15.005 19.005C13.76 20.25 11.758 20.25 9.5 20.25L9.5 20.25C7.242 20.25 5.24 20.25 3.995 19.005C2.75 17.76 2.75 15.758 2.75 13.5Z", k = LineLayerKind.SHELL, part = "case", tint = true),
+                        LineLayer(key = "hub", d = "M6.375 12.5A3.125 3.125 0 1 1 12.625 12.5A3.125 3.125 0 1 1 6.375 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M12 19.25H22.25V14", part = "case"),
-                        LineLayer(key = "case", d = "M3.75 12C3.75 9.714 3.75 7.947 4.848 6.848C5.947 5.75 7.714 5.75 10 5.75L10 5.75C12.286 5.75 14.053 5.75 15.152 6.848C16.25 7.947 16.25 9.714 16.25 12L16.25 13C16.25 15.286 16.25 17.053 15.152 18.152C14.053 19.25 12.286 19.25 10 19.25L10 19.25C7.714 19.25 5.947 19.25 4.848 18.152C3.75 17.053 3.75 15.286 3.75 13Z", k = LineLayerKind.SHELL, part = "case"),
-                        LineLayer(key = "hub", d = "M7 12.5A3 3 0 1 1 13 12.5A3 3 0 1 1 7 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "tape", d = "M12 20.25H22.25V14", part = "case"),
+                        LineLayer(key = "case", d = "M2.75 11.5C2.75 9.242 2.75 7.24 3.995 5.995C5.24 4.75 7.242 4.75 9.5 4.75L9.5 4.75C11.758 4.75 13.76 4.75 15.005 5.995C16.25 7.24 16.25 9.242 16.25 11.5L16.25 13.5C16.25 15.758 16.25 17.76 15.005 19.005C13.76 20.25 11.758 20.25 9.5 20.25L9.5 20.25C7.242 20.25 5.24 20.25 3.995 19.005C2.75 17.76 2.75 15.758 2.75 13.5Z", k = LineLayerKind.SHELL, part = "case"),
+                        LineLayer(key = "hub", d = "M6.375 12.5A3.125 3.125 0 1 1 12.625 12.5A3.125 3.125 0 1 1 6.375 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M12 19H22V14", part = "case"),
-                        LineLayer(key = "case", d = "M4 12C4 9.7 4 8.05 5.025 7.025C6.05 6 7.7 6 10 6L10 6C12.3 6 13.95 6 14.975 7.025C16 8.05 16 9.7 16 12L16 13C16 15.3 16 16.95 14.975 17.975C13.95 19 12.3 19 10 19L10 19C7.7 19 6.05 19 5.025 17.975C4 16.95 4 15.3 4 13Z", k = LineLayerKind.SHELL, part = "case", tint = true),
-                        LineLayer(key = "hub", d = "M7.5 12.5A2.5 2.5 0 1 1 12.5 12.5A2.5 2.5 0 1 1 7.5 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
+                        LineLayer(key = "tape", d = "M12 20H22V14", part = "case"),
+                        LineLayer(key = "case", d = "M3 11.5C3 9.228 3 7.343 4.172 6.172C5.343 5 7.228 5 9.5 5L9.5 5C11.772 5 13.657 5 14.828 6.172C16 7.343 16 9.228 16 11.5L16 13.5C16 15.772 16 17.657 14.828 18.828C13.657 20 11.772 20 9.5 20L9.5 20C7.228 20 5.343 20 4.172 18.828C3 17.657 3 15.772 3 13.5Z", k = LineLayerKind.SHELL, part = "case", tint = true),
+                        LineLayer(key = "hub", d = "M7 12.5A2.5 2.5 0 1 1 12 12.5A2.5 2.5 0 1 1 7 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M12 19H22V14", part = "case"),
-                        LineLayer(key = "case", d = "M4 12C4 9.7 4 8.05 5.025 7.025C6.05 6 7.7 6 10 6L10 6C12.3 6 13.95 6 14.975 7.025C16 8.05 16 9.7 16 12L16 13C16 15.3 16 16.95 14.975 17.975C13.95 19 12.3 19 10 19L10 19C7.7 19 6.05 19 5.025 17.975C4 16.95 4 15.3 4 13Z", k = LineLayerKind.SHELL, part = "case"),
-                        LineLayer(key = "hub", d = "M7.5 12.5A2.5 2.5 0 1 1 12.5 12.5A2.5 2.5 0 1 1 7.5 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "tape", d = "M12 20H22V14", part = "case"),
+                        LineLayer(key = "case", d = "M3 11.5C3 9.228 3 7.343 4.172 6.172C5.343 5 7.228 5 9.5 5L9.5 5C11.772 5 13.657 5 14.828 6.172C16 7.343 16 9.228 16 11.5L16 13.5C16 15.772 16 17.657 14.828 18.828C13.657 20 11.772 20 9.5 20L9.5 20C7.228 20 5.343 20 4.172 18.828C3 17.657 3 15.772 3 13.5Z", k = LineLayerKind.SHELL, part = "case"),
+                        LineLayer(key = "hub", d = "M7 12.5A2.5 2.5 0 1 1 12 12.5A2.5 2.5 0 1 1 7 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M12 18.75H21.75V14", part = "case"),
-                        LineLayer(key = "case", d = "M4.25 12C4.25 9.685 4.25 8.154 5.202 7.202C6.154 6.25 7.685 6.25 10 6.25L10 6.25C12.315 6.25 13.846 6.25 14.798 7.202C15.75 8.154 15.75 9.685 15.75 12L15.75 13C15.75 15.315 15.75 16.846 14.798 17.798C13.846 18.75 12.315 18.75 10 18.75L10 18.75C7.685 18.75 6.154 18.75 5.202 17.798C4.25 16.846 4.25 15.315 4.25 13Z", k = LineLayerKind.SHELL, part = "case", tint = true),
-                        LineLayer(key = "hub", d = "M8 12.5A2 2 0 1 1 12 12.5A2 2 0 1 1 8 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
+                        LineLayer(key = "tape", d = "M12 19.75H21.75V14", part = "case"),
+                        LineLayer(key = "case", d = "M3.25 11.5C3.25 9.214 3.25 7.447 4.348 6.348C5.447 5.25 7.214 5.25 9.5 5.25L9.5 5.25C11.786 5.25 13.553 5.25 14.652 6.348C15.75 7.447 15.75 9.214 15.75 11.5L15.75 13.5C15.75 15.786 15.75 17.553 14.652 18.652C13.553 19.75 11.786 19.75 9.5 19.75L9.5 19.75C7.214 19.75 5.447 19.75 4.348 18.652C3.25 17.553 3.25 15.786 3.25 13.5Z", k = LineLayerKind.SHELL, part = "case", tint = true),
+                        LineLayer(key = "hub", d = "M7.625 12.5A1.875 1.875 0 1 1 11.375 12.5A1.875 1.875 0 1 1 7.625 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M12 18.75H21.75V14", part = "case"),
-                        LineLayer(key = "case", d = "M4.25 12C4.25 9.685 4.25 8.154 5.202 7.202C6.154 6.25 7.685 6.25 10 6.25L10 6.25C12.315 6.25 13.846 6.25 14.798 7.202C15.75 8.154 15.75 9.685 15.75 12L15.75 13C15.75 15.315 15.75 16.846 14.798 17.798C13.846 18.75 12.315 18.75 10 18.75L10 18.75C7.685 18.75 6.154 18.75 5.202 17.798C4.25 16.846 4.25 15.315 4.25 13Z", k = LineLayerKind.SHELL, part = "case"),
-                        LineLayer(key = "hub", d = "M8 12.5A2 2 0 1 1 12 12.5A2 2 0 1 1 8 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
+                        LineLayer(key = "tape", d = "M12 19.75H21.75V14", part = "case"),
+                        LineLayer(key = "case", d = "M3.25 11.5C3.25 9.214 3.25 7.447 4.348 6.348C5.447 5.25 7.214 5.25 9.5 5.25L9.5 5.25C11.786 5.25 13.553 5.25 14.652 6.348C15.75 7.447 15.75 9.214 15.75 11.5L15.75 13.5C15.75 15.786 15.75 17.553 14.652 18.652C13.553 19.75 11.786 19.75 9.5 19.75L9.5 19.75C7.214 19.75 5.447 19.75 4.348 18.652C3.25 17.553 3.25 15.786 3.25 13.5Z", k = LineLayerKind.SHELL, part = "case"),
+                        LineLayer(key = "hub", d = "M7.625 12.5A1.875 1.875 0 1 1 11.375 12.5A1.875 1.875 0 1 1 7.625 12.5Z", k = LineLayerKind.SHELL, part = "#2", on = "case"),
                     ),
                 ),
             ),

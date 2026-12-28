@@ -24,37 +24,37 @@ val Anchor: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M9.75 4.5A2.25 2.25 0 1 1 14.25 4.5A2.25 2.25 0 1 1 9.75 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M12 6.75L12 20.75M9 10L15 10M5 11H2.764A9.25 9.25 0 1 0 21.236 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M9.75 4A2.25 2.25 0 1 1 14.25 4A2.25 2.25 0 1 1 9.75 4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M12 6.25L12 21.75M8.5 10L15.5 10M5 11H1.762A10.25 10.25 0 1 0 22.238 11H19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M9.75 4.5A2.25 2.25 0 1 1 14.25 4.5A2.25 2.25 0 1 1 9.75 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M12 6.75L12 20.75M9 10L15 10M5 11H2.764A9.25 9.25 0 1 0 21.236 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M9.75 4A2.25 2.25 0 1 1 14.25 4A2.25 2.25 0 1 1 9.75 4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M12 6.25L12 21.75M8.5 10L15.5 10M5 11H1.762A10.25 10.25 0 1 0 22.238 11H19", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M10 4.5A2 2 0 1 1 14 4.5A2 2 0 1 1 10 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M12 6.5L12 20.5M9 10L15 10M5 11H3.014A9 9 0 1 0 20.986 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M10 4A2 2 0 1 1 14 4A2 2 0 1 1 10 4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M12 6L12 21.5M8.5 10L15.5 10M5 11H2.013A10 10 0 1 0 21.987 11H19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M10 4.5A2 2 0 1 1 14 4.5A2 2 0 1 1 10 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M12 6.5L12 20.5M9 10L15 10M5 11H3.014A9 9 0 1 0 20.986 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M10 4A2 2 0 1 1 14 4A2 2 0 1 1 10 4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M12 6L12 21.5M8.5 10L15.5 10M5 11H2.013A10 10 0 1 0 21.987 11H19", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M10.25 4.5A1.75 1.75 0 1 1 13.75 4.5A1.75 1.75 0 1 1 10.25 4.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M12 6.25L12 20.25M9 10L15 10M5 11H3.264A8.75 8.75 0 1 0 20.736 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M10.25 4A1.75 1.75 0 1 1 13.75 4A1.75 1.75 0 1 1 10.25 4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M12 5.75L12 21.25M8.5 10L15.5 10M5 11H2.263A9.75 9.75 0 1 0 21.737 11H19", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M10.25 4.5A1.75 1.75 0 1 1 13.75 4.5A1.75 1.75 0 1 1 10.25 4.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M12 6.25L12 20.25M9 10L15 10M5 11H3.264A8.75 8.75 0 1 0 20.736 11H19", part = "#1"),
+                        LineLayer(key = "ring", d = "M10.25 4A1.75 1.75 0 1 1 13.75 4A1.75 1.75 0 1 1 10.25 4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M12 5.75L12 21.25M8.5 10L15.5 10M5 11H2.263A9.75 9.75 0 1 0 21.737 11H19", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 3f, deg = 9f, hz = 1.8f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 2.5f, deg = 9f, hz = 1.8f),
             ),
         ),
     ).also { _anchor = it }

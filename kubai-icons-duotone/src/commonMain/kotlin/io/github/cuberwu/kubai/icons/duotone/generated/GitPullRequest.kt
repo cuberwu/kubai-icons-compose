@@ -21,14 +21,14 @@ val GitPullRequest: KubaiIconData
             key = "square",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M3.5 3.5V12.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "#0"),
-                DuotoneLayer(n = "1", d = "M12.5 12.5V6A2 2 0 0 0 10.5 4H8.75", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
-                DuotoneLayer(n = "2", d = "M9.75 2.75L8.5 4L9.75 5.25", sw = 1.5f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M12.5 12.5V6.9A2.25 2.25 0 0 0 10.25 4.65H9.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
+                DuotoneLayer(n = "2", d = "M9.85 5.403C9.85 6.33 9.85 6.779 9.51 6.942C9.17 7.106 8.82 6.826 8.095 6.246L7.418 5.704C6.874 5.269 6.551 5.01 6.551 4.65C6.551 4.29 6.874 4.031 7.418 3.596L8.095 3.054C8.82 2.474 9.17 2.194 9.51 2.358C9.85 2.521 9.85 2.97 9.85 3.897Z", part = "arrow"),
                 DuotoneLayer(n = "3", d = "M2 3.5A1.5 1.5 0 1 1 5 3.5A1.5 1.5 0 1 1 2 3.5ZM2 12.5A1.5 1.5 0 1 1 5 12.5A1.5 1.5 0 1 1 2 12.5Z", gap = 1f, part = "#3"),
                 DuotoneLayer(n = "4", d = "M11 12.5A1.5 1.5 0 1 1 14 12.5A1.5 1.5 0 1 1 11 12.5Z", gap = 1f, part = "#4"),
             ),
             moves = mapOf(
                 "1" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "2" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 8.5f, oy = 4f),
+                "2" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 9.8f, oy = 4.65f),
             ),
         ),
     ).also { _gitPullRequest = it }

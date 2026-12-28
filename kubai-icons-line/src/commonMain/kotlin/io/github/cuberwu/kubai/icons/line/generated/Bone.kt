@@ -24,26 +24,26 @@ val Bone: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bone", d = "M10.174 9.75H13.826A3.75 3.75 0 1 1 19.75 12A3.75 3.75 0 1 1 13.826 14.25H10.174A3.75 3.75 0 1 1 4.25 12A3.75 3.75 0 1 1 10.174 9.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bone", d = "M10.183 9.75H13.817A4.25 4.25 0 1 1 21.01 12A4.25 4.25 0 1 1 13.817 14.25H10.183A4.25 4.25 0 1 1 2.99 12A4.25 4.25 0 1 1 10.183 9.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bone", d = "M10.174 9.75H13.826A3.75 3.75 0 1 1 19.75 12A3.75 3.75 0 1 1 13.826 14.25H10.174A3.75 3.75 0 1 1 4.25 12A3.75 3.75 0 1 1 10.174 9.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bone", d = "M10.183 9.75H13.817A4.25 4.25 0 1 1 21.01 12A4.25 4.25 0 1 1 13.817 14.25H10.183A4.25 4.25 0 1 1 2.99 12A4.25 4.25 0 1 1 10.183 9.75Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bone", d = "M9.854 10H14.146A3.5 3.5 0 1 1 19.303 12A3.5 3.5 0 1 1 14.146 14H9.854A3.5 3.5 0 1 1 4.697 12A3.5 3.5 0 1 1 9.854 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bone", d = "M9.873 10H14.127A4 4 0 1 1 20.646 12A4 4 0 1 1 14.127 14H9.873A4 4 0 1 1 3.354 12A4 4 0 1 1 9.873 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bone", d = "M9.854 10H14.146A3.5 3.5 0 1 1 19.303 12A3.5 3.5 0 1 1 14.146 14H9.854A3.5 3.5 0 1 1 4.697 12A3.5 3.5 0 1 1 9.854 10Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bone", d = "M9.873 10H14.127A4 4 0 1 1 20.646 12A4 4 0 1 1 14.127 14H9.873A4 4 0 1 1 3.354 12A4 4 0 1 1 9.873 10Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bone", d = "M9.5 10.25H14.5A3.25 3.25 0 1 1 18.75 12A3.25 3.25 0 1 1 14.5 13.75H9.5A3.25 3.25 0 1 1 5.25 12A3.25 3.25 0 1 1 9.5 10.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bone", d = "M9.536 10.25H14.464A3.75 3.75 0 1 1 20.25 12A3.75 3.75 0 1 1 14.464 13.75H9.536A3.75 3.75 0 1 1 3.75 12A3.75 3.75 0 1 1 9.536 10.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bone", d = "M9.5 10.25H14.5A3.25 3.25 0 1 1 18.75 12A3.25 3.25 0 1 1 14.5 13.75H9.5A3.25 3.25 0 1 1 5.25 12A3.25 3.25 0 1 1 9.5 10.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bone", d = "M9.536 10.25H14.464A3.75 3.75 0 1 1 20.25 12A3.75 3.75 0 1 1 14.464 13.75H9.536A3.75 3.75 0 1 1 3.75 12A3.75 3.75 0 1 1 9.536 10.25Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),

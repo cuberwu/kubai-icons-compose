@@ -23,37 +23,37 @@ val CaseUpper: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M1.75 18L6.75 6L11.75 18M3.417 14L10.083 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H18.25A3 3 0 0 0 18.25 6H15V18H19.25A3 3 0 0 0 19.25 12H15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M1.75 18L6.75 6L11.75 18M3.417 14L10.083 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H18.25A3 3 0 0 0 18.25 6H15V18H19.25A3 3 0 0 0 19.25 12H15", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M2 18L6.75 6L11.5 18M3.583 14L9.917 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H18A3 3 0 0 0 18 6H15V18H19A3 3 0 0 0 19 12H15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M2 18L6.75 6L11.5 18M3.583 14L9.917 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H18A3 3 0 0 0 18 6H15V18H19A3 3 0 0 0 19 12H15", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M2.25 18L6.75 6L11.25 18M3.75 14L9.75 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H17.75A3 3 0 0 0 17.75 6H15V18H18.75A3 3 0 0 0 18.75 12H15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 18L7 5L10 18M6.077 14L7.923 14", part = "#0"),
-                        LineLayer(key = "B", d = "M14 11H16.5A3 3 0 0 0 16.5 5H14V18H16.5A3.5 3.5 0 0 0 16.5 11H14", part = "#1"),
+                        LineLayer(key = "A", d = "M2.25 18L6.75 6L11.25 18M3.75 14L9.75 14", part = "#0"),
+                        LineLayer(key = "B", d = "M15 12H17.75A3 3 0 0 0 17.75 6H15V18H18.75A3 3 0 0 0 18.75 12H15", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("A"), listOf("B")), by = true, ox = 12f, oy = 19f, amp = 1f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("A"), listOf("B")), by = true, ox = 12f, oy = 22f, amp = 0.8f),
             ),
         ),
     ).also { _caseUpper = it }

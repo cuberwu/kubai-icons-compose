@@ -20,14 +20,14 @@ val History: KubaiIconData
         body = DuotoneBody(
             key = "circle",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M3.757 3.757A6 6 0 1 1 2.091 9.042", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
-                DuotoneLayer(n = "1", d = "M1.089 4.777C1.152 3.644 1.194 2.869 1.8 2.637C2.406 2.406 2.955 2.955 3.757 3.757L3.757 3.757C4.56 4.56 5.109 5.109 4.877 5.714C4.646 6.32 3.871 6.363 2.738 6.425L2.738 6.425C2.172 6.457 1.662 6.485 1.346 6.169C1.03 5.853 1.058 5.343 1.089 4.777Z", part = "arrow"),
+                DuotoneLayer(n = "0", d = "M2.131 9.247A6 6 0 1 0 3.832 3.684", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M4.826 4.46C5.538 5.017 5.887 5.289 5.811 5.654C5.735 6.019 5.307 6.13 4.432 6.357L2.766 6.788C2.063 6.971 1.651 7.077 1.359 6.85C1.067 6.622 1.071 6.196 1.078 5.469L1.093 3.749C1.101 2.845 1.105 2.403 1.441 2.241C1.777 2.079 2.126 2.351 2.838 2.908Z", part = "arrow"),
                 DuotoneLayer(n = "2", d = "M8 4.75V8", sw = 1.5f, part = "#2"),
                 DuotoneLayer(n = "3", d = "M8 8H10.25", sw = 1.5f, part = "#3"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(r = listOf(-20f, 0f)),
-                "1" to DuotoneMove(r = listOf(-20f, 0f)),
+                "0" to DuotoneMove(r = listOf(-14f, 0f)),
+                "1" to DuotoneMove(r = listOf(-14f, 0f)),
                 "2" to DuotoneMove(r = listOf(-360f)),
                 "3" to DuotoneMove(r = listOf(-30f)),
             ),

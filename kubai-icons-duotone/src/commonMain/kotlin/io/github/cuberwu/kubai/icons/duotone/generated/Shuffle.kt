@@ -20,16 +20,16 @@ val Shuffle: KubaiIconData
         body = DuotoneBody(
             key = "square",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M3 3.8H3.5L11.9 12.2H12.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "down"),
-                DuotoneLayer(n = "1", d = "M11.91 11.634C11.91 10.976 11.91 10.573 12.219 10.445C12.527 10.317 12.812 10.602 13.277 11.067L13.277 11.067C13.663 11.453 13.996 11.786 13.996 12.2C13.996 12.614 13.663 12.947 13.277 13.333L13.277 13.333C12.812 13.798 12.527 14.083 12.219 13.955C11.91 13.827 11.91 13.424 11.91 12.766Z", part = "down"),
-                DuotoneLayer(n = "2", d = "M3 12.2H3.5L11.9 3.8H12.5", tone = DuotoneTone.LIGHT, sw = 2f, gap = 1f, part = "up"),
-                DuotoneLayer(n = "3", d = "M11.91 3.234C11.91 2.576 11.91 2.173 12.219 2.045C12.527 1.917 12.812 2.202 13.277 2.667L13.277 2.667C13.663 3.053 13.996 3.386 13.996 3.8C13.996 4.214 13.663 4.547 13.277 4.933L13.277 4.933C12.812 5.398 12.527 5.683 12.219 5.555C11.91 5.427 11.91 5.024 11.91 4.366Z", gap = 1f, part = "up"),
+                DuotoneLayer(n = "0", d = "M3 4.5H3.2L10.2 11.5H11.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "down"),
+                DuotoneLayer(n = "1", d = "M10.35 10.513C10.35 9.599 10.35 9.155 10.687 8.99C11.024 8.826 11.374 9.1 12.094 9.662L13.086 10.436C13.649 10.875 13.981 11.134 13.981 11.5C13.981 11.866 13.649 12.125 13.086 12.564L12.094 13.338C11.374 13.9 11.024 14.174 10.687 14.01C10.35 13.845 10.35 13.401 10.35 12.487Z", part = "down"),
+                DuotoneLayer(n = "2", d = "M3 11.5H3.2L10.2 4.5H11.5", tone = DuotoneTone.LIGHT, sw = 2f, gap = 1f, part = "up"),
+                DuotoneLayer(n = "3", d = "M10.35 3.513C10.35 2.599 10.35 2.155 10.687 1.99C11.024 1.826 11.374 2.1 12.094 2.662L13.086 3.436C13.649 3.875 13.981 4.134 13.981 4.5C13.981 4.866 13.649 5.125 13.086 5.564L12.094 6.338C11.374 6.9 11.024 7.174 10.687 7.01C10.35 6.845 10.35 6.401 10.35 5.487Z", gap = 1f, part = "up"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(w = listOf(0.3f, 0.9f, 1f)),
-                "1" to DuotoneMove(x = listOf(-6.6f, -1.094f, 0f), y = listOf(-6f, -0.494f, 0f), r = listOf(45f, 45f, 0f), ox = 12.5f, oy = 12.2f),
-                "2" to DuotoneMove(w = listOf(0.3f, 0.9f, 1f)),
-                "3" to DuotoneMove(x = listOf(-6.6f, -1.094f, 0f), y = listOf(6f, 0.494f, 0f), r = listOf(-45f, -45f, 0f), ox = 12.5f, oy = 3.8f),
+                "0" to DuotoneMove(w = listOf(0.3f, 0.84f, 1f)),
+                "1" to DuotoneMove(x = listOf(-6.297f, -1.897f, 0f), y = listOf(-4.997f, -0.597f, 0f), r = listOf(45f, 45f, 0f), ox = 11.5f, oy = 11.5f),
+                "2" to DuotoneMove(w = listOf(0.3f, 0.84f, 1f)),
+                "3" to DuotoneMove(x = listOf(-6.297f, -1.897f, 0f), y = listOf(4.997f, 0.597f, 0f), r = listOf(-45f, -45f, 0f), ox = 11.5f, oy = 4.5f),
             ),
         ),
     ).also { _shuffle = it }

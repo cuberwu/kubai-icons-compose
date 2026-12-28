@@ -23,37 +23,37 @@ val Sleep: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "z1", d = "M2.75 11L12.25 11L2.75 21.25L12.25 21.25", part = "#0"),
-                        LineLayer(key = "z2", d = "M15.75 2.75L21.25 2.75L15.75 9L21.25 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M1.75 11L13.25 11L1.75 22.25L13.25 22.25", part = "#0"),
+                        LineLayer(key = "z2", d = "M16.75 1.75L22.25 1.75L16.75 9L22.25 9", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "z1", d = "M2.75 11L12.25 11L2.75 21.25L12.25 21.25", part = "#0"),
-                        LineLayer(key = "z2", d = "M15.75 2.75L21.25 2.75L15.75 9L21.25 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M1.75 11L13.25 11L1.75 22.25L13.25 22.25", part = "#0"),
+                        LineLayer(key = "z2", d = "M16.75 1.75L22.25 1.75L16.75 9L22.25 9", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "z1", d = "M3 11L12 11L3 21L12 21", part = "#0"),
-                        LineLayer(key = "z2", d = "M16 3L21 3L16 9L21 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M2 11L13 11L2 22L13 22", part = "#0"),
+                        LineLayer(key = "z2", d = "M17 2L22 2L17 9L22 9", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "z1", d = "M3 11L12 11L3 21L12 21", part = "#0"),
-                        LineLayer(key = "z2", d = "M16 3L21 3L16 9L21 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M2 11L13 11L2 22L13 22", part = "#0"),
+                        LineLayer(key = "z2", d = "M17 2L22 2L17 9L22 9", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "z1", d = "M3.25 11L11.75 11L3.25 20.75L11.75 20.75", part = "#0"),
-                        LineLayer(key = "z2", d = "M16.25 3.25L20.75 3.25L16.25 9L20.75 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M2.25 11L12.75 11L2.25 21.75L12.75 21.75", part = "#0"),
+                        LineLayer(key = "z2", d = "M17.25 2.25L21.75 2.25L17.25 9L21.75 9", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "z1", d = "M3.25 11L11.75 11L3.25 20.75L11.75 20.75", part = "#0"),
-                        LineLayer(key = "z2", d = "M16.25 3.25L20.75 3.25L16.25 9L20.75 9", part = "#1"),
+                        LineLayer(key = "z1", d = "M2.25 11L12.75 11L2.25 21.75L12.75 21.75", part = "#0"),
+                        LineLayer(key = "z2", d = "M17.25 2.25L21.75 2.25L17.25 9L21.75 9", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("z1"), listOf("z2")), by = true, ms = 360f, stagger = 160f, y = listOf(-1f, 0.2f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("z1"), listOf("z2")), by = true, ms = 360f, stagger = 160f, y = listOf(-0.9f, 0.2f)),
             ),
         ),
     ).also { _sleep = it }

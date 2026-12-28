@@ -24,38 +24,38 @@ val Vote: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M4.75 9.6C4.75 7.185 4.75 5.654 5.702 4.702C6.654 3.75 8.185 3.75 10.6 3.75L13.4 3.75C15.815 3.75 17.346 3.75 18.298 4.702C19.25 5.654 19.25 7.185 19.25 9.6L19.25 20.25L4.75 20.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "base", d = "M3.75 20L20.25 20", part = "#1"),
-                        LineLayer(key = "check", d = "M8.1 12L10.8 14.7L15.9 9.6", part = "#2", on = "card", lit = true),
+                        LineLayer(key = "card", d = "M3.75 10.4C3.75 7.242 3.75 5.24 4.995 3.995C6.24 2.75 8.242 2.75 11.4 2.75L12.6 2.75C15.758 2.75 17.76 2.75 19.005 3.995C20.25 5.24 20.25 7.242 20.25 10.4L20.25 21.25L3.75 21.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "base", d = "M2.75 21L21.25 21", part = "#1"),
+                        LineLayer(key = "check", d = "M7.56 11.546L10.677 14.663L16.431 8.346", part = "#2", on = "card", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M4.75 9.6C4.75 7.185 4.75 5.654 5.702 4.702C6.654 3.75 8.185 3.75 10.6 3.75L13.4 3.75C15.815 3.75 17.346 3.75 18.298 4.702C19.25 5.654 19.25 7.185 19.25 9.6L19.25 20.25L4.75 20.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "base", d = "M3.75 20L20.25 20", part = "#1"),
-                        LineLayer(key = "check", d = "M8.1 12L10.8 14.7L15.9 9.6", part = "#2", on = "card"),
+                        LineLayer(key = "card", d = "M3.75 10.4C3.75 7.242 3.75 5.24 4.995 3.995C6.24 2.75 8.242 2.75 11.4 2.75L12.6 2.75C15.758 2.75 17.76 2.75 19.005 3.995C20.25 5.24 20.25 7.242 20.25 10.4L20.25 21.25L3.75 21.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "base", d = "M2.75 21L21.25 21", part = "#1"),
+                        LineLayer(key = "check", d = "M7.56 11.546L10.677 14.663L16.431 8.346", part = "#2", on = "card"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M5 9.4C5 7.171 5 5.757 5.879 4.879C6.757 4 8.171 4 10.4 4L13.6 4C15.829 4 17.243 4 18.121 4.879C19 5.757 19 7.171 19 9.4L19 20L5 20Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "base", d = "M4 20L20 20", part = "#1"),
-                        LineLayer(key = "check", d = "M8.75 12L11 14.25L15.25 10", part = "#2", on = "card", lit = true),
+                        LineLayer(key = "card", d = "M4 10.2C4 7.228 4 5.343 5.172 4.172C6.343 3 8.228 3 11.2 3L12.8 3C15.772 3 17.657 3 18.828 4.172C20 5.343 20 7.228 20 10.2L20 21L4 21Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "base", d = "M3 21L21 21", part = "#1"),
+                        LineLayer(key = "check", d = "M8.16 11.54L10.856 14.236L15.832 8.772", part = "#2", on = "card", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M5 9.4C5 7.171 5 5.757 5.879 4.879C6.757 4 8.171 4 10.4 4L13.6 4C15.829 4 17.243 4 18.121 4.879C19 5.757 19 7.171 19 9.4L19 20L5 20Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "base", d = "M4 20L20 20", part = "#1"),
-                        LineLayer(key = "check", d = "M8.75 12L11 14.25L15.25 10", part = "#2", on = "card"),
+                        LineLayer(key = "card", d = "M4 10.2C4 7.228 4 5.343 5.172 4.172C6.343 3 8.228 3 11.2 3L12.8 3C15.772 3 17.657 3 18.828 4.172C20 5.343 20 7.228 20 10.2L20 21L4 21Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "base", d = "M3 21L21 21", part = "#1"),
+                        LineLayer(key = "check", d = "M8.16 11.54L10.856 14.236L15.832 8.772", part = "#2", on = "card"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "card", d = "M5.25 9.2C5.25 7.157 5.25 5.861 6.055 5.055C6.861 4.25 8.157 4.25 10.2 4.25L13.8 4.25C15.843 4.25 17.139 4.25 17.945 5.055C18.75 5.861 18.75 7.157 18.75 9.2L18.75 19.75L5.25 19.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "base", d = "M4.25 20L19.75 20", part = "#1"),
-                        LineLayer(key = "check", d = "M9.4 12L11.2 13.8L14.6 10.4", part = "#2", on = "card", lit = true),
+                        LineLayer(key = "card", d = "M4.25 10C4.25 7.214 4.25 5.447 5.348 4.348C6.447 3.25 8.214 3.25 11 3.25L13 3.25C15.786 3.25 17.553 3.25 18.652 4.348C19.75 5.447 19.75 7.214 19.75 10L19.75 20.75L4.25 20.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "base", d = "M3.25 21L20.75 21", part = "#1"),
+                        LineLayer(key = "check", d = "M8.76 11.534L11.035 13.809L15.233 9.198", part = "#2", on = "card", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "card", d = "M5.25 9.2C5.25 7.157 5.25 5.861 6.055 5.055C6.861 4.25 8.157 4.25 10.2 4.25L13.8 4.25C15.843 4.25 17.139 4.25 17.945 5.055C18.75 5.861 18.75 7.157 18.75 9.2L18.75 19.75L5.25 19.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "base", d = "M4.25 20L19.75 20", part = "#1"),
-                        LineLayer(key = "check", d = "M9.4 12L11.2 13.8L14.6 10.4", part = "#2", on = "card"),
+                        LineLayer(key = "card", d = "M4.25 10C4.25 7.214 4.25 5.447 5.348 4.348C6.447 3.25 8.214 3.25 11 3.25L13 3.25C15.786 3.25 17.553 3.25 18.652 4.348C19.75 5.447 19.75 7.214 19.75 10L19.75 20.75L4.25 20.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "base", d = "M3.25 21L20.75 21", part = "#1"),
+                        LineLayer(key = "check", d = "M8.76 11.534L11.035 13.809L15.233 9.198", part = "#2", on = "card"),
                     ),
                 ),
             ),

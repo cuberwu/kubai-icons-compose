@@ -4,6 +4,7 @@ package io.github.cuberwu.kubai.icons.duotone
 import io.github.cuberwu.kubai.icons.DuotoneBody
 import io.github.cuberwu.kubai.icons.DuotoneLayer
 import io.github.cuberwu.kubai.icons.DuotoneMove
+import io.github.cuberwu.kubai.icons.DuotoneRestPose
 import io.github.cuberwu.kubai.icons.DuotoneTone
 import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
@@ -23,11 +24,15 @@ val AlignCenter: KubaiIconData
                 DuotoneLayer(n = "0", d = "M2 3.5H14", tone = DuotoneTone.LIGHT, sw = 2f, part = "#0"),
                 DuotoneLayer(n = "1", d = "M4.5 8H11.5", sw = 2f, part = "#1"),
                 DuotoneLayer(n = "2", d = "M2 12.5H14", tone = DuotoneTone.LIGHT, sw = 2f, part = "#2"),
+                DuotoneLayer(n = "a0", d = "M4.5 8H2", sw = 2f, part = "+0"),
+                DuotoneLayer(n = "a1", d = "M11.5 8H14", sw = 2f, part = "+1"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(sx = listOf(0f, 1f, 1f, 1f), oy = 3.5f),
-                "1" to DuotoneMove(sx = listOf(0f, 0f, 1f, 1f)),
-                "2" to DuotoneMove(sx = listOf(0f, 0f, 0f, 1f), oy = 12.5f),
+                "0" to DuotoneMove(x = listOf(0.6f, 1.2f, 1.8f, 1.8f, 1.8f, 1.8f), w = listOf(0.9f, 0.8f, 0.7f, 0.7f, 0.7f, 0.7f)),
+                "2" to DuotoneMove(x = listOf(0f, 0f, 1f, 2f, 3f, 3f), w = listOf(1f, 1f, 0.833f, 0.667f, 0.5f, 0.5f)),
+                "a0" to DuotoneMove(w = listOf(0f, 0.333f, 0.667f, 1f, 1f, 1f), rest = DuotoneRestPose(w = 0f)),
+                "a1" to DuotoneMove(w = listOf(0f, 0.333f, 0.667f, 1f, 1f, 1f), rest = DuotoneRestPose(w = 0f)),
             ),
+            ms = 840,
         ),
     ).also { _alignCenter = it }

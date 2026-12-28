@@ -19,14 +19,13 @@ val MapPinPlus: KubaiIconData
         tap = false,
         tone = 0xFF16A34AL,
         body = DuotoneBody(
-            key = "circle",
+            key = "portrait",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M2.75 8A5.25 5.25 0 1 1 13.25 8A5.25 5.25 0 1 1 2.75 8Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M7.25 1.75C7.25 1.336 7.586 1 8 1L8 1C8.414 1 8.75 1.336 8.75 1.75L8.75 3.25C8.75 3.664 8.414 4 8 4L8 4C7.586 4 7.25 3.664 7.25 3.25ZM7.25 12.75C7.25 12.336 7.586 12 8 12L8 12C8.414 12 8.75 12.336 8.75 12.75L8.75 14.25C8.75 14.664 8.414 15 8 15L8 15C7.586 15 7.25 14.664 7.25 14.25ZM1 8C1 7.586 1.336 7.25 1.75 7.25L3.25 7.25C3.664 7.25 4 7.586 4 8L4 8C4 8.414 3.664 8.75 3.25 8.75L1.75 8.75C1.336 8.75 1 8.414 1 8ZM12 8C12 7.586 12.336 7.25 12.75 7.25L14.25 7.25C14.664 7.25 15 7.586 15 8L15 8C15 8.414 14.664 8.75 14.25 8.75L12.75 8.75C12.336 8.75 12 8.414 12 8Z", gap = 1f, part = "#1"),
-                DuotoneLayer(n = "2", d = "M8 5.75V10.25M5.75 8H10.25", sw = 1.5f, part = "badge"),
+                DuotoneLayer(n = "0", d = "M8.7 14.714A1 1 0 0 1 7.3 14.714L3.801 11.286A6 6 0 1 1 12.199 11.286Z", tone = DuotoneTone.LIGHT, part = "#0"),
+                DuotoneLayer(n = "1", d = "M8 4.75V9.25M5.75 7H10.25", sw = 1.5f, part = "badge"),
             ),
             moves = mapOf(
-                "2" to DuotoneMove(r = listOf(90f)),
+                "1" to DuotoneMove(r = listOf(90f), oy = 7f),
             ),
         ),
     ).also { _mapPinPlus = it }

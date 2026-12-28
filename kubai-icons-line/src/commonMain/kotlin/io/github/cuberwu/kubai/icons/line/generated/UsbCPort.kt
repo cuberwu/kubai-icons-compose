@@ -24,32 +24,32 @@ val UsbCPort: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "port", d = "M2.75 12C2.75 9.653 4.653 7.75 7 7.75L17 7.75C19.347 7.75 21.25 9.653 21.25 12L21.25 12C21.25 14.347 19.347 16.25 17 16.25L7 16.25C4.653 16.25 2.75 14.347 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port", lit = true),
+                        LineLayer(key = "port", d = "M1.75 12C1.75 9.101 4.101 6.75 7 6.75L17 6.75C19.899 6.75 22.25 9.101 22.25 12L22.25 12C22.25 14.899 19.899 17.25 17 17.25L7 17.25C4.101 17.25 1.75 14.899 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "port", d = "M2.75 12C2.75 9.653 4.653 7.75 7 7.75L17 7.75C19.347 7.75 21.25 9.653 21.25 12L21.25 12C21.25 14.347 19.347 16.25 17 16.25L7 16.25C4.653 16.25 2.75 14.347 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port"),
+                        LineLayer(key = "port", d = "M1.75 12C1.75 9.101 4.101 6.75 7 6.75L17 6.75C19.899 6.75 22.25 9.101 22.25 12L22.25 12C22.25 14.899 19.899 17.25 17 17.25L7 17.25C4.101 17.25 1.75 14.899 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "port", d = "M3 12C3 9.791 4.791 8 7 8L17 8C19.209 8 21 9.791 21 12L21 12C21 14.209 19.209 16 17 16L7 16C4.791 16 3 14.209 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port", lit = true),
+                        LineLayer(key = "port", d = "M2 12C2 9.239 4.239 7 7 7L17 7C19.761 7 22 9.239 22 12L22 12C22 14.761 19.761 17 17 17L7 17C4.239 17 2 14.761 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "port", d = "M3 12C3 9.791 4.791 8 7 8L17 8C19.209 8 21 9.791 21 12L21 12C21 14.209 19.209 16 17 16L7 16C4.791 16 3 14.209 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port"),
+                        LineLayer(key = "port", d = "M2 12C2 9.239 4.239 7 7 7L17 7C19.761 7 22 9.239 22 12L22 12C22 14.761 19.761 17 17 17L7 17C4.239 17 2 14.761 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "port", d = "M3.25 12C3.25 9.929 4.929 8.25 7 8.25L17 8.25C19.071 8.25 20.75 9.929 20.75 12L20.75 12C20.75 14.071 19.071 15.75 17 15.75L7 15.75C4.929 15.75 3.25 14.071 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port", lit = true),
+                        LineLayer(key = "port", d = "M2.25 12C2.25 9.377 4.377 7.25 7 7.25L17 7.25C19.623 7.25 21.75 9.377 21.75 12L21.75 12C21.75 14.623 19.623 16.75 17 16.75L7 16.75C4.377 16.75 2.25 14.623 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "port", d = "M3.25 12C3.25 9.929 4.929 8.25 7 8.25L17 8.25C19.071 8.25 20.75 9.929 20.75 12L20.75 12C20.75 14.071 19.071 15.75 17 15.75L7 15.75C4.929 15.75 3.25 14.071 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tongue", d = "M8 12L16 12", part = "#1", on = "port"),
+                        LineLayer(key = "port", d = "M2.25 12C2.25 9.377 4.377 7.25 7 7.25L17 7.25C19.623 7.25 21.75 9.377 21.75 12L21.75 12C21.75 14.623 19.623 16.75 17 16.75L7 16.75C4.377 16.75 2.25 14.623 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tongue", d = "M7 12L17 12", part = "#1", on = "port"),
                     ),
                 ),
             ),

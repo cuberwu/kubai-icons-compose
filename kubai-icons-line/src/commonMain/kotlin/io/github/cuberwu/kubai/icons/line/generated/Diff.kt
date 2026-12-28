@@ -23,37 +23,37 @@ val Diff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 3.75L12 16.25M5.75 10L18.25 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M5.75 20L18.25 20", part = "#1", lit = true),
+                        LineLayer(key = "plus", d = "M12 1.75L12 16.25M4.75 9L19.25 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M4.75 20L19.25 20", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 3.75L12 16.25M5.75 10L18.25 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M5.75 20L18.25 20", part = "#1"),
+                        LineLayer(key = "plus", d = "M12 1.75L12 16.25M4.75 9L19.25 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M4.75 20L19.25 20", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 4L12 16M6 10L18 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M6 20L18 20", part = "#1", lit = true),
+                        LineLayer(key = "plus", d = "M12 2L12 16M5 9L19 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M5 20L19 20", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 4L12 16M6 10L18 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M6 20L18 20", part = "#1"),
+                        LineLayer(key = "plus", d = "M12 2L12 16M5 9L19 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M5 20L19 20", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "plus", d = "M12 4.25L12 15.75M6.25 10L17.75 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M6.25 20L17.75 20", part = "#1", lit = true),
+                        LineLayer(key = "plus", d = "M12 2.25L12 15.75M5.25 9L18.75 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M5.25 20L18.75 20", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "plus", d = "M12 4.25L12 15.75M6.25 10L17.75 10", part = "#0"),
-                        LineLayer(key = "minus", d = "M6.25 20L17.75 20", part = "#1"),
+                        LineLayer(key = "plus", d = "M12 2.25L12 15.75M5.25 9L18.75 9", part = "#0"),
+                        LineLayer(key = "minus", d = "M5.25 20L18.75 20", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("plus")), ox = 12f, oy = 10f, deg = 90f),
+                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("plus")), ox = 12f, oy = 9f, deg = 90f),
                 LineFx(t = LineFxType.DRAW, on = listOf(listOf("minus")), delay = 160f),
             ),
         ),

@@ -24,32 +24,32 @@ val Panorama: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M2.75 4.75A29.271 29.271 0 0 0 21.25 4.75V19.25A29.271 29.271 0 0 0 2.75 19.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hills", d = "M7 14L10 10.5L13 13.5L15 11.5L17 14", part = "#1", on = "frame", lit = true),
+                        LineLayer(key = "frame", d = "M1.75 3.75A27.266 27.266 0 0 0 22.25 3.75V20.25A27.266 27.266 0 0 0 1.75 20.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hills", d = "M6.5 13.75L10 10.25L13 13.25L15.5 10.75L17.5 13.75", part = "#1", on = "frame", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M2.75 4.75A29.271 29.271 0 0 0 21.25 4.75V19.25A29.271 29.271 0 0 0 2.75 19.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hills", d = "M7 14L10 10.5L13 13.5L15 11.5L17 14", part = "#1", on = "frame"),
+                        LineLayer(key = "frame", d = "M1.75 3.75A27.266 27.266 0 0 0 22.25 3.75V20.25A27.266 27.266 0 0 0 1.75 20.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hills", d = "M6.5 13.75L10 10.25L13 13.25L15.5 10.75L17.5 13.75", part = "#1", on = "frame"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3 5A27.75 27.75 0 0 0 21 5V19A27.75 27.75 0 0 0 3 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hills", d = "M7 14L10 10.5L13 13.5L15 11.5L17 14", part = "#1", on = "frame", lit = true),
+                        LineLayer(key = "frame", d = "M2 4A26 26 0 0 0 22 4V20A26 26 0 0 0 2 20Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hills", d = "M6.5 13.75L10 10.25L13 13.25L15.5 10.75L17.5 13.75", part = "#1", on = "frame", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3 5A27.75 27.75 0 0 0 21 5V19A27.75 27.75 0 0 0 3 19Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hills", d = "M7 14L10 10.5L13 13.5L15 11.5L17 14", part = "#1", on = "frame"),
+                        LineLayer(key = "frame", d = "M2 4A26 26 0 0 0 22 4V20A26 26 0 0 0 2 20Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hills", d = "M6.5 13.75L10 10.25L13 13.25L15.5 10.75L17.5 13.75", part = "#1", on = "frame"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3.25 5.25A26.271 26.271 0 0 0 20.75 5.25V18.75A26.271 26.271 0 0 0 3.25 18.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hills", d = "M7 13.563L10 10.938L13 13.188L15 11.688L17 13.563", part = "#1", on = "frame", lit = true),
+                        LineLayer(key = "frame", d = "M2.25 4.25A24.766 24.766 0 0 0 21.75 4.25V19.75A24.766 24.766 0 0 0 2.25 19.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hills", d = "M6.5 13.313L10 10.688L13 12.938L15.5 11.063L17.5 13.313", part = "#1", on = "frame", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3.25 5.25A26.271 26.271 0 0 0 20.75 5.25V18.75A26.271 26.271 0 0 0 3.25 18.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hills", d = "M7 13.563L10 10.938L13 13.188L15 11.688L17 13.563", part = "#1", on = "frame"),
+                        LineLayer(key = "frame", d = "M2.25 4.25A24.766 24.766 0 0 0 21.75 4.25V19.75A24.766 24.766 0 0 0 2.25 19.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hills", d = "M6.5 13.313L10 10.688L13 12.938L15.5 11.063L17.5 13.313", part = "#1", on = "frame"),
                     ),
                 ),
             ),

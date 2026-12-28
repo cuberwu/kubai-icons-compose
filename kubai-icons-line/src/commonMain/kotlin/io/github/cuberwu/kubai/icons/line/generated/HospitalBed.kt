@@ -23,37 +23,37 @@ val HospitalBed: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 20.25M20 10L20 20.25M4 14L20 14", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1", lit = true),
+                        LineLayer(key = "frame", d = "M3 3L3 21.25M21 10L21 21.25M3 15L21 15", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 3.75L12 10.25M8.75 7L15.25 7", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 20.25M20 10L20 20.25M4 14L20 14", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1"),
+                        LineLayer(key = "frame", d = "M3 3L3 21.25M21 10L21 21.25M3 15L21 15", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 3.75L12 10.25M8.75 7L15.25 7", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 20M20 10L20 20M4 14L20 14", part = "#0"),
+                        LineLayer(key = "frame", d = "M3 3L3 21M21 10L21 21M3 15L21 15", part = "#0"),
                         LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 20M20 10L20 20M4 14L20 14", part = "#0"),
+                        LineLayer(key = "frame", d = "M3 3L3 21M21 10L21 21M3 15L21 15", part = "#0"),
                         LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 19.75M20 10L20 19.75M4 14L20 14", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1", lit = true),
+                        LineLayer(key = "frame", d = "M3 3L3 20.75M21 10L21 20.75M3 15L21 15", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 4.25L12 9.75M9.25 7L14.75 7", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M4 5L4 19.75M20 10L20 19.75M4 14L20 14", part = "#0"),
-                        LineLayer(key = "cross", d = "M12 4L12 10M9 7L15 7", part = "#1"),
+                        LineLayer(key = "frame", d = "M3 3L3 20.75M21 10L21 20.75M3 15L21 15", part = "#0"),
+                        LineLayer(key = "cross", d = "M12 4.25L12 9.75M9.25 7L14.75 7", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BEAT, on = listOf(listOf("cross")), ox = 12f, oy = 7f, amp = 0.14f),
+                LineFx(t = LineFxType.BEAT, on = listOf(listOf("cross")), ox = 12f, oy = 7f, amp = 0.12f),
             ),
         ),
     ).also { _hospitalBed = it }

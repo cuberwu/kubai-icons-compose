@@ -24,26 +24,26 @@ val Squircle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M12 3.75C18.6 3.75 20.25 5.4 20.25 12C20.25 18.6 18.6 20.25 12 20.25C5.4 20.25 3.75 18.6 3.75 12C3.75 5.4 5.4 3.75 12 3.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M12 2.75C19.4 2.75 21.25 4.6 21.25 12C21.25 19.4 19.4 21.25 12 21.25C4.6 21.25 2.75 19.4 2.75 12C2.75 4.6 4.6 2.75 12 2.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M12 3.75C18.6 3.75 20.25 5.4 20.25 12C20.25 18.6 18.6 20.25 12 20.25C5.4 20.25 3.75 18.6 3.75 12C3.75 5.4 5.4 3.75 12 3.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M12 2.75C19.4 2.75 21.25 4.6 21.25 12C21.25 19.4 19.4 21.25 12 21.25C4.6 21.25 2.75 19.4 2.75 12C2.75 4.6 4.6 2.75 12 2.75Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M12 4C18.4 4 20 5.6 20 12C20 18.4 18.4 20 12 20C5.6 20 4 18.4 4 12C4 5.6 5.6 4 12 4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M12 3C19.2 3 21 4.8 21 12C21 19.2 19.2 21 12 21C4.8 21 3 19.2 3 12C3 4.8 4.8 3 12 3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M12 4C18.4 4 20 5.6 20 12C20 18.4 18.4 20 12 20C5.6 20 4 18.4 4 12C4 5.6 5.6 4 12 4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M12 3C19.2 3 21 4.8 21 12C21 19.2 19.2 21 12 21C4.8 21 3 19.2 3 12C3 4.8 4.8 3 12 3Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M12 4.25C18.2 4.25 19.75 5.8 19.75 12C19.75 18.2 18.2 19.75 12 19.75C5.8 19.75 4.25 18.2 4.25 12C4.25 5.8 5.8 4.25 12 4.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M12 3.25C19 3.25 20.75 5 20.75 12C20.75 19 19 20.75 12 20.75C5 20.75 3.25 19 3.25 12C3.25 5 5 3.25 12 3.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M12 4.25C18.2 4.25 19.75 5.8 19.75 12C19.75 18.2 18.2 19.75 12 19.75C5.8 19.75 4.25 18.2 4.25 12C4.25 5.8 5.8 4.25 12 4.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M12 3.25C19 3.25 20.75 5 20.75 12C20.75 19 19 20.75 12 20.75C5 20.75 3.25 19 3.25 12C3.25 5 5 3.25 12 3.25Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),

@@ -23,31 +23,31 @@ val ArrowUp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.95L12 4.45M7 9.45L12 4.45L17 9.45", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.95L12 4.45M4.5 11.95L12 4.45L19.5 11.95", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.95L12 4.45M7 9.45L12 4.45L17 9.45", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.95L12 4.45M4.5 11.95L12 4.45L19.5 11.95", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M7 9.7L12 4.7L17 9.7", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M4.5 12.2L12 4.7L19.5 12.2", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M7 9.7L12 4.7L17 9.7", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.7L12 4.7M4.5 12.2L12 4.7L19.5 12.2", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.45L12 4.95M7 9.95L12 4.95L17 9.95", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.45L12 4.95M4.5 12.45L12 4.95L19.5 12.45", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M12 20.45L12 4.95M7 9.95L12 4.95L17 9.95", part = "#0"),
+                        LineLayer(key = "arrow", d = "M12 20.45L12 4.95M4.5 12.45L12 4.95L19.5 12.45", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, x = listOf(0f, 0f), y = listOf(-1.6f, 0.3f)),
+                LineFx(t = LineFxType.KEYS, x = listOf(0f, 0f), y = listOf(-1.2f, 0.3f)),
             ),
         ),
     ).also { _arrowUp = it }

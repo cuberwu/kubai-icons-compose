@@ -24,31 +24,31 @@ val Droplet: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "drop", d = "M12 2.375L17.471 9.947A6.75 6.75 0 1 1 6.529 9.947Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drop", d = "M12 1.975L18.088 9.705A7.75 7.75 0 1 1 5.912 9.705Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "drop", d = "M12 2.375L17.471 9.947A6.75 6.75 0 1 1 6.529 9.947Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drop", d = "M12 1.975L18.088 9.705A7.75 7.75 0 1 1 5.912 9.705Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "drop", d = "M12 2.7L17.293 10.128A6.5 6.5 0 1 1 6.707 10.128Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drop", d = "M12 2.3L17.915 9.889A7.5 7.5 0 1 1 6.085 9.889Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "drop", d = "M12 2.7L17.293 10.128A6.5 6.5 0 1 1 6.707 10.128Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drop", d = "M12 2.3L17.915 9.889A7.5 7.5 0 1 1 6.085 9.889Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "drop", d = "M12 3.025L17.115 10.308A6.25 6.25 0 1 1 6.885 10.308Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "drop", d = "M12 2.625L17.742 10.074A7.25 7.25 0 1 1 6.258 10.074Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "drop", d = "M12 3.025L17.115 10.308A6.25 6.25 0 1 1 6.885 10.308Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "drop", d = "M12 2.625L17.742 10.074A7.25 7.25 0 1 1 6.258 10.074Z", k = LineLayerKind.SHELL, part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21.4f, ms = 360f, sx = listOf(1.1f, 0.97f), sy = listOf(0.84f, 1.06f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 23f, ms = 360f, sx = listOf(1.1f, 0.97f), sy = listOf(0.84f, 1.06f)),
             ),
         ),
     ).also { _droplet = it }

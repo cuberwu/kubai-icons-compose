@@ -23,26 +23,26 @@ val X: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "x", d = "M5.75 5.75L18.25 18.25M18.25 5.75L5.75 18.25", part = "#0"),
+                        LineLayer(key = "x", d = "M3.75 3.75L20.25 20.25M20.25 3.75L3.75 20.25", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "x", d = "M5.75 5.75L18.25 18.25M18.25 5.75L5.75 18.25", part = "#0"),
+                        LineLayer(key = "x", d = "M3.75 3.75L20.25 20.25M20.25 3.75L3.75 20.25", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "x", d = "M6 6L18 18M18 6L6 18", part = "#0"),
+                        LineLayer(key = "x", d = "M4 4L20 20M20 4L4 20", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "x", d = "M6 6L18 18M18 6L6 18", part = "#0"),
+                        LineLayer(key = "x", d = "M4 4L20 20M20 4L4 20", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "x", d = "M6.25 6.25L17.75 17.75M17.75 6.25L6.25 17.75", part = "#0"),
+                        LineLayer(key = "x", d = "M4.25 4.25L19.75 19.75M19.75 4.25L4.25 19.75", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "x", d = "M6.25 6.25L17.75 17.75M17.75 6.25L6.25 17.75", part = "#0"),
+                        LineLayer(key = "x", d = "M4.25 4.25L19.75 19.75M19.75 4.25L4.25 19.75", part = "#0"),
                     ),
                 ),
             ),

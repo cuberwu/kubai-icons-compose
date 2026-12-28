@@ -24,43 +24,43 @@ val SmartSpeaker: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M5.75 8.6C5.75 6.185 5.75 4.654 6.702 3.702C7.654 2.75 9.185 2.75 11.6 2.75L12.4 2.75C14.815 2.75 16.346 2.75 17.298 3.702C18.25 4.654 18.25 6.185 18.25 8.6L18.25 15.4C18.25 17.815 18.25 19.346 17.298 20.298C16.346 21.25 14.815 21.25 12.4 21.25L11.6 21.25C9.185 21.25 7.654 21.25 6.702 20.298C5.75 19.346 5.75 17.815 5.75 15.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tweeter", d = "M10.92 6.08A1.08 1.08 0 1 1 13.08 6.08A1.08 1.08 0 1 1 10.92 6.08Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "woofer", d = "M9 14.5A3 3 0 1 1 15 14.5A3 3 0 1 1 9 14.5Z", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M4.75 9C4.75 6.242 4.75 4.24 5.995 2.995C7.24 1.75 9.242 1.75 12 1.75L12 1.75C14.758 1.75 16.76 1.75 18.005 2.995C19.25 4.24 19.25 6.242 19.25 9L19.25 15C19.25 17.758 19.25 19.76 18.005 21.005C16.76 22.25 14.758 22.25 12 22.25L12 22.25C9.242 22.25 7.24 22.25 5.995 21.005C4.75 19.76 4.75 17.758 4.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tweeter", d = "M10.92 5.58A1.08 1.08 0 1 1 13.08 5.58A1.08 1.08 0 1 1 10.92 5.58Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "woofer", d = "M8.5 15A3.5 3.5 0 1 1 15.5 15A3.5 3.5 0 1 1 8.5 15Z", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M5.75 8.6C5.75 6.185 5.75 4.654 6.702 3.702C7.654 2.75 9.185 2.75 11.6 2.75L12.4 2.75C14.815 2.75 16.346 2.75 17.298 3.702C18.25 4.654 18.25 6.185 18.25 8.6L18.25 15.4C18.25 17.815 18.25 19.346 17.298 20.298C16.346 21.25 14.815 21.25 12.4 21.25L11.6 21.25C9.185 21.25 7.654 21.25 6.702 20.298C5.75 19.346 5.75 17.815 5.75 15.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tweeter", d = "M10.92 6.08A1.08 1.08 0 1 1 13.08 6.08A1.08 1.08 0 1 1 10.92 6.08Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "woofer", d = "M9 14.5A3 3 0 1 1 15 14.5A3 3 0 1 1 9 14.5Z", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M4.75 9C4.75 6.242 4.75 4.24 5.995 2.995C7.24 1.75 9.242 1.75 12 1.75L12 1.75C14.758 1.75 16.76 1.75 18.005 2.995C19.25 4.24 19.25 6.242 19.25 9L19.25 15C19.25 17.758 19.25 19.76 18.005 21.005C16.76 22.25 14.758 22.25 12 22.25L12 22.25C9.242 22.25 7.24 22.25 5.995 21.005C4.75 19.76 4.75 17.758 4.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tweeter", d = "M10.92 5.58A1.08 1.08 0 1 1 13.08 5.58A1.08 1.08 0 1 1 10.92 5.58Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "woofer", d = "M8.5 15A3.5 3.5 0 1 1 15.5 15A3.5 3.5 0 1 1 8.5 15Z", part = "#2", on = "body"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M6 8.4C6 6.171 6 4.757 6.879 3.879C7.757 3 9.171 3 11.4 3L12.6 3C14.829 3 16.243 3 17.121 3.879C18 4.757 18 6.171 18 8.4L18 15.6C18 17.829 18 19.243 17.121 20.121C16.243 21 14.829 21 12.6 21L11.4 21C9.171 21 7.757 21 6.879 20.121C6 19.243 6 17.829 6 15.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tweeter", d = "M10.56 6.94A1.44 1.44 0 1 1 13.44 6.94A1.44 1.44 0 1 1 10.56 6.94Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "woofer", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M5 9C5 6.228 5 4.343 6.172 3.172C7.343 2 9.228 2 12 2L12 2C14.772 2 16.657 2 17.828 3.172C19 4.343 19 6.228 19 9L19 15C19 17.772 19 19.657 17.828 20.828C16.657 22 14.772 22 12 22L12 22C9.228 22 7.343 22 6.172 20.828C5 19.657 5 17.772 5 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tweeter", d = "M10.56 6.44A1.44 1.44 0 1 1 13.44 6.44A1.44 1.44 0 1 1 10.56 6.44Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "woofer", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M6 8.4C6 6.171 6 4.757 6.879 3.879C7.757 3 9.171 3 11.4 3L12.6 3C14.829 3 16.243 3 17.121 3.879C18 4.757 18 6.171 18 8.4L18 15.6C18 17.829 18 19.243 17.121 20.121C16.243 21 14.829 21 12.6 21L11.4 21C9.171 21 7.757 21 6.879 20.121C6 19.243 6 17.829 6 15.6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tweeter", d = "M10.56 6.94A1.44 1.44 0 1 1 13.44 6.94A1.44 1.44 0 1 1 10.56 6.94Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "woofer", d = "M9.5 14.5A2.5 2.5 0 1 1 14.5 14.5A2.5 2.5 0 1 1 9.5 14.5Z", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M5 9C5 6.228 5 4.343 6.172 3.172C7.343 2 9.228 2 12 2L12 2C14.772 2 16.657 2 17.828 3.172C19 4.343 19 6.228 19 9L19 15C19 17.772 19 19.657 17.828 20.828C16.657 22 14.772 22 12 22L12 22C9.228 22 7.343 22 6.172 20.828C5 19.657 5 17.772 5 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tweeter", d = "M10.56 6.44A1.44 1.44 0 1 1 13.44 6.44A1.44 1.44 0 1 1 10.56 6.44Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "woofer", d = "M9 15A3 3 0 1 1 15 15A3 3 0 1 1 9 15Z", part = "#2", on = "body"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "body", d = "M6.25 8.2C6.25 6.157 6.25 4.861 7.055 4.055C7.861 3.25 9.157 3.25 11.2 3.25L12.8 3.25C14.843 3.25 16.139 3.25 16.945 4.055C17.75 4.861 17.75 6.157 17.75 8.2L17.75 15.8C17.75 17.843 17.75 19.139 16.945 19.945C16.139 20.75 14.843 20.75 12.8 20.75L11.2 20.75C9.157 20.75 7.861 20.75 7.055 19.945C6.25 19.139 6.25 17.843 6.25 15.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "tweeter", d = "M10.2 7.55A1.8 1.8 0 1 1 13.8 7.55A1.8 1.8 0 1 1 10.2 7.55Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
-                        LineLayer(key = "woofer", d = "M10 14.5A2 2 0 1 1 14 14.5A2 2 0 1 1 10 14.5Z", part = "#2", on = "body", lit = true),
+                        LineLayer(key = "body", d = "M5.25 9C5.25 6.214 5.25 4.447 6.348 3.348C7.447 2.25 9.214 2.25 12 2.25L12 2.25C14.786 2.25 16.553 2.25 17.652 3.348C18.75 4.447 18.75 6.214 18.75 9L18.75 15C18.75 17.786 18.75 19.553 17.652 20.652C16.553 21.75 14.786 21.75 12 21.75L12 21.75C9.214 21.75 7.447 21.75 6.348 20.652C5.25 19.553 5.25 17.786 5.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "tweeter", d = "M10.2 7.05A1.8 1.8 0 1 1 13.8 7.05A1.8 1.8 0 1 1 10.2 7.05Z", k = LineLayerKind.SOLID, part = "#1", on = "body", lit = true),
+                        LineLayer(key = "woofer", d = "M9.5 15A2.5 2.5 0 1 1 14.5 15A2.5 2.5 0 1 1 9.5 15Z", part = "#2", on = "body", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "body", d = "M6.25 8.2C6.25 6.157 6.25 4.861 7.055 4.055C7.861 3.25 9.157 3.25 11.2 3.25L12.8 3.25C14.843 3.25 16.139 3.25 16.945 4.055C17.75 4.861 17.75 6.157 17.75 8.2L17.75 15.8C17.75 17.843 17.75 19.139 16.945 19.945C16.139 20.75 14.843 20.75 12.8 20.75L11.2 20.75C9.157 20.75 7.861 20.75 7.055 19.945C6.25 19.139 6.25 17.843 6.25 15.8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "tweeter", d = "M10.2 7.55A1.8 1.8 0 1 1 13.8 7.55A1.8 1.8 0 1 1 10.2 7.55Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
-                        LineLayer(key = "woofer", d = "M9.5 15.75A2.5 2.5 0 1 1 14.5 15.75A2.5 2.5 0 1 1 9.5 15.75Z", part = "#2", on = "body"),
+                        LineLayer(key = "body", d = "M5.25 9C5.25 6.214 5.25 4.447 6.348 3.348C7.447 2.25 9.214 2.25 12 2.25L12 2.25C14.786 2.25 16.553 2.25 17.652 3.348C18.75 4.447 18.75 6.214 18.75 9L18.75 15C18.75 17.786 18.75 19.553 17.652 20.652C16.553 21.75 14.786 21.75 12 21.75L12 21.75C9.214 21.75 7.447 21.75 6.348 20.652C5.25 19.553 5.25 17.786 5.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "tweeter", d = "M10.2 7.05A1.8 1.8 0 1 1 13.8 7.05A1.8 1.8 0 1 1 10.2 7.05Z", k = LineLayerKind.SOLID, part = "#1", on = "body"),
+                        LineLayer(key = "woofer", d = "M9.5 16.25A2.5 2.5 0 1 1 14.5 16.25A2.5 2.5 0 1 1 9.5 16.25Z", part = "#2", on = "body"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("woofer")), ox = 12f, oy = 14.5f, ms = 520f, s = listOf(0.75f, 1.08f, 0.85f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("woofer")), ox = 12f, oy = 15f, ms = 520f, s = listOf(0.75f, 1.08f, 0.85f)),
             ),
         ),
     ).also { _smartSpeaker = it }

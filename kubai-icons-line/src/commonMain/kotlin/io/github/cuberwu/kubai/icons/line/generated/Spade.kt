@@ -24,37 +24,37 @@ val Spade: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "spade", d = "M12 21.3L5.415 17.384A5.45 5.45 0 1 1 12 8.793A5.45 5.45 0 1 1 18.585 17.384Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 15.207L12 21.25", part = "#1", lit = true),
+                        LineLayer(key = "spade", d = "M12 22L4.573 17.318A6.05 6.05 0 1 1 12 7.845A6.05 6.05 0 1 1 19.427 17.318Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 16.155L12 22.25", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "spade", d = "M12 21.3L5.415 17.384A5.45 5.45 0 1 1 12 8.793A5.45 5.45 0 1 1 18.585 17.384Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 15.207L12 21.25", part = "#1"),
+                        LineLayer(key = "spade", d = "M12 22L4.573 17.318A6.05 6.05 0 1 1 12 7.845A6.05 6.05 0 1 1 19.427 17.318Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 16.155L12 22.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "spade", d = "M12 21L5.547 17.172A5.2 5.2 0 1 1 12 9.15A5.2 5.2 0 1 1 18.453 17.172Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 14.85L12 21", part = "#1", lit = true),
+                        LineLayer(key = "spade", d = "M12 21.7L4.709 17.108A5.8 5.8 0 1 1 12 8.2A5.8 5.8 0 1 1 19.291 17.108Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 15.8L12 22", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "spade", d = "M12 21L5.547 17.172A5.2 5.2 0 1 1 12 9.15A5.2 5.2 0 1 1 18.453 17.172Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 14.85L12 21", part = "#1"),
+                        LineLayer(key = "spade", d = "M12 21.7L4.709 17.108A5.8 5.8 0 1 1 12 8.2A5.8 5.8 0 1 1 19.291 17.108Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 15.8L12 22", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "spade", d = "M12 20.7L5.679 16.96A4.95 4.95 0 1 1 12 9.528A4.95 4.95 0 1 1 18.321 16.96Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 14.472L12 20.75", part = "#1", lit = true),
+                        LineLayer(key = "spade", d = "M12 21.4L4.844 16.897A5.55 5.55 0 1 1 12 8.572A5.55 5.55 0 1 1 19.156 16.897Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 15.428L12 21.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "spade", d = "M12 20.7L5.679 16.96A4.95 4.95 0 1 1 12 9.528A4.95 4.95 0 1 1 18.321 16.96Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
-                        LineLayer(key = "stem", d = "M12 14.472L12 20.75", part = "#1"),
+                        LineLayer(key = "spade", d = "M12 21.4L4.844 16.897A5.55 5.55 0 1 1 12 8.572A5.55 5.55 0 1 1 19.156 16.897Z", k = LineLayerKind.SHELL, part = "#0", tf = "matrix(1 0 0 -1 0 24)"),
+                        LineLayer(key = "stem", d = "M12 15.428L12 21.75", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 8f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 8f),
             ),
         ),
     ).also { _spade = it }

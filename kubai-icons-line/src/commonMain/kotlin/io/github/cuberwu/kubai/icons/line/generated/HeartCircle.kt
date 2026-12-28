@@ -24,32 +24,32 @@ val HeartCircle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "heart", d = "M12 20.033L4.627 12.682A4.211 4.211 0 1 1 12 9.7A4.211 4.211 0 1 1 19.373 12.682Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "heart", d = "M12 21.211L5.272 14.483C3.831 13.042 2.389 11.899 2.389 10.028A5.34 5.34 0 0 1 12 6.825A5.34 5.34 0 0 1 21.611 10.028C21.611 11.899 20.169 13.042 18.728 14.483Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "heart", d = "M12 20.033L4.627 12.682A4.211 4.211 0 1 1 12 9.7A4.211 4.211 0 1 1 19.373 12.682Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "heart", d = "M12 21.211L5.272 14.483C3.831 13.042 2.389 11.899 2.389 10.028A5.34 5.34 0 0 1 12 6.825A5.34 5.34 0 0 1 21.611 10.028C21.611 11.899 20.169 13.042 18.728 14.483Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "heart", d = "M12 19.478L4.935 12.336A3.748 3.748 0 1 1 12 9.7A3.748 3.748 0 1 1 19.065 12.336Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "heart", d = "M12 20.748L5.596 14.344C4.224 12.972 2.852 11.96 2.852 10.234A5.082 5.082 0 0 1 12 7.185A5.082 5.082 0 0 1 21.148 10.234C21.148 11.96 19.776 12.972 18.404 14.344Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "heart", d = "M12 19.478L4.935 12.336A3.748 3.748 0 1 1 12 9.7A3.748 3.748 0 1 1 19.065 12.336Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "heart", d = "M12 20.748L5.596 14.344C4.224 12.972 2.852 11.96 2.852 10.234A5.082 5.082 0 0 1 12 7.185A5.082 5.082 0 0 1 21.148 10.234C21.148 11.96 19.776 12.972 18.404 14.344Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "heart", d = "M12 18.922L5.247 11.993A3.285 3.285 0 1 1 12 9.7A3.285 3.285 0 1 1 18.753 11.993Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "heart", d = "M12 20.285L5.92 14.206C4.618 12.903 3.315 12.021 3.315 10.44A4.825 4.825 0 0 1 12 7.545A4.825 4.825 0 0 1 20.685 10.44C20.685 12.021 19.382 12.903 18.08 14.206Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "heart", d = "M12 18.922L5.247 11.993A3.285 3.285 0 1 1 12 9.7A3.285 3.285 0 1 1 18.753 11.993Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "heart", d = "M12 20.285L5.92 14.206C4.618 12.903 3.315 12.021 3.315 10.44A4.825 4.825 0 0 1 12 7.545A4.825 4.825 0 0 1 20.685 10.44C20.685 12.021 19.382 12.903 18.08 14.206Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.54f, tf = "translate(12 12) scale(0.54) translate(-12 -12)"),
                     ),
                 ),
             ),

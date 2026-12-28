@@ -23,37 +23,37 @@ val Undo: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M20.325 16.813A8 8 0 1 0 4.675 16.813", part = "#0"),
-                        LineLayer(key = "head", d = "M7.011 14.207L4.675 16.813L2.068 14.478", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.458 18.754A8.5 8.5 0 1 0 4.936 16.017", part = "#0"),
+                        LineLayer(key = "head", d = "M7.521 13.164L4.936 16.017L2.083 13.432", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M20.325 16.813A8 8 0 1 0 4.675 16.813", part = "#0"),
-                        LineLayer(key = "head", d = "M7.011 14.207L4.675 16.813L2.068 14.478", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.458 18.754A8.5 8.5 0 1 0 4.936 16.017", part = "#0"),
+                        LineLayer(key = "head", d = "M7.521 13.164L4.936 16.017L2.083 13.432", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M20.081 16.761A7.75 7.75 0 1 0 4.919 16.761", part = "#0"),
-                        LineLayer(key = "head", d = "M7.268 14.166L4.919 16.761L2.324 14.413", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.246 18.622A8.25 8.25 0 1 0 5.18 15.965", part = "#0"),
+                        LineLayer(key = "head", d = "M7.779 13.125L5.18 15.965L2.34 13.367", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M20.081 16.761A7.75 7.75 0 1 0 4.919 16.761", part = "#0"),
-                        LineLayer(key = "head", d = "M7.268 14.166L4.919 16.761L2.324 14.413", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.246 18.622A8.25 8.25 0 1 0 5.18 15.965", part = "#0"),
+                        LineLayer(key = "head", d = "M7.779 13.125L5.18 15.965L2.34 13.367", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M19.836 16.709A7.5 7.5 0 1 0 5.164 16.709", part = "#0"),
-                        LineLayer(key = "head", d = "M7.526 14.127L5.164 16.709L2.581 14.347", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.034 18.489A8 8 0 1 0 5.425 15.913", part = "#0"),
+                        LineLayer(key = "head", d = "M8.038 13.086L5.425 15.913L2.598 13.3", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M19.836 16.709A7.5 7.5 0 1 0 5.164 16.709", part = "#0"),
-                        LineLayer(key = "head", d = "M7.526 14.127L5.164 16.709L2.581 14.347", part = "#1"),
+                        LineLayer(key = "arc", d = "M20.034 18.489A8 8 0 1 0 5.425 15.913", part = "#0"),
+                        LineLayer(key = "head", d = "M8.038 13.086L5.425 15.913L2.598 13.3", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12.5f, oy = 15.15f, r = listOf(-28f, 4f)),
+                LineFx(t = LineFxType.KEYS, ox = 13.25f, oy = 14.25f, r = listOf(-28f, 4f)),
             ),
         ),
     ).also { _undo = it }

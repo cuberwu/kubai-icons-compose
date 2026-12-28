@@ -24,32 +24,32 @@ val Appearance: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "half", d = "M12 2.75L12 21.25M3.66 8L12 8M2.75 12L12 12M3.66 16L12 16", part = "#1"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "half", d = "M12 1.75L12 22.25M2.563 8L12 8M1.75 12L12 12M2.563 16L12 16", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "half", d = "M12 3.5A8.5 8.5 0 0 1 12 20.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "half", d = "M12 2.5A9.5 9.5 0 0 1 12 21.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "half", d = "M12 3L12 21M3.938 8L12 8M3 12L12 12M3.938 16L12 16", part = "#1"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "half", d = "M12 2L12 22M2.835 8L12 8M2 12L12 12M2.835 16L12 16", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "half", d = "M12 4A8 8 0 0 1 12 20Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "half", d = "M12 3A9 9 0 0 1 12 21Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "half", d = "M12 3.25L12 20.75M4.218 8L12 8M3.25 12L12 12M4.218 16L12 16", part = "#1"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "half", d = "M12 2.25L12 21.75M3.108 8L12 8M2.25 12L12 12M3.108 16L12 16", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "half", d = "M12 4.5A7.5 7.5 0 0 1 12 19.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
+                        LineLayer(key = "ring", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "half", d = "M12 3.5A8.5 8.5 0 0 1 12 20.5Z", k = LineLayerKind.SOLID, part = "#1", on = "ring"),
                     ),
                 ),
             ),

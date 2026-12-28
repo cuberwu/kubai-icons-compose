@@ -23,26 +23,26 @@ val ChevronUp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#0"),
                     ),
                 ),
             ),

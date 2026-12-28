@@ -23,32 +23,32 @@ val TableOfContents: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "titles", d = "M3.75 4L12.25 4M6.75 12L12.25 12M6.75 20L12.25 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M16.75 4L20.25 4M16.75 12L20.25 12M16.75 20L20.25 20", part = "#1", lit = true),
+                        LineLayer(key = "titles", d = "M2.75 3L13.25 3M6.75 12L13.25 12M6.75 21L13.25 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M17.75 3L21.25 3M17.75 12L21.25 12M17.75 21L21.25 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "titles", d = "M3.75 4L12.25 4M6.75 12L12.25 12M6.75 20L12.25 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M16.75 4L20.25 4M16.75 12L20.25 12M16.75 20L20.25 20", part = "#1"),
+                        LineLayer(key = "titles", d = "M2.75 3L13.25 3M6.75 12L13.25 12M6.75 21L13.25 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M17.75 3L21.25 3M17.75 12L21.25 12M17.75 21L21.25 21", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "titles", d = "M4 4L12 4M7 12L12 12M7 20L12 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M17 4L20 4M17 12L20 12M17 20L20 20", part = "#1", lit = true),
+                        LineLayer(key = "titles", d = "M3 3L13 3M7 12L13 12M7 21L13 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M18 3L21 3M18 12L21 12M18 21L21 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "titles", d = "M4 4L12 4M7 12L12 12M7 20L12 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M17 4L20 4M17 12L20 12M17 20L20 20", part = "#1"),
+                        LineLayer(key = "titles", d = "M3 3L13 3M7 12L13 12M7 21L13 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M18 3L21 3M18 12L21 12M18 21L21 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "titles", d = "M4.25 4L11.75 4M7.25 12L11.75 12M7.25 20L11.75 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M17.25 4L19.75 4M17.25 12L19.75 12M17.25 20L19.75 20", part = "#1", lit = true),
+                        LineLayer(key = "titles", d = "M3.25 3L12.75 3M7.25 12L12.75 12M7.25 21L12.75 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M18.25 3L20.75 3M18.25 12L20.75 12M18.25 21L20.75 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "titles", d = "M4.25 4L11.75 4M7.25 12L11.75 12M7.25 20L11.75 20", part = "#0"),
-                        LineLayer(key = "pages", d = "M17.25 4L19.75 4M17.25 12L19.75 12M17.25 20L19.75 20", part = "#1"),
+                        LineLayer(key = "titles", d = "M3.25 3L12.75 3M7.25 12L12.75 12M7.25 21L12.75 21", part = "#0"),
+                        LineLayer(key = "pages", d = "M18.25 3L20.75 3M18.25 12L20.75 12M18.25 21L20.75 21", part = "#1"),
                     ),
                 ),
             ),

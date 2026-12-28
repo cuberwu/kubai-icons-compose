@@ -23,37 +23,37 @@ val TextInitial: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M3.75 4L10.25 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M14.75 4L20.25 4M14.75 12L20.25 12M3.75 20L20.25 20", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M2.75 3L11.25 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M15.75 3L21.25 3M15.75 12L21.25 12M2.75 21L21.25 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M3.75 4L10.25 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M14.75 4L20.25 4M14.75 12L20.25 12M3.75 20L20.25 20", part = "#1"),
+                        LineLayer(key = "T", d = "M2.75 3L11.25 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M15.75 3L21.25 3M15.75 12L21.25 12M2.75 21L21.25 21", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M4 4L10 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M15 4L20 4M15 12L20 12M4 20L20 20", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M3 3L11 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M16 3L21 3M16 12L21 12M3 21L21 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M4 4L10 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M15 4L20 4M15 12L20 12M4 20L20 20", part = "#1"),
+                        LineLayer(key = "T", d = "M3 3L11 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M16 3L21 3M16 12L21 12M3 21L21 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "T", d = "M4.25 4L9.75 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M15.25 4L19.75 4M15.25 12L19.75 12M4.25 20L19.75 20", part = "#1", lit = true),
+                        LineLayer(key = "T", d = "M3.25 3L10.75 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M16.25 3L20.75 3M16.25 12L20.75 12M3.25 21L20.75 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "T", d = "M4.25 4L9.75 4M7 4L7 12", part = "#0"),
-                        LineLayer(key = "rows", d = "M15.25 4L19.75 4M15.25 12L19.75 12M4.25 20L19.75 20", part = "#1"),
+                        LineLayer(key = "T", d = "M3.25 3L10.75 3M7 3L7 12", part = "#0"),
+                        LineLayer(key = "rows", d = "M16.25 3L20.75 3M16.25 12L20.75 12M3.25 21L20.75 21", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.FROM, on = listOf(listOf("T")), ox = 7f, oy = 4f, s = listOf(0.6f)),
+                LineFx(t = LineFxType.FROM, on = listOf(listOf("T")), ox = 7f, oy = 3f, s = listOf(0.6f)),
             ),
         ),
     ).also { _textInitial = it }

@@ -25,8 +25,7 @@ val UserRound: KubaiIconData
                 DuotoneLayer(n = "2", d = "M3 14.75C3 11.989 5.239 9.75 8 9.75L8 9.75C10.761 9.75 13 11.989 13 14.75L13 17.75L3 17.75Z", part = "#2", clip = "M1 8A7 7 0 1 1 15 8A7 7 0 1 1 1 8Z"),
             ),
             moves = mapOf(
-                "1" to DuotoneMove(y = listOf(-1f, -0.75f)),
-                "2" to DuotoneMove(y = listOf(-0.4f, -0.3f)),
+                "1" to DuotoneMove(y = listOf(-0.6f, -0.45f)),
             ),
         ),
     ).also { _userRound = it }

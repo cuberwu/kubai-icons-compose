@@ -25,38 +25,38 @@ val UserPlus: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M7.875 7.5A4.125 4.125 0 1 1 16.125 7.5A4.125 4.125 0 1 1 7.875 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M13.974 20.25L6.078 20.25C5.344 20.25 4.75 19.656 4.75 18.922C4.75 16.618 6.618 14.75 8.922 14.75L11.752 14.75", part = "#1", lit = true),
-                        LineLayer(key = "badge", d = "M17 13.75L17 20.25M13.75 17L20.25 17", part = "badge"),
+                        LineLayer(key = "head", d = "M7.35 7.1A4.65 4.65 0 1 1 16.65 7.1A4.65 4.65 0 1 1 7.35 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M14.975 21.25L5.326 21.25C4.455 21.25 3.75 20.545 3.75 19.674C3.75 16.955 5.955 14.75 8.674 14.75L14.979 14.75", part = "#1", lit = true),
+                        LineLayer(key = "badge", d = "M18 14.75L18 21.25M14.75 18L21.25 18", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M13.513 11.337A4.125 4.125 0 0 1 7.875 7.5A4.125 4.125 0 0 1 16.125 7.5A4.125 4.125 0 0 1 14.306 10.92A6.65 6.65 0 0 0 13.513 11.337Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M11.198 20.25L6.078 20.25C5.344 20.25 4.75 19.656 4.75 18.922C4.75 16.618 6.618 14.75 8.922 14.75L10.742 14.75A6.65 6.65 0 0 0 11.198 20.25Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "badge", d = "M17 13.75L17 20.25M13.75 17L20.25 17", part = "badge", cutD = "M11.1 17A5.9 5.9 0 1 1 22.9 17A5.9 5.9 0 1 1 11.1 17Z"),
+                        LineLayer(key = "head", d = "M7.35 7.1A4.65 4.65 0 1 1 16.65 7.1A4.65 4.65 0 1 1 7.35 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M12.198 21.25L5.326 21.25C4.455 21.25 3.75 20.545 3.75 19.674C3.75 16.955 5.955 14.75 8.674 14.75L12.198 14.75A6.65 6.65 0 0 0 12.198 21.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "badge", d = "M18 14.75L18 21.25M14.75 18L21.25 18", part = "badge", cutD = "M12.1 18A5.9 5.9 0 1 1 23.9 18A5.9 5.9 0 1 1 12.1 18Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M8.125 7.5A3.875 3.875 0 1 1 15.875 7.5A3.875 3.875 0 1 1 8.125 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M11.701 20L6.111 20C5.497 20 5 19.503 5 18.889C5 16.741 6.741 15 8.889 15", part = "#1", lit = true),
-                        LineLayer(key = "badge", d = "M17 14L17 20M14 17L20 17", part = "badge"),
+                        LineLayer(key = "head", d = "M7.6 7.1A4.4 4.4 0 1 1 16.4 7.1A4.4 4.4 0 1 1 7.6 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M12.749 21L5.355 21C4.607 21 4 20.393 4 19.645C4 17.08 6.08 15 8.645 15L12.721 15", part = "#1", lit = true),
+                        LineLayer(key = "badge", d = "M18 15L18 21M15 18L21 18", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M12.659 11.319A3.875 3.875 0 0 1 8.125 7.5A3.875 3.875 0 0 1 15.875 7.5A3.875 3.875 0 0 1 14.774 10.205A7.15 7.15 0 0 0 12.659 11.319Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M10.51 20L6.111 20C5.497 20 5 19.503 5 18.889C5 16.741 6.741 15 8.889 15L10.135 15A7.15 7.15 0 0 0 10.51 20Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "badge", d = "M17 14L17 20M14 17L20 17", part = "badge", cutD = "M10.85 17A6.15 6.15 0 1 1 23.15 17A6.15 6.15 0 1 1 10.85 17Z"),
+                        LineLayer(key = "head", d = "M7.6 7.1A4.4 4.4 0 1 1 16.4 7.1A4.4 4.4 0 1 1 7.6 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M11.51 21L5.355 21C4.607 21 4 20.393 4 19.645C4 17.08 6.08 15 8.645 15L11.51 15A7.15 7.15 0 0 0 11.51 21Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "badge", d = "M18 15L18 21M15 18L21 18", part = "badge", cutD = "M11.85 18A6.15 6.15 0 1 1 24.15 18A6.15 6.15 0 1 1 11.85 18Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "head", d = "M8.375 7.5A3.625 3.625 0 1 1 15.625 7.5A3.625 3.625 0 1 1 8.375 7.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "body", d = "M10.65 19.75L6.15 19.75C5.653 19.75 5.25 19.347 5.25 18.85C5.25 16.862 6.862 15.25 8.85 15.25", part = "#1", lit = true),
-                        LineLayer(key = "badge", d = "M17 14.25L17 19.75M14.25 17L19.75 17", part = "badge"),
+                        LineLayer(key = "head", d = "M7.85 7.1A4.15 4.15 0 1 1 16.15 7.1A4.15 4.15 0 1 1 7.85 7.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "body", d = "M11.676 20.75L5.388 20.75C4.759 20.75 4.25 20.241 4.25 19.612C4.25 17.203 6.203 15.25 8.612 15.25L11.651 15.25", part = "#1", lit = true),
+                        LineLayer(key = "badge", d = "M18 15.25L18 20.75M15.25 18L20.75 18", part = "badge"),
                     ),
                     f = listOf(
-                        LineLayer(key = "head", d = "M12.102 11.124A3.625 3.625 0 0 1 8.375 7.5A3.625 3.625 0 0 1 15.625 7.5A3.625 3.625 0 0 1 14.929 9.636A7.65 7.65 0 0 0 12.102 11.124Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "body", d = "M9.861 19.75L6.15 19.75C5.653 19.75 5.25 19.347 5.25 18.85C5.25 16.862 6.862 15.25 8.85 15.25L9.553 15.25A7.65 7.65 0 0 0 9.861 19.75Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "badge", d = "M17 14.25L17 19.75M14.25 17L19.75 17", part = "badge", cutD = "M10.6 17A6.4 6.4 0 1 1 23.4 17A6.4 6.4 0 1 1 10.6 17Z"),
+                        LineLayer(key = "head", d = "M7.85 7.1A4.15 4.15 0 1 1 16.15 7.1A4.15 4.15 0 1 1 7.85 7.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "body", d = "M10.861 20.75L5.388 20.75C4.759 20.75 4.25 20.241 4.25 19.612C4.25 17.203 6.203 15.25 8.612 15.25L10.861 15.25A7.65 7.65 0 0 0 10.861 20.75Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "badge", d = "M18 15.25L18 20.75M15.25 18L20.75 18", part = "badge", cutD = "M11.6 18A6.4 6.4 0 1 1 24.4 18A6.4 6.4 0 1 1 11.6 18Z"),
                     ),
                 ),
             ),

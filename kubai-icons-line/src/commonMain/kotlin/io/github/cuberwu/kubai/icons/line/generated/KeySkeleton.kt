@@ -24,37 +24,37 @@ val KeySkeleton: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.25 12A3.75 3.75 0 1 1 10.75 12A3.75 3.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M10.75 12L21.75 12M18 12L18 16M21.75 12L21.75 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M1.75 12A4.25 4.25 0 1 1 10.25 12A4.25 4.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M10.25 12L22.25 12M18 12L18 16.5M22.25 12L22.25 15.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.25 12A3.75 3.75 0 1 1 10.75 12A3.75 3.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M10.75 12L21.75 12M18 12L18 16M21.75 12L21.75 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M1.75 12A4.25 4.25 0 1 1 10.25 12A4.25 4.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M10.25 12L22.25 12M18 12L18 16.5M22.25 12L22.25 15.5", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.5 12A3.5 3.5 0 1 1 10.5 12A3.5 3.5 0 1 1 3.5 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M10.5 12L21.5 12M18 12L18 16M21.5 12L21.5 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M2 12A4 4 0 1 1 10 12A4 4 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M10 12L22 12M18 12L18 16.5M22 12L22 15.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.5 12A3.5 3.5 0 1 1 10.5 12A3.5 3.5 0 1 1 3.5 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M10.5 12L21.5 12M18 12L18 16M21.5 12L21.5 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M2 12A4 4 0 1 1 10 12A4 4 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M10 12L22 12M18 12L18 16.5M22 12L22 15.5", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bow", d = "M3.75 12A3.25 3.25 0 1 1 10.25 12A3.25 3.25 0 1 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "shaft", d = "M10.25 12L21.25 12M18 12L18 16M21.25 12L21.25 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M2.25 12A3.75 3.75 0 1 1 9.75 12A3.75 3.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shaft", d = "M9.75 12L21.75 12M18 12L18 16.5M21.75 12L21.75 15.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bow", d = "M3.75 12A3.25 3.25 0 1 1 10.25 12A3.25 3.25 0 1 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "shaft", d = "M10.25 12L21.25 12M18 12L18 16M21.25 12L21.25 15", part = "#1"),
+                        LineLayer(key = "bow", d = "M2.25 12A3.75 3.75 0 1 1 9.75 12A3.75 3.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shaft", d = "M9.75 12L21.75 12M18 12L18 16.5M21.75 12L21.75 15.5", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(1.1f, 0f)),
+                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(0.8f, 0f)),
             ),
         ),
     ).also { _keySkeleton = it }

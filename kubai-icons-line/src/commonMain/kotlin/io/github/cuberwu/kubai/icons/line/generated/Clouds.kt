@@ -10,6 +10,7 @@ import io.github.cuberwu.kubai.icons.LineFxType
 import io.github.cuberwu.kubai.icons.LineLayer
 import io.github.cuberwu.kubai.icons.LineLayerKind
 import io.github.cuberwu.kubai.icons.LineSnapshot
+import io.github.cuberwu.kubai.icons.LineTintFill
 import io.github.cuberwu.kubai.icons.LineWeights
 
 private var _clouds: KubaiIconData? = null
@@ -24,32 +25,41 @@ val Clouds: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M12.762 12.25A2.412 2.412 0 0 1 12.651 7.429A3.528 3.528 0 1 1 19.522 8.31A1.978 1.978 0 0 1 19.272 12.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "front", d = "M5.672 19.25A2.922 2.922 0 0 1 5.417 13.417A4.218 4.218 0 1 1 13.679 14.456A2.418 2.418 0 0 1 13.232 19.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M9.916 6.153A4.607 4.607 0 0 1 18.463 6.75H19.104A3 3 0 0 1 19.199 12.748", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M13.468 20.25H7.429A5.679 5.679 0 1 1 12.807 12.75H13.468A3.75 3.75 0 0 1 13.468 20.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M12.762 12.25A2.412 2.412 0 0 1 12.651 7.429A3.528 3.528 0 1 1 19.522 8.31A1.978 1.978 0 0 1 19.272 12.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M5.672 19.25A2.922 2.922 0 0 1 5.417 13.417A4.218 4.218 0 1 1 13.679 14.456A2.418 2.418 0 0 1 13.232 19.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M19.104 12.75H14.071A4.607 4.607 0 1 1 18.463 6.75H19.104A3 3 0 0 1 19.104 12.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M13.468 20.25H7.429A5.679 5.679 0 1 1 12.807 12.75H13.468A3.75 3.75 0 0 1 13.468 20.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "back", d = "M19.104 12.75H14.071A4.607 4.607 0 1 1 18.463 6.75H19.104A3 3 0 0 1 19.104 12.75Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M12.762 12A2.162 2.162 0 1 1 12.929 7.682A3.278 3.278 0 1 1 19.162 8.548A1.728 1.728 0 1 1 19.272 12Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "front", d = "M5.672 19A2.672 2.672 0 1 1 5.683 13.656A3.968 3.968 0 1 1 13.345 14.667A2.168 2.168 0 0 1 13.232 19Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M10.408 5.784A4.357 4.357 0 0 1 18.276 7H19.104A2.75 2.75 0 0 1 19.604 12.454", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M13.468 20H7.429A5.429 5.429 0 1 1 12.625 13H13.468A3.5 3.5 0 0 1 13.468 20Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M12.762 12A2.162 2.162 0 1 1 12.929 7.682A3.278 3.278 0 1 1 19.162 8.548A1.728 1.728 0 1 1 19.272 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M5.672 19A2.672 2.672 0 1 1 5.683 13.656A3.968 3.968 0 1 1 13.345 14.667A2.168 2.168 0 0 1 13.232 19Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M19.104 12.5H14.071A4.357 4.357 0 1 1 18.276 7H19.104A2.75 2.75 0 0 1 19.104 12.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M13.468 20H7.429A5.429 5.429 0 1 1 12.625 13H13.468A3.5 3.5 0 0 1 13.468 20Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "back", d = "M19.104 12.5H14.071A4.357 4.357 0 1 1 18.276 7H19.104A2.75 2.75 0 0 1 19.104 12.5Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M12.164 8.022A1.912 1.912 0 0 1 13.248 7.989A3.028 3.028 0 1 1 18.662 8.926A1.478 1.478 0 1 1 19.272 11.75L12.762 11.75A1.912 1.912 0 0 1 10.872 9.543", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "front", d = "M5.672 18.75A2.422 2.422 0 1 1 5.972 13.925A3.718 3.718 0 1 1 12.956 14.934A1.918 1.918 0 1 1 13.232 18.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M10.966 5.455A4.107 4.107 0 0 1 18.08 7.25H19.104A2.5 2.5 0 0 1 19.966 12.097", part = "#0", lit = true),
+                        LineLayer(key = "front", d = "M13.468 19.75H7.429A5.179 5.179 0 1 1 12.436 13.25H13.468A3.25 3.25 0 0 1 13.468 19.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M12.762 11.75A1.912 1.912 0 1 1 13.248 7.989A3.028 3.028 0 1 1 18.662 8.926A1.478 1.478 0 1 1 19.272 11.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M5.672 18.75A2.422 2.422 0 1 1 5.972 13.925A3.718 3.718 0 1 1 12.956 14.934A1.918 1.918 0 1 1 13.232 18.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M19.104 12.25H14.071A4.107 4.107 0 1 1 18.08 7.25H19.104A2.5 2.5 0 0 1 19.104 12.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M13.468 19.75H7.429A5.179 5.179 0 1 1 12.436 13.25H13.468A3.25 3.25 0 0 1 13.468 19.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                    ),
+                    x = listOf(
+                        LineTintFill(key = "back", d = "M19.104 12.25H14.071A4.107 4.107 0 1 1 18.08 7.25H19.104A2.5 2.5 0 0 1 19.104 12.25Z"),
                     ),
                 ),
             ),

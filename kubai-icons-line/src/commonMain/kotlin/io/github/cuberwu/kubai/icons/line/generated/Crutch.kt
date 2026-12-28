@@ -23,43 +23,43 @@ val Crutch: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M7 3L17 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 21.25", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M5.5 1.75L18.5 1.75", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 1.75L11 16H13L17 1.75M12 16L12 22.25", part = "#1"),
+                        LineLayer(key = "grip", d = "M9.035 9L14.965 9", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M7 3L17 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 21.25", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M5.5 1.75L18.5 1.75", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 1.75L11 16H13L17 1.75M12 16L12 22.25", part = "#1"),
+                        LineLayer(key = "grip", d = "M9.035 9L14.965 9", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M6.5 3L17.5 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 21", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M5 2L19 2", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 2L11 16H13L17 2M12 16L12 22", part = "#1"),
+                        LineLayer(key = "grip", d = "M9 9L15 9", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M6.5 3L17.5 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 21", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M5 2L19 2", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 2L11 16H13L17 2M12 16L12 22", part = "#1"),
+                        LineLayer(key = "grip", d = "M9 9L15 9", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M6 3L18 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 20.75", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M4.5 2.25L19.5 2.25", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 2.25L11 16H13L17 2.25M12 16L12 21.75", part = "#1"),
+                        LineLayer(key = "grip", d = "M8.964 9L15.036 9", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M6 3L18 3", part = "#0"),
-                        LineLayer(key = "rails", d = "M8.5 3L11 16H13L15.5 3M12 16L12 20.75", part = "#1"),
-                        LineLayer(key = "grip", d = "M9.846 10L14.154 10", part = "#2"),
+                        LineLayer(key = "pad", d = "M4.5 2.25L19.5 2.25", part = "#0"),
+                        LineLayer(key = "rails", d = "M7 2.25L11 16H13L17 2.25M12 16L12 21.75", part = "#1"),
+                        LineLayer(key = "grip", d = "M8.964 9L15.036 9", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 22f, ms = 360f, r = listOf(-8f, 2f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 23f, ms = 360f, r = listOf(-7f, 2f)),
             ),
         ),
     ).also { _crutch = it }

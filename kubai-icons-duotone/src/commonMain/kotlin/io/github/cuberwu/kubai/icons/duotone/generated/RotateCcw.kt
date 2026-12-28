@@ -20,12 +20,12 @@ val RotateCcw: KubaiIconData
         body = DuotoneBody(
             key = "circle",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M2.091 9.042A6 6 0 1 0 3.757 3.757", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
-                DuotoneLayer(n = "1", d = "M1.089 4.777C1.151 3.643 1.194 2.868 1.8 2.637C2.405 2.405 2.954 2.954 3.757 3.757L3.757 3.757C4.56 4.56 5.109 5.109 4.877 5.714C4.646 6.32 3.871 6.363 2.737 6.425L2.737 6.425C2.171 6.457 1.661 6.485 1.345 6.169C1.029 5.853 1.057 5.343 1.089 4.777Z", part = "arrow"),
+                DuotoneLayer(n = "0", d = "M2.131 9.247A6 6 0 1 0 3.832 3.684", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M4.826 4.46C5.538 5.017 5.887 5.289 5.811 5.654C5.735 6.019 5.307 6.13 4.432 6.357L2.766 6.788C2.063 6.971 1.651 7.077 1.359 6.85C1.067 6.622 1.071 6.196 1.078 5.469L1.093 3.749C1.101 2.845 1.105 2.403 1.441 2.241C1.777 2.079 2.126 2.351 2.838 2.908Z", part = "arrow"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 3.757f, oy = 3.757f),
+                "0" to DuotoneMove(w = listOf(0.3f, 1f, 1f)),
+                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 3.832f, oy = 3.684f),
             ),
         ),
     ).also { _rotateCcw = it }

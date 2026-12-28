@@ -26,38 +26,38 @@ val EarOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6.659 6.648A6.5 6.5 0 0 1 19 9.5C19 12.793 16.615 13.7 14.986 14.936M16.19 14.104C14.835 15.022 13.5 15.776 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5L10 10", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-23.254 -23.254L47.254 47.254L75.539 18.97L5.03 -51.539Z"))),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "outer", d = "M6.113 6.082A7.25 7.25 0 0 1 20 9C20 12.934 17.191 13.943 15.417 15.388M16.606 14.525C15.248 15.463 14 16.289 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9A3 3 0 0 0 10 9L10 10", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-24.254 -24.254L48.254 48.254L76.539 19.97L4.03 -52.539Z"))),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
-                        LineLayer(key = "slash", d = "M5.03 5.03L18.97 18.97", part = "slash", cut = LineCut(d = "M5.03 3.97L20.03 18.97", w = 3f)),
+                        LineLayer(key = "outer", d = "M5.5 9A7.25 7.25 0 1 1 20 9C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9A3 3 0 0 0 10 9V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
+                        LineLayer(key = "slash", d = "M4.03 4.03L19.97 19.97", part = "slash", cut = LineCut(d = "M4.03 2.97L21.03 19.97", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6.659 6.648A6.5 6.5 0 0 1 19 9.5C19 12.793 16.615 13.7 14.986 14.936M16.391 13.966C14.971 14.95 13.5 15.69 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5L10 9.95", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-23.077 -23.077L47.077 47.077L75.362 18.793L5.207 -51.362Z"))),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "outer", d = "M6.196 6.15A7.25 7.25 0 0 1 20 9.25C20 13.007 17.201 13.964 15.426 15.389M16.839 14.391C15.395 15.372 14 16.192 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.25A3 3 0 0 0 10 9.25L10 9.95", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-24.077 -24.077L48.077 48.077L76.362 19.793L4.207 -52.362Z"))),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
-                        LineLayer(key = "slash", d = "M5.207 5.207L18.793 18.793", part = "slash", cut = LineCut(d = "M5.119 3.881L20.119 18.881", w = 3.75f)),
+                        LineLayer(key = "outer", d = "M5.5 9.25A7.25 7.25 0 1 1 20 9.25C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.25A3 3 0 0 0 10 9.25V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
+                        LineLayer(key = "slash", d = "M4.207 4.207L19.793 19.793", part = "slash", cut = LineCut(d = "M4.119 2.881L21.119 19.881", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6.659 6.648A6.5 6.5 0 0 1 19 9.5C19 12.793 16.615 13.7 14.986 14.936M16.591 13.825C15.113 14.882 13.5 15.605 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5L10 10", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-22.9 -22.9L46.9 46.9L75.185 18.616L5.384 -51.185Z"))),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "outer", d = "M6.285 6.22A7.25 7.25 0 0 1 20 9.5C20 13.08 17.211 13.986 15.436 15.389M17.082 14.258C15.555 15.283 14 16.091 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.5A3 3 0 0 0 10 9.5L10 10", part = "#1", lit = true, clip = listOf(LineClip(key = "slash", kind = LineClipKind.SIDE, d = "M-23.9 -23.9L47.9 47.9L76.185 19.616L4.384 -52.185Z"))),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 9.5A6.5 6.5 0 1 1 19 9.5C19 14.5 13.5 14 13.5 17.5A3.5 3.5 0 0 1 6.5 17.5", part = "#0"),
-                        LineLayer(key = "fold", d = "M15 9.5A2.5 2.5 0 0 0 10 9.5V11A1.5 1.5 0 0 1 10 14", part = "#1"),
-                        LineLayer(key = "slash", d = "M5.384 5.384L18.616 18.616", part = "slash", cut = LineCut(d = "M5.207 3.793L20.207 18.793", w = 4.5f)),
+                        LineLayer(key = "outer", d = "M5.5 9.5A7.25 7.25 0 1 1 20 9.5C20 14.75 14 14.25 14 18A3.75 3.75 0 0 1 6.5 18", part = "#0"),
+                        LineLayer(key = "fold", d = "M16 9.5A3 3 0 0 0 10 9.5V11.25A1.75 1.75 0 0 1 10 14.75", part = "#1"),
+                        LineLayer(key = "slash", d = "M4.384 4.384L19.616 19.616", part = "slash", cut = LineCut(d = "M4.207 2.793L21.207 19.793", w = 4.5f)),
                     ),
                 ),
             ),

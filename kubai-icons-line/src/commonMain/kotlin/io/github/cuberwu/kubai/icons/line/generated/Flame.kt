@@ -24,38 +24,38 @@ val Flame: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M5.75 15A6.25 6.25 0 0 0 18.25 15A14.838 14.838 0 0 0 12 2.9A14.838 14.838 0 0 0 5.75 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M9.55 15.8A2.45 2.45 0 0 0 14.45 15.8A8.329 8.329 0 0 0 12 9.9A8.329 8.329 0 0 0 9.55 15.8Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
+                        LineLayer(key = "outer", d = "M5.25 15.5A6.75 6.75 0 0 0 18.75 15.5A17.076 17.076 0 0 0 12 1.9A17.076 17.076 0 0 0 5.25 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M9.55 16.3A2.45 2.45 0 0 0 14.45 16.3A6.125 6.125 0 0 0 12 11.4A6.125 6.125 0 0 0 9.55 16.3Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M5.75 15A6.25 6.25 0 0 0 18.25 15A14.838 14.838 0 0 0 12 2.9A14.838 14.838 0 0 0 5.75 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "inner", d = "M9.55 15.8A2.45 2.45 0 0 0 14.45 15.8A8.329 8.329 0 0 0 12 9.9A8.329 8.329 0 0 0 9.55 15.8Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "outer", d = "M5.25 15.5A6.75 6.75 0 0 0 18.75 15.5A17.076 17.076 0 0 0 12 1.9A17.076 17.076 0 0 0 5.25 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "inner", d = "M9.55 16.3A2.45 2.45 0 0 0 14.45 16.3A6.125 6.125 0 0 0 12 11.4A6.125 6.125 0 0 0 9.55 16.3Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6 15A6 6 0 0 0 18 15A14.603 14.603 0 0 0 12 3.2A14.603 14.603 0 0 0 6 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M10 15.5A2 2 0 0 0 14 15.5A8.023 8.023 0 0 0 12 10.2A8.023 8.023 0 0 0 10 15.5Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
+                        LineLayer(key = "outer", d = "M5.5 15.5A6.5 6.5 0 0 0 18.5 15.5A16.857 16.857 0 0 0 12 2.2A16.857 16.857 0 0 0 5.5 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M10 16A2 2 0 0 0 14 16A5.623 5.623 0 0 0 12 11.7A5.623 5.623 0 0 0 10 16Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6 15A6 6 0 0 0 18 15A14.603 14.603 0 0 0 12 3.2A14.603 14.603 0 0 0 6 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "inner", d = "M10 15.5A2 2 0 0 0 14 15.5A8.023 8.023 0 0 0 12 10.2A8.023 8.023 0 0 0 10 15.5Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "outer", d = "M5.5 15.5A6.5 6.5 0 0 0 18.5 15.5A16.857 16.857 0 0 0 12 2.2A16.857 16.857 0 0 0 5.5 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "inner", d = "M10 16A2 2 0 0 0 14 16A5.623 5.623 0 0 0 12 11.7A5.623 5.623 0 0 0 10 16Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "outer", d = "M6.25 15A5.75 5.75 0 0 0 17.75 15A14.375 14.375 0 0 0 12 3.5A14.375 14.375 0 0 0 6.25 15Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "inner", d = "M10.45 15.2A1.55 1.55 0 0 0 13.55 15.2A7.901 7.901 0 0 0 12 10.5A7.901 7.901 0 0 0 10.45 15.2Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
+                        LineLayer(key = "outer", d = "M5.75 15.5A6.25 6.25 0 0 0 18.25 15.5A16.645 16.645 0 0 0 12 2.5A16.645 16.645 0 0 0 5.75 15.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "inner", d = "M10.45 15.7A1.55 1.55 0 0 0 13.55 15.7A5.191 5.191 0 0 0 12 12A5.191 5.191 0 0 0 10.45 15.7Z", k = LineLayerKind.SHELL, part = "#1", on = "outer", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "outer", d = "M6.25 15A5.75 5.75 0 0 0 17.75 15A14.375 14.375 0 0 0 12 3.5A14.375 14.375 0 0 0 6.25 15Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "inner", d = "M10.45 15.2A1.55 1.55 0 0 0 13.55 15.2A7.901 7.901 0 0 0 12 10.5A7.901 7.901 0 0 0 10.45 15.2Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
+                        LineLayer(key = "outer", d = "M5.75 15.5A6.25 6.25 0 0 0 18.25 15.5A16.645 16.645 0 0 0 12 2.5A16.645 16.645 0 0 0 5.75 15.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "inner", d = "M10.45 15.7A1.55 1.55 0 0 0 13.55 15.7A5.191 5.191 0 0 0 12 12A5.191 5.191 0 0 0 10.45 15.7Z", k = LineLayerKind.SHELL, part = "#1", on = "outer"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("outer"), listOf("inner")), ox = 12f, oy = 22f, ms = 520f, sx = listOf(0.95f, 1.03f), sy = listOf(1.07f, 0.96f, 1.04f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("inner")), ox = 12f, oy = 18.5f, ms = 520f, sy = listOf(1.2f, 0.9f, 1.1f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("outer"), listOf("inner")), ox = 12f, oy = 23f, ms = 520f, sx = listOf(0.95f, 1.03f), sy = listOf(1.04f, 0.96f, 1.02f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("inner")), ox = 12f, oy = 19f, ms = 520f, sy = listOf(1.2f, 0.9f, 1.1f)),
             ),
         ),
     ).also { _flame = it }

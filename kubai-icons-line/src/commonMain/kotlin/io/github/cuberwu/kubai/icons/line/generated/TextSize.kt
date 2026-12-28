@@ -23,37 +23,37 @@ val TextSize: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0", lit = true),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0", lit = true),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0"),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0"),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0", lit = true),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0", lit = true),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0"),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0"),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0", lit = true),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0", lit = true),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "small", d = "M4 11L10 11M7 11L7 20", part = "#0"),
-                        LineLayer(key = "big", d = "M10 4L20 4M15 4L15 20", part = "#1"),
+                        LineLayer(key = "small", d = "M3 11L9 11M6 11L6 21", part = "#0"),
+                        LineLayer(key = "big", d = "M11 6V3H21V6M16 3L16 21M13.5 21L18.5 21", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("small")), ox = 7f, oy = 20f, ms = 300f, s = listOf(1.35f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("small")), ox = 2f, oy = 22f, ms = 300f, s = listOf(1.3f)),
             ),
         ),
     ).also { _textSize = it }

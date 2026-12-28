@@ -5,8 +5,6 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 import io.github.cuberwu.kubai.icons.KubaiViewBox
 import io.github.cuberwu.kubai.icons.LineBody
-import io.github.cuberwu.kubai.icons.LineClip
-import io.github.cuberwu.kubai.icons.LineClipKind
 import io.github.cuberwu.kubai.icons.LineFx
 import io.github.cuberwu.kubai.icons.LineFxType
 import io.github.cuberwu.kubai.icons.LineLayer
@@ -26,56 +24,56 @@ val Landmark: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "roof", d = "M9.342 9C7.281 9 6.469 9 6.267 8.378C6.065 7.756 6.723 7.279 8.39 6.069L10.309 4.677C11.007 4.17 11.481 3.827 12 3.827C12.519 3.827 12.993 4.17 13.691 4.677L15.61 6.069C17.277 7.279 17.935 7.756 17.733 8.378C17.531 9 16.719 9 14.658 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "c0", d = "M6 20.25L6 9", part = "#1", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36.25 20.25L60.25 20.25L60.25 -19.75L-36.25 -19.75Z"))),
-                        LineLayer(key = "c1", d = "M10 20.25L10 9", part = "#2", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36.25 20.25L60.25 20.25L60.25 -19.75L-36.25 -19.75Z"))),
-                        LineLayer(key = "c2", d = "M14 20.25L14 9", part = "#3", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36.25 20.25L60.25 20.25L60.25 -19.75L-36.25 -19.75Z"))),
-                        LineLayer(key = "c3", d = "M18 20.25L18 9", part = "#4", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36.25 20.25L60.25 20.25L60.25 -19.75L-36.25 -19.75Z"))),
-                        LineLayer(key = "base", d = "M3.75 20.25L20.25 20.25", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.38 8C3.469 8 2.846 8 2.738 7.536C2.63 7.073 3.188 6.797 4.902 5.951L10.726 3.079C11.252 2.819 11.627 2.634 12 2.634C12.373 2.634 12.748 2.819 13.274 3.079L19.098 5.951C20.812 6.797 21.37 7.073 21.262 7.536C21.154 8 20.531 8 18.62 8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "c0", d = "M6 18.25L6 11", part = "#1", lit = true),
+                        LineLayer(key = "c1", d = "M10 18.25L10 11", part = "#2", lit = true),
+                        LineLayer(key = "c2", d = "M14 18.25L14 11", part = "#3", lit = true),
+                        LineLayer(key = "c3", d = "M18 18.25L18 11", part = "#4", lit = true),
+                        LineLayer(key = "base", d = "M2.75 21.25L21.25 21.25", part = "#5"),
                     ),
                     f = listOf(
-                        LineLayer(key = "roof", d = "M9.342 9C7.281 9 6.469 9 6.267 8.378C6.065 7.756 6.723 7.279 8.39 6.069L10.309 4.677C11.007 4.17 11.481 3.827 12 3.827C12.519 3.827 12.993 4.17 13.691 4.677L15.61 6.069C17.277 7.279 17.935 7.756 17.733 8.378C17.531 9 16.719 9 14.658 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "c0", d = "M6 20.25L6 9", part = "#1"),
-                        LineLayer(key = "c1", d = "M10 20.25L10 9", part = "#2"),
-                        LineLayer(key = "c2", d = "M14 20.25L14 9", part = "#3"),
-                        LineLayer(key = "c3", d = "M18 20.25L18 9", part = "#4"),
-                        LineLayer(key = "base", d = "M3.75 20.25L20.25 20.25", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.38 8C3.469 8 2.846 8 2.738 7.536C2.63 7.073 3.188 6.797 4.902 5.951L10.726 3.079C11.252 2.819 11.627 2.634 12 2.634C12.373 2.634 12.748 2.819 13.274 3.079L19.098 5.951C20.812 6.797 21.37 7.073 21.262 7.536C21.154 8 20.531 8 18.62 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "c0", d = "M6 18.25L6 11", part = "#1"),
+                        LineLayer(key = "c1", d = "M10 18.25L10 11", part = "#2"),
+                        LineLayer(key = "c2", d = "M14 18.25L14 11", part = "#3"),
+                        LineLayer(key = "c3", d = "M18 18.25L18 11", part = "#4"),
+                        LineLayer(key = "base", d = "M2.75 21.25L21.25 21.25", part = "#5"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "roof", d = "M9.568 9C7.517 9 6.707 9 6.504 8.379C6.302 7.758 6.957 7.28 8.613 6.071L10.302 4.839C11.003 4.327 11.478 3.981 12 3.981C12.522 3.981 12.997 4.327 13.698 4.839L15.387 6.071C17.043 7.28 17.698 7.758 17.496 8.379C17.293 9 16.483 9 14.432 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "c0", d = "M6 20L6 9", part = "#1", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36 20L60 20L60 -20L-36 -20Z"))),
-                        LineLayer(key = "c1", d = "M10 20L10 9", part = "#2", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36 20L60 20L60 -20L-36 -20Z"))),
-                        LineLayer(key = "c2", d = "M14 20L14 9", part = "#3", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36 20L60 20L60 -20L-36 -20Z"))),
-                        LineLayer(key = "c3", d = "M18 20L18 9", part = "#4", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-36 20L60 20L60 -20L-36 -20Z"))),
-                        LineLayer(key = "base", d = "M4 20L20 20", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.651 8C3.731 8 3.107 8 2.999 7.536C2.892 7.071 3.452 6.796 5.175 5.951L10.731 3.223C11.255 2.966 11.628 2.782 12 2.782C12.372 2.782 12.745 2.966 13.269 3.223L18.825 5.951C20.548 6.796 21.108 7.071 21.001 7.536C20.893 8 20.269 8 18.349 8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "c0", d = "M6 17.5L6 11.5", part = "#1", lit = true),
+                        LineLayer(key = "c1", d = "M10 17.5L10 11.5", part = "#2", lit = true),
+                        LineLayer(key = "c2", d = "M14 17.5L14 11.5", part = "#3", lit = true),
+                        LineLayer(key = "c3", d = "M18 17.5L18 11.5", part = "#4", lit = true),
+                        LineLayer(key = "base", d = "M3 21L21 21", part = "#5"),
                     ),
                     f = listOf(
-                        LineLayer(key = "roof", d = "M9.568 9C7.517 9 6.707 9 6.504 8.379C6.302 7.758 6.957 7.28 8.613 6.071L10.302 4.839C11.003 4.327 11.478 3.981 12 3.981C12.522 3.981 12.997 4.327 13.698 4.839L15.387 6.071C17.043 7.28 17.698 7.758 17.496 8.379C17.293 9 16.483 9 14.432 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "c0", d = "M6 20L6 9", part = "#1"),
-                        LineLayer(key = "c1", d = "M10 20L10 9", part = "#2"),
-                        LineLayer(key = "c2", d = "M14 20L14 9", part = "#3"),
-                        LineLayer(key = "c3", d = "M18 20L18 9", part = "#4"),
-                        LineLayer(key = "base", d = "M4 20L20 20", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.651 8C3.731 8 3.107 8 2.999 7.536C2.892 7.071 3.452 6.796 5.175 5.951L10.731 3.223C11.255 2.966 11.628 2.782 12 2.782C12.372 2.782 12.745 2.966 13.269 3.223L18.825 5.951C20.548 6.796 21.108 7.071 21.001 7.536C20.893 8 20.269 8 18.349 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "c0", d = "M6 17.5L6 11.5", part = "#1"),
+                        LineLayer(key = "c1", d = "M10 17.5L10 11.5", part = "#2"),
+                        LineLayer(key = "c2", d = "M14 17.5L14 11.5", part = "#3"),
+                        LineLayer(key = "c3", d = "M18 17.5L18 11.5", part = "#4"),
+                        LineLayer(key = "base", d = "M3 21L21 21", part = "#5"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "roof", d = "M9.793 9C7.753 9 6.944 9 6.741 8.38C6.538 7.761 7.19 7.282 8.835 6.074L10.295 5.002C10.999 4.485 11.476 4.135 12 4.135C12.524 4.135 13.001 4.485 13.705 5.002L15.165 6.074C16.81 7.282 17.462 7.761 17.259 8.38C17.056 9 16.247 9 14.207 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "c0", d = "M6 19.75L6 9", part = "#1", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-35.75 19.75L59.75 19.75L59.75 -20.25L-35.75 -20.25Z"))),
-                        LineLayer(key = "c1", d = "M10 19.75L10 9", part = "#2", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-35.75 19.75L59.75 19.75L59.75 -20.25L-35.75 -20.25Z"))),
-                        LineLayer(key = "c2", d = "M14 19.75L14 9", part = "#3", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-35.75 19.75L59.75 19.75L59.75 -20.25L-35.75 -20.25Z"))),
-                        LineLayer(key = "c3", d = "M18 19.75L18 9", part = "#4", lit = true, clip = listOf(LineClip(key = "roof", kind = LineClipKind.OUT), LineClip(key = "base", kind = LineClipKind.SIDE, d = "M-35.75 19.75L59.75 19.75L59.75 -20.25L-35.75 -20.25Z"))),
-                        LineLayer(key = "base", d = "M4.25 19.75L19.75 19.75", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.922 8C3.994 8 3.369 8 3.261 7.535C3.154 7.07 3.715 6.796 5.449 5.95L10.736 3.367C11.258 3.112 11.63 2.931 12 2.931C12.37 2.931 12.742 3.112 13.264 3.367L18.551 5.95C20.285 6.796 20.846 7.07 20.739 7.535C20.631 8 20.006 8 18.078 8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "c0", d = "M6 17L6 11.75", part = "#1", lit = true),
+                        LineLayer(key = "c1", d = "M10 17L10 11.75", part = "#2", lit = true),
+                        LineLayer(key = "c2", d = "M14 17L14 11.75", part = "#3", lit = true),
+                        LineLayer(key = "c3", d = "M18 17L18 11.75", part = "#4", lit = true),
+                        LineLayer(key = "base", d = "M3.25 20.75L20.75 20.75", part = "#5"),
                     ),
                     f = listOf(
-                        LineLayer(key = "roof", d = "M9.793 9C7.753 9 6.944 9 6.741 8.38C6.538 7.761 7.19 7.282 8.835 6.074L10.295 5.002C10.999 4.485 11.476 4.135 12 4.135C12.524 4.135 13.001 4.485 13.705 5.002L15.165 6.074C16.81 7.282 17.462 7.761 17.259 8.38C17.056 9 16.247 9 14.207 9Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "c0", d = "M6 19.75L6 9", part = "#1"),
-                        LineLayer(key = "c1", d = "M10 19.75L10 9", part = "#2"),
-                        LineLayer(key = "c2", d = "M14 19.75L14 9", part = "#3"),
-                        LineLayer(key = "c3", d = "M18 19.75L18 9", part = "#4"),
-                        LineLayer(key = "base", d = "M4.25 19.75L19.75 19.75", part = "#5"),
+                        LineLayer(key = "roof", d = "M5.922 8C3.994 8 3.369 8 3.261 7.535C3.154 7.07 3.715 6.796 5.449 5.95L10.736 3.367C11.258 3.112 11.63 2.931 12 2.931C12.37 2.931 12.742 3.112 13.264 3.367L18.551 5.95C20.285 6.796 20.846 7.07 20.739 7.535C20.631 8 20.006 8 18.078 8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "c0", d = "M6 17L6 11.75", part = "#1"),
+                        LineLayer(key = "c1", d = "M10 17L10 11.75", part = "#2"),
+                        LineLayer(key = "c2", d = "M14 17L14 11.75", part = "#3"),
+                        LineLayer(key = "c3", d = "M18 17L18 11.75", part = "#4"),
+                        LineLayer(key = "base", d = "M3.25 20.75L20.75 20.75", part = "#5"),
                     ),
                 ),
             ),
