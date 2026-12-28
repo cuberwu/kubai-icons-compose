@@ -26,43 +26,43 @@ val Leaf: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "blade", d = "M6.75 15C6.75 10.356 6.75 7.411 8.581 5.581C10.411 3.75 13.356 3.75 18 3.75L19.8 3.75C19.986 3.75 20.104 3.75 20.177 3.823C20.25 3.896 20.25 4.014 20.25 4.2L20.25 6C20.25 10.644 20.25 13.589 18.419 15.419C16.589 17.25 13.644 17.25 9 17.25L7.2 17.25C7.014 17.25 6.896 17.25 6.823 17.177C6.75 17.104 6.75 16.986 6.75 16.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M3.525 20.475L6.823 17.177", part = "#1"),
-                        LineLayer(key = "vein", d = "M6.823 17.177L14.5 9.5", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
+                        LineLayer(key = "blade", d = "M6.75 14.9C6.75 9.885 6.75 6.704 8.727 4.727C10.704 2.75 13.885 2.75 18.9 2.75L20.8 2.75C20.986 2.75 21.104 2.75 21.177 2.823C21.25 2.896 21.25 3.014 21.25 3.2L21.25 5.1C21.25 10.115 21.25 13.296 19.273 15.273C17.296 17.25 14.115 17.25 9.1 17.25L7.2 17.25C7.014 17.25 6.896 17.25 6.823 17.177C6.75 17.104 6.75 16.986 6.75 16.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M2.525 21.475L6.823 17.177", part = "#1"),
+                        LineLayer(key = "vein", d = "M6.823 17.177L15 9", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "blade", d = "M6.75 15C6.75 10.356 6.75 7.411 8.581 5.581C10.411 3.75 13.356 3.75 18 3.75L19.8 3.75C19.986 3.75 20.104 3.75 20.177 3.823C20.25 3.896 20.25 4.014 20.25 4.2L20.25 6C20.25 10.644 20.25 13.589 18.419 15.419C16.589 17.25 13.644 17.25 9 17.25L7.2 17.25C7.014 17.25 6.896 17.25 6.823 17.177C6.75 17.104 6.75 16.986 6.75 16.8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M3.525 20.475L6.823 17.177", part = "#1"),
-                        LineLayer(key = "vein", d = "M8.273 15.727L14.5 9.5", part = "#2", on = "blade"),
+                        LineLayer(key = "blade", d = "M6.75 14.9C6.75 9.885 6.75 6.704 8.727 4.727C10.704 2.75 13.885 2.75 18.9 2.75L20.8 2.75C20.986 2.75 21.104 2.75 21.177 2.823C21.25 2.896 21.25 3.014 21.25 3.2L21.25 5.1C21.25 10.115 21.25 13.296 19.273 15.273C17.296 17.25 14.115 17.25 9.1 17.25L7.2 17.25C7.014 17.25 6.896 17.25 6.823 17.177C6.75 17.104 6.75 16.986 6.75 16.8Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M2.525 21.475L6.823 17.177", part = "#1"),
+                        LineLayer(key = "vein", d = "M8.273 15.727L15 9", part = "#2", on = "blade"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "blade", d = "M7 14.8C7 10.342 7 7.515 8.757 5.757C10.515 4 13.342 4 17.8 4L20 4L20 6.2C20 10.658 20 13.485 18.243 15.243C16.485 17 13.658 17 9.2 17L7 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M3.7 20.3L7 17", part = "#1"),
-                        LineLayer(key = "vein", d = "M7 17L14.5 9.5", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
+                        LineLayer(key = "blade", d = "M7 14.7C7 9.87 7 6.808 8.904 4.904C10.808 3 13.87 3 18.7 3L21 3L21 5.3C21 10.13 21 13.192 19.096 15.096C17.192 17 14.13 17 9.3 17L7 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M2.7 21.3L7 17", part = "#1"),
+                        LineLayer(key = "vein", d = "M7 17L15 9", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "blade", d = "M7 14.8C7 10.342 7 7.515 8.757 5.757C10.515 4 13.342 4 17.8 4L20 4L20 6.2C20 10.658 20 13.485 18.243 15.243C16.485 17 13.658 17 9.2 17L7 17Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M3.7 20.3L7 17", part = "#1"),
-                        LineLayer(key = "vein", d = "M9.015 14.985L14.5 9.5", part = "#2", on = "blade"),
+                        LineLayer(key = "blade", d = "M7 14.7C7 9.87 7 6.808 8.904 4.904C10.808 3 13.87 3 18.7 3L21 3L21 5.3C21 10.13 21 13.192 19.096 15.096C17.192 17 14.13 17 9.3 17L7 17Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M2.7 21.3L7 17", part = "#1"),
+                        LineLayer(key = "vein", d = "M9.015 14.985L15 9", part = "#2", on = "blade"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "blade", d = "M7.25 14.6C7.25 10.328 7.25 7.618 8.934 5.934C10.618 4.25 13.328 4.25 17.6 4.25L19.75 4.25L19.75 6.4C19.75 10.672 19.75 13.382 18.066 15.066C16.382 16.75 13.672 16.75 9.4 16.75L7.25 16.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "stem", d = "M3.875 20.125L7.25 16.75", part = "#1"),
-                        LineLayer(key = "vein", d = "M7.25 16.75L14.5 9.5", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
+                        LineLayer(key = "blade", d = "M7.25 14.5C7.25 9.856 7.25 6.911 9.081 5.081C10.911 3.25 13.856 3.25 18.5 3.25L20.75 3.25L20.75 5.5C20.75 10.144 20.75 13.089 18.919 14.919C17.089 16.75 14.144 16.75 9.5 16.75L7.25 16.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "stem", d = "M2.875 21.125L7.25 16.75", part = "#1"),
+                        LineLayer(key = "vein", d = "M7.25 16.75L15 9", part = "#2", on = "blade", lit = true, clip = listOf(LineClip(key = "blade", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "blade", d = "M7.25 14.6C7.25 10.328 7.25 7.618 8.934 5.934C10.618 4.25 13.328 4.25 17.6 4.25L19.75 4.25L19.75 6.4C19.75 10.672 19.75 13.382 18.066 15.066C16.382 16.75 13.672 16.75 9.4 16.75L7.25 16.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "stem", d = "M3.875 20.125L7.25 16.75", part = "#1"),
-                        LineLayer(key = "vein", d = "M9.76 14.24L14.5 9.5", part = "#2", on = "blade"),
+                        LineLayer(key = "blade", d = "M7.25 14.5C7.25 9.856 7.25 6.911 9.081 5.081C10.911 3.25 13.856 3.25 18.5 3.25L20.75 3.25L20.75 5.5C20.75 10.144 20.75 13.089 18.919 14.919C17.089 16.75 14.144 16.75 9.5 16.75L7.25 16.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "stem", d = "M2.875 21.125L7.25 16.75", part = "#1"),
+                        LineLayer(key = "vein", d = "M9.76 14.24L15 9", part = "#2", on = "blade"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 4f, oy = 20f, deg = 7f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 3.5f, oy = 20.5f, deg = 7f, hz = 2.4f),
             ),
         ),
     ).also { _leaf = it }

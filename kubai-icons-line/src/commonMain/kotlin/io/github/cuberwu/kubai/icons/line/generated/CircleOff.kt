@@ -25,31 +25,31 @@ val CircleOff: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                         LineLayer(key = "slash", d = "M4.13 4.13L19.87 19.87", part = "slash", cut = LineCut(d = "M4.13 3.07L20.93 19.87", w = 3f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "slash", d = "M4.13 4.13L19.87 19.87", part = "slash", cut = LineCut(d = "M4.13 3.07L20.93 19.87", w = 3f)),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                         LineLayer(key = "slash", d = "M4.307 4.307L19.693 19.693", part = "slash", cut = LineCut(d = "M4.219 2.981L21.019 19.781", w = 3.75f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "slash", d = "M4.307 4.307L19.693 19.693", part = "slash", cut = LineCut(d = "M4.219 2.981L21.019 19.781", w = 3.75f)),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shape", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "shape", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                         LineLayer(key = "slash", d = "M4.484 4.484L19.516 19.516", part = "slash", cut = LineCut(d = "M4.307 2.893L21.107 19.693", w = 4.5f)),
                     ),
                     f = listOf(
-                        LineLayer(key = "shape", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "shape", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "slash", d = "M4.484 4.484L19.516 19.516", part = "slash", cut = LineCut(d = "M4.307 2.893L21.107 19.693", w = 4.5f)),
                     ),
                 ),

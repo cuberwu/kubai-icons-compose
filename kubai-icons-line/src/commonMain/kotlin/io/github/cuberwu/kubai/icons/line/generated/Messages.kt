@@ -26,32 +26,32 @@ val Messages: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M2.75 8.5A5.75 5.75 0 1 1 8.5 14.25H2.75Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "front", d = "M21.25 15.5A5.75 5.75 0 1 0 15.5 21.25H21.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M1.75 8A6.25 6.25 0 1 1 8 14.25H1.75Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "front", d = "M22.25 16A6.25 6.25 0 1 0 16 22.25H22.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M2.75 8.5A5.75 5.75 0 1 1 8.5 14.25H2.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M21.25 15.5A5.75 5.75 0 1 0 15.5 21.25H21.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M1.75 8A6.25 6.25 0 1 1 8 14.25H1.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M22.25 16A6.25 6.25 0 1 0 16 22.25H22.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M3 8.5A5.5 5.5 0 1 1 8.5 14H3Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "front", d = "M21 15.5A5.5 5.5 0 1 0 15.5 21H21Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M2 8A6 6 0 1 1 8 14H2Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "front", kind = LineClipKind.OUT))),
+                        LineLayer(key = "front", d = "M22 16A6 6 0 1 0 16 22H22Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M3 8.5A5.5 5.5 0 1 1 8.5 14H3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M21 15.5A5.5 5.5 0 1 0 15.5 21H21Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M2 8A6 6 0 1 1 8 14H2Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M22 16A6 6 0 1 0 16 22H22Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "back", d = "M3.25 8.5A5.25 5.25 0 1 1 8.5 13.75H3.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "front", kind = LineClipKind.OUT))),
-                        LineLayer(key = "front", d = "M20.75 15.5A5.25 5.25 0 1 0 15.5 20.75H20.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "back", d = "M2.25 8A5.75 5.75 0 1 1 8 13.75H2.25Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "front", kind = LineClipKind.OUT))),
+                        LineLayer(key = "front", d = "M21.75 16A5.75 5.75 0 1 0 16 21.75H21.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "back", d = "M3.25 8.5A5.25 5.25 0 1 1 8.5 13.75H3.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "front", d = "M20.75 15.5A5.25 5.25 0 1 0 15.5 20.75H20.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "back", d = "M2.25 8A5.75 5.75 0 1 1 8 13.75H2.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "front", d = "M21.75 16A5.75 5.75 0 1 0 16 21.75H21.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
                     ),
                 ),
             ),

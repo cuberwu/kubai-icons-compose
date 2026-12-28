@@ -25,43 +25,43 @@ val GlobeStand: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 21.25M6.75 21.25L15.25 21.25", part = "#0", lit = true),
-                        LineLayer(key = "globe", d = "M5.25 9A5.75 5.75 0 1 1 16.75 9A5.75 5.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "meridian", d = "M11 3.25A5.75 5.75 0 0 0 11 14.75", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 22.25M6.25 22.25L15.75 22.25", part = "#0", lit = true),
+                        LineLayer(key = "globe", d = "M4.5 8.25A6.5 6.5 0 1 1 17.5 8.25A6.5 6.5 0 1 1 4.5 8.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "meridian", d = "M11 1.75A6.5 6.5 0 0 0 11 14.75", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 21.25M6.75 21.25L15.25 21.25", part = "#0"),
-                        LineLayer(key = "globe", d = "M5.25 9A5.75 5.75 0 1 1 16.75 9A5.75 5.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "meridian", d = "M11 3.25A5.75 5.75 0 0 0 11 14.75", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 22.25M6.25 22.25L15.75 22.25", part = "#0"),
+                        LineLayer(key = "globe", d = "M4.5 8.25A6.5 6.5 0 1 1 17.5 8.25A6.5 6.5 0 1 1 4.5 8.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "meridian", d = "M11 1.75A6.5 6.5 0 0 0 11 14.75", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 21M7 21L15 21", part = "#0", lit = true),
-                        LineLayer(key = "globe", d = "M5.5 9A5.5 5.5 0 1 1 16.5 9A5.5 5.5 0 1 1 5.5 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "meridian", d = "M11 3.5A5.5 5.5 0 0 0 11 14.5", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 22M6.5 22L15.5 22", part = "#0", lit = true),
+                        LineLayer(key = "globe", d = "M4.75 8.25A6.25 6.25 0 1 1 17.25 8.25A6.25 6.25 0 1 1 4.75 8.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "meridian", d = "M11 2A6.25 6.25 0 0 0 11 14.5", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 21M7 21L15 21", part = "#0"),
-                        LineLayer(key = "globe", d = "M5.5 9A5.5 5.5 0 1 1 16.5 9A5.5 5.5 0 1 1 5.5 9Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "meridian", d = "M11 3.5A5.5 5.5 0 0 0 11 14.5", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 22M6.5 22L15.5 22", part = "#0"),
+                        LineLayer(key = "globe", d = "M4.75 8.25A6.25 6.25 0 1 1 17.25 8.25A6.25 6.25 0 1 1 4.75 8.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "meridian", d = "M11 2A6.25 6.25 0 0 0 11 14.5", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 20.75M7.25 20.75L14.75 20.75", part = "#0", lit = true),
-                        LineLayer(key = "globe", d = "M5.75 9A5.25 5.25 0 1 1 16.25 9A5.25 5.25 0 1 1 5.75 9Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "meridian", d = "M11 3.75A5.25 5.25 0 0 0 11 14.25", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 21.75M6.75 21.75L15.25 21.75", part = "#0", lit = true),
+                        LineLayer(key = "globe", d = "M5 8.25A6 6 0 1 1 17 8.25A6 6 0 1 1 5 8.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "meridian", d = "M11 2.25A6 6 0 0 0 11 14.25", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M17.364 2.636A9 9 0 0 1 4.636 15.364M11 18L11 20.75M7.25 20.75L14.75 20.75", part = "#0"),
-                        LineLayer(key = "globe", d = "M5.75 9A5.25 5.25 0 1 1 16.25 9A5.25 5.25 0 1 1 5.75 9Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "meridian", d = "M11 3.75A5.25 5.25 0 0 0 11 14.25", part = "#2", on = "globe", ghost = true, tf = "rotate(45 11 9)"),
+                        LineLayer(key = "stand", d = "M19.192 2.514A10 10 0 0 1 2.808 13.986M11 18.25L11 21.75M6.75 21.75L15.25 21.75", part = "#0"),
+                        LineLayer(key = "globe", d = "M5 8.25A6 6 0 1 1 17 8.25A6 6 0 1 1 5 8.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "meridian", d = "M11 2.25A6 6 0 0 0 11 14.25", part = "#2", on = "globe", ghost = true, tf = "rotate(55 11 8.25)"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.TURN, on = listOf(listOf("meridian")), ox = 11f, oy = 9f, ms = 1300f, step = 180f, at = listOf(-90f), edge0 = 66f, edge1 = 90f, fill = LineFxFillOverride(edge0 = 38f, edge1 = 54f)),
+                LineFx(t = LineFxType.TURN, on = listOf(listOf("meridian")), ox = 11f, oy = 8.25f, ms = 1300f, step = 180f, at = listOf(-90f), edge0 = 66f, edge1 = 90f, fill = LineFxFillOverride(edge0 = 38f, edge1 = 54f)),
             ),
         ),
     ).also { _globeStand = it }

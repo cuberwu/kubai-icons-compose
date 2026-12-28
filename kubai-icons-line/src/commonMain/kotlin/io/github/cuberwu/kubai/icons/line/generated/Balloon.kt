@@ -24,43 +24,43 @@ val Balloon: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "balloon", d = "M5.75 10A6.25 6.25 0 1 1 18.25 10A6.25 6.25 0 1 1 5.75 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string", lit = true),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 21.25", part = "string", lit = true),
+                        LineLayer(key = "balloon", d = "M4.75 9A7.25 7.25 0 1 1 19.25 9A7.25 7.25 0 1 1 4.75 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string", lit = true),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 22.25", part = "string", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "balloon", d = "M5.75 10A6.25 6.25 0 1 1 18.25 10A6.25 6.25 0 1 1 5.75 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string"),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 21.25", part = "string"),
+                        LineLayer(key = "balloon", d = "M4.75 9A7.25 7.25 0 1 1 19.25 9A7.25 7.25 0 1 1 4.75 9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string"),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 22.25", part = "string"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "balloon", d = "M6 10A6 6 0 1 1 18 10A6 6 0 1 1 6 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string", lit = true),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 21", part = "string", lit = true),
+                        LineLayer(key = "balloon", d = "M5 9A7 7 0 1 1 19 9A7 7 0 1 1 5 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string", lit = true),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 22", part = "string", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "balloon", d = "M6 10A6 6 0 1 1 18 10A6 6 0 1 1 6 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string"),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 21", part = "string"),
+                        LineLayer(key = "balloon", d = "M5 9A7 7 0 1 1 19 9A7 7 0 1 1 5 9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string"),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 22", part = "string"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "balloon", d = "M6.25 10A5.75 5.75 0 1 1 17.75 10A5.75 5.75 0 1 1 6.25 10Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string", lit = true),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 20.75", part = "string", lit = true),
+                        LineLayer(key = "balloon", d = "M5.25 9A6.75 6.75 0 1 1 18.75 9A6.75 6.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string", lit = true),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 21.75", part = "string", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "balloon", d = "M6.25 10A5.75 5.75 0 1 1 17.75 10A5.75 5.75 0 1 1 6.25 10Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "knot", d = "M11.814 18.6C11.23 18.6 10.94 18.6 10.829 18.382C10.718 18.163 10.888 17.929 11.232 17.457L11.418 17.201C11.658 16.87 11.796 16.68 12 16.68C12.204 16.68 12.342 16.87 12.582 17.201L12.768 17.457C13.112 17.929 13.282 18.163 13.171 18.382C13.06 18.6 12.77 18.6 12.186 18.6Z", k = LineLayerKind.SOLID, part = "string"),
-                        LineLayer(key = "string", d = "M12 18.6C10.6 19.6 13.4 20.6 12 20.75", part = "string"),
+                        LineLayer(key = "balloon", d = "M5.25 9A6.75 6.75 0 1 1 18.75 9A6.75 6.75 0 1 1 5.25 9Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "knot", d = "M11.692 18.8C11.118 18.8 10.83 18.8 10.718 18.584C10.606 18.367 10.773 18.133 11.105 17.664L11.412 17.229C11.655 16.887 11.793 16.692 12 16.692C12.207 16.692 12.345 16.887 12.588 17.229L12.895 17.664C13.227 18.133 13.394 18.367 13.282 18.584C13.17 18.8 12.882 18.8 12.308 18.8Z", k = LineLayerKind.SOLID, part = "string"),
+                        LineLayer(key = "string", d = "M12 18.8C10.5 19.9 13.5 21.1 12 21.75", part = "string"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 7f, hz = 1.6f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 7f, hz = 1.6f),
             ),
         ),
     ).also { _balloon = it }

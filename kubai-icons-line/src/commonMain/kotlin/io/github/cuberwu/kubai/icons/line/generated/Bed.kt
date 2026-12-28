@@ -26,43 +26,43 @@ val Bed: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3 4.75L3 19.25M21 16L21 19.25", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.05 10C18.093 10 19.389 10 20.195 10.805C21 11.611 21 12.907 21 14.95L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "pillow", d = "M6.75 8.5C6.75 8.071 6.75 7.482 7.116 7.116C7.482 6.75 8.071 6.75 8.5 6.75L10.5 6.75C10.929 6.75 11.518 6.75 11.884 7.116C12.25 7.482 12.25 8.071 12.25 8.5L12.25 8.5C12.25 8.929 12.25 9.518 11.884 9.884C11.518 10.25 10.929 10.25 10.5 10.25L8.5 10.25C8.071 10.25 7.482 10.25 7.116 9.884C6.75 9.518 6.75 8.929 6.75 8.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M1.75 3.75L1.75 20.25M22.25 17L22.25 20.25", part = "#0"),
+                        LineLayer(key = "mattress", d = "M1.75 10L16.4 10C18.815 10 20.346 10 21.298 10.952C22.25 11.904 22.25 13.435 22.25 15.85L22.25 17L1.75 17Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pillow", d = "M5.75 8C5.75 7.335 5.75 6.629 6.189 6.189C6.629 5.75 7.335 5.75 8 5.75L10 5.75C10.665 5.75 11.371 5.75 11.811 6.189C12.25 6.629 12.25 7.335 12.25 8L12.25 8C12.25 8.665 12.25 9.371 11.811 9.811C11.371 10.25 10.665 10.25 10 10.25L8 10.25C7.335 10.25 6.629 10.25 6.189 9.811C5.75 9.371 5.75 8.665 5.75 8Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3 4.75L3 19.25M21 16L21 19.25", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.05 10C18.093 10 19.389 10 20.195 10.805C21 11.611 21 12.907 21 14.95L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "pillow", d = "M6.75 8.5C6.75 8.071 6.75 7.482 7.116 7.116C7.482 6.75 8.071 6.75 8.5 6.75L10.5 6.75C10.929 6.75 11.518 6.75 11.884 7.116C12.25 7.482 12.25 8.071 12.25 8.5L12.25 8.5C12.25 8.929 12.25 9.518 11.884 9.884C11.518 10.25 10.929 10.25 10.5 10.25L8.5 10.25C8.071 10.25 7.482 10.25 7.116 9.884C6.75 9.518 6.75 8.929 6.75 8.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "frame", d = "M1.75 3.75L1.75 20.25M22.25 17L22.25 20.25", part = "#0"),
+                        LineLayer(key = "mattress", d = "M1.75 10L16.4 10C18.815 10 20.346 10 21.298 10.952C22.25 11.904 22.25 13.435 22.25 15.85L22.25 17L1.75 17Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pillow", d = "M5.75 8C5.75 7.335 5.75 6.629 6.189 6.189C6.629 5.75 7.335 5.75 8 5.75L10 5.75C10.665 5.75 11.371 5.75 11.811 6.189C12.25 6.629 12.25 7.335 12.25 8L12.25 8C12.25 8.665 12.25 9.371 11.811 9.811C11.371 10.25 10.665 10.25 10 10.25L8 10.25C7.335 10.25 6.629 10.25 6.189 9.811C5.75 9.371 5.75 8.665 5.75 8Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3 5L3 19M21 16L21 19", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.5 10C18.357 10 19.536 10 20.268 10.732C21 11.464 21 12.643 21 14.5L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "pillow", d = "M7 8.5C7 8.057 7 7.586 7.293 7.293C7.586 7 8.057 7 8.5 7L10.5 7C10.943 7 11.414 7 11.707 7.293C12 7.586 12 8.057 12 8.5L12 8.5C12 8.943 12 9.414 11.707 9.707C11.414 10 10.943 10 10.5 10L8.5 10C8.057 10 7.586 10 7.293 9.707C7 9.414 7 8.943 7 8.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M2 4L2 20M22 17L22 20", part = "#0"),
+                        LineLayer(key = "mattress", d = "M2 10L16.6 10C18.829 10 20.243 10 21.121 10.879C22 11.757 22 13.171 22 15.4L22 17L2 17Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pillow", d = "M6 8C6 7.321 6 6.732 6.366 6.366C6.732 6 7.321 6 8 6L10 6C10.679 6 11.268 6 11.634 6.366C12 6.732 12 7.321 12 8L12 8C12 8.679 12 9.268 11.634 9.634C11.268 10 10.679 10 10 10L8 10C7.321 10 6.732 10 6.366 9.634C6 9.268 6 8.679 6 8Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3 5L3 19M21 16L21 19", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.5 10C18.357 10 19.536 10 20.268 10.732C21 11.464 21 12.643 21 14.5L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "pillow", d = "M7 8.5C7 8.057 7 7.586 7.293 7.293C7.586 7 8.057 7 8.5 7L10.5 7C10.943 7 11.414 7 11.707 7.293C12 7.586 12 8.057 12 8.5L12 8.5C12 8.943 12 9.414 11.707 9.707C11.414 10 10.943 10 10.5 10L8.5 10C8.057 10 7.586 10 7.293 9.707C7 9.414 7 8.943 7 8.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "frame", d = "M2 4L2 20M22 17L22 20", part = "#0"),
+                        LineLayer(key = "mattress", d = "M2 10L16.6 10C18.829 10 20.243 10 21.121 10.879C22 11.757 22 13.171 22 15.4L22 17L2 17Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pillow", d = "M6 8C6 7.321 6 6.732 6.366 6.366C6.732 6 7.321 6 8 6L10 6C10.679 6 11.268 6 11.634 6.366C12 6.732 12 7.321 12 8L12 8C12 8.679 12 9.268 11.634 9.634C11.268 10 10.679 10 10 10L8 10C7.321 10 6.732 10 6.366 9.634C6 9.268 6 8.679 6 8Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "frame", d = "M3 5.25L3 18.75M21 16L21 18.75", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.95 10C18.622 10 19.682 10 20.341 10.659C21 11.318 21 12.378 21 14.05L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "pillow", d = "M7.25 8.5C7.25 8.043 7.25 7.689 7.47 7.47C7.689 7.25 8.043 7.25 8.5 7.25L10.5 7.25C10.957 7.25 11.311 7.25 11.53 7.47C11.75 7.689 11.75 8.043 11.75 8.5L11.75 8.5C11.75 8.957 11.75 9.311 11.53 9.53C11.311 9.75 10.957 9.75 10.5 9.75L8.5 9.75C8.043 9.75 7.689 9.75 7.47 9.53C7.25 9.311 7.25 8.957 7.25 8.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
+                        LineLayer(key = "frame", d = "M2.25 4.25L2.25 19.75M21.75 17L21.75 19.75", part = "#0"),
+                        LineLayer(key = "mattress", d = "M2.25 10L16.8 10C18.843 10 20.139 10 20.945 10.805C21.75 11.611 21.75 12.907 21.75 14.95L21.75 17L2.25 17Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pillow", d = "M6.25 8C6.25 7.307 6.25 6.836 6.543 6.543C6.836 6.25 7.307 6.25 8 6.25L10 6.25C10.693 6.25 11.164 6.25 11.457 6.543C11.75 6.836 11.75 7.307 11.75 8L11.75 8C11.75 8.693 11.75 9.164 11.457 9.457C11.164 9.75 10.693 9.75 10 9.75L8 9.75C7.307 9.75 6.836 9.75 6.543 9.457C6.25 9.164 6.25 8.693 6.25 8Z", k = LineLayerKind.SHELL, part = "#2", lit = true, clip = listOf(LineClip(key = "mattress", kind = LineClipKind.OUT))),
                     ),
                     f = listOf(
-                        LineLayer(key = "frame", d = "M3 5.25L3 18.75M21 16L21 18.75", part = "#0"),
-                        LineLayer(key = "mattress", d = "M3 10L16.95 10C18.622 10 19.682 10 20.341 10.659C21 11.318 21 12.378 21 14.05L21 16L3 16Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "pillow", d = "M7.25 8.5C7.25 8.043 7.25 7.689 7.47 7.47C7.689 7.25 8.043 7.25 8.5 7.25L10.5 7.25C10.957 7.25 11.311 7.25 11.53 7.47C11.75 7.689 11.75 8.043 11.75 8.5L11.75 8.5C11.75 8.957 11.75 9.311 11.53 9.53C11.311 9.75 10.957 9.75 10.5 9.75L8.5 9.75C8.043 9.75 7.689 9.75 7.47 9.53C7.25 9.311 7.25 8.957 7.25 8.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "frame", d = "M2.25 4.25L2.25 19.75M21.75 17L21.75 19.75", part = "#0"),
+                        LineLayer(key = "mattress", d = "M2.25 10L16.8 10C18.843 10 20.139 10 20.945 10.805C21.75 11.611 21.75 12.907 21.75 14.95L21.75 17L2.25 17Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pillow", d = "M6.25 8C6.25 7.307 6.25 6.836 6.543 6.543C6.836 6.25 7.307 6.25 8 6.25L10 6.25C10.693 6.25 11.164 6.25 11.457 6.543C11.75 6.836 11.75 7.307 11.75 8L11.75 8C11.75 8.693 11.75 9.164 11.457 9.457C11.164 9.75 10.693 9.75 10 9.75L8 9.75C7.307 9.75 6.836 9.75 6.543 9.457C6.25 9.164 6.25 8.693 6.25 8Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("pillow")), ox = 9.5f, oy = 10f, y = listOf(-1.4f, 0.3f), sy = listOf(1f, 0.85f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("pillow")), ox = 9f, oy = 11f, y = listOf(-1.4f, 0.3f), sy = listOf(1f, 0.85f)),
             ),
         ),
     ).also { _bed = it }

@@ -23,38 +23,38 @@ val Split: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 20.75L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 22.25L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 20.75L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 22.25L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 20.5L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 22L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 20.5L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 22L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stem", d = "M12 20.25L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 21.75L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stem", d = "M12 20.25L12 14", part = "#0"),
-                        LineLayer(key = "left", d = "M12 14L4 6M4 11.657L4 6L9.657 6", part = "#1"),
-                        LineLayer(key = "right", d = "M12 14L20 6M14.343 6L20 6L20 11.657", part = "#2"),
+                        LineLayer(key = "stem", d = "M12 21.75L12 14", part = "#0"),
+                        LineLayer(key = "left", d = "M12 14L3 5M3 11.364L3 5L9.364 5", part = "#1"),
+                        LineLayer(key = "right", d = "M12 14L21 5M14.636 5L21 5L21 11.364", part = "#2"),
                     ),
                 ),
             ),

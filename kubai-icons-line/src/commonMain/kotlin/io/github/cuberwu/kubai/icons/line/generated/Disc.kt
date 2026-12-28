@@ -24,34 +24,34 @@ val Disc: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "disc", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", part = "#1", on = "disc", lit = true),
-                        LineLayer(key = "shine", d = "M6.714 10.076A5.625 5.625 0 0 1 10.076 6.714", part = "#2", lit = true),
+                        LineLayer(key = "disc", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", part = "#1", on = "disc", lit = true),
+                        LineLayer(key = "shine", d = "M6.127 9.862A6.25 6.25 0 0 1 9.862 6.127", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "disc", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", part = "#1", on = "disc"),
+                        LineLayer(key = "disc", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", part = "#1", on = "disc"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "disc", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.5 12A1.5 1.5 0 1 1 13.5 12A1.5 1.5 0 1 1 10.5 12Z", part = "#1", on = "disc", lit = true),
-                        LineLayer(key = "shine", d = "M7.067 10.204A5.25 5.25 0 0 1 10.204 7.067", part = "#2", lit = true),
+                        LineLayer(key = "disc", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10.25 12A1.75 1.75 0 1 1 13.75 12A1.75 1.75 0 1 1 10.25 12Z", part = "#1", on = "disc", lit = true),
+                        LineLayer(key = "shine", d = "M6.479 9.991A5.875 5.875 0 0 1 9.991 6.479", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "disc", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "disc", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "hole", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", part = "#1", on = "disc"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "disc", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M11 12A1 1 0 1 1 13 12A1 1 0 1 1 11 12Z", part = "#1", on = "disc", lit = true),
-                        LineLayer(key = "shine", d = "M7.419 10.333A4.875 4.875 0 0 1 10.333 7.419", part = "#2", lit = true),
+                        LineLayer(key = "disc", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10.75 12A1.25 1.25 0 1 1 13.25 12A1.25 1.25 0 1 1 10.75 12Z", part = "#1", on = "disc", lit = true),
+                        LineLayer(key = "shine", d = "M6.832 10.119A5.5 5.5 0 0 1 10.119 6.832", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "disc", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "disc", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "hole", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", part = "#1", on = "disc"),
                     ),
                 ),

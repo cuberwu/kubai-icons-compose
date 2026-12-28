@@ -24,49 +24,37 @@ val Quote: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "d0", d = "M3.75 13.5A3.25 3.25 0 1 1 10.25 13.5A3.25 3.25 0 1 1 3.75 13.5Z", k = LineLayerKind.SHELL, part = "q0", tint = true),
-                        LineLayer(key = "t0", d = "M3.75 13.5A7 7 0 0 1 7.25 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M13.75 13.5A3.25 3.25 0 1 1 20.25 13.5A3.25 3.25 0 1 1 13.75 13.5Z", k = LineLayerKind.SHELL, part = "q1", tint = true),
-                        LineLayer(key = "t1", d = "M13.75 13.5A7 7 0 0 1 17.25 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M1.75 14.5C1.75 9.7 4.15 6.4 8.05 5L9.05 6.9C7.55 7.7 6.6 8.9 6.35 10.55A4 4 0 1 1 1.75 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "q1", d = "M14.25 14.5C14.25 9.7 16.65 6.4 20.55 5L21.55 6.9C20.05 7.7 19.1 8.9 18.85 10.55A4 4 0 1 1 14.25 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "d0", d = "M3.75 13.5A3.25 3.25 0 1 1 10.25 13.5A3.25 3.25 0 1 1 3.75 13.5Z", k = LineLayerKind.SHELL, part = "q0"),
-                        LineLayer(key = "t0", d = "M3.75 13.5A7 7 0 0 1 7.25 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M13.75 13.5A3.25 3.25 0 1 1 20.25 13.5A3.25 3.25 0 1 1 13.75 13.5Z", k = LineLayerKind.SHELL, part = "q1"),
-                        LineLayer(key = "t1", d = "M13.75 13.5A7 7 0 0 1 17.25 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M1.75 14.5C1.75 9.7 4.15 6.4 8.05 5L9.05 6.9C7.55 7.7 6.6 8.9 6.35 10.55A4 4 0 1 1 1.75 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "q1", d = "M14.25 14.5C14.25 9.7 16.65 6.4 20.55 5L21.55 6.9C20.05 7.7 19.1 8.9 18.85 10.55A4 4 0 1 1 14.25 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "d0", d = "M4 13.5A3 3 0 1 1 10 13.5A3 3 0 1 1 4 13.5Z", k = LineLayerKind.SHELL, part = "q0", tint = true),
-                        LineLayer(key = "t0", d = "M4 13.5A7 7 0 0 1 7.5 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M14 13.5A3 3 0 1 1 20 13.5A3 3 0 1 1 14 13.5Z", k = LineLayerKind.SHELL, part = "q1", tint = true),
-                        LineLayer(key = "t1", d = "M14 13.5A7 7 0 0 1 17.5 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M2 14.5C2 9.7 4.4 6.4 8.3 5L9.3 6.9C7.8 7.7 6.85 8.9 6.6 10.55A4 4 0 1 1 2 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "q1", d = "M14 14.5C14 9.7 16.4 6.4 20.3 5L21.3 6.9C19.8 7.7 18.85 8.9 18.6 10.55A4 4 0 1 1 14 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "d0", d = "M4 13.5A3 3 0 1 1 10 13.5A3 3 0 1 1 4 13.5Z", k = LineLayerKind.SHELL, part = "q0"),
-                        LineLayer(key = "t0", d = "M4 13.5A7 7 0 0 1 7.5 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M14 13.5A3 3 0 1 1 20 13.5A3 3 0 1 1 14 13.5Z", k = LineLayerKind.SHELL, part = "q1"),
-                        LineLayer(key = "t1", d = "M14 13.5A7 7 0 0 1 17.5 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M2 14.5C2 9.7 4.4 6.4 8.3 5L9.3 6.9C7.8 7.7 6.85 8.9 6.6 10.55A4 4 0 1 1 2 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "q1", d = "M14 14.5C14 9.7 16.4 6.4 20.3 5L21.3 6.9C19.8 7.7 18.85 8.9 18.6 10.55A4 4 0 1 1 14 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "d0", d = "M4.25 13.5A2.75 2.75 0 1 1 9.75 13.5A2.75 2.75 0 1 1 4.25 13.5Z", k = LineLayerKind.SHELL, part = "q0", tint = true),
-                        LineLayer(key = "t0", d = "M4.25 13.5A7 7 0 0 1 7.75 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M14.25 13.5A2.75 2.75 0 1 1 19.75 13.5A2.75 2.75 0 1 1 14.25 13.5Z", k = LineLayerKind.SHELL, part = "q1", tint = true),
-                        LineLayer(key = "t1", d = "M14.25 13.5A7 7 0 0 1 17.75 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M2.25 14.5C2.25 9.85 4.575 6.653 8.353 5.297L9.322 7.138C7.869 7.913 6.948 9.075 6.706 10.673A3.875 3.875 0 1 1 2.25 14.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "q1", d = "M14 14.5C14 9.85 16.325 6.653 20.103 5.297L21.072 7.138C19.619 7.913 18.698 9.075 18.456 10.673A3.875 3.875 0 1 1 14 14.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "d0", d = "M4.25 13.5A2.75 2.75 0 1 1 9.75 13.5A2.75 2.75 0 1 1 4.25 13.5Z", k = LineLayerKind.SHELL, part = "q0"),
-                        LineLayer(key = "t0", d = "M4.25 13.5A7 7 0 0 1 7.75 7.438", part = "q0"),
-                        LineLayer(key = "d1", d = "M14.25 13.5A2.75 2.75 0 1 1 19.75 13.5A2.75 2.75 0 1 1 14.25 13.5Z", k = LineLayerKind.SHELL, part = "q1"),
-                        LineLayer(key = "t1", d = "M14.25 13.5A7 7 0 0 1 17.75 7.438", part = "q1"),
+                        LineLayer(key = "q0", d = "M2.25 14.5C2.25 9.85 4.575 6.653 8.353 5.297L9.322 7.138C7.869 7.913 6.948 9.075 6.706 10.673A3.875 3.875 0 1 1 2.25 14.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "q1", d = "M14 14.5C14 9.85 16.325 6.653 20.103 5.297L21.072 7.138C19.619 7.913 18.698 9.075 18.456 10.673A3.875 3.875 0 1 1 14 14.5Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("d0", "t0"), listOf("d1", "t1")), by = true, ox = 12f, oy = 17.5f, amp = 1.1f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("q0"), listOf("q1")), by = true, ox = 12f, oy = 18.5f, amp = 1.1f),
             ),
         ),
     ).also { _quote = it }

@@ -20,16 +20,16 @@ val Sync: KubaiIconData
         body = DuotoneBody(
             key = "circle",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M2.023 7.477A6 6 0 0 1 12.243 3.757", tone = DuotoneTone.LIGHT, sw = 2f, part = "a0"),
-                DuotoneLayer(n = "1", d = "M14.911 4.777C14.943 5.343 14.971 5.853 14.655 6.169C14.339 6.485 13.829 6.457 13.263 6.425L13.263 6.425C12.129 6.363 11.354 6.32 11.123 5.714C10.891 5.109 11.44 4.56 12.243 3.757L12.243 3.757C13.046 2.954 13.595 2.405 14.2 2.637C14.806 2.868 14.849 3.643 14.911 4.777Z", part = "a0"),
-                DuotoneLayer(n = "2", d = "M13.977 8.523A6 6 0 0 1 3.757 12.243", tone = DuotoneTone.LIGHT, sw = 2f, part = "a1"),
-                DuotoneLayer(n = "3", d = "M1.089 11.223C1.057 10.657 1.029 10.147 1.345 9.831C1.661 9.515 2.171 9.543 2.737 9.575L2.737 9.575C3.871 9.637 4.646 9.68 4.877 10.286C5.109 10.891 4.56 11.44 3.757 12.243L3.757 12.243C2.954 13.046 2.405 13.595 1.8 13.363C1.194 13.132 1.151 12.357 1.089 11.223Z", part = "a1"),
+                DuotoneLayer(n = "0", d = "M2.081 7.02A6 6 0 0 1 12.168 3.684", tone = DuotoneTone.LIGHT, sw = 2f, part = "a0"),
+                DuotoneLayer(n = "1", d = "M13.162 2.908C13.874 2.351 14.223 2.079 14.559 2.241C14.895 2.403 14.899 2.845 14.907 3.749L14.922 5.469C14.929 6.196 14.933 6.622 14.641 6.85C14.349 7.077 13.937 6.971 13.234 6.788L11.568 6.357C10.693 6.13 10.265 6.019 10.189 5.654C10.113 5.289 10.462 5.017 11.174 4.46Z", part = "a0"),
+                DuotoneLayer(n = "2", d = "M13.919 8.98A6 6 0 0 1 3.832 12.316", tone = DuotoneTone.LIGHT, sw = 2f, part = "a1"),
+                DuotoneLayer(n = "3", d = "M2.838 13.092C2.126 13.649 1.777 13.921 1.441 13.759C1.105 13.597 1.101 13.155 1.093 12.251L1.078 10.531C1.071 9.804 1.067 9.378 1.359 9.15C1.651 8.923 2.063 9.029 2.766 9.212L4.432 9.643C5.307 9.87 5.735 9.981 5.811 10.346C5.887 10.711 5.538 10.983 4.826 11.54Z", part = "a1"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 12.243f, oy = 3.757f),
-                "2" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "3" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 3.757f, oy = 12.243f),
+                "0" to DuotoneMove(w = listOf(0.3f, 1f, 1f)),
+                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 12.168f, oy = 3.684f),
+                "2" to DuotoneMove(w = listOf(0.3f, 1f, 1f)),
+                "3" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 3.832f, oy = 12.316f),
             ),
         ),
     ).also { _sync = it }

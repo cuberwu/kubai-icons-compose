@@ -24,32 +24,32 @@ val CircleStop: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sq", d = "M5.5 9.1C5.5 7.614 5.5 6.672 6.086 6.086C6.672 5.5 7.614 5.5 9.1 5.5L14.9 5.5C16.386 5.5 17.328 5.5 17.914 6.086C18.5 6.672 18.5 7.614 18.5 9.1L18.5 14.9C18.5 16.386 18.5 17.328 17.914 17.914C17.328 18.5 16.386 18.5 14.9 18.5L9.1 18.5C7.614 18.5 6.672 18.5 6.086 17.914C5.5 17.328 5.5 16.386 5.5 14.9Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sq", d = "M4.5 8.55C4.5 6.878 4.5 5.818 5.159 5.159C5.818 4.5 6.878 4.5 8.55 4.5L15.45 4.5C17.122 4.5 18.182 4.5 18.841 5.159C19.5 5.818 19.5 6.878 19.5 8.55L19.5 15.45C19.5 17.122 19.5 18.182 18.841 18.841C18.182 19.5 17.122 19.5 15.45 19.5L8.55 19.5C6.878 19.5 5.818 19.5 5.159 18.841C4.5 18.182 4.5 17.122 4.5 15.45Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sq", d = "M5.5 9.1C5.5 7.614 5.5 6.672 6.086 6.086C6.672 5.5 7.614 5.5 9.1 5.5L14.9 5.5C16.386 5.5 17.328 5.5 17.914 6.086C18.5 6.672 18.5 7.614 18.5 9.1L18.5 14.9C18.5 16.386 18.5 17.328 17.914 17.914C17.328 18.5 16.386 18.5 14.9 18.5L9.1 18.5C7.614 18.5 6.672 18.5 6.086 17.914C5.5 17.328 5.5 16.386 5.5 14.9Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sq", d = "M4.5 8.55C4.5 6.878 4.5 5.818 5.159 5.159C5.818 4.5 6.878 4.5 8.55 4.5L15.45 4.5C17.122 4.5 18.182 4.5 18.841 5.159C19.5 5.818 19.5 6.878 19.5 8.55L19.5 15.45C19.5 17.122 19.5 18.182 18.841 18.841C18.182 19.5 17.122 19.5 15.45 19.5L8.55 19.5C6.878 19.5 5.818 19.5 5.159 18.841C4.5 18.182 4.5 17.122 4.5 15.45Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sq", d = "M6 8.7C6 7.585 6 6.879 6.439 6.439C6.879 6 7.585 6 8.7 6L15.3 6C16.415 6 17.121 6 17.561 6.439C18 6.879 18 7.585 18 8.7L18 15.3C18 16.415 18 17.121 17.561 17.561C17.121 18 16.415 18 15.3 18L8.7 18C7.585 18 6.879 18 6.439 17.561C6 17.121 6 16.415 6 15.3Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sq", d = "M5 8.15C5 6.85 5 6.025 5.513 5.513C6.025 5 6.85 5 8.15 5L15.85 5C17.15 5 17.975 5 18.487 5.513C19 6.025 19 6.85 19 8.15L19 15.85C19 17.15 19 17.975 18.487 18.487C17.975 19 17.15 19 15.85 19L8.15 19C6.85 19 6.025 19 5.513 18.487C5 17.975 5 17.15 5 15.85Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sq", d = "M6 8.7C6 7.585 6 6.879 6.439 6.439C6.879 6 7.585 6 8.7 6L15.3 6C16.415 6 17.121 6 17.561 6.439C18 6.879 18 7.585 18 8.7L18 15.3C18 16.415 18 17.121 17.561 17.561C17.121 18 16.415 18 15.3 18L8.7 18C7.585 18 6.879 18 6.439 17.561C6 17.121 6 16.415 6 15.3Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sq", d = "M5 8.15C5 6.85 5 6.025 5.513 5.513C6.025 5 6.85 5 8.15 5L15.85 5C17.15 5 17.975 5 18.487 5.513C19 6.025 19 6.85 19 8.15L19 15.85C19 17.15 19 17.975 18.487 18.487C17.975 19 17.15 19 15.85 19L8.15 19C6.85 19 6.025 19 5.513 18.487C5 17.975 5 17.15 5 15.85Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sq", d = "M6.5 8.3C6.5 7.557 6.5 7.086 6.793 6.793C7.086 6.5 7.557 6.5 8.3 6.5L15.7 6.5C16.443 6.5 16.914 6.5 17.207 6.793C17.5 7.086 17.5 7.557 17.5 8.3L17.5 15.7C17.5 16.443 17.5 16.914 17.207 17.207C16.914 17.5 16.443 17.5 15.7 17.5L8.3 17.5C7.557 17.5 7.086 17.5 6.793 17.207C6.5 16.914 6.5 16.443 6.5 15.7Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sq", d = "M5.5 7.75C5.5 6.821 5.5 6.232 5.866 5.866C6.232 5.5 6.821 5.5 7.75 5.5L16.25 5.5C17.179 5.5 17.768 5.5 18.134 5.866C18.5 6.232 18.5 6.821 18.5 7.75L18.5 16.25C18.5 17.179 18.5 17.768 18.134 18.134C17.768 18.5 17.179 18.5 16.25 18.5L7.75 18.5C6.821 18.5 6.232 18.5 5.866 18.134C5.5 17.768 5.5 17.179 5.5 16.25Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", lit = true, tint = true, sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sq", d = "M6.5 8.3C6.5 7.557 6.5 7.086 6.793 6.793C7.086 6.5 7.557 6.5 8.3 6.5L15.7 6.5C16.443 6.5 16.914 6.5 17.207 6.793C17.5 7.086 17.5 7.557 17.5 8.3L17.5 15.7C17.5 16.443 17.5 16.914 17.207 17.207C16.914 17.5 16.443 17.5 15.7 17.5L8.3 17.5C7.557 17.5 7.086 17.5 6.793 17.207C6.5 16.914 6.5 16.443 6.5 15.7Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sq", d = "M5.5 7.75C5.5 6.821 5.5 6.232 5.866 5.866C6.232 5.5 6.821 5.5 7.75 5.5L16.25 5.5C17.179 5.5 17.768 5.5 18.134 5.866C18.5 6.232 18.5 6.821 18.5 7.75L18.5 16.25C18.5 17.179 18.5 17.768 18.134 18.134C17.768 18.5 17.179 18.5 16.25 18.5L7.75 18.5C6.821 18.5 6.232 18.5 5.866 18.134C5.5 17.768 5.5 17.179 5.5 16.25Z", k = LineLayerKind.SHELL, part = "#1", on = "encl", sc = 0.5f, tf = "translate(12 12) scale(0.5) translate(-12 -12)"),
                     ),
                 ),
             ),

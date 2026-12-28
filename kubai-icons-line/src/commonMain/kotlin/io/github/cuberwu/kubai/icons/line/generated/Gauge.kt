@@ -25,47 +25,47 @@ val Gauge: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M4.423 19.306A9.25 9.25 0 1 1 19.577 19.306", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L7.985 9.541", part = "needle", lit = true),
+                        LineLayer(key = "dial", d = "M3.604 19.879A10.25 10.25 0 1 1 20.396 19.879", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L7.651 9.17", part = "needle", lit = true),
                         LineLayer(key = "hub", d = "M10.5 14A1.5 1.5 0 1 1 13.5 14A1.5 1.5 0 1 1 10.5 14Z", k = LineLayerKind.SOLID, part = "needle", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M4.423 19.306A9.25 9.25 0 1 1 19.577 19.306", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L7.985 9.541", part = "needle"),
+                        LineLayer(key = "dial", d = "M3.604 19.879A10.25 10.25 0 1 1 20.396 19.879", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L7.651 9.17", part = "needle"),
                         LineLayer(key = "hub", d = "M10.5 14A1.5 1.5 0 1 1 13.5 14A1.5 1.5 0 1 1 10.5 14Z", k = LineLayerKind.SOLID, part = "needle"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M4.423 19.306A9.25 9.25 0 1 1 19.577 19.306Z"),
+                        LineTintFill(key = "dial", d = "M3.604 19.879A10.25 10.25 0 1 1 20.396 19.879Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M4.628 19.162A9 9 0 1 1 19.372 19.162", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L8.32 9.913", part = "needle", lit = true),
+                        LineLayer(key = "dial", d = "M3.808 19.736A10 10 0 1 1 20.192 19.736", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L7.985 9.541", part = "needle", lit = true),
                         LineLayer(key = "hub", d = "M10 14A2 2 0 1 1 14 14A2 2 0 1 1 10 14Z", k = LineLayerKind.SOLID, part = "needle", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M4.628 19.162A9 9 0 1 1 19.372 19.162", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L8.32 9.913", part = "needle"),
+                        LineLayer(key = "dial", d = "M3.808 19.736A10 10 0 1 1 20.192 19.736", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L7.985 9.541", part = "needle"),
                         LineLayer(key = "hub", d = "M10 14A2 2 0 1 1 14 14A2 2 0 1 1 10 14Z", k = LineLayerKind.SOLID, part = "needle"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M4.628 19.162A9 9 0 1 1 19.372 19.162Z"),
+                        LineTintFill(key = "dial", d = "M3.808 19.736A10 10 0 1 1 20.192 19.736Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "dial", d = "M4.832 19.019A8.75 8.75 0 1 1 19.168 19.019", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L8.654 10.284", part = "needle", lit = true),
+                        LineLayer(key = "dial", d = "M4.013 19.592A9.75 9.75 0 1 1 19.987 19.592", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L8.32 9.913", part = "needle", lit = true),
                         LineLayer(key = "hub", d = "M9.5 14A2.5 2.5 0 1 1 14.5 14A2.5 2.5 0 1 1 9.5 14Z", k = LineLayerKind.SOLID, part = "needle", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "dial", d = "M4.832 19.019A8.75 8.75 0 1 1 19.168 19.019", part = "#0"),
-                        LineLayer(key = "needle", d = "M12 14L8.654 10.284", part = "needle"),
+                        LineLayer(key = "dial", d = "M4.013 19.592A9.75 9.75 0 1 1 19.987 19.592", part = "#0"),
+                        LineLayer(key = "needle", d = "M12 14L8.32 9.913", part = "needle"),
                         LineLayer(key = "hub", d = "M9.5 14A2.5 2.5 0 1 1 14.5 14A2.5 2.5 0 1 1 9.5 14Z", k = LineLayerKind.SOLID, part = "needle"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "dial", d = "M4.832 19.019A8.75 8.75 0 1 1 19.168 19.019Z"),
+                        LineTintFill(key = "dial", d = "M4.013 19.592A9.75 9.75 0 1 1 19.987 19.592Z"),
                     ),
                 ),
             ),

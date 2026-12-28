@@ -23,32 +23,32 @@ val Forward: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shaft", d = "M20.25 9H9A5 5 0 0 0 4 14V20.25", part = "#0"),
-                        LineLayer(key = "head", d = "M15.25 4L20.25 9L15.25 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M21.25 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 21.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 3L21.25 9L15.25 15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "shaft", d = "M20.25 9H9A5 5 0 0 0 4 14V20.25", part = "#0"),
-                        LineLayer(key = "head", d = "M15.25 4L20.25 9L15.25 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M21.25 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 21.25", part = "#0"),
+                        LineLayer(key = "head", d = "M15.25 3L21.25 9L15.25 15", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shaft", d = "M20 9H9A5 5 0 0 0 4 14V20", part = "#0"),
-                        LineLayer(key = "head", d = "M15 4L20 9L15 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M21 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 21", part = "#0"),
+                        LineLayer(key = "head", d = "M15 3L21 9L15 15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "shaft", d = "M20 9H9A5 5 0 0 0 4 14V20", part = "#0"),
-                        LineLayer(key = "head", d = "M15 4L20 9L15 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M21 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 21", part = "#0"),
+                        LineLayer(key = "head", d = "M15 3L21 9L15 15", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shaft", d = "M19.75 9H9A5 5 0 0 0 4 14V19.75", part = "#0"),
-                        LineLayer(key = "head", d = "M14.75 4L19.75 9L14.75 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M20.75 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 20.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 3L20.75 9L14.75 15", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "shaft", d = "M19.75 9H9A5 5 0 0 0 4 14V19.75", part = "#0"),
-                        LineLayer(key = "head", d = "M14.75 4L19.75 9L14.75 14", part = "#1"),
+                        LineLayer(key = "shaft", d = "M20.75 9L9 9C7.409 9 5.883 9.632 4.757 10.757C3.632 11.883 3 13.409 3 15L3 20.75", part = "#0"),
+                        LineLayer(key = "head", d = "M14.75 3L20.75 9L14.75 15", part = "#1"),
                     ),
                 ),
             ),

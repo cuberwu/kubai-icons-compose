@@ -23,26 +23,26 @@ val ArrowUpRight: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M5.333 18.667L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M5.333 18.667L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M5.686 18.314L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M5.686 18.314L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M6.04 17.96L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M6.04 17.96L17 7M9.929 7L17 7L17 14.071", part = "#0"),
+                        LineLayer(key = "arrow", d = "M4 20L19 5M8.393 5L19 5L19 15.607", part = "#0"),
                     ),
                 ),
             ),

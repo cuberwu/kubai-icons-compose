@@ -26,37 +26,37 @@ val Flag: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 3.75L5 20.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M5 3.75H20.25A5.628 5.628 0 0 0 20.25 14.25H5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M4 2.75L4 21.25", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M4 2.75H21.25A6.133 6.133 0 0 0 21.25 14.25H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 3.75L5 20.25", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 3.75H20.25A5.628 5.628 0 0 0 20.25 14.25H5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M4 2.75L4 21.25", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 2.75H21.25A6.133 6.133 0 0 0 21.25 14.25H4Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 4L5 20", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M5 4H20A5.272 5.272 0 0 0 20 14H5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M4 3L4 21", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M4 3H21A5.781 5.781 0 0 0 21 14H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 4L5 20", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 4H20A5.272 5.272 0 0 0 20 14H5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M4 3L4 21", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 3H21A5.781 5.781 0 0 0 21 14H4Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pole", d = "M5 4.25L5 19.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloth", d = "M5 4.25H19.75A4.934 4.934 0 0 0 19.75 13.75H5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "pole", d = "M4 3.25L4 20.75", part = "#0", lit = true, clip = listOf(LineClip(key = "cloth", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cloth", d = "M4 3.25H20.75A5.445 5.445 0 0 0 20.75 13.75H4Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pole", d = "M5 4.25L5 19.75", part = "#0"),
-                        LineLayer(key = "cloth", d = "M5 4.25H19.75A4.934 4.934 0 0 0 19.75 13.75H5Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pole", d = "M4 3.25L4 20.75", part = "#0"),
+                        LineLayer(key = "cloth", d = "M4 3.25H20.75A5.445 5.445 0 0 0 20.75 13.75H4Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 5f, oy = 9f, sx = listOf(0.84f, 1.05f, 0.96f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("cloth")), ox = 4f, oy = 8.5f, sx = listOf(0.84f, 1.05f, 0.96f)),
             ),
         ),
     ).also { _flag = it }

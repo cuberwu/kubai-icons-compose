@@ -24,37 +24,37 @@ val Wheelchair: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wheel", d = "M4.502 10.661A6.25 6.25 0 0 1 13.248 10.416M15.245 14.75A6.25 6.25 0 0 1 15.25 15A6.25 6.25 0 0 1 2.75 15A6.25 6.25 0 0 1 4.399 10.77", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "frame", d = "M6 2.75V12H16L19 19H21.25", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "wheel", d = "M4.515 9.676A7 7 0 0 1 15.507 13.422M15.744 14.95A7 7 0 0 1 15.75 15.25A7 7 0 0 1 1.75 15.25A7 7 0 0 1 7.458 8.37", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "frame", d = "M6 1.75V12H16.5L19.75 20H22.25", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "wheel", d = "M2.75 15A6.25 6.25 0 1 1 15.25 15A6.25 6.25 0 1 1 2.75 15Z", part = "#0"),
-                        LineLayer(key = "frame", d = "M6 2.75V12H16L19 19H21.25", part = "#1", gap = true),
+                        LineLayer(key = "wheel", d = "M1.75 15.25A7 7 0 1 1 15.75 15.25A7 7 0 1 1 1.75 15.25Z", part = "#0"),
+                        LineLayer(key = "frame", d = "M6 1.75V12H16.5L19.75 20H22.25", part = "#1", gap = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wheel", d = "M14.998 14.85A6 6 0 0 1 15 15A6 6 0 0 1 3 15A6 6 0 0 1 4.076 11.571", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "frame", d = "M6 3V12H16L19 19H21", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "wheel", d = "M4.268 10.203A6.75 6.75 0 0 1 13.042 10.04M15.498 15.1A6.75 6.75 0 0 1 15.5 15.25A6.75 6.75 0 0 1 2 15.25A6.75 6.75 0 0 1 4.194 10.27", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "frame", d = "M6 2V12H16.5L19.75 20H22", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "wheel", d = "M3 15A6 6 0 1 1 15 15A6 6 0 1 1 3 15Z", part = "#0"),
-                        LineLayer(key = "frame", d = "M6 3V12H16L19 19H21", part = "#1", gap = true),
+                        LineLayer(key = "wheel", d = "M2 15.25A6.75 6.75 0 1 1 15.5 15.25A6.75 6.75 0 1 1 2 15.25Z", part = "#0"),
+                        LineLayer(key = "frame", d = "M6 2V12H16.5L19.75 20H22", part = "#1", gap = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "wheel", d = "M14.749 14.9A5.75 5.75 0 0 1 14.75 15A5.75 5.75 0 0 1 3.25 15A5.75 5.75 0 0 1 7.98 9.341", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "frame", d = "M6 3.25V12H16L19 19H20.75", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "wheel", d = "M15.249 15.15A6.5 6.5 0 0 1 15.25 15.25A6.5 6.5 0 0 1 2.25 15.25A6.5 6.5 0 0 1 3.781 11.059", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "frame", d = "M6 2.25V12H16.5L19.75 20H21.75", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "wheel", d = "M3.25 15A5.75 5.75 0 1 1 14.75 15A5.75 5.75 0 1 1 3.25 15Z", part = "#0"),
-                        LineLayer(key = "frame", d = "M6 3.25V12H16L19 19H20.75", part = "#1", gap = true),
+                        LineLayer(key = "wheel", d = "M2.25 15.25A6.5 6.5 0 1 1 15.25 15.25A6.5 6.5 0 1 1 2.25 15.25Z", part = "#0"),
+                        LineLayer(key = "frame", d = "M6 2.25V12H16.5L19.75 20H21.75", part = "#1", gap = true),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(1.2f, -0.3f)),
+                LineFx(t = LineFxType.KEYS, ms = 360f, x = listOf(1f, -0.25f)),
             ),
         ),
     ).also { _wheelchair = it }

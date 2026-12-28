@@ -26,38 +26,38 @@ val TestTubeDiagonal: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M8.75 2.75L15.25 2.75L15.25 18C15.25 19.795 13.795 21.25 12 21.25L12 21.25C10.205 21.25 8.75 19.795 8.75 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M6.75 2.75L17.25 2.75", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M8.75 14L15.25 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.3 1.3) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
+                        LineLayer(key = "tube", d = "M7.75 1.75L16.25 1.75L16.25 18C16.25 20.347 14.347 22.25 12 22.25L12 22.25C9.653 22.25 7.75 20.347 7.75 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M5.75 1.75L18.25 1.75", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M7.75 14L16.25 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.6 1.6) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M8.75 2.75L15.25 2.75L15.25 18C15.25 19.795 13.795 21.25 12 21.25L12 21.25C10.205 21.25 8.75 19.795 8.75 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M6.75 2.75L17.25 2.75", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M7.25 14L16.75 14", part = "#2", on = "tube", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
+                        LineLayer(key = "tube", d = "M7.75 1.75L16.25 1.75L16.25 18C16.25 20.347 14.347 22.25 12 22.25L12 22.25C9.653 22.25 7.75 20.347 7.75 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M5.75 1.75L18.25 1.75", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M6.25 14L17.75 14", part = "#2", on = "tube", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M9 3L15 3L15 18C15 19.657 13.657 21 12 21L12 21C10.343 21 9 19.657 9 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M7 3L17 3", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M9 14L15 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.3 1.3) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
+                        LineLayer(key = "tube", d = "M8 2L16 2L16 18C16 20.209 14.209 22 12 22L12 22C9.791 22 8 20.209 8 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M6 2L18 2", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M8 14L16 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.6 1.6) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M9 3L15 3L15 18C15 19.657 13.657 21 12 21L12 21C10.343 21 9 19.657 9 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M7 3L17 3", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M7 14L17 14", part = "#2", on = "tube", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
+                        LineLayer(key = "tube", d = "M8 2L16 2L16 18C16 20.209 14.209 22 12 22L12 22C9.791 22 8 20.209 8 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M6 2L18 2", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M6 14L18 14", part = "#2", on = "tube", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tube", d = "M9.25 3.25L14.75 3.25L14.75 18C14.75 19.519 13.519 20.75 12 20.75L12 20.75C10.481 20.75 9.25 19.519 9.25 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M7.25 3.25L16.75 3.25", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M9.25 14L14.75 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.3 1.3) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
+                        LineLayer(key = "tube", d = "M8.25 2.25L15.75 2.25L15.75 18C15.75 20.071 14.071 21.75 12 21.75L12 21.75C9.929 21.75 8.25 20.071 8.25 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true, tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M6.25 2.25L17.75 2.25", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M8.25 14L15.75 14", part = "#2", on = "tube", lit = true, tf = "translate(-1.6 1.6) rotate(45 12 12)", clip = listOf(LineClip(key = "tube", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "tube", d = "M9.25 3.25L14.75 3.25L14.75 18C14.75 19.519 13.519 20.75 12 20.75L12 20.75C10.481 20.75 9.25 19.519 9.25 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "rim", d = "M7.25 3.25L16.75 3.25", part = "#1", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
-                        LineLayer(key = "liquid", d = "M6.75 14L17.25 14", part = "#2", on = "tube", tf = "translate(-1.3 1.3) rotate(45 12 12)"),
+                        LineLayer(key = "tube", d = "M8.25 2.25L15.75 2.25L15.75 18C15.75 20.071 14.071 21.75 12 21.75L12 21.75C9.929 21.75 8.25 20.071 8.25 18Z", k = LineLayerKind.SHELL, part = "#0", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "rim", d = "M6.25 2.25L17.75 2.25", part = "#1", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
+                        LineLayer(key = "liquid", d = "M5.75 14L18.25 14", part = "#2", on = "tube", tf = "translate(-1.6 1.6) rotate(45 12 12)"),
                     ),
                 ),
             ),

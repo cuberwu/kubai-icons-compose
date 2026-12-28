@@ -23,26 +23,26 @@ val Sigma: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "sigma", d = "M18 6.5L18 4L6 4L12.5 12L6 20L18 20L18 17.5", part = "#0"),
+                        LineLayer(key = "sigma", d = "M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18", part = "#0"),
                     ),
                 ),
             ),

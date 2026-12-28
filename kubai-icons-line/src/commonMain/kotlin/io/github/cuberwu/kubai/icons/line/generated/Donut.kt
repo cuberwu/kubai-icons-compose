@@ -24,37 +24,37 @@ val Donut: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "donut", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M9.85 12A2.15 2.15 0 1 1 14.15 12A2.15 2.15 0 1 1 9.85 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
-                        LineLayer(key = "sprinkles", d = "M15.509 7.508L16.492 8.491M14.135 17.285L12.793 17.645M6.355 11.207L6.715 9.865", part = "#2", on = "donut", lit = true),
+                        LineLayer(key = "donut", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
+                        LineLayer(key = "sprinkles", d = "M15.94 6.957L17.043 8.06M14.397 17.934L12.891 18.338M5.662 11.109L6.066 9.603", part = "#2", on = "donut", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "donut", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M9.85 12A2.15 2.15 0 1 1 14.15 12A2.15 2.15 0 1 1 9.85 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
-                        LineLayer(key = "sprinkles", d = "M15.509 7.508L16.492 8.491M14.135 17.285L12.793 17.645M6.355 11.207L6.715 9.865", part = "#2", on = "donut"),
+                        LineLayer(key = "donut", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
+                        LineLayer(key = "sprinkles", d = "M15.94 6.957L17.043 8.06M14.397 17.934L12.891 18.338M5.662 11.109L6.066 9.603", part = "#2", on = "donut"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "donut", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.1 12A1.9 1.9 0 1 1 13.9 12A1.9 1.9 0 1 1 10.1 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
-                        LineLayer(key = "sprinkles", d = "M15.355 7.705L16.295 8.645M14.042 17.053L12.758 17.397M6.603 11.242L6.947 9.958", part = "#2", on = "donut", lit = true),
+                        LineLayer(key = "donut", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
+                        LineLayer(key = "sprinkles", d = "M15.478 7.548L16.452 8.522M14.117 17.239L12.786 17.595M6.405 11.214L6.761 9.883", part = "#2", on = "donut", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "donut", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10.1 12A1.9 1.9 0 1 1 13.9 12A1.9 1.9 0 1 1 10.1 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
-                        LineLayer(key = "sprinkles", d = "M15.355 7.705L16.295 8.645M14.042 17.053L12.758 17.397M6.603 11.242L6.947 9.958", part = "#2", on = "donut"),
+                        LineLayer(key = "donut", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
+                        LineLayer(key = "sprinkles", d = "M15.478 7.548L16.452 8.522M14.117 17.239L12.786 17.595M6.405 11.214L6.761 9.883", part = "#2", on = "donut"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "donut", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.85 12A1.15 1.15 0 1 1 13.15 12A1.15 1.15 0 1 1 10.85 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
-                        LineLayer(key = "sprinkles", d = "M15.048 8.099L15.901 8.952M13.854 16.59L12.689 16.902M7.098 11.311L7.41 10.146", part = "#2", on = "donut", lit = true),
+                        LineLayer(key = "donut", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10.75 12A1.25 1.25 0 1 1 13.25 12A1.25 1.25 0 1 1 10.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut", lit = true),
+                        LineLayer(key = "sprinkles", d = "M15.171 7.942L16.058 8.829M13.929 16.775L12.717 17.1M6.9 11.283L7.225 10.071", part = "#2", on = "donut", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "donut", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10.85 12A1.15 1.15 0 1 1 13.15 12A1.15 1.15 0 1 1 10.85 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
+                        LineLayer(key = "donut", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M10.75 12A1.25 1.25 0 1 1 13.25 12A1.25 1.25 0 1 1 10.75 12Z", k = LineLayerKind.SHELL, part = "#1", on = "donut"),
                     ),
                 ),
             ),

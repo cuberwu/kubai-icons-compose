@@ -20,12 +20,12 @@ val Redo: KubaiIconData
         body = DuotoneBody(
             key = "square",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M11 13H7.375A4.375 4.375 0 0 1 7.375 4.25H10.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
-                DuotoneLayer(n = "1", d = "M10.5 4.25C10.5 3.115 10.5 2.339 11.092 2.074C11.684 1.81 12.262 2.327 13.108 3.084L13.108 3.084C13.53 3.462 13.911 3.803 13.911 4.25C13.911 4.697 13.53 5.038 13.108 5.416L13.108 5.416C12.262 6.173 11.684 6.69 11.092 6.426C10.5 6.161 10.5 5.385 10.5 4.25Z", part = "arrow"),
+                DuotoneLayer(n = "0", d = "M11 13H6.9A3.9 3.9 0 0 1 6.9 5.2H10", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M9.6 3.569C9.6 2.632 9.6 2.182 9.942 2.019C10.284 1.856 10.634 2.14 11.361 2.731L13.11 4.152C13.643 4.585 13.961 4.843 13.961 5.2C13.961 5.557 13.643 5.815 13.11 6.248L11.361 7.669C10.634 8.26 10.284 8.544 9.942 8.381C9.6 8.218 9.6 7.768 9.6 6.831Z", part = "arrow"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 10.5f, oy = 4.25f),
+                "0" to DuotoneMove(w = listOf(0.3f, 1f, 1f)),
+                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 9.6f, oy = 5.2f),
             ),
         ),
     ).also { _redo = it }

@@ -23,32 +23,32 @@ val Lambda: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 1.75H5.7Q8.2 1.75 9.2 4.15L15.6 19.85Q16.6 22.25 19.1 22.25H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.789 10.5L4.5 22.25", part = "l"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 1.75H5.7Q8.2 1.75 9.2 4.15L15.6 19.85Q16.6 22.25 19.1 22.25H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.789 10.5L4.5 22.25", part = "l"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 2H5.7Q8.2 2 9.2 4.4L15.6 19.6Q16.6 22 19.1 22H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.768 10.5L4.5 22", part = "l"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 2H5.7Q8.2 2 9.2 4.4L15.6 19.6Q16.6 22 19.1 22H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.768 10.5L4.5 22", part = "l"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 2.25H5.7Q8.2 2.25 9.2 4.65L15.6 19.35Q16.6 21.75 19.1 21.75H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.747 10.5L4.5 21.75", part = "l"),
                     ),
                     f = listOf(
-                        LineLayer(key = "stroke", d = "M5 3H6.5Q8.7 3 9.6 5.1L15.4 18.9Q16.3 21 18.5 21H19", part = "l"),
-                        LineLayer(key = "leg", d = "M12.1 11L6 21", part = "l"),
+                        LineLayer(key = "stroke", d = "M4 2.25H5.7Q8.2 2.25 9.2 4.65L15.6 19.35Q16.6 21.75 19.1 21.75H20", part = "l"),
+                        LineLayer(key = "leg", d = "M11.747 10.5L4.5 21.75", part = "l"),
                     ),
                 ),
             ),

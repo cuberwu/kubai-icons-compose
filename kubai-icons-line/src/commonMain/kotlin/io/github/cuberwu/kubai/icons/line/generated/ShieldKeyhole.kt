@@ -24,38 +24,38 @@ val ShieldKeyhole: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.44 9.25A1.56 1.56 0 1 1 13.56 9.25A1.56 1.56 0 1 1 10.44 9.25Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
-                        LineLayer(key = "slot", d = "M12 9.25L12 14.5", part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M3.75 5.25L3.75 5.25C3.75 3.317 5.317 1.75 7.25 1.75L16.75 1.75C17.678 1.75 18.568 2.119 19.225 2.775C19.881 3.432 20.25 4.322 20.25 5.25L20.25 12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10.32 9.25A1.68 1.68 0 1 1 13.68 9.25A1.68 1.68 0 1 1 10.32 9.25Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "slot", d = "M12 9.25L12 15", part = "hole", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10.44 9.25A1.56 1.56 0 1 1 13.56 9.25A1.56 1.56 0 1 1 10.44 9.25Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
-                        LineLayer(key = "slot", d = "M12 9.25L12 14.5", part = "hole", on = "shield"),
+                        LineLayer(key = "shield", d = "M3.75 5.25L3.75 5.25C3.75 3.317 5.317 1.75 7.25 1.75L16.75 1.75C17.678 1.75 18.568 2.119 19.225 2.775C19.881 3.432 20.25 4.322 20.25 5.25L20.25 12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M10.32 9.25A1.68 1.68 0 1 1 13.68 9.25A1.68 1.68 0 1 1 10.32 9.25Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
+                        LineLayer(key = "slot", d = "M12 9.25L12 15", part = "hole", on = "shield"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.24 9.5A1.76 1.76 0 1 1 13.76 9.5A1.76 1.76 0 1 1 10.24 9.5Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
-                        LineLayer(key = "slot", d = "M12 9.5L12 14", part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4 5.25L4 5.25C4 3.455 5.455 2 7.25 2L16.75 2C17.612 2 18.439 2.342 19.048 2.952C19.658 3.561 20 4.388 20 5.25L20 12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10.08 9.5A1.92 1.92 0 1 1 13.92 9.5A1.92 1.92 0 1 1 10.08 9.5Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "slot", d = "M12 9.5L12 14.5", part = "hole", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10.24 9.5A1.76 1.76 0 1 1 13.76 9.5A1.76 1.76 0 1 1 10.24 9.5Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
-                        LineLayer(key = "slot", d = "M12 9.5L12 14", part = "hole", on = "shield"),
+                        LineLayer(key = "shield", d = "M4 5.25L4 5.25C4 3.455 5.455 2 7.25 2L16.75 2C17.612 2 18.439 2.342 19.048 2.952C19.658 3.561 20 4.388 20 5.25L20 12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M10.08 9.5A1.92 1.92 0 1 1 13.92 9.5A1.92 1.92 0 1 1 10.08 9.5Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
+                        LineLayer(key = "slot", d = "M12 9.5L12 14.5", part = "hole", on = "shield"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "hole", d = "M10.2 9.75A1.8 1.8 0 1 1 13.8 9.75A1.8 1.8 0 1 1 10.2 9.75Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
-                        LineLayer(key = "slot", d = "M12 9.75L12 13.5", part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4.25 5.25L4.25 5.25C4.25 3.593 5.593 2.25 7.25 2.25L16.75 2.25C17.546 2.25 18.309 2.566 18.871 3.129C19.434 3.691 19.75 4.454 19.75 5.25L19.75 12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "hole", d = "M10 9.75A2 2 0 1 1 14 9.75A2 2 0 1 1 10 9.75Z", k = LineLayerKind.SOLID, part = "hole", on = "shield", lit = true),
+                        LineLayer(key = "slot", d = "M12 9.75L12 14", part = "hole", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "hole", d = "M10.2 9.75A1.8 1.8 0 1 1 13.8 9.75A1.8 1.8 0 1 1 10.2 9.75Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
-                        LineLayer(key = "slot", d = "M12 9.75L12 13.5", part = "hole", on = "shield"),
+                        LineLayer(key = "shield", d = "M4.25 5.25L4.25 5.25C4.25 3.593 5.593 2.25 7.25 2.25L16.75 2.25C17.546 2.25 18.309 2.566 18.871 3.129C19.434 3.691 19.75 4.454 19.75 5.25L19.75 12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "hole", d = "M10 9.75A2 2 0 1 1 14 9.75A2 2 0 1 1 10 9.75Z", k = LineLayerKind.SOLID, part = "hole", on = "shield"),
+                        LineLayer(key = "slot", d = "M12 9.75L12 14", part = "hole", on = "shield"),
                     ),
                 ),
             ),

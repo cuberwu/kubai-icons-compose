@@ -23,38 +23,38 @@ val FoldHorizontal: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 2.75L12 5.25M12 10.75L12 13.25M12 18.75L12 21.25", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M2.75 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21.25 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 1.75L12 4.25M12 10.75L12 13.25M12 19.75L12 22.25", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M1.75 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22.25 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 2.75L12 5.25M12 10.75L12 13.25M12 18.75L12 21.25", part = "#0"),
-                        LineLayer(key = "a1", d = "M2.75 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21.25 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 1.75L12 4.25M12 10.75L12 13.25M12 19.75L12 22.25", part = "#0"),
+                        LineLayer(key = "a1", d = "M1.75 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22.25 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 3L12 5M12 11L12 13M12 19L12 21", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M3 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 2L12 4M12 11L12 13M12 20L12 22", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M2 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 3L12 5M12 11L12 13M12 19L12 21", part = "#0"),
-                        LineLayer(key = "a1", d = "M3 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M21 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 2L12 4M12 11L12 13M12 20L12 22", part = "#0"),
+                        LineLayer(key = "a1", d = "M2 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M22 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "line", d = "M12 3.25L12 4.75M12 11.25L12 12.75M12 19.25L12 20.75", part = "#0", lit = true),
-                        LineLayer(key = "a1", d = "M3.25 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M20.75 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 2.25L12 3.75M12 11.25L12 12.75M12 20.25L12 21.75", part = "#0", lit = true),
+                        LineLayer(key = "a1", d = "M2.25 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M21.75 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "line", d = "M12 3.25L12 4.75M12 11.25L12 12.75M12 19.25L12 20.75", part = "#0"),
-                        LineLayer(key = "a1", d = "M3.25 12L8 12M4 8L8 12L4 16", part = "#1"),
-                        LineLayer(key = "a2", d = "M20.75 12L16 12M20 16L16 12L20 8", part = "#2"),
+                        LineLayer(key = "line", d = "M12 2.25L12 3.75M12 11.25L12 12.75M12 20.25L12 21.75", part = "#0"),
+                        LineLayer(key = "a1", d = "M2.25 12L8 12M3.5 7.5L8 12L3.5 16.5", part = "#1"),
+                        LineLayer(key = "a2", d = "M21.75 12L16 12M20.5 16.5L16 12L20.5 7.5", part = "#2"),
                     ),
                 ),
             ),

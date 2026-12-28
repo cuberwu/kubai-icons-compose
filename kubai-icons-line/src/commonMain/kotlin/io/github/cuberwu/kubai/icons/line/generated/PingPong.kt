@@ -24,43 +24,43 @@ val PingPong: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M4.75 10A7.25 7.25 0 1 1 19.25 10A7.25 7.25 0 1 1 4.75 10Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
-                        LineLayer(key = "ball", d = "M18.68 19.5A1.32 1.32 0 1 1 21.32 19.5A1.32 1.32 0 1 1 18.68 19.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.25 9.5A7.75 7.75 0 1 1 19.75 9.5A7.75 7.75 0 1 1 4.25 9.5Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
+                        LineLayer(key = "ball", d = "M19.06 20A1.44 1.44 0 1 1 21.94 20A1.44 1.44 0 1 1 19.06 20Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M4.75 10A7.25 7.25 0 1 1 19.25 10A7.25 7.25 0 1 1 4.75 10Z", k = LineLayerKind.SHELL, part = "paddle"),
-                        LineLayer(key = "ball", d = "M18.68 19.5A1.32 1.32 0 1 1 21.32 19.5A1.32 1.32 0 1 1 18.68 19.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.25 9.5A7.75 7.75 0 1 1 19.75 9.5A7.75 7.75 0 1 1 4.25 9.5Z", k = LineLayerKind.SHELL, part = "paddle"),
+                        LineLayer(key = "ball", d = "M19.06 20A1.44 1.44 0 1 1 21.94 20A1.44 1.44 0 1 1 19.06 20Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M5 10A7 7 0 1 1 19 10A7 7 0 1 1 5 10Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
-                        LineLayer(key = "ball", d = "M18.24 19.5A1.76 1.76 0 1 1 21.76 19.5A1.76 1.76 0 1 1 18.24 19.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.5 9.5A7.5 7.5 0 1 1 19.5 9.5A7.5 7.5 0 1 1 4.5 9.5Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
+                        LineLayer(key = "ball", d = "M18.58 20A1.92 1.92 0 1 1 22.42 20A1.92 1.92 0 1 1 18.58 20Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M5 10A7 7 0 1 1 19 10A7 7 0 1 1 5 10Z", k = LineLayerKind.SHELL, part = "paddle"),
-                        LineLayer(key = "ball", d = "M18.24 19.5A1.76 1.76 0 1 1 21.76 19.5A1.76 1.76 0 1 1 18.24 19.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.5 9.5A7.5 7.5 0 1 1 19.5 9.5A7.5 7.5 0 1 1 4.5 9.5Z", k = LineLayerKind.SHELL, part = "paddle"),
+                        LineLayer(key = "ball", d = "M18.58 20A1.92 1.92 0 1 1 22.42 20A1.92 1.92 0 1 1 18.58 20Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M5.25 10A6.75 6.75 0 1 1 18.75 10A6.75 6.75 0 1 1 5.25 10Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
-                        LineLayer(key = "ball", d = "M17.8 19.5A2.2 2.2 0 1 1 22.2 19.5A2.2 2.2 0 1 1 17.8 19.5Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.75 9.5A7.25 7.25 0 1 1 19.25 9.5A7.25 7.25 0 1 1 4.75 9.5Z", k = LineLayerKind.SHELL, part = "paddle", tint = true),
+                        LineLayer(key = "ball", d = "M18.1 20A2.4 2.4 0 1 1 22.9 20A2.4 2.4 0 1 1 18.1 20Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handle", d = "M10 16L14 16L14 20C14 20.415 14 21.121 13.561 21.561C13.121 22 12.415 22 12 22L12 22C11.585 22 10.879 22 10.439 21.561C10 21.121 10 20.415 10 20Z", k = LineLayerKind.SOLID, part = "paddle"),
-                        LineLayer(key = "paddle", d = "M5.25 10A6.75 6.75 0 1 1 18.75 10A6.75 6.75 0 1 1 5.25 10Z", k = LineLayerKind.SHELL, part = "paddle"),
-                        LineLayer(key = "ball", d = "M17.8 19.5A2.2 2.2 0 1 1 22.2 19.5A2.2 2.2 0 1 1 17.8 19.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "handle", d = "M10 16L14 16L14 21C14 21.415 14 22.121 13.561 22.561C13.121 23 12.415 23 12 23L12 23C11.585 23 10.879 23 10.439 22.561C10 22.121 10 21.415 10 21Z", k = LineLayerKind.SOLID, part = "paddle"),
+                        LineLayer(key = "paddle", d = "M4.75 9.5A7.25 7.25 0 1 1 19.25 9.5A7.25 7.25 0 1 1 4.75 9.5Z", k = LineLayerKind.SHELL, part = "paddle"),
+                        LineLayer(key = "ball", d = "M18.1 20A2.4 2.4 0 1 1 22.9 20A2.4 2.4 0 1 1 18.1 20Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("paddle"), listOf("handle")), ox = 12f, oy = 22f, ms = 320f, r = listOf(-12f, 3f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("paddle"), listOf("handle")), ox = 12f, oy = 23f, ms = 320f, r = listOf(-10f, 3f)),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("ball")), ms = 320f, x = listOf(0.8f, 0f), y = listOf(-0.8f, 0f)),
             ),
         ),

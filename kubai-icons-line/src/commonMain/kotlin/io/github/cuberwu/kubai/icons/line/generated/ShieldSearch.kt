@@ -24,38 +24,38 @@ val ShieldSearch: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M8.4 10A3.0999999999999996 3.0999999999999996 0 1 1 14.6 10A3.0999999999999996 3.0999999999999996 0 1 1 8.4 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
-                        LineLayer(key = "handle", d = "M13.997 12.497L15.1 13.6", part = "#2", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M3.75 5.25L3.75 5.25C3.75 3.317 5.317 1.75 7.25 1.75L16.75 1.75C17.678 1.75 18.568 2.119 19.225 2.775C19.881 3.432 20.25 4.322 20.25 5.25L20.25 12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M8.04 9.75A3.459999999999999 3.459999999999999 0 1 1 14.96 9.75A3.459999999999999 3.459999999999999 0 1 1 8.04 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M14.252 12.502L15.71 13.96", part = "#2", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M4.75 6A3.25 3.25 0 0 1 8 2.75H16A3.25 3.25 0 0 1 19.25 6V11.5A10.181 10.181 0 0 1 12 21.25A10.181 10.181 0 0 1 4.75 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M8.4 10A3.0999999999999996 3.0999999999999996 0 1 1 14.6 10A3.0999999999999996 3.0999999999999996 0 1 1 8.4 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
-                        LineLayer(key = "handle", d = "M13.997 12.497L15.1 13.6", part = "#2", on = "shield"),
+                        LineLayer(key = "shield", d = "M3.75 5.25L3.75 5.25C3.75 3.317 5.317 1.75 7.25 1.75L16.75 1.75C17.678 1.75 18.568 2.119 19.225 2.775C19.881 3.432 20.25 4.322 20.25 5.25L20.25 12A10.492 10.492 0 0 1 12 22.25A10.492 10.492 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M8.04 9.75A3.459999999999999 3.459999999999999 0 1 1 14.96 9.75A3.459999999999999 3.459999999999999 0 1 1 8.04 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
+                        LineLayer(key = "handle", d = "M14.252 12.502L15.71 13.96", part = "#2", on = "shield"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M9.25 10A2.25 2.25 0 1 1 13.75 10A2.25 2.25 0 1 1 9.25 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
-                        LineLayer(key = "handle", d = "M13.498 11.998L14.5 13", part = "#2", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4 5.25L4 5.25C4 3.455 5.455 2 7.25 2L16.75 2C17.612 2 18.439 2.342 19.048 2.952C19.658 3.561 20 4.388 20 5.25L20 12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M8.95 9.75A2.55 2.55 0 1 1 14.05 9.75A2.55 2.55 0 1 1 8.95 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M13.71 11.96L15.05 13.3", part = "#2", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M9.25 10A2.25 2.25 0 1 1 13.75 10A2.25 2.25 0 1 1 9.25 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
-                        LineLayer(key = "handle", d = "M13.498 11.998L14.5 13", part = "#2", on = "shield"),
+                        LineLayer(key = "shield", d = "M4 5.25L4 5.25C4 3.455 5.455 2 7.25 2L16.75 2C17.612 2 18.439 2.342 19.048 2.952C19.658 3.561 20 4.388 20 5.25L20 12A10.25 10.25 0 0 1 12 22A10.25 10.25 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M8.95 9.75A2.55 2.55 0 1 1 14.05 9.75A2.55 2.55 0 1 1 8.95 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
+                        LineLayer(key = "handle", d = "M13.71 11.96L15.05 13.3", part = "#2", on = "shield"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "lens", d = "M10.1 10A1.4000000000000004 1.4000000000000004 0 1 1 12.9 10A1.4000000000000004 1.4000000000000004 0 1 1 10.1 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
-                        LineLayer(key = "handle", d = "M12.999 11.499L13.9 12.4", part = "#2", on = "shield", lit = true),
+                        LineLayer(key = "shield", d = "M4.25 5.25L4.25 5.25C4.25 3.593 5.593 2.25 7.25 2.25L16.75 2.25C17.546 2.25 18.309 2.566 18.871 3.129C19.434 3.691 19.75 4.454 19.75 5.25L19.75 12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "lens", d = "M9.86 9.75A1.6400000000000001 1.6400000000000001 0 1 1 13.14 9.75A1.6400000000000001 1.6400000000000001 0 1 1 9.86 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield", lit = true, tint = true),
+                        LineLayer(key = "handle", d = "M13.169 11.419L14.39 12.64", part = "#2", on = "shield", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "shield", d = "M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "lens", d = "M10.1 10A1.4000000000000004 1.4000000000000004 0 1 1 12.9 10A1.4000000000000004 1.4000000000000004 0 1 1 10.1 10Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
-                        LineLayer(key = "handle", d = "M12.999 11.499L13.9 12.4", part = "#2", on = "shield"),
+                        LineLayer(key = "shield", d = "M4.25 5.25L4.25 5.25C4.25 3.593 5.593 2.25 7.25 2.25L16.75 2.25C17.546 2.25 18.309 2.566 18.871 3.129C19.434 3.691 19.75 4.454 19.75 5.25L19.75 12A10.008 10.008 0 0 1 12 21.75A10.008 10.008 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "lens", d = "M9.86 9.75A1.6400000000000001 1.6400000000000001 0 1 1 13.14 9.75A1.6400000000000001 1.6400000000000001 0 1 1 9.86 9.75Z", k = LineLayerKind.SHELL, part = "#1", on = "shield"),
+                        LineLayer(key = "handle", d = "M13.169 11.419L14.39 12.64", part = "#2", on = "shield"),
                     ),
                 ),
             ),

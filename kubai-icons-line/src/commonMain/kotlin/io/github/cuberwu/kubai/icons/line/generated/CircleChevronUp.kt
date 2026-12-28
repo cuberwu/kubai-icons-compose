@@ -24,32 +24,32 @@ val CircleChevronUp: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M2.75 12A9.25 9.25 0 1 1 21.25 12A9.25 9.25 0 1 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M1.75 12A10.25 10.25 0 1 1 22.25 12A10.25 10.25 0 1 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", lit = true, sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                     f = listOf(
-                        LineLayer(key = "encl", d = "M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "chev", d = "M18 14.5L12 8.5L6 14.5", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
+                        LineLayer(key = "encl", d = "M2.25 12A9.75 9.75 0 1 1 21.75 12A9.75 9.75 0 1 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "chev", d = "M20 16L12 8L4 16", part = "#1", on = "encl", sc = 0.52f, tf = "translate(12 12) scale(0.52) translate(-12 -12)"),
                     ),
                 ),
             ),

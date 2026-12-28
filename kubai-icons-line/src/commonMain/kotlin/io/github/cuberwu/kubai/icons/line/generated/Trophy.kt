@@ -26,43 +26,43 @@ val Trophy: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handles", d = "M6.75 5H6A2 2 0 0 0 6 9H7.146M17.25 5H18A2 2 0 0 1 18 9H16.854", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "stand", d = "M12 13L12 20.25M7.75 20.25L16.25 20.25", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cup", d = "M6.75 4.813C6.75 4.543 6.75 4.189 6.97 3.97C7.189 3.75 7.543 3.75 7.813 3.75L16.188 3.75C16.457 3.75 16.811 3.75 17.03 3.97C17.25 4.189 17.25 4.543 17.25 4.813L17.25 7C17.25 9.899 14.899 12.25 12 12.25L12 12.25C9.101 12.25 6.75 9.899 6.75 7Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "handles", d = "M5.75 4H5.25A2.5 2.5 0 0 0 5.25 9H6.517M18.25 4H18.75A2.5 2.5 0 0 1 18.75 9H17.483", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "stand", d = "M12 13L12 21.25M6.75 21.25L17.25 21.25", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cup", d = "M5.75 4.06C5.75 3.807 5.75 3.336 6.043 3.043C6.336 2.75 6.807 2.75 7.06 2.75L16.94 2.75C17.193 2.75 17.664 2.75 17.957 3.043C18.25 3.336 18.25 3.807 18.25 4.06L18.25 6C18.25 9.452 15.452 12.25 12 12.25L12 12.25C8.548 12.25 5.75 9.452 5.75 6Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handles", d = "M6.75 5H6A2 2 0 0 0 6 9H7.146M17.25 5H18A2 2 0 0 1 18 9H16.854", part = "#0"),
-                        LineLayer(key = "stand", d = "M12 13L12 20.25M7.75 20.25L16.25 20.25", part = "#1"),
-                        LineLayer(key = "cup", d = "M6.75 4.813C6.75 4.543 6.75 4.189 6.97 3.97C7.189 3.75 7.543 3.75 7.813 3.75L16.188 3.75C16.457 3.75 16.811 3.75 17.03 3.97C17.25 4.189 17.25 4.543 17.25 4.813L17.25 7C17.25 9.899 14.899 12.25 12 12.25L12 12.25C9.101 12.25 6.75 9.899 6.75 7Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handles", d = "M5.75 4H5.25A2.5 2.5 0 0 0 5.25 9H6.517M18.25 4H18.75A2.5 2.5 0 0 1 18.75 9H17.483", part = "#0"),
+                        LineLayer(key = "stand", d = "M12 13L12 21.25M6.75 21.25L17.25 21.25", part = "#1"),
+                        LineLayer(key = "cup", d = "M5.75 4.06C5.75 3.807 5.75 3.336 6.043 3.043C6.336 2.75 6.807 2.75 7.06 2.75L16.94 2.75C17.193 2.75 17.664 2.75 17.957 3.043C18.25 3.336 18.25 3.807 18.25 4.06L18.25 6C18.25 9.452 15.452 12.25 12 12.25L12 12.25C8.548 12.25 5.75 9.452 5.75 6Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handles", d = "M7 5H6A2 2 0 0 0 6 9H7.417M17 5H18A2 2 0 0 1 18 9H16.583", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "stand", d = "M12 13L12 20M8 20L16 20", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cup", d = "M7 4.727C7 4.529 7 4.293 7.146 4.146C7.293 4 7.529 4 7.727 4L16.273 4C16.471 4 16.707 4 16.854 4.146C17 4.293 17 4.529 17 4.727L17 7C17 9.761 14.761 12 12 12L12 12C9.239 12 7 9.761 7 7Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "handles", d = "M6 4H5.5A2.5 2.5 0 0 0 5.5 9H6.804M18 4H18.5A2.5 2.5 0 0 1 18.5 9H17.196", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "stand", d = "M12 13L12 21M7 21L17 21", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cup", d = "M6 4C6 3.793 6 3.439 6.22 3.22C6.439 3 6.793 3 7 3L17 3C17.207 3 17.561 3 17.78 3.22C18 3.439 18 3.793 18 4L18 6C18 9.314 15.314 12 12 12L12 12C8.686 12 6 9.314 6 6Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handles", d = "M7 5H6A2 2 0 0 0 6 9H7.417M17 5H18A2 2 0 0 1 18 9H16.583", part = "#0"),
-                        LineLayer(key = "stand", d = "M12 13L12 20M8 20L16 20", part = "#1"),
-                        LineLayer(key = "cup", d = "M7 4.727C7 4.529 7 4.293 7.146 4.146C7.293 4 7.529 4 7.727 4L16.273 4C16.471 4 16.707 4 16.854 4.146C17 4.293 17 4.529 17 4.727L17 7C17 9.761 14.761 12 12 12L12 12C9.239 12 7 9.761 7 7Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handles", d = "M6 4H5.5A2.5 2.5 0 0 0 5.5 9H6.804M18 4H18.5A2.5 2.5 0 0 1 18.5 9H17.196", part = "#0"),
+                        LineLayer(key = "stand", d = "M12 13L12 21M7 21L17 21", part = "#1"),
+                        LineLayer(key = "cup", d = "M6 4C6 3.793 6 3.439 6.22 3.22C6.439 3 6.793 3 7 3L17 3C17.207 3 17.561 3 17.78 3.22C18 3.439 18 3.793 18 4L18 6C18 9.314 15.314 12 12 12L12 12C8.686 12 6 9.314 6 6Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "handles", d = "M7.25 5H6A2 2 0 0 0 6 9H7.692M16.75 5H18A2 2 0 0 1 18 9H16.308", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "stand", d = "M12 13L12 19.75M8.25 19.75L15.75 19.75", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cup", d = "M7.25 4.625C7.25 4.514 7.25 4.396 7.323 4.323C7.396 4.25 7.514 4.25 7.625 4.25L16.375 4.25C16.486 4.25 16.604 4.25 16.677 4.323C16.75 4.396 16.75 4.514 16.75 4.625L16.75 7C16.75 9.623 14.623 11.75 12 11.75L12 11.75C9.377 11.75 7.25 9.623 7.25 7Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
+                        LineLayer(key = "handles", d = "M6.25 4H5.75A2.5 2.5 0 0 0 5.75 9H7.095M17.75 4H18.25A2.5 2.5 0 0 1 18.25 9H16.905", part = "#0", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "stand", d = "M12 13L12 20.75M7.25 20.75L16.75 20.75", part = "#1", lit = true, clip = listOf(LineClip(key = "cup", kind = LineClipKind.OUT))),
+                        LineLayer(key = "cup", d = "M6.25 3.93C6.25 3.779 6.25 3.543 6.396 3.396C6.543 3.25 6.779 3.25 6.93 3.25L17.07 3.25C17.221 3.25 17.457 3.25 17.604 3.396C17.75 3.543 17.75 3.779 17.75 3.93L17.75 6C17.75 9.176 15.176 11.75 12 11.75L12 11.75C8.824 11.75 6.25 9.176 6.25 6Z", k = LineLayerKind.SHELL, part = "#2", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "handles", d = "M7.25 5H6A2 2 0 0 0 6 9H7.692M16.75 5H18A2 2 0 0 1 18 9H16.308", part = "#0"),
-                        LineLayer(key = "stand", d = "M12 13L12 19.75M8.25 19.75L15.75 19.75", part = "#1"),
-                        LineLayer(key = "cup", d = "M7.25 4.625C7.25 4.514 7.25 4.396 7.323 4.323C7.396 4.25 7.514 4.25 7.625 4.25L16.375 4.25C16.486 4.25 16.604 4.25 16.677 4.323C16.75 4.396 16.75 4.514 16.75 4.625L16.75 7C16.75 9.623 14.623 11.75 12 11.75L12 11.75C9.377 11.75 7.25 9.623 7.25 7Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "handles", d = "M6.25 4H5.75A2.5 2.5 0 0 0 5.75 9H7.095M17.75 4H18.25A2.5 2.5 0 0 1 18.25 9H16.905", part = "#0"),
+                        LineLayer(key = "stand", d = "M12 13L12 20.75M7.25 20.75L16.75 20.75", part = "#1"),
+                        LineLayer(key = "cup", d = "M6.25 3.93C6.25 3.779 6.25 3.543 6.396 3.396C6.543 3.25 6.779 3.25 6.93 3.25L17.07 3.25C17.221 3.25 17.457 3.25 17.604 3.396C17.75 3.543 17.75 3.779 17.75 3.93L17.75 6C17.75 9.176 15.176 11.75 12 11.75L12 11.75C8.824 11.75 6.25 9.176 6.25 6Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 21f, y = listOf(-1.6f, 0.2f), r = listOf(-6f, 3f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 22f, y = listOf(-1.4f, 0.2f), r = listOf(-5f, 3f)),
             ),
         ),
     ).also { _trophy = it }

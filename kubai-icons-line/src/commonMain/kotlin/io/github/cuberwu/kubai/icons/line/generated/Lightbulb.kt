@@ -24,37 +24,37 @@ val Lightbulb: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bulb", d = "M9 18.25V13.405A5.75 5.75 0 1 1 15 13.405V18.25A3 3 0 0 1 9 18.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M9 16L15 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 19.25V15.6A7.25 7.25 0 1 1 15 15.6V19.25A3 3 0 0 1 9 19.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M9 17L15 17", part = "#1", on = "bulb"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bulb", d = "M9 18.25V13.405A5.75 5.75 0 1 1 15 13.405V18.25A3 3 0 0 1 9 18.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M7.5 16L16.5 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 19.25V15.6A7.25 7.25 0 1 1 15 15.6V19.25A3 3 0 0 1 9 19.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M7.5 17L16.5 17", part = "#1", on = "bulb"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bulb", d = "M9 18V13.11A5.5 5.5 0 1 1 15 13.11V18A3 3 0 0 1 9 18Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M9 16L15 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 19V15.325A7 7 0 1 1 15 15.325V19A3 3 0 0 1 9 19Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M9 17L15 17", part = "#1", on = "bulb"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bulb", d = "M9 18V13.11A5.5 5.5 0 1 1 15 13.11V18A3 3 0 0 1 9 18Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M7 16L17 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 19V15.325A7 7 0 1 1 15 15.325V19A3 3 0 0 1 9 19Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M7 17L17 17", part = "#1", on = "bulb"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bulb", d = "M9 17.75V12.808A5.25 5.25 0 1 1 15 12.808V17.75A3 3 0 0 1 9 17.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "seam", d = "M9 16L15 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 18.75V15.047A6.75 6.75 0 1 1 15 15.047V18.75A3 3 0 0 1 9 18.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "seam", d = "M9 17L15 17", part = "#1", on = "bulb"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bulb", d = "M9 17.75V12.808A5.25 5.25 0 1 1 15 12.808V17.75A3 3 0 0 1 9 17.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "seam", d = "M6.5 16L17.5 16", part = "#1", on = "bulb"),
+                        LineLayer(key = "bulb", d = "M9 18.75V15.047A6.75 6.75 0 1 1 15 15.047V18.75A3 3 0 0 1 9 18.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "seam", d = "M6.5 17L17.5 17", part = "#1", on = "bulb"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 9f, ms = 360f, s = listOf(1.08f, 0.97f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 9f, ms = 360f, s = listOf(1.06f, 0.97f)),
             ),
         ),
     ).also { _lightbulb = it }

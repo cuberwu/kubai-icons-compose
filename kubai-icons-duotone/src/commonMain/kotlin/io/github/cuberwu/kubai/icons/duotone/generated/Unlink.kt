@@ -21,11 +21,10 @@ val Unlink: KubaiIconData
             key = "flat",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M5.75 5H5a3 3 0 0 0 0 6H5.75M10.25 5H11a3 3 0 0 1 0 6H10.25", tone = DuotoneTone.LIGHT, sw = 2f, part = "#0"),
-                DuotoneLayer(n = "1", d = "M4 8C4 7.448 4.448 7 5 7L11 7C11.552 7 12 7.448 12 8L12 8C12 8.552 11.552 9 11 9L5 9C4.448 9 4 8.552 4 8Z", part = "#1"),
-                DuotoneLayer(n = "2", d = "M4.75 4.75L11.25 11.25", sw = 1.5f, gap = 1f, part = "badge"),
+                DuotoneLayer(n = "1", d = "M4.75 4.75L11.25 11.25", sw = 1.5f, gap = 1f, part = "badge"),
             ),
             moves = mapOf(
-                "2" to DuotoneMove(w = listOf(0f, 1f)),
+                "1" to DuotoneMove(w = listOf(0f, 1f)),
             ),
         ),
     ).also { _unlink = it }

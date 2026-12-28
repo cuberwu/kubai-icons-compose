@@ -24,32 +24,32 @@ val Flower: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "petals", d = "M8.335 6.955A3.7 3.7 0 1 1 15.665 6.955A3.7 3.7 0 1 1 17.931 13.927A3.7 3.7 0 1 1 12 18.236A3.7 3.7 0 1 1 6.069 13.927A3.7 3.7 0 1 1 8.335 6.955Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "centre", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
+                        LineLayer(key = "petals", d = "M7.7 6.082A4.3 4.3 0 1 1 16.3 6.082A4.3 4.3 0 1 1 18.957 14.261A4.3 4.3 0 1 1 12 19.315A4.3 4.3 0 1 1 5.043 14.261A4.3 4.3 0 1 1 7.7 6.082Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "centre", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "petals", d = "M8.335 6.955A3.7 3.7 0 1 1 15.665 6.955A3.7 3.7 0 1 1 17.931 13.927A3.7 3.7 0 1 1 12 18.236A3.7 3.7 0 1 1 6.069 13.927A3.7 3.7 0 1 1 8.335 6.955Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "centre", d = "M9.7 12A2.3 2.3 0 1 1 14.3 12A2.3 2.3 0 1 1 9.7 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
+                        LineLayer(key = "petals", d = "M7.7 6.082A4.3 4.3 0 1 1 16.3 6.082A4.3 4.3 0 1 1 18.957 14.261A4.3 4.3 0 1 1 12 19.315A4.3 4.3 0 1 1 5.043 14.261A4.3 4.3 0 1 1 7.7 6.082Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "centre", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "petals", d = "M8.434 7.091A3.6 3.6 0 1 1 15.566 7.091A3.6 3.6 0 1 1 17.77 13.875A3.6 3.6 0 1 1 12 18.067A3.6 3.6 0 1 1 6.23 13.875A3.6 3.6 0 1 1 8.434 7.091Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "centre", d = "M10.1 12A1.9 1.9 0 1 1 13.9 12A1.9 1.9 0 1 1 10.1 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
+                        LineLayer(key = "petals", d = "M7.8 6.219A4.2 4.2 0 1 1 16.2 6.219A4.2 4.2 0 1 1 18.796 14.208A4.2 4.2 0 1 1 12 19.145A4.2 4.2 0 1 1 5.204 14.208A4.2 4.2 0 1 1 7.8 6.219Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "centre", d = "M9.9 12A2.1 2.1 0 1 1 14.1 12A2.1 2.1 0 1 1 9.9 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "petals", d = "M8.434 7.091A3.6 3.6 0 1 1 15.566 7.091A3.6 3.6 0 1 1 17.77 13.875A3.6 3.6 0 1 1 12 18.067A3.6 3.6 0 1 1 6.23 13.875A3.6 3.6 0 1 1 8.434 7.091Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "centre", d = "M10.1 12A1.9 1.9 0 1 1 13.9 12A1.9 1.9 0 1 1 10.1 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
+                        LineLayer(key = "petals", d = "M7.8 6.219A4.2 4.2 0 1 1 16.2 6.219A4.2 4.2 0 1 1 18.796 14.208A4.2 4.2 0 1 1 12 19.145A4.2 4.2 0 1 1 5.204 14.208A4.2 4.2 0 1 1 7.8 6.219Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "centre", d = "M9.9 12A2.1 2.1 0 1 1 14.1 12A2.1 2.1 0 1 1 9.9 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "petals", d = "M8.533 7.228A3.5 3.5 0 1 1 15.467 7.228A3.5 3.5 0 1 1 17.61 13.823A3.5 3.5 0 1 1 12 17.899A3.5 3.5 0 1 1 6.39 13.823A3.5 3.5 0 1 1 8.533 7.228Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "centre", d = "M10.5 12A1.5 1.5 0 1 1 13.5 12A1.5 1.5 0 1 1 10.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
+                        LineLayer(key = "petals", d = "M7.9 6.357A4.1 4.1 0 1 1 16.1 6.357A4.1 4.1 0 1 1 18.634 14.155A4.1 4.1 0 1 1 12 18.975A4.1 4.1 0 1 1 5.366 14.155A4.1 4.1 0 1 1 7.9 6.357Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "centre", d = "M10.3 12A1.7000000000000002 1.7000000000000002 0 1 1 13.7 12A1.7000000000000002 1.7000000000000002 0 1 1 10.3 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "petals", d = "M8.533 7.228A3.5 3.5 0 1 1 15.467 7.228A3.5 3.5 0 1 1 17.61 13.823A3.5 3.5 0 1 1 12 17.899A3.5 3.5 0 1 1 6.39 13.823A3.5 3.5 0 1 1 8.533 7.228Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "centre", d = "M10.5 12A1.5 1.5 0 1 1 13.5 12A1.5 1.5 0 1 1 10.5 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
+                        LineLayer(key = "petals", d = "M7.9 6.357A4.1 4.1 0 1 1 16.1 6.357A4.1 4.1 0 1 1 18.634 14.155A4.1 4.1 0 1 1 12 18.975A4.1 4.1 0 1 1 5.366 14.155A4.1 4.1 0 1 1 7.9 6.357Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "centre", d = "M10.3 12A1.7000000000000002 1.7000000000000002 0 1 1 13.7 12A1.7000000000000002 1.7000000000000002 0 1 1 10.3 12Z", k = LineLayerKind.SHELL, part = "#1", on = "petals"),
                     ),
                 ),
             ),

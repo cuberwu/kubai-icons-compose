@@ -23,37 +23,37 @@ val EyeClosed: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lid", d = "M2.75 8A9.97 9.97 0 0 0 21.25 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M4.95 11.33L3.006 13.274M9.42 13.91L8.708 16.567M14.58 13.91L15.292 16.567M19.05 11.33L20.994 13.274", part = "#1"),
+                        LineLayer(key = "lid", d = "M1.75 6.5A10.379 10.379 0 0 0 22.25 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M4.661 12.21L2.186 14.685M9.314 14.896L8.408 18.277M14.686 14.896L15.592 18.277M19.339 12.21L21.814 14.685", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "lid", d = "M2.75 8A9.97 9.97 0 0 0 21.25 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M4.95 11.33L3.006 13.274M9.42 13.91L8.708 16.567M14.58 13.91L15.292 16.567M19.05 11.33L20.994 13.274", part = "#1"),
+                        LineLayer(key = "lid", d = "M1.75 6.5A10.379 10.379 0 0 0 22.25 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M4.661 12.21L2.186 14.685M9.314 14.896L8.408 18.277M14.686 14.896L15.592 18.277M19.339 12.21L21.814 14.685", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lid", d = "M3 8A9.75 9.75 0 0 0 21 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M5.106 11.144L3.161 13.089M9.477 13.668L8.765 16.324M14.523 13.668L15.235 16.324M18.894 11.144L20.839 13.089", part = "#1"),
+                        LineLayer(key = "lid", d = "M2 6.5A10.132 10.132 0 0 0 22 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M4.835 12.032L2.36 14.507M9.378 14.655L8.472 18.035M14.622 14.655L15.528 18.035M19.165 12.032L21.64 14.507", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "lid", d = "M3 8A9.75 9.75 0 0 0 21 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M5.106 11.144L3.161 13.089M9.477 13.668L8.765 16.324M14.523 13.668L15.235 16.324M18.894 11.144L20.839 13.089", part = "#1"),
+                        LineLayer(key = "lid", d = "M2 6.5A10.132 10.132 0 0 0 22 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M4.835 12.032L2.36 14.507M9.378 14.655L8.472 18.035M14.622 14.655L15.528 18.035M19.165 12.032L21.64 14.507", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "lid", d = "M3.25 8A9.533 9.533 0 0 0 20.75 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M5.259 10.958L3.315 12.903M9.533 13.425L8.821 16.081M14.467 13.425L15.179 16.081M18.741 10.958L20.685 12.903", part = "#1"),
+                        LineLayer(key = "lid", d = "M2.25 6.5A9.886 9.886 0 0 0 21.75 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M5.009 11.854L2.534 14.329M9.441 14.413L8.535 17.794M14.559 14.413L15.465 17.794M18.991 11.854L21.466 14.329", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "lid", d = "M3.25 8A9.533 9.533 0 0 0 20.75 8", part = "#0"),
-                        LineLayer(key = "lashes", d = "M5.259 10.958L3.315 12.903M9.533 13.425L8.821 16.081M14.467 13.425L15.179 16.081M18.741 10.958L20.685 12.903", part = "#1"),
+                        LineLayer(key = "lid", d = "M2.25 6.5A9.886 9.886 0 0 0 21.75 6.5", part = "#0"),
+                        LineLayer(key = "lashes", d = "M5.009 11.854L2.534 14.329M9.441 14.413L8.535 17.794M14.559 14.413L15.465 17.794M18.991 11.854L21.466 14.329", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 8f, ms = 260f, sy = listOf(0.7f, 1.04f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 6.5f, ms = 260f, sy = listOf(0.7f, 1.04f)),
             ),
         ),
     ).also { _eyeClosed = it }

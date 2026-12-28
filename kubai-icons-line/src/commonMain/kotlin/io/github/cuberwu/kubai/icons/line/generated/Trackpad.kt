@@ -26,38 +26,38 @@ val Trackpad: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M2.75 10.6C2.75 8.185 2.75 6.654 3.702 5.702C4.654 4.75 6.185 4.75 8.6 4.75L15.4 4.75C17.815 4.75 19.346 4.75 20.298 5.702C21.25 6.654 21.25 8.185 21.25 10.6L21.25 13.4C21.25 15.815 21.25 17.346 20.298 18.298C19.346 19.25 17.815 19.25 15.4 19.25L8.6 19.25C6.185 19.25 4.654 19.25 3.702 18.298C2.75 17.346 2.75 15.815 2.75 13.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bar", d = "M2.75 13L21.25 13", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
-                        LineLayer(key = "split", d = "M12 13L12 19.25", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "pad", d = "M1.75 12C1.75 8.771 1.75 6.532 3.141 5.141C4.532 3.75 6.771 3.75 10 3.75L14 3.75C17.229 3.75 19.468 3.75 20.859 5.141C22.25 6.532 22.25 8.771 22.25 12L22.25 12C22.25 15.229 22.25 17.468 20.859 18.859C19.468 20.25 17.229 20.25 14 20.25L10 20.25C6.771 20.25 4.532 20.25 3.141 18.859C1.75 17.468 1.75 15.229 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bar", d = "M1.75 15L22.25 15", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "split", d = "M12 15L12 20.25", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M2.75 10.6C2.75 8.185 2.75 6.654 3.702 5.702C4.654 4.75 6.185 4.75 8.6 4.75L15.4 4.75C17.815 4.75 19.346 4.75 20.298 5.702C21.25 6.654 21.25 8.185 21.25 10.6L21.25 13.4C21.25 15.815 21.25 17.346 20.298 18.298C19.346 19.25 17.815 19.25 15.4 19.25L8.6 19.25C6.185 19.25 4.654 19.25 3.702 18.298C2.75 17.346 2.75 15.815 2.75 13.4Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bar", d = "M1.25 13L22.75 13", part = "#1", on = "pad"),
-                        LineLayer(key = "split", d = "M12 13L12 20.75", part = "#2", on = "pad"),
+                        LineLayer(key = "pad", d = "M1.75 12C1.75 8.771 1.75 6.532 3.141 5.141C4.532 3.75 6.771 3.75 10 3.75L14 3.75C17.229 3.75 19.468 3.75 20.859 5.141C22.25 6.532 22.25 8.771 22.25 12L22.25 12C22.25 15.229 22.25 17.468 20.859 18.859C19.468 20.25 17.229 20.25 14 20.25L10 20.25C6.771 20.25 4.532 20.25 3.141 18.859C1.75 17.468 1.75 15.229 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bar", d = "M0.3 15L23.7 15", part = "#1", on = "pad"),
+                        LineLayer(key = "split", d = "M12 15L12 21.75", part = "#2", on = "pad"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M3 10.4C3 8.171 3 6.757 3.879 5.879C4.757 5 6.171 5 8.4 5L15.6 5C17.829 5 19.243 5 20.121 5.879C21 6.757 21 8.171 21 10.4L21 13.6C21 15.829 21 17.243 20.121 18.121C19.243 19 17.829 19 15.6 19L8.4 19C6.171 19 4.757 19 3.879 18.121C3 17.243 3 15.829 3 13.6Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bar", d = "M3 13L21 13", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
-                        LineLayer(key = "split", d = "M12 13L12 19", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "pad", d = "M2 12C2 8.757 2 6.636 3.318 5.318C4.636 4 6.757 4 10 4L14 4C17.243 4 19.364 4 20.682 5.318C22 6.636 22 8.757 22 12L22 12C22 15.243 22 17.364 20.682 18.682C19.364 20 17.243 20 14 20L10 20C6.757 20 4.636 20 3.318 18.682C2 17.364 2 15.243 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bar", d = "M2 15L22 15", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "split", d = "M12 15L12 20", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M3 10.4C3 8.171 3 6.757 3.879 5.879C4.757 5 6.171 5 8.4 5L15.6 5C17.829 5 19.243 5 20.121 5.879C21 6.757 21 8.171 21 10.4L21 13.6C21 15.829 21 17.243 20.121 18.121C19.243 19 17.829 19 15.6 19L8.4 19C6.171 19 4.757 19 3.879 18.121C3 17.243 3 15.829 3 13.6Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bar", d = "M1 13L23 13", part = "#1", on = "pad"),
-                        LineLayer(key = "split", d = "M12 13L12 21", part = "#2", on = "pad"),
+                        LineLayer(key = "pad", d = "M2 12C2 8.757 2 6.636 3.318 5.318C4.636 4 6.757 4 10 4L14 4C17.243 4 19.364 4 20.682 5.318C22 6.636 22 8.757 22 12L22 12C22 15.243 22 17.364 20.682 18.682C19.364 20 17.243 20 14 20L10 20C6.757 20 4.636 20 3.318 18.682C2 17.364 2 15.243 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bar", d = "M0.05 15L23.95 15", part = "#1", on = "pad"),
+                        LineLayer(key = "split", d = "M12 15L12 22", part = "#2", on = "pad"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pad", d = "M3.25 10.2C3.25 8.157 3.25 6.861 4.055 6.055C4.861 5.25 6.157 5.25 8.2 5.25L15.8 5.25C17.843 5.25 19.139 5.25 19.945 6.055C20.75 6.861 20.75 8.157 20.75 10.2L20.75 13.8C20.75 15.843 20.75 17.139 19.945 17.945C19.139 18.75 17.843 18.75 15.8 18.75L8.2 18.75C6.157 18.75 4.861 18.75 4.055 17.945C3.25 17.139 3.25 15.843 3.25 13.8Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "bar", d = "M3.25 13L20.75 13", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
-                        LineLayer(key = "split", d = "M12 13L12 18.75", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "pad", d = "M2.25 11.9C2.25 8.742 2.25 6.74 3.495 5.495C4.74 4.25 6.742 4.25 9.9 4.25L14.1 4.25C17.258 4.25 19.26 4.25 20.505 5.495C21.75 6.74 21.75 8.742 21.75 11.9L21.75 12.1C21.75 15.258 21.75 17.26 20.505 18.505C19.26 19.75 17.258 19.75 14.1 19.75L9.9 19.75C6.742 19.75 4.74 19.75 3.495 18.505C2.25 17.26 2.25 15.258 2.25 12.1Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "bar", d = "M2.25 15L21.75 15", part = "#1", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
+                        LineLayer(key = "split", d = "M12 15L12 19.75", part = "#2", on = "pad", lit = true, clip = listOf(LineClip(key = "pad", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "pad", d = "M3.25 10.2C3.25 8.157 3.25 6.861 4.055 6.055C4.861 5.25 6.157 5.25 8.2 5.25L15.8 5.25C17.843 5.25 19.139 5.25 19.945 6.055C20.75 6.861 20.75 8.157 20.75 10.2L20.75 13.8C20.75 15.843 20.75 17.139 19.945 17.945C19.139 18.75 17.843 18.75 15.8 18.75L8.2 18.75C6.157 18.75 4.861 18.75 4.055 17.945C3.25 17.139 3.25 15.843 3.25 13.8Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "bar", d = "M0.75 13L23.25 13", part = "#1", on = "pad"),
-                        LineLayer(key = "split", d = "M12 13L12 21.25", part = "#2", on = "pad"),
+                        LineLayer(key = "pad", d = "M2.25 11.9C2.25 8.742 2.25 6.74 3.495 5.495C4.74 4.25 6.742 4.25 9.9 4.25L14.1 4.25C17.258 4.25 19.26 4.25 20.505 5.495C21.75 6.74 21.75 8.742 21.75 11.9L21.75 12.1C21.75 15.258 21.75 17.26 20.505 18.505C19.26 19.75 17.258 19.75 14.1 19.75L9.9 19.75C6.742 19.75 4.74 19.75 3.495 18.505C2.25 17.26 2.25 15.258 2.25 12.1Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "bar", d = "M-0.25 15L24.25 15", part = "#1", on = "pad"),
+                        LineLayer(key = "split", d = "M12 15L12 22.25", part = "#2", on = "pad"),
                     ),
                 ),
             ),

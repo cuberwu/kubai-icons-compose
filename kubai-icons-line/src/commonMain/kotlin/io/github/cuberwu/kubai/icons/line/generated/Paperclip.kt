@@ -23,31 +23,31 @@ val Paperclip: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V6.75A4 4 0 0 1 18 6.75V15A6.25 6.25 0 0 1 5.5 15V6.25", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.25A4.5 4.5 0 0 1 19 6.25V15A7.25 7.25 0 0 1 4.5 15V5.75", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V6.75A4 4 0 0 1 18 6.75V15A6.25 6.25 0 0 1 5.5 15V6.25", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.25A4.5 4.5 0 0 1 19 6.25V15A7.25 7.25 0 0 1 4.5 15V5.75", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V7A4 4 0 0 1 18 7V15A6 6 0 0 1 6 15V6.5", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.5A4.5 4.5 0 0 1 19 6.5V15A7 7 0 0 1 5 15V6", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V7A4 4 0 0 1 18 7V15A6 6 0 0 1 6 15V6.5", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.5A4.5 4.5 0 0 1 19 6.5V15A7 7 0 0 1 5 15V6", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V7.25A4 4 0 0 1 18 7.25V15A5.75 5.75 0 0 1 6.5 15V6.75", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.75A4.5 4.5 0 0 1 19 6.75V15A6.75 6.75 0 0 1 5.5 15V6.25", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "clip", d = "M14 8V15A2 2 0 0 1 10 15V7.25A4 4 0 0 1 18 7.25V15A5.75 5.75 0 0 1 6.5 15V6.75", part = "#0"),
+                        LineLayer(key = "clip", d = "M14 8.5V15A2 2 0 0 1 10 15V6.75A4.5 4.5 0 0 1 19 6.75V15A6.75 6.75 0 0 1 5.5 15V6.25", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, y = listOf(1.2f, -0.3f)),
+                LineFx(t = LineFxType.KEYS, y = listOf(1f, -0.3f)),
             ),
         ),
     ).also { _paperclip = it }

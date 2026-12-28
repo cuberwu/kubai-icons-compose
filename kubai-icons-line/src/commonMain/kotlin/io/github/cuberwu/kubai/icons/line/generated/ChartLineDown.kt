@@ -23,38 +23,38 @@ val ChartLineDown: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M3.75 3.75L3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend", lit = true),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend", lit = true),
+                        LineLayer(key = "axis", d = "M2.75 2.75L2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend", lit = true),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M3.75 3.75L3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend"),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend"),
+                        LineLayer(key = "axis", d = "M2.75 2.75L2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend"),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M4 4L4 20L20 20", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend", lit = true),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend", lit = true),
+                        LineLayer(key = "axis", d = "M3 3L3 21L21 21", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend", lit = true),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M4 4L4 20L20 20", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend"),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend"),
+                        LineLayer(key = "axis", d = "M3 3L3 21L21 21", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend"),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M4.25 4.25L4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend", lit = true),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend", lit = true),
+                        LineLayer(key = "axis", d = "M3.25 3.25L3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend", lit = true),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M4.25 4.25L4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "line", d = "M8 7L11 10L14 7L20 13", part = "trend"),
-                        LineLayer(key = "head", d = "M16 13L20 13L20 9", part = "trend"),
+                        LineLayer(key = "axis", d = "M3.25 3.25L3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "line", d = "M7 5L11 9L14 6L21 13", part = "trend"),
+                        LineLayer(key = "head", d = "M16.5 13L21 13L21 8.5", part = "trend"),
                     ),
                 ),
             ),

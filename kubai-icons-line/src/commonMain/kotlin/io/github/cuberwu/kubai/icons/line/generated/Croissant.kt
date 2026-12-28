@@ -26,43 +26,43 @@ val Croissant: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bun", d = "M3.797 19.274A9.25 9.25 0 1 1 20.203 19.274A8.5 8.5 0 0 0 3.797 19.274Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "cut0", d = "M9.373 13.416L7.299 7.033", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
-                        LineLayer(key = "cut1", d = "M14.627 13.416L16.701 7.033", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "bun", d = "M2.948 19.309A10.25 10.25 0 1 1 21.052 19.309A9.35 9.35 0 0 0 2.948 19.309Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "cut0", d = "M9.111 12.758L6.806 5.664", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "cut1", d = "M14.889 12.758L17.194 5.664", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bun", d = "M3.797 19.274A9.25 9.25 0 1 1 20.203 19.274A8.5 8.5 0 0 0 3.797 19.274Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cut0", d = "M8.909 11.989L7.793 8.555", part = "#1", on = "bun"),
-                        LineLayer(key = "cut1", d = "M15.091 11.989L16.207 8.555", part = "#2", on = "bun"),
+                        LineLayer(key = "bun", d = "M2.948 19.309A10.25 10.25 0 1 1 21.052 19.309A9.35 9.35 0 0 0 2.948 19.309Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cut0", d = "M8.647 11.331L7.3 7.186", part = "#1", on = "bun"),
+                        LineLayer(key = "cut1", d = "M15.353 11.331L16.7 7.186", part = "#2", on = "bun"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bun", d = "M3.9 18.923A9 9 0 1 1 20.1 18.923A8.5 8.5 0 0 0 3.9 18.923Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "cut0", d = "M9.373 13.416L7.379 7.277", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
-                        LineLayer(key = "cut1", d = "M14.627 13.416L16.621 7.277", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "bun", d = "M3.047 18.955A10 10 0 1 1 20.953 18.955A9.35 9.35 0 0 0 3.047 18.955Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "cut0", d = "M9.111 12.758L6.885 5.907", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "cut1", d = "M14.889 12.758L17.115 5.907", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bun", d = "M3.9 18.923A9 9 0 1 1 20.1 18.923A8.5 8.5 0 0 0 3.9 18.923Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cut0", d = "M8.755 11.514L8.028 9.274", part = "#1", on = "bun"),
-                        LineLayer(key = "cut1", d = "M15.245 11.514L15.972 9.274", part = "#2", on = "bun"),
+                        LineLayer(key = "bun", d = "M3.047 18.955A10 10 0 1 1 20.953 18.955A9.35 9.35 0 0 0 3.047 18.955Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cut0", d = "M8.493 10.856L7.549 7.952", part = "#1", on = "bun"),
+                        LineLayer(key = "cut1", d = "M15.507 10.856L16.451 7.952", part = "#2", on = "bun"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bun", d = "M4.017 18.582A8.75 8.75 0 1 1 19.983 18.582A8.5 8.5 0 0 0 4.017 18.582Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "cut0", d = "M9.373 13.416L7.458 7.521", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
-                        LineLayer(key = "cut1", d = "M14.627 13.416L16.542 7.521", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "bun", d = "M3.158 18.609A9.75 9.75 0 1 1 20.842 18.609A9.35 9.35 0 0 0 3.158 18.609Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "cut0", d = "M9.111 12.758L6.964 6.151", part = "#1", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
+                        LineLayer(key = "cut1", d = "M14.889 12.758L17.036 6.151", part = "#2", on = "bun", lit = true, clip = listOf(LineClip(key = "bun", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "bun", d = "M4.017 18.582A8.75 8.75 0 1 1 19.983 18.582A8.5 8.5 0 0 0 4.017 18.582Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cut0", d = "M8.601 11.038L8.277 10.041", part = "#1", on = "bun"),
-                        LineLayer(key = "cut1", d = "M15.399 11.038L15.723 10.041", part = "#2", on = "bun"),
+                        LineLayer(key = "bun", d = "M3.158 18.609A9.75 9.75 0 1 1 20.842 18.609A9.35 9.35 0 0 0 3.158 18.609Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cut0", d = "M8.323 10.333L7.783 8.671", part = "#1", on = "bun"),
+                        LineLayer(key = "cut1", d = "M15.677 10.333L16.217 8.671", part = "#2", on = "bun"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 18f, amp = 0.8f),
+                LineFx(t = LineFxType.BOUNCE, ox = 12f, oy = 18.5f, amp = 0.8f),
             ),
         ),
     ).also { _croissant = it }

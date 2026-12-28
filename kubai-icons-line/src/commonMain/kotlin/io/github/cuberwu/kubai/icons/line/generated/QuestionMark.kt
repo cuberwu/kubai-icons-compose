@@ -24,37 +24,37 @@ val QuestionMark: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M7.653 6.585A4.5 4.5 0 1 1 12 12.25V16.99", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.62 21.12A1.38 1.38 0 1 1 13.38 21.12A1.38 1.38 0 1 1 10.62 21.12Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.071A4.75 4.75 0 1 1 12 12.05V17.49", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.62 21.62A1.38 1.38 0 1 1 13.38 21.62A1.38 1.38 0 1 1 10.62 21.62Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M7.653 6.585A4.5 4.5 0 1 1 12 12.25V16.99", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.62 21.12A1.38 1.38 0 1 1 13.38 21.12A1.38 1.38 0 1 1 10.62 21.12Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.071A4.75 4.75 0 1 1 12 12.05V17.49", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.62 21.62A1.38 1.38 0 1 1 13.38 21.62A1.38 1.38 0 1 1 10.62 21.62Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M7.653 6.835A4.5 4.5 0 1 1 12 12.5V15.82", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.16 20.66A1.84 1.84 0 1 1 13.84 20.66A1.84 1.84 0 1 1 10.16 20.66Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.321A4.75 4.75 0 1 1 12 12.3V16.32", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.16 21.16A1.84 1.84 0 1 1 13.84 21.16A1.84 1.84 0 1 1 10.16 21.16Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M7.653 6.835A4.5 4.5 0 1 1 12 12.5V15.82", part = "#0"),
-                        LineLayer(key = "dot", d = "M10.16 20.66A1.84 1.84 0 1 1 13.84 20.66A1.84 1.84 0 1 1 10.16 20.66Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.321A4.75 4.75 0 1 1 12 12.3V16.32", part = "#0"),
+                        LineLayer(key = "dot", d = "M10.16 21.16A1.84 1.84 0 1 1 13.84 21.16A1.84 1.84 0 1 1 10.16 21.16Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M7.653 7.085A4.5 4.5 0 1 1 12 12.75V14.9", part = "#0"),
-                        LineLayer(key = "dot", d = "M9.7 20.2A2.3 2.3 0 1 1 14.3 20.2A2.3 2.3 0 1 1 9.7 20.2Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.571A4.75 4.75 0 1 1 12 12.55V15.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M9.7 20.7A2.3 2.3 0 1 1 14.3 20.7A2.3 2.3 0 1 1 9.7 20.7Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M7.653 7.085A4.5 4.5 0 1 1 12 12.75V14.9", part = "#0"),
-                        LineLayer(key = "dot", d = "M9.7 20.2A2.3 2.3 0 1 1 14.3 20.2A2.3 2.3 0 1 1 9.7 20.2Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "hook", d = "M7.412 6.571A4.75 4.75 0 1 1 12 12.55V15.4", part = "#0"),
+                        LineLayer(key = "dot", d = "M9.7 20.7A2.3 2.3 0 1 1 14.3 20.7A2.3 2.3 0 1 1 9.7 20.7Z", k = LineLayerKind.SOLID, part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 20f, deg = 12f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 20.5f, deg = 12f, hz = 2.4f),
             ),
         ),
     ).also { _questionMark = it }

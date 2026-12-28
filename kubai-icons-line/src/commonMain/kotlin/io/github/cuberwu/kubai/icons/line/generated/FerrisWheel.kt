@@ -26,38 +26,38 @@ val FerrisWheel: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M9.198 14.521L6 20.25M14.802 14.521L18 20.25M3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "spokes", d = "M7.934 5.434L16.066 13.566M16.066 5.434L7.934 13.566", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
+                        LineLayer(key = "stand", d = "M8.545 15.299L5 21.25M15.455 15.299L19 21.25M2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "spokes", d = "M7.227 4.727L16.773 14.273M16.773 4.727L7.227 14.273", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M9.198 14.521L6 20.25M14.802 14.521L18 20.25M3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.25 9.5A5.75 5.75 0 1 1 17.75 9.5A5.75 5.75 0 1 1 6.25 9.5Z", part = "#1"),
-                        LineLayer(key = "spokes", d = "M7.934 5.434L16.066 13.566M16.066 5.434L7.934 13.566", part = "#2"),
+                        LineLayer(key = "stand", d = "M8.545 15.299L5 21.25M15.455 15.299L19 21.25M2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.25 9.5A6.75 6.75 0 1 1 18.75 9.5A6.75 6.75 0 1 1 5.25 9.5Z", part = "#1"),
+                        LineLayer(key = "spokes", d = "M7.227 4.727L16.773 14.273M16.773 4.727L7.227 14.273", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M9.271 14.275L6 20M14.729 14.275L18 20M4 20L20 20", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.5 9.5A5.5 5.5 0 1 1 17.5 9.5A5.5 5.5 0 1 1 6.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "spokes", d = "M8.111 5.611L15.889 13.389M15.889 5.611L8.111 13.389", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
+                        LineLayer(key = "stand", d = "M8.62 15.052L5 21M15.38 15.052L19 21M3 21L21 21", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "spokes", d = "M7.404 4.904L16.596 14.096M16.596 4.904L7.404 14.096", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M9.271 14.275L6 20M14.729 14.275L18 20M4 20L20 20", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.5 9.5A5.5 5.5 0 1 1 17.5 9.5A5.5 5.5 0 1 1 6.5 9.5Z", part = "#1"),
-                        LineLayer(key = "spokes", d = "M8.111 5.611L15.889 13.389M15.889 5.611L8.111 13.389", part = "#2"),
+                        LineLayer(key = "stand", d = "M8.62 15.052L5 21M15.38 15.052L19 21M3 21L21 21", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.5 9.5A6.5 6.5 0 1 1 18.5 9.5A6.5 6.5 0 1 1 5.5 9.5Z", part = "#1"),
+                        LineLayer(key = "spokes", d = "M7.404 4.904L16.596 14.096M16.596 4.904L7.404 14.096", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "stand", d = "M9.348 14.031L6 19.75M14.652 14.031L18 19.75M4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.75 9.5A5.25 5.25 0 1 1 17.25 9.5A5.25 5.25 0 1 1 6.75 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
-                        LineLayer(key = "spokes", d = "M8.288 5.788L15.712 13.212M15.712 5.788L8.288 13.212", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
+                        LineLayer(key = "stand", d = "M8.698 14.807L5 20.75M15.302 14.807L19 20.75M3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", k = LineLayerKind.SHELL, part = "#1", tint = true),
+                        LineLayer(key = "spokes", d = "M7.581 5.081L16.419 13.919M16.419 5.081L7.581 13.919", part = "#2", on = "wheel", lit = true, clip = listOf(LineClip(key = "wheel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "stand", d = "M9.348 14.031L6 19.75M14.652 14.031L18 19.75M4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "wheel", d = "M6.75 9.5A5.25 5.25 0 1 1 17.25 9.5A5.25 5.25 0 1 1 6.75 9.5Z", part = "#1"),
-                        LineLayer(key = "spokes", d = "M8.288 5.788L15.712 13.212M15.712 5.788L8.288 13.212", part = "#2"),
+                        LineLayer(key = "stand", d = "M8.698 14.807L5 20.75M15.302 14.807L19 20.75M3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "wheel", d = "M5.75 9.5A6.25 6.25 0 1 1 18.25 9.5A6.25 6.25 0 1 1 5.75 9.5Z", part = "#1"),
+                        LineLayer(key = "spokes", d = "M7.581 5.081L16.419 13.919M16.419 5.081L7.581 13.919", part = "#2"),
                     ),
                 ),
             ),

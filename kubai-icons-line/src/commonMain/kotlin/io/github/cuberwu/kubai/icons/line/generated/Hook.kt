@@ -24,37 +24,37 @@ val Hook: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M16 7V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14 5A2 2 0 1 1 18 5A2 2 0 1 1 14 5Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
+                        LineLayer(key = "hook", d = "M16 6.25V16A6.25 6.25 0 0 1 3.5 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M13.75 4A2.25 2.25 0 1 1 18.25 4A2.25 2.25 0 1 1 13.75 4Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M16 7V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14 5A2 2 0 1 1 18 5A2 2 0 1 1 14 5Z", k = LineLayerKind.SHELL, part = "hook"),
+                        LineLayer(key = "hook", d = "M16 6.25V16A6.25 6.25 0 0 1 3.5 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M13.75 4A2.25 2.25 0 1 1 18.25 4A2.25 2.25 0 1 1 13.75 4Z", k = LineLayerKind.SHELL, part = "hook"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M16 6.75V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14.25 5A1.75 1.75 0 1 1 17.75 5A1.75 1.75 0 1 1 14.25 5Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
+                        LineLayer(key = "hook", d = "M16 6V16A6 6 0 0 1 4 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M14 4A2 2 0 1 1 18 4A2 2 0 1 1 14 4Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M16 6.75V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14.25 5A1.75 1.75 0 1 1 17.75 5A1.75 1.75 0 1 1 14.25 5Z", k = LineLayerKind.SHELL, part = "hook"),
+                        LineLayer(key = "hook", d = "M16 6V16A6 6 0 0 1 4 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M14 4A2 2 0 1 1 18 4A2 2 0 1 1 14 4Z", k = LineLayerKind.SHELL, part = "hook"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hook", d = "M16 6.5V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14.5 5A1.5 1.5 0 1 1 17.5 5A1.5 1.5 0 1 1 14.5 5Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
+                        LineLayer(key = "hook", d = "M16 5.75V16A5.75 5.75 0 0 1 4.5 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M14.25 4A1.75 1.75 0 1 1 17.75 4A1.75 1.75 0 1 1 14.25 4Z", k = LineLayerKind.SHELL, part = "hook", tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "hook", d = "M16 6.5V15.5A5.5 5.5 0 0 1 5 15.5V12", part = "hook"),
-                        LineLayer(key = "eye", d = "M14.5 5A1.5 1.5 0 1 1 17.5 5A1.5 1.5 0 1 1 14.5 5Z", k = LineLayerKind.SHELL, part = "hook"),
+                        LineLayer(key = "hook", d = "M16 5.75V16A5.75 5.75 0 0 1 4.5 16V12", part = "hook"),
+                        LineLayer(key = "eye", d = "M14.25 4A1.75 1.75 0 1 1 17.75 4A1.75 1.75 0 1 1 14.25 4Z", k = LineLayerKind.SHELL, part = "hook"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 16f, oy = 3f, deg = 9f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 16f, oy = 2f, deg = 9f, hz = 2.4f),
             ),
         ),
     ).also { _hook = it }

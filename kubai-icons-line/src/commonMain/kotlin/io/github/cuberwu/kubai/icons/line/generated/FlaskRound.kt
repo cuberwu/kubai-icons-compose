@@ -26,43 +26,43 @@ val FlaskRound: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "flask", d = "M10 2.75V9.079A6.25 6.25 0 1 0 14 9.079V2.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M8 2.75L16 2.75", part = "#1"),
-                        LineLayer(key = "liquid", d = "M5.831 14L18.169 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
+                        LineLayer(key = "flask", d = "M10 1.75V8.031A7.25 7.25 0 1 0 14 8.031V1.75Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M8 1.75L16 1.75", part = "#1"),
+                        LineLayer(key = "liquid", d = "M4.819 14L19.181 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "flask", d = "M10 2.75V9.079A6.25 6.25 0 1 0 14 9.079V2.75Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M8 2.75L16 2.75", part = "#1"),
-                        LineLayer(key = "liquid", d = "M7.431 14L16.569 14", part = "#2", on = "flask"),
+                        LineLayer(key = "flask", d = "M10 1.75V8.031A7.25 7.25 0 1 0 14 8.031V1.75Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M8 1.75L16 1.75", part = "#1"),
+                        LineLayer(key = "liquid", d = "M6.419 14L17.581 14", part = "#2", on = "flask"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "flask", d = "M10 3V9.343A6 6 0 1 0 14 9.343V3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M8 3L16 3", part = "#1"),
-                        LineLayer(key = "liquid", d = "M6.084 14L17.916 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
+                        LineLayer(key = "flask", d = "M10 2V8.292A7 7 0 1 0 14 8.292V2Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M8 2L16 2", part = "#1"),
+                        LineLayer(key = "liquid", d = "M5.072 14L18.928 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "flask", d = "M10 3V9.343A6 6 0 1 0 14 9.343V3Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M8 3L16 3", part = "#1"),
-                        LineLayer(key = "liquid", d = "M8.184 14L15.816 14", part = "#2", on = "flask"),
+                        LineLayer(key = "flask", d = "M10 2V8.292A7 7 0 1 0 14 8.292V2Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M8 2L16 2", part = "#1"),
+                        LineLayer(key = "liquid", d = "M7.172 14L16.828 14", part = "#2", on = "flask"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "flask", d = "M10 3.25V9.609A5.75 5.75 0 1 0 14 9.609V3.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "rim", d = "M8 3.25L16 3.25", part = "#1"),
-                        LineLayer(key = "liquid", d = "M6.338 14L17.662 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
+                        LineLayer(key = "flask", d = "M10 2.25V8.553A6.75 6.75 0 1 0 14 8.553V2.25Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "rim", d = "M8 2.25L16 2.25", part = "#1"),
+                        LineLayer(key = "liquid", d = "M5.324 14L18.676 14", part = "#2", on = "flask", lit = true, clip = listOf(LineClip(key = "flask", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "flask", d = "M10 3.25V9.609A5.75 5.75 0 1 0 14 9.609V3.25Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "rim", d = "M8 3.25L16 3.25", part = "#1"),
-                        LineLayer(key = "liquid", d = "M8.938 14L15.062 14", part = "#2", on = "flask"),
+                        LineLayer(key = "flask", d = "M10 2.25V8.553A6.75 6.75 0 1 0 14 8.553V2.25Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "rim", d = "M8 2.25L16 2.25", part = "#1"),
+                        LineLayer(key = "liquid", d = "M7.924 14L16.076 14", part = "#2", on = "flask"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 22f, deg = 9f, hz = 2.4f),
+                LineFx(t = LineFxType.WIGGLE, ox = 12f, oy = 23f, deg = 9f, hz = 2.4f),
             ),
         ),
     ).also { _flaskRound = it }

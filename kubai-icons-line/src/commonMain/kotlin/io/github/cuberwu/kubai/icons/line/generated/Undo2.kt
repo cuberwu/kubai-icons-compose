@@ -23,31 +23,31 @@ val Undo2: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M3.75 9L14.75 9A5.5 5.5 0 0 1 14.75 20L10 20M8.75 14L3.75 9L8.75 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M2.75 9L15.25 9A6 6 0 0 1 15.25 21L10 21M8.25 14.5L2.75 9L8.25 3.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M3.75 9L14.75 9A5.5 5.5 0 0 1 14.75 20L10 20M8.75 14L3.75 9L8.75 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M2.75 9L15.25 9A6 6 0 0 1 15.25 21L10 21M8.25 14.5L2.75 9L8.25 3.5", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M4 9L14.5 9A5.5 5.5 0 0 1 14.5 20L10 20M9 14L4 9L9 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 9L15 9A6 6 0 0 1 15 21L10 21M8.5 14.5L3 9L8.5 3.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M4 9L14.5 9A5.5 5.5 0 0 1 14.5 20L10 20M9 14L4 9L9 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3 9L15 9A6 6 0 0 1 15 21L10 21M8.5 14.5L3 9L8.5 3.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M4.25 9L14.25 9A5.5 5.5 0 0 1 14.25 20L10 20M9.25 14L4.25 9L9.25 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3.25 9L14.75 9A6 6 0 0 1 14.75 21L10 21M8.75 14.5L3.25 9L8.75 3.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M4.25 9L14.25 9A5.5 5.5 0 0 1 14.25 20L10 20M9.25 14L4.25 9L9.25 4", part = "#0"),
+                        LineLayer(key = "arrow", d = "M3.25 9L14.75 9A6 6 0 0 1 14.75 21L10 21M8.75 14.5L3.25 9L8.75 3.5", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, x = listOf(-1.4f, 0.25f)),
+                LineFx(t = LineFxType.KEYS, x = listOf(-1.2f, 0.25f)),
             ),
         ),
     ).also { _undo2 = it }

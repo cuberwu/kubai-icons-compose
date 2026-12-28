@@ -26,44 +26,44 @@ val Wine: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M6.75 3.938C6.75 3.543 6.75 3.189 6.97 2.97C7.189 2.75 7.543 2.75 7.938 2.75L16.063 2.75C16.457 2.75 16.811 2.75 17.03 2.97C17.25 3.189 17.25 3.543 17.25 3.938L17.25 7C17.25 9.899 14.899 12.25 12 12.25L12 12.25C9.101 12.25 6.75 9.899 6.75 7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "wine", d = "M6.75 7L17.25 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 12.25L12 21M7.75 21L16.25 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.75 3.198C4.75 2.807 4.75 2.336 5.043 2.043C5.336 1.75 5.807 1.75 6.198 1.75L17.802 1.75C18.193 1.75 18.664 1.75 18.957 2.043C19.25 2.336 19.25 2.807 19.25 3.198L19.25 5C19.25 5.644 19.25 8.589 17.419 10.419C15.589 12.25 12.644 12.25 12 12.25L12 12.25C11.356 12.25 8.411 12.25 6.581 10.419C4.75 8.589 4.75 5.644 4.75 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "wine", d = "M4.75 6L19.25 6", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 12.25L12 22.25M6.75 22.25L17.25 22.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M6.75 3.938C6.75 3.543 6.75 3.189 6.97 2.97C7.189 2.75 7.543 2.75 7.938 2.75L16.063 2.75C16.457 2.75 16.811 2.75 17.03 2.97C17.25 3.189 17.25 3.543 17.25 3.938L17.25 7C17.25 9.899 14.899 12.25 12 12.25L12 12.25C9.101 12.25 6.75 9.899 6.75 7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "wine", d = "M8.25 7L15.75 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 12.25L12 21M7.75 21L16.25 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M4.75 3.198C4.75 2.807 4.75 2.336 5.043 2.043C5.336 1.75 5.807 1.75 6.198 1.75L17.802 1.75C18.193 1.75 18.664 1.75 18.957 2.043C19.25 2.336 19.25 2.807 19.25 3.198L19.25 5C19.25 5.644 19.25 8.589 17.419 10.419C15.589 12.25 12.644 12.25 12 12.25L12 12.25C11.356 12.25 8.411 12.25 6.581 10.419C4.75 8.589 4.75 5.644 4.75 5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "wine", d = "M6.3 6L17.7 6", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 12.25L12 22.25M6.75 22.25L17.25 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M7 3.818C7 3.529 7 3.293 7.146 3.146C7.293 3 7.529 3 7.818 3L16.182 3C16.471 3 16.707 3 16.854 3.146C17 3.293 17 3.529 17 3.818L17 7C17 9.761 14.761 12 12 12L12 12C9.239 12 7 9.761 7 7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "wine", d = "M7 7L17 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 12L12 21M8 21L16 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5 3.111C5 2.793 5 2.439 5.22 2.22C5.439 2 5.793 2 6.111 2L17.889 2C18.207 2 18.561 2 18.78 2.22C19 2.439 19 2.793 19 3.111L19 5C19 5.658 19 8.485 17.243 10.243C15.485 12 12.658 12 12 12L12 12C11.342 12 8.515 12 6.757 10.243C5 8.485 5 5.658 5 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "wine", d = "M5 6L19 6", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 12L12 22M7 22L17 22", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M7 3.818C7 3.529 7 3.293 7.146 3.146C7.293 3 7.529 3 7.818 3L16.182 3C16.471 3 16.707 3 16.854 3.146C17 3.293 17 3.529 17 3.818L17 7C17 9.761 14.761 12 12 12L12 12C9.239 12 7 9.761 7 7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "wine", d = "M9.05 7L14.95 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 12L12 21M8 21L16 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5 3.111C5 2.793 5 2.439 5.22 2.22C5.439 2 5.793 2 6.111 2L17.889 2C18.207 2 18.561 2 18.78 2.22C19 2.439 19 2.793 19 3.111L19 5C19 5.658 19 8.485 17.243 10.243C15.485 12 12.658 12 12 12L12 12C11.342 12 8.515 12 6.757 10.243C5 8.485 5 5.658 5 5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "wine", d = "M7.05 6L16.95 6", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 12L12 22M7 22L17 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M7.25 3.675C7.25 3.514 7.25 3.396 7.323 3.323C7.396 3.25 7.514 3.25 7.675 3.25L16.325 3.25C16.486 3.25 16.604 3.25 16.677 3.323C16.75 3.396 16.75 3.514 16.75 3.675L16.75 7C16.75 9.623 14.623 11.75 12 11.75L12 11.75C9.377 11.75 7.25 9.623 7.25 7Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "wine", d = "M7.25 7L16.75 7", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
-                        LineLayer(key = "stem", d = "M12 11.75L12 21M8.25 21L15.75 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5.25 3.01C5.25 2.779 5.25 2.543 5.396 2.396C5.543 2.25 5.779 2.25 6.01 2.25L17.99 2.25C18.221 2.25 18.457 2.25 18.604 2.396C18.75 2.543 18.75 2.779 18.75 3.01L18.75 5C18.75 5.672 18.75 8.382 17.066 10.066C15.382 11.75 12.672 11.75 12 11.75L12 11.75C11.328 11.75 8.618 11.75 6.934 10.066C5.25 8.382 5.25 5.672 5.25 5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "wine", d = "M5.25 6L18.75 6", part = "#1", on = "bowl", lit = true, clip = listOf(LineClip(key = "bowl", kind = LineClipKind.IN))),
+                        LineLayer(key = "stem", d = "M12 11.75L12 21.75M7.25 21.75L16.75 21.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M7.25 3.675C7.25 3.514 7.25 3.396 7.323 3.323C7.396 3.25 7.514 3.25 7.675 3.25L16.325 3.25C16.486 3.25 16.604 3.25 16.677 3.323C16.75 3.396 16.75 3.514 16.75 3.675L16.75 7C16.75 9.623 14.623 11.75 12 11.75L12 11.75C9.377 11.75 7.25 9.623 7.25 7Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "wine", d = "M9.8 7L14.2 7", part = "#1", on = "bowl"),
-                        LineLayer(key = "stem", d = "M12 11.75L12 21M8.25 21L15.75 21", part = "#2"),
+                        LineLayer(key = "bowl", d = "M5.25 3.01C5.25 2.779 5.25 2.543 5.396 2.396C5.543 2.25 5.779 2.25 6.01 2.25L17.99 2.25C18.221 2.25 18.457 2.25 18.604 2.396C18.75 2.543 18.75 2.779 18.75 3.01L18.75 5C18.75 5.672 18.75 8.382 17.066 10.066C15.382 11.75 12.672 11.75 12 11.75L12 11.75C11.328 11.75 8.618 11.75 6.934 10.066C5.25 8.382 5.25 5.672 5.25 5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "wine", d = "M7.85 6L16.15 6", part = "#1", on = "bowl"),
+                        LineLayer(key = "stem", d = "M12 11.75L12 21.75M7.25 21.75L16.75 21.75", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("bowl"), listOf("wine"), listOf("stem")), ox = 12f, oy = 21f, deg = 6f, hz = 2.4f),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("wine")), ox = 12f, oy = 21f, ms = 560f, x = listOf(1.95f, -1.46f, 0.73f), y = listOf(-0.14f, -0.08f, -0.02f), r = listOf(-8f, 6f, -3f), gx = listOf(0.96f, 0.97f, 0.99f)),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("bowl"), listOf("wine"), listOf("stem")), ox = 12f, oy = 22f, deg = 6f, hz = 2.4f),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("wine")), ox = 12f, oy = 22f, ms = 560f, x = listOf(2.23f, -1.67f, 0.84f), y = listOf(-0.16f, -0.09f, -0.02f), r = listOf(-8f, 6f, -3f), gx = listOf(0.96f, 0.97f, 0.99f)),
             ),
         ),
     ).also { _wine = it }

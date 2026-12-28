@@ -26,32 +26,32 @@ val HandGrab: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hand", d = "M8 12V6.75A2 2 0 0 1 12 6.75V4.75A2 2 0 0 1 16 4.75V6.75A2 2 0 0 1 20 6.75V14A7 7 0 0 1 13 21.25H12A4 4 0 0 1 8 18L3.174 12.391A1.75 1.75 0 0 1 5.656 9.937Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slits", d = "M12 6.75L12 12.5M16 6.75L16 12.5", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
+                        LineLayer(key = "hand", d = "M1.75 11.375V11.375A2.125 2.125 0 0 1 6 11.375V7.25A2 2 0 0 1 10 7.25V5.75A2 2 0 0 1 14 5.75V6.75A2 2 0 0 1 18 6.75V8.375A2.125 2.125 0 0 1 22.25 8.375L22.25 12.6C22.25 15.758 22.25 17.76 21.005 19.005C19.76 20.25 17.758 20.25 14.6 20.25L9.4 20.25C6.242 20.25 4.24 20.25 2.995 19.005C1.75 17.76 1.75 15.758 1.75 12.6L1.75 11.375Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slits", d = "M6 10.875L6 13.5M10 6.75L10 9.5M14 6.25L14 9.5M18 7.875L18 10", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "hand", d = "M8 12V6.75A2 2 0 0 1 12 6.75V4.75A2 2 0 0 1 16 4.75V6.75A2 2 0 0 1 20 6.75V14A7 7 0 0 1 13 21.25H12A4 4 0 0 1 8 18L3.174 12.391A1.75 1.75 0 0 1 5.656 9.937Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slits", d = "M12 6.75L12 12.5M16 6.75L16 12.5", part = "#1", on = "hand"),
+                        LineLayer(key = "hand", d = "M1.75 11.375V11.375A2.125 2.125 0 0 1 6 11.375V7.25A2 2 0 0 1 10 7.25V5.75A2 2 0 0 1 14 5.75V6.75A2 2 0 0 1 18 6.75V8.375A2.125 2.125 0 0 1 22.25 8.375L22.25 12.6C22.25 15.758 22.25 17.76 21.005 19.005C19.76 20.25 17.758 20.25 14.6 20.25L9.4 20.25C6.242 20.25 4.24 20.25 2.995 19.005C1.75 17.76 1.75 15.758 1.75 12.6L1.75 11.375Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slits", d = "M6 10.875L6 13.5M10 6.75L10 9.5M14 6.25L14 9.5M18 7.875L18 10", part = "#1", on = "hand"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hand", d = "M8 12V7A2 2 0 0 1 12 7V5A2 2 0 0 1 16 5V7A2 2 0 0 1 20 7V14A7 7 0 0 1 13 21H12A4 4 0 0 1 8 18L3.394 12.356A1.75 1.75 0 0 1 5.98 10.005Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slits", d = "M12 7L12 12.5M16 7L16 12.5", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
+                        LineLayer(key = "hand", d = "M2 11.5V11.5A2 2 0 0 1 6 11.5V7.5A2 2 0 0 1 10 7.5V6A2 2 0 0 1 14 6V7A2 2 0 0 1 18 7V8.5A2 2 0 0 1 22 8.5L22 12.35C22 15.508 22 17.51 20.755 18.755C19.51 20 17.508 20 14.35 20L9.65 20C6.492 20 4.49 20 3.245 18.755C2 17.51 2 15.508 2 12.35L2 11.5Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slits", d = "M6 11L6 13.5M10 7L10 9.5M14 6.5L14 9.5M18 8L18 10", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "hand", d = "M8 12V7A2 2 0 0 1 12 7V5A2 2 0 0 1 16 5V7A2 2 0 0 1 20 7V14A7 7 0 0 1 13 21H12A4 4 0 0 1 8 18L3.394 12.356A1.75 1.75 0 0 1 5.98 10.005Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slits", d = "M12 7L12 12.5M16 7L16 12.5", part = "#1", on = "hand"),
+                        LineLayer(key = "hand", d = "M2 11.5V11.5A2 2 0 0 1 6 11.5V7.5A2 2 0 0 1 10 7.5V6A2 2 0 0 1 14 6V7A2 2 0 0 1 18 7V8.5A2 2 0 0 1 22 8.5L22 12.35C22 15.508 22 17.51 20.755 18.755C19.51 20 17.508 20 14.35 20L9.65 20C6.492 20 4.49 20 3.245 18.755C2 17.51 2 15.508 2 12.35L2 11.5Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slits", d = "M6 11L6 13.5M10 7L10 9.5M14 6.5L14 9.5M18 8L18 10", part = "#1", on = "hand"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "hand", d = "M8 12V7.25A2 2 0 0 1 12 7.25V5.25A2 2 0 0 1 16 5.25V7.25A2 2 0 0 1 20 7.25V14A7 7 0 0 1 13 20.75H12A4 4 0 0 1 8 18L3.615 12.319A1.75 1.75 0 0 1 6.311 10.09Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slits", d = "M12 7.25L12 12.5M16 7.25L16 12.5", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
+                        LineLayer(key = "hand", d = "M2.25 11.625V11.625A1.875 1.875 0 0 1 6 11.625V7.75A2 2 0 0 1 10 7.75V6.25A2 2 0 0 1 14 6.25V7.25A2 2 0 0 1 18 7.25V8.625A1.875 1.875 0 0 1 21.75 8.625L21.75 12.1C21.75 15.258 21.75 17.26 20.505 18.505C19.26 19.75 17.258 19.75 14.1 19.75L9.9 19.75C6.742 19.75 4.74 19.75 3.495 18.505C2.25 17.26 2.25 15.258 2.25 12.1L2.25 11.625Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slits", d = "M6 11.125L6 13.5M10 7.25L10 9.5M14 6.75L14 9.5M18 8.125L18 10", part = "#1", on = "hand", lit = true, clip = listOf(LineClip(key = "hand", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "hand", d = "M8 12V7.25A2 2 0 0 1 12 7.25V5.25A2 2 0 0 1 16 5.25V7.25A2 2 0 0 1 20 7.25V14A7 7 0 0 1 13 20.75H12A4 4 0 0 1 8 18L3.615 12.319A1.75 1.75 0 0 1 6.311 10.09Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slits", d = "M11.25 6.75C11.25 6.336 11.586 6 12 6L12 6C12.414 6 12.75 6.336 12.75 6.75L12.75 13C12.75 13.414 12.414 13.75 12 13.75L12 13.75C11.586 13.75 11.25 13.414 11.25 13ZM15.25 6.75C15.25 6.336 15.586 6 16 6L16 6C16.414 6 16.75 6.336 16.75 6.75L16.75 13C16.75 13.414 16.414 13.75 16 13.75L16 13.75C15.586 13.75 15.25 13.414 15.25 13Z", k = LineLayerKind.SOLID, part = "#1", on = "hand"),
+                        LineLayer(key = "hand", d = "M2.25 11.625V11.625A1.875 1.875 0 0 1 6 11.625V7.75A2 2 0 0 1 10 7.75V6.25A2 2 0 0 1 14 6.25V7.25A2 2 0 0 1 18 7.25V8.625A1.875 1.875 0 0 1 21.75 8.625L21.75 12.1C21.75 15.258 21.75 17.26 20.505 18.505C19.26 19.75 17.258 19.75 14.1 19.75L9.9 19.75C6.742 19.75 4.74 19.75 3.495 18.505C2.25 17.26 2.25 15.258 2.25 12.1L2.25 11.625Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slits", d = "M5.25 11.125C5.25 10.711 5.586 10.375 6 10.375L6 10.375C6.414 10.375 6.75 10.711 6.75 11.125L6.75 14C6.75 14.414 6.414 14.75 6 14.75L6 14.75C5.586 14.75 5.25 14.414 5.25 14ZM9.25 7.25C9.25 6.836 9.586 6.5 10 6.5L10 6.5C10.414 6.5 10.75 6.836 10.75 7.25L10.75 10C10.75 10.414 10.414 10.75 10 10.75L10 10.75C9.586 10.75 9.25 10.414 9.25 10ZM13.25 6.75C13.25 6.336 13.586 6 14 6L14 6C14.414 6 14.75 6.336 14.75 6.75L14.75 10C14.75 10.414 14.414 10.75 14 10.75L14 10.75C13.586 10.75 13.25 10.414 13.25 10ZM17.25 8.125C17.25 7.711 17.586 7.375 18 7.375L18 7.375C18.414 7.375 18.75 7.711 18.75 8.125L18.75 10.5C18.75 10.914 18.414 11.25 18 11.25L18 11.25C17.586 11.25 17.25 10.914 17.25 10.5Z", k = LineLayerKind.SOLID, part = "#1", on = "hand"),
                     ),
                 ),
             ),

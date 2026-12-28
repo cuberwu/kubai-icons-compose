@@ -23,32 +23,32 @@ val Mars: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M3.75 14A6.25 6.25 0 1 1 16.25 14A6.25 6.25 0 1 1 3.75 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.419 9.581L20.25 3.75M15.25 3.75L20.25 3.75L20.25 8.75", part = "#1"),
+                        LineLayer(key = "ring", d = "M2.75 14.5A6.75 6.75 0 1 1 16.25 14.5A6.75 6.75 0 1 1 2.75 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M14.273 9.727L21.25 2.75M15.75 2.75L21.25 2.75L21.25 8.25", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M3.75 14A6.25 6.25 0 1 1 16.25 14A6.25 6.25 0 1 1 3.75 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.419 9.581L20.25 3.75M15.25 3.75L20.25 3.75L20.25 8.75", part = "#1"),
+                        LineLayer(key = "ring", d = "M2.75 14.5A6.75 6.75 0 1 1 16.25 14.5A6.75 6.75 0 1 1 2.75 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M14.273 9.727L21.25 2.75M15.75 2.75L21.25 2.75L21.25 8.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M4 14A6 6 0 1 1 16 14A6 6 0 1 1 4 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.243 9.757L20 4M15 4L20 4L20 9", part = "#1"),
+                        LineLayer(key = "ring", d = "M3 14.5A6.5 6.5 0 1 1 16 14.5A6.5 6.5 0 1 1 3 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M14.096 9.904L21 3M15.5 3L21 3L21 8.5", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M4 14A6 6 0 1 1 16 14A6 6 0 1 1 4 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.243 9.757L20 4M15 4L20 4L20 9", part = "#1"),
+                        LineLayer(key = "ring", d = "M3 14.5A6.5 6.5 0 1 1 16 14.5A6.5 6.5 0 1 1 3 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M14.096 9.904L21 3M15.5 3L21 3L21 8.5", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "ring", d = "M4.25 14A5.75 5.75 0 1 1 15.75 14A5.75 5.75 0 1 1 4.25 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.066 9.934L19.75 4.25M14.75 4.25L19.75 4.25L19.75 9.25", part = "#1"),
+                        LineLayer(key = "ring", d = "M3.25 14.5A6.25 6.25 0 1 1 15.75 14.5A6.25 6.25 0 1 1 3.25 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M13.919 10.081L20.75 3.25M15.25 3.25L20.75 3.25L20.75 8.75", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "ring", d = "M4.25 14A5.75 5.75 0 1 1 15.75 14A5.75 5.75 0 1 1 4.25 14Z", part = "#0"),
-                        LineLayer(key = "arrow", d = "M14.066 9.934L19.75 4.25M14.75 4.25L19.75 4.25L19.75 9.25", part = "#1"),
+                        LineLayer(key = "ring", d = "M3.25 14.5A6.25 6.25 0 1 1 15.75 14.5A6.25 6.25 0 1 1 3.25 14.5Z", part = "#0"),
+                        LineLayer(key = "arrow", d = "M13.919 10.081L20.75 3.25M15.25 3.25L20.75 3.25L20.75 8.75", part = "#1"),
                     ),
                 ),
             ),

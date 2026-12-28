@@ -20,12 +20,12 @@ val Undo: KubaiIconData
         body = DuotoneBody(
             key = "square",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M5 13H8.625A4.375 4.375 0 0 0 8.625 4.25H5.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
-                DuotoneLayer(n = "1", d = "M2.892 3.084C3.738 2.327 4.316 1.81 4.908 2.074C5.5 2.339 5.5 3.115 5.5 4.25L5.5 4.25C5.5 5.385 5.5 6.161 4.908 6.426C4.316 6.69 3.738 6.173 2.892 5.416L2.892 5.416C2.47 5.038 2.089 4.697 2.089 4.25C2.089 3.803 2.47 3.462 2.892 3.084Z", part = "arrow"),
+                DuotoneLayer(n = "0", d = "M5 13H9.1A3.9 3.9 0 0 0 9.1 5.2H6", tone = DuotoneTone.LIGHT, sw = 2f, part = "arrow"),
+                DuotoneLayer(n = "1", d = "M6.4 6.831C6.4 7.768 6.4 8.218 6.058 8.381C5.716 8.544 5.366 8.26 4.639 7.669L2.89 6.248C2.357 5.815 2.039 5.557 2.039 5.2C2.039 4.843 2.357 4.585 2.89 4.152L4.639 2.731C5.366 2.14 5.716 1.856 6.058 2.019C6.4 2.182 6.4 2.632 6.4 3.569Z", part = "arrow"),
             ),
             moves = mapOf(
-                "0" to DuotoneMove(w = listOf(0f, 1f, 1f)),
-                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 5.5f, oy = 4.25f),
+                "0" to DuotoneMove(w = listOf(0.3f, 1f, 1f)),
+                "1" to DuotoneMove(s = listOf(0.4f, 0.4f, 1f), a = listOf(0f, 0f, 1f), ox = 6.4f, oy = 5.2f),
             ),
         ),
     ).also { _undo = it }

@@ -26,32 +26,32 @@ val Brain: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "brain", d = "M12 18.392A4 4 0 1 1 4.689 15.178A4 4 0 0 1 5.004 8.151A4 4 0 0 1 12 4.418A4 4 0 0 1 18.996 8.151A4 4 0 0 1 19.311 15.178A4 4 0 1 1 12 18.392Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "folds", d = "M12 4.418L12 18.392M4.689 15.178L7.439 14.428M19.311 15.178L16.561 14.428", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
+                        LineLayer(key = "brain", d = "M12 19.11A4.35 4.35 0 1 1 4.1 15.473A4.35 4.35 0 0 1 4.418 7.853A4.35 4.35 0 0 1 12 3.767A4.35 4.35 0 0 1 19.582 7.853A4.35 4.35 0 0 1 19.9 15.473A4.35 4.35 0 1 1 12 19.11Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "folds", d = "M12 3.767L12 19.11M4.1 15.473L7.1 14.673M19.9 15.473L16.9 14.673", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "brain", d = "M12 18.392A4 4 0 1 1 4.689 15.178A4 4 0 0 1 5.004 8.151A4 4 0 0 1 12 4.418A4 4 0 0 1 18.996 8.151A4 4 0 0 1 19.311 15.178A4 4 0 1 1 12 18.392Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "folds", d = "M12 2.318L12 21.042M2.856 15.678L7.439 14.428M21.144 15.678L16.561 14.428", part = "#1", on = "brain"),
+                        LineLayer(key = "brain", d = "M12 19.11A4.35 4.35 0 1 1 4.1 15.473A4.35 4.35 0 0 1 4.418 7.853A4.35 4.35 0 0 1 12 3.767A4.35 4.35 0 0 1 19.582 7.853A4.35 4.35 0 0 1 19.9 15.473A4.35 4.35 0 1 1 12 19.11Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "folds", d = "M12 1.667L12 21.71M2.264 15.963L7.1 14.673M21.736 15.963L16.9 14.673", part = "#1", on = "brain"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "brain", d = "M12 17A3.75 3.75 0 1 1 5.028 15.081A3.75 3.75 0 0 1 5.327 8.281A3.75 3.75 0 0 1 12 4.879A3.75 3.75 0 0 1 18.673 8.281A3.75 3.75 0 0 1 18.972 15.081A3.75 3.75 0 1 1 12 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "folds", d = "M12 4.879L12 17M5.028 15.081L7.778 14.331M18.972 15.081L16.222 14.331", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
+                        LineLayer(key = "brain", d = "M12 18.3A4.1 4.1 0 1 1 4.435 15.375A4.1 4.1 0 0 1 4.738 7.98A4.1 4.1 0 0 1 12 4.215A4.1 4.1 0 0 1 19.262 7.98A4.1 4.1 0 0 1 19.565 15.375A4.1 4.1 0 1 1 12 18.3Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "folds", d = "M12 4.215L12 18.3M4.435 15.375L7.435 14.575M19.565 15.375L16.565 14.575", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "brain", d = "M12 17A3.75 3.75 0 1 1 5.028 15.081A3.75 3.75 0 0 1 5.327 8.281A3.75 3.75 0 0 1 12 4.879A3.75 3.75 0 0 1 18.673 8.281A3.75 3.75 0 0 1 18.972 15.081A3.75 3.75 0 1 1 12 17Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "folds", d = "M12 1.979L12 21.35M2.616 15.739L7.778 14.331M21.384 15.739L16.222 14.331", part = "#1", on = "brain"),
+                        LineLayer(key = "brain", d = "M12 18.3A4.1 4.1 0 1 1 4.435 15.375A4.1 4.1 0 0 1 4.738 7.98A4.1 4.1 0 0 1 12 4.215A4.1 4.1 0 0 1 19.262 7.98A4.1 4.1 0 0 1 19.565 15.375A4.1 4.1 0 1 1 12 18.3Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "folds", d = "M12 1.315L12 22M1.971 16.032L7.435 14.575M22.029 16.032L16.565 14.575", part = "#1", on = "brain"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "brain", d = "M12 17A3.5 3.5 0 1 1 5.394 14.977A3.5 3.5 0 0 1 5.674 8.42A3.5 3.5 0 1 1 12 5.451A3.5 3.5 0 1 1 18.326 8.42A3.5 3.5 0 0 1 18.606 14.977A3.5 3.5 0 1 1 12 17Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "folds", d = "M12 5.451L12 17M5.394 14.977L8.144 14.227M18.606 14.977L15.856 14.227", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
+                        LineLayer(key = "brain", d = "M12 17.4A3.85 3.85 0 1 1 4.792 15.271A3.85 3.85 0 0 1 5.079 8.116A3.85 3.85 0 1 1 12 4.746A3.85 3.85 0 1 1 18.921 8.116A3.85 3.85 0 0 1 19.208 15.271A3.85 3.85 0 1 1 12 17.4Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "folds", d = "M12 4.746L12 17.4M4.792 15.271L7.792 14.471M19.208 15.271L16.208 14.471", part = "#1", on = "brain", lit = true, clip = listOf(LineClip(key = "brain", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "brain", d = "M12 17A3.5 3.5 0 1 1 5.394 14.977A3.5 3.5 0 0 1 5.674 8.42A3.5 3.5 0 1 1 12 5.451A3.5 3.5 0 1 1 18.326 8.42A3.5 3.5 0 0 1 18.606 14.977A3.5 3.5 0 1 1 12 17Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "folds", d = "M12 1.701L12 21.45M2.307 15.819L7 14.539M21.693 15.819L17 14.539", part = "#1", on = "brain"),
+                        LineLayer(key = "brain", d = "M12 17.4A3.85 3.85 0 1 1 4.792 15.271A3.85 3.85 0 0 1 5.079 8.116A3.85 3.85 0 1 1 12 4.746A3.85 3.85 0 1 1 18.921 8.116A3.85 3.85 0 0 1 19.208 15.271A3.85 3.85 0 1 1 12 17.4Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "folds", d = "M12 1.046L12 22.2M1.7 16.096L7 14.682M22.3 16.096L17 14.682", part = "#1", on = "brain"),
                     ),
                 ),
             ),

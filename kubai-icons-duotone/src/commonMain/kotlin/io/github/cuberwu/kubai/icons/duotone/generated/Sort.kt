@@ -20,10 +20,10 @@ val Sort: KubaiIconData
         body = DuotoneBody(
             key = "wide",
             layers = listOf(
-                DuotoneLayer(n = "0", d = "M2 3.5H9.75", tone = DuotoneTone.LIGHT, sw = 2f, part = "#0"),
-                DuotoneLayer(n = "1", d = "M2 8H7.25", tone = DuotoneTone.LIGHT, sw = 2f, part = "#1"),
-                DuotoneLayer(n = "2", d = "M2 12.5H4.75", tone = DuotoneTone.LIGHT, sw = 2f, part = "#2"),
-                DuotoneLayer(n = "3", d = "M12.5 3.25V12.75M10.75 11L12.5 12.75L14.25 11", sw = 1.5f, part = "#3"),
+                DuotoneLayer(n = "0", d = "M2 3.5H8.75", tone = DuotoneTone.LIGHT, sw = 2f, part = "#0"),
+                DuotoneLayer(n = "1", d = "M2 8H6.85", tone = DuotoneTone.LIGHT, sw = 2f, part = "#1"),
+                DuotoneLayer(n = "2", d = "M2 12.5H4.5", tone = DuotoneTone.LIGHT, sw = 2f, part = "#2"),
+                DuotoneLayer(n = "3", d = "M11.5 3.25V12.75M8.75 10L11.5 12.75L14.25 10", sw = 1.5f, part = "#3"),
             ),
             moves = mapOf(
                 "0" to DuotoneMove(w = listOf(0f, 1f, 1f, 1f)),

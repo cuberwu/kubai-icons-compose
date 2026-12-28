@@ -24,38 +24,38 @@ val BluetoothConnected: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2.8 12A1.2 1.2 0 1 1 5.2 12A1.2 1.2 0 1 1 2.8 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
-                        LineLayer(key = "dr", d = "M18.8 12A1.2 1.2 0 1 1 21.2 12A1.2 1.2 0 1 1 18.8 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "rune", d = "M7 6.75L17 17.25L12 22.25L12 1.75L17 6.75L7 17.25", part = "#0"),
+                        LineLayer(key = "dl", d = "M1.8 12A1.2 1.2 0 1 1 4.2 12A1.2 1.2 0 1 1 1.8 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
+                        LineLayer(key = "dr", d = "M19.8 12A1.2 1.2 0 1 1 22.2 12A1.2 1.2 0 1 1 19.8 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2.8 12A1.2 1.2 0 1 1 5.2 12A1.2 1.2 0 1 1 2.8 12Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "dr", d = "M18.8 12A1.2 1.2 0 1 1 21.2 12A1.2 1.2 0 1 1 18.8 12Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "rune", d = "M7 6.75L17 17.25L12 22.25L12 1.75L17 6.75L7 17.25", part = "#0"),
+                        LineLayer(key = "dl", d = "M1.8 12A1.2 1.2 0 1 1 4.2 12A1.2 1.2 0 1 1 1.8 12Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "dr", d = "M19.8 12A1.2 1.2 0 1 1 22.2 12A1.2 1.2 0 1 1 19.8 12Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2.4 12A1.6 1.6 0 1 1 5.6 12A1.6 1.6 0 1 1 2.4 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
-                        LineLayer(key = "dr", d = "M18.4 12A1.6 1.6 0 1 1 21.6 12A1.6 1.6 0 1 1 18.4 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "rune", d = "M7 7L17 17L12 22L12 2L17 7L7 17", part = "#0"),
+                        LineLayer(key = "dl", d = "M1.4 12A1.6 1.6 0 1 1 4.6 12A1.6 1.6 0 1 1 1.4 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
+                        LineLayer(key = "dr", d = "M19.4 12A1.6 1.6 0 1 1 22.6 12A1.6 1.6 0 1 1 19.4 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2.4 12A1.6 1.6 0 1 1 5.6 12A1.6 1.6 0 1 1 2.4 12Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "dr", d = "M18.4 12A1.6 1.6 0 1 1 21.6 12A1.6 1.6 0 1 1 18.4 12Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "rune", d = "M7 7L17 17L12 22L12 2L17 7L7 17", part = "#0"),
+                        LineLayer(key = "dl", d = "M1.4 12A1.6 1.6 0 1 1 4.6 12A1.6 1.6 0 1 1 1.4 12Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "dr", d = "M19.4 12A1.6 1.6 0 1 1 22.6 12A1.6 1.6 0 1 1 19.4 12Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2 12A2 2 0 1 1 6 12A2 2 0 1 1 2 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
-                        LineLayer(key = "dr", d = "M18 12A2 2 0 1 1 22 12A2 2 0 1 1 18 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
+                        LineLayer(key = "rune", d = "M7 7.25L17 16.75L12 21.75L12 2.25L17 7.25L7 16.75", part = "#0"),
+                        LineLayer(key = "dl", d = "M1 12A2 2 0 1 1 5 12A2 2 0 1 1 1 12Z", k = LineLayerKind.SOLID, part = "#1", lit = true),
+                        LineLayer(key = "dr", d = "M19 12A2 2 0 1 1 23 12A2 2 0 1 1 19 12Z", k = LineLayerKind.SOLID, part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "rune", d = "M7.5 7.5L16.5 16.5L12 21L12 3L16.5 7.5L7.5 16.5", part = "#0"),
-                        LineLayer(key = "dl", d = "M2 12A2 2 0 1 1 6 12A2 2 0 1 1 2 12Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "dr", d = "M18 12A2 2 0 1 1 22 12A2 2 0 1 1 18 12Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "rune", d = "M7 7.25L17 16.75L12 21.75L12 2.25L17 7.25L7 16.75", part = "#0"),
+                        LineLayer(key = "dl", d = "M1 12A2 2 0 1 1 5 12A2 2 0 1 1 1 12Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "dr", d = "M19 12A2 2 0 1 1 23 12A2 2 0 1 1 19 12Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),

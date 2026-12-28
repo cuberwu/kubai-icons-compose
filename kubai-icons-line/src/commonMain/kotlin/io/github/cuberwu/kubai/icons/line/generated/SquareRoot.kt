@@ -23,26 +23,26 @@ val SquareRoot: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "root", d = "M3.75 12L6 12L9.5 20.25L14 4L20.25 4", part = "#0"),
+                        LineLayer(key = "root", d = "M1.75 12L5 12L9.5 22.25L14.5 1.75L22.25 1.75", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "root", d = "M3.75 12L6 12L9.5 20.25L14 4L20.25 4", part = "#0"),
+                        LineLayer(key = "root", d = "M1.75 12L5 12L9.5 22.25L14.5 1.75L22.25 1.75", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "root", d = "M4 12L6 12L9.5 20L14 4L20 4", part = "#0"),
+                        LineLayer(key = "root", d = "M2 12L5 12L9.5 22L14.5 2L22 2", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "root", d = "M4 12L6 12L9.5 20L14 4L20 4", part = "#0"),
+                        LineLayer(key = "root", d = "M2 12L5 12L9.5 22L14.5 2L22 2", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "root", d = "M4.25 12L6 12L9.5 19.75L14 4L19.75 4", part = "#0"),
+                        LineLayer(key = "root", d = "M2.25 12L5 12L9.5 21.75L14.5 2.25L21.75 2.25", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "root", d = "M4.25 12L6 12L9.5 19.75L14 4L19.75 4", part = "#0"),
+                        LineLayer(key = "root", d = "M2.25 12L5 12L9.5 21.75L14.5 2.25L21.75 2.25", part = "#0"),
                     ),
                 ),
             ),

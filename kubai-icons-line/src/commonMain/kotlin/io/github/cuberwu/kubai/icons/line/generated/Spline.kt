@@ -24,38 +24,38 @@ val Spline: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "curve", d = "M6.45 13.622A13 13 0 0 1 13.622 6.45", part = "#0"),
-                        LineLayer(key = "a", d = "M3.5 18.5A2 2 0 1 1 7.5 18.5A2 2 0 1 1 3.5 18.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "b", d = "M16.5 5.5A2 2 0 1 1 20.5 5.5A2 2 0 1 1 16.5 5.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "curve", d = "M5.883 14.106A14 14 0 0 1 14.106 5.883", part = "#0"),
+                        LineLayer(key = "a", d = "M3 19A2 2 0 1 1 7 19A2 2 0 1 1 3 19Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "b", d = "M17 5A2 2 0 1 1 21 5A2 2 0 1 1 17 5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "curve", d = "M6.45 13.622A13 13 0 0 1 13.622 6.45", part = "#0"),
-                        LineLayer(key = "a", d = "M3.5 18.5A2 2 0 1 1 7.5 18.5A2 2 0 1 1 3.5 18.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "b", d = "M16.5 5.5A2 2 0 1 1 20.5 5.5A2 2 0 1 1 16.5 5.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "curve", d = "M5.883 14.106A14 14 0 0 1 14.106 5.883", part = "#0"),
+                        LineLayer(key = "a", d = "M3 19A2 2 0 1 1 7 19A2 2 0 1 1 3 19Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "b", d = "M17 5A2 2 0 1 1 21 5A2 2 0 1 1 17 5Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "curve", d = "M6.546 13.392A13 13 0 0 1 13.392 6.546", part = "#0"),
-                        LineLayer(key = "a", d = "M3.75 18.5A1.75 1.75 0 1 1 7.25 18.5A1.75 1.75 0 1 1 3.75 18.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "b", d = "M16.75 5.5A1.75 1.75 0 1 1 20.25 5.5A1.75 1.75 0 1 1 16.75 5.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "curve", d = "M5.973 13.872A14 14 0 0 1 13.872 5.973", part = "#0"),
+                        LineLayer(key = "a", d = "M3.25 19A1.75 1.75 0 1 1 6.75 19A1.75 1.75 0 1 1 3.25 19Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "b", d = "M17.25 5A1.75 1.75 0 1 1 20.75 5A1.75 1.75 0 1 1 17.25 5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "curve", d = "M6.546 13.392A13 13 0 0 1 13.392 6.546", part = "#0"),
-                        LineLayer(key = "a", d = "M3.75 18.5A1.75 1.75 0 1 1 7.25 18.5A1.75 1.75 0 1 1 3.75 18.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "b", d = "M16.75 5.5A1.75 1.75 0 1 1 20.25 5.5A1.75 1.75 0 1 1 16.75 5.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "curve", d = "M5.973 13.872A14 14 0 0 1 13.872 5.973", part = "#0"),
+                        LineLayer(key = "a", d = "M3.25 19A1.75 1.75 0 1 1 6.75 19A1.75 1.75 0 1 1 3.25 19Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "b", d = "M17.25 5A1.75 1.75 0 1 1 20.75 5A1.75 1.75 0 1 1 17.25 5Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "curve", d = "M6.546 13.392A13 13 0 0 1 13.392 6.546", part = "#0"),
-                        LineLayer(key = "a", d = "M4 18.5A1.5 1.5 0 1 1 7 18.5A1.5 1.5 0 1 1 4 18.5Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
-                        LineLayer(key = "b", d = "M17 5.5A1.5 1.5 0 1 1 20 5.5A1.5 1.5 0 1 1 17 5.5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
+                        LineLayer(key = "curve", d = "M5.973 13.872A14 14 0 0 1 13.872 5.973", part = "#0"),
+                        LineLayer(key = "a", d = "M3.5 19A1.5 1.5 0 1 1 6.5 19A1.5 1.5 0 1 1 3.5 19Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "b", d = "M17.5 5A1.5 1.5 0 1 1 20.5 5A1.5 1.5 0 1 1 17.5 5Z", k = LineLayerKind.SHELL, part = "#2", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "curve", d = "M6.546 13.392A13 13 0 0 1 13.392 6.546", part = "#0"),
-                        LineLayer(key = "a", d = "M4 18.5A1.5 1.5 0 1 1 7 18.5A1.5 1.5 0 1 1 4 18.5Z", k = LineLayerKind.SHELL, part = "#1"),
-                        LineLayer(key = "b", d = "M17 5.5A1.5 1.5 0 1 1 20 5.5A1.5 1.5 0 1 1 17 5.5Z", k = LineLayerKind.SHELL, part = "#2"),
+                        LineLayer(key = "curve", d = "M5.973 13.872A14 14 0 0 1 13.872 5.973", part = "#0"),
+                        LineLayer(key = "a", d = "M3.5 19A1.5 1.5 0 1 1 6.5 19A1.5 1.5 0 1 1 3.5 19Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "b", d = "M17.5 5A1.5 1.5 0 1 1 20.5 5A1.5 1.5 0 1 1 17.5 5Z", k = LineLayerKind.SHELL, part = "#2"),
                     ),
                 ),
             ),

@@ -23,31 +23,31 @@ val Redo2: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M20.25 9L9.25 9A5.5 5.5 0 0 0 9.25 20L14 20M15.25 4L20.25 9L15.25 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M21.25 9L8.75 9A6 6 0 0 0 8.75 21L14 21M15.75 3.5L21.25 9L15.75 14.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M20.25 9L9.25 9A5.5 5.5 0 0 0 9.25 20L14 20M15.25 4L20.25 9L15.25 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M21.25 9L8.75 9A6 6 0 0 0 8.75 21L14 21M15.75 3.5L21.25 9L15.75 14.5", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M20 9L9.5 9A5.5 5.5 0 0 0 9.5 20L14 20M15 4L20 9L15 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M21 9L9 9A6 6 0 0 0 9 21L14 21M15.5 3.5L21 9L15.5 14.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M20 9L9.5 9A5.5 5.5 0 0 0 9.5 20L14 20M15 4L20 9L15 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M21 9L9 9A6 6 0 0 0 9 21L14 21M15.5 3.5L21 9L15.5 14.5", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arrow", d = "M19.75 9L9.75 9A5.5 5.5 0 0 0 9.75 20L14 20M14.75 4L19.75 9L14.75 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M20.75 9L9.25 9A6 6 0 0 0 9.25 21L14 21M15.25 3.5L20.75 9L15.25 14.5", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arrow", d = "M19.75 9L9.75 9A5.5 5.5 0 0 0 9.75 20L14 20M14.75 4L19.75 9L14.75 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M20.75 9L9.25 9A6 6 0 0 0 9.25 21L14 21M15.25 3.5L20.75 9L15.25 14.5", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, x = listOf(1.4f, -0.25f)),
+                LineFx(t = LineFxType.KEYS, x = listOf(1.2f, -0.25f)),
             ),
         ),
     ).also { _redo2 = it }

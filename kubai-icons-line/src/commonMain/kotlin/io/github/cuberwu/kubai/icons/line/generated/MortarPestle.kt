@@ -24,32 +24,32 @@ val MortarPestle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M3.75 12H20.25A8.25 8.25 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 9.25 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M3.75 12H20.25A8.25 8.25 0 0 1 3.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", gap = true),
+                        LineLayer(key = "bowl", d = "M2.75 12H21.25A9.25 9.25 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", gap = true),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M4 12H20A8 8 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "bowl", d = "M3 12H21A9 9 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M4 12H20A8 8 0 0 1 4 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", gap = true),
+                        LineLayer(key = "bowl", d = "M3 12H21A9 9 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", gap = true),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bowl", d = "M19.75 12A7.75 7.75 0 0 1 4.25 12L17.05 12", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", lit = true, gap = true),
+                        LineLayer(key = "bowl", d = "M20.75 12A8.75 8.75 0 0 1 3.25 12L17.4 12", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", lit = true, gap = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "bowl", d = "M4.25 12H19.75A7.75 7.75 0 0 1 4.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "pestle", d = "M19.5 4L13 15", part = "#1", gap = true),
+                        LineLayer(key = "bowl", d = "M3.25 12H20.75A8.75 8.75 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "pestle", d = "M20.5 3L13 15.5", part = "#1", gap = true),
                     ),
                 ),
             ),

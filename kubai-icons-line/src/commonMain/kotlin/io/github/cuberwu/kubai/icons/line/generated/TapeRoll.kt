@@ -24,43 +24,43 @@ val TapeRoll: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M10.5 19.25H21.25", part = "roll"),
-                        LineLayer(key = "roll", d = "M2.75 11.5A7.75 7.75 0 1 1 18.25 11.5A7.75 7.75 0 1 1 2.75 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
-                        LineLayer(key = "core", d = "M7.05 11.5A3.45 3.45 0 1 1 13.95 11.5A3.45 3.45 0 1 1 7.05 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
+                        LineLayer(key = "tape", d = "M10.5 20.25H22.25", part = "roll"),
+                        LineLayer(key = "roll", d = "M1.75 11.5A8.75 8.75 0 1 1 19.25 11.5A8.75 8.75 0 1 1 1.75 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
+                        LineLayer(key = "core", d = "M6.65 11.5A3.8500000000000005 3.8500000000000005 0 1 1 14.35 11.5A3.8500000000000005 3.8500000000000005 0 1 1 6.65 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M10.5 19.25H21.25", part = "roll"),
-                        LineLayer(key = "roll", d = "M2.75 11.5A7.75 7.75 0 1 1 18.25 11.5A7.75 7.75 0 1 1 2.75 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
-                        LineLayer(key = "core", d = "M7.05 11.5A3.45 3.45 0 1 1 13.95 11.5A3.45 3.45 0 1 1 7.05 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
+                        LineLayer(key = "tape", d = "M10.5 20.25H22.25", part = "roll"),
+                        LineLayer(key = "roll", d = "M1.75 11.5A8.75 8.75 0 1 1 19.25 11.5A8.75 8.75 0 1 1 1.75 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
+                        LineLayer(key = "core", d = "M6.65 11.5A3.8500000000000005 3.8500000000000005 0 1 1 14.35 11.5A3.8500000000000005 3.8500000000000005 0 1 1 6.65 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M10.5 19H21", part = "roll"),
-                        LineLayer(key = "roll", d = "M3 11.5A7.5 7.5 0 1 1 18 11.5A7.5 7.5 0 1 1 3 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
-                        LineLayer(key = "core", d = "M7.5 11.5A3 3 0 1 1 13.5 11.5A3 3 0 1 1 7.5 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
+                        LineLayer(key = "tape", d = "M10.5 20H22", part = "roll"),
+                        LineLayer(key = "roll", d = "M2 11.5A8.5 8.5 0 1 1 19 11.5A8.5 8.5 0 1 1 2 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
+                        LineLayer(key = "core", d = "M7.1 11.5A3.4000000000000004 3.4000000000000004 0 1 1 13.9 11.5A3.4000000000000004 3.4000000000000004 0 1 1 7.1 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M10.5 19H21", part = "roll"),
-                        LineLayer(key = "roll", d = "M3 11.5A7.5 7.5 0 1 1 18 11.5A7.5 7.5 0 1 1 3 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
-                        LineLayer(key = "core", d = "M7.5 11.5A3 3 0 1 1 13.5 11.5A3 3 0 1 1 7.5 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
+                        LineLayer(key = "tape", d = "M10.5 20H22", part = "roll"),
+                        LineLayer(key = "roll", d = "M2 11.5A8.5 8.5 0 1 1 19 11.5A8.5 8.5 0 1 1 2 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
+                        LineLayer(key = "core", d = "M7.1 11.5A3.4000000000000004 3.4000000000000004 0 1 1 13.9 11.5A3.4000000000000004 3.4000000000000004 0 1 1 7.1 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "tape", d = "M10.5 18.75H20.75", part = "roll"),
-                        LineLayer(key = "roll", d = "M3.25 11.5A7.25 7.25 0 1 1 17.75 11.5A7.25 7.25 0 1 1 3.25 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
-                        LineLayer(key = "core", d = "M7.95 11.5A2.55 2.55 0 1 1 13.05 11.5A2.55 2.55 0 1 1 7.95 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
+                        LineLayer(key = "tape", d = "M10.5 19.75H21.75", part = "roll"),
+                        LineLayer(key = "roll", d = "M2.25 11.5A8.25 8.25 0 1 1 18.75 11.5A8.25 8.25 0 1 1 2.25 11.5Z", k = LineLayerKind.SHELL, part = "roll", tint = true),
+                        LineLayer(key = "core", d = "M7.55 11.5A2.95 2.95 0 1 1 13.45 11.5A2.95 2.95 0 1 1 7.55 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "tape", d = "M10.5 18.75H20.75", part = "roll"),
-                        LineLayer(key = "roll", d = "M3.25 11.5A7.25 7.25 0 1 1 17.75 11.5A7.25 7.25 0 1 1 3.25 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
-                        LineLayer(key = "core", d = "M7.95 11.5A2.55 2.55 0 1 1 13.05 11.5A2.55 2.55 0 1 1 7.95 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
+                        LineLayer(key = "tape", d = "M10.5 19.75H21.75", part = "roll"),
+                        LineLayer(key = "roll", d = "M2.25 11.5A8.25 8.25 0 1 1 18.75 11.5A8.25 8.25 0 1 1 2.25 11.5Z", k = LineLayerKind.SHELL, part = "roll"),
+                        LineLayer(key = "core", d = "M7.55 11.5A2.95 2.95 0 1 1 13.45 11.5A2.95 2.95 0 1 1 7.55 11.5Z", k = LineLayerKind.SHELL, part = "#2", on = "roll"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("tape")), ms = 400f, x = listOf(1.2f, 0f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("tape")), ms = 400f, x = listOf(0.9f, 0f)),
             ),
         ),
     ).also { _tapeRoll = it }

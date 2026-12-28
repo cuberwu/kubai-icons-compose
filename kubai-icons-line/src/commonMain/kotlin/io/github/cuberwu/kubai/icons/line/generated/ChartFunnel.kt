@@ -26,38 +26,38 @@ val ChartFunnel: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "funnel", d = "M4.23 7.119C3.904 6.141 3.717 5.581 4.017 5.165C4.316 4.75 4.907 4.75 5.938 4.75L18.062 4.75C19.093 4.75 19.684 4.75 19.983 5.165C20.283 5.581 20.096 6.141 19.77 7.119L15.777 19.096C15.481 19.985 15.28 20.589 14.821 20.92C14.363 21.25 13.726 21.25 12.789 21.25L11.211 21.25C10.274 21.25 9.637 21.25 9.179 20.92C8.72 20.589 8.519 19.985 8.223 19.096Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M5.191 10L18.809 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M6.857 15L17.143 15", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "funnel", d = "M3.03 6.119C2.704 5.141 2.517 4.581 2.817 4.165C3.116 3.75 3.707 3.75 4.738 3.75L19.262 3.75C20.293 3.75 20.884 3.75 21.183 4.165C21.483 4.581 21.296 5.141 20.97 6.119L16.311 20.096C16.014 20.985 15.813 21.589 15.355 21.92C14.896 22.25 14.26 22.25 13.322 22.25L10.678 22.25C9.74 22.25 9.104 22.25 8.645 21.92C8.187 21.589 7.986 20.985 7.689 20.096Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M4.324 10L19.676 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M6.324 16L17.676 16", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "funnel", d = "M4.23 7.119C3.904 6.141 3.717 5.581 4.017 5.165C4.316 4.75 4.907 4.75 5.938 4.75L18.062 4.75C19.093 4.75 19.684 4.75 19.983 5.165C20.283 5.581 20.096 6.141 19.77 7.119L15.777 19.096C15.481 19.985 15.28 20.589 14.821 20.92C14.363 21.25 13.726 21.25 12.789 21.25L11.211 21.25C10.274 21.25 9.637 21.25 9.179 20.92C8.72 20.589 8.519 19.985 8.223 19.096Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M6.791 10L17.209 10", part = "#1", on = "funnel"),
-                        LineLayer(key = "d1", d = "M8.457 15L15.543 15", part = "#2", on = "funnel"),
+                        LineLayer(key = "funnel", d = "M3.03 6.119C2.704 5.141 2.517 4.581 2.817 4.165C3.116 3.75 3.707 3.75 4.738 3.75L19.262 3.75C20.293 3.75 20.884 3.75 21.183 4.165C21.483 4.581 21.296 5.141 20.97 6.119L16.311 20.096C16.014 20.985 15.813 21.589 15.355 21.92C14.896 22.25 14.26 22.25 13.322 22.25L10.678 22.25C9.74 22.25 9.104 22.25 8.645 21.92C8.187 21.589 7.986 20.985 7.689 20.096Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M5.924 10L18.076 10", part = "#1", on = "funnel"),
+                        LineLayer(key = "d1", d = "M7.924 16L16.076 16", part = "#2", on = "funnel"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "funnel", d = "M4.577 7.369C4.251 6.391 4.064 5.831 4.364 5.415C4.663 5 5.254 5 6.285 5L17.715 5C18.746 5 19.337 5 19.636 5.415C19.936 5.831 19.749 6.391 19.423 7.369L15.597 18.846C15.301 19.735 15.099 20.339 14.641 20.67C14.183 21 13.546 21 12.609 21L11.391 21C10.454 21 9.817 21 9.359 20.67C8.901 20.339 8.699 19.735 8.403 18.846Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M5.454 10L18.546 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M7.121 15L16.879 15", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "funnel", d = "M3.377 6.369C3.051 5.391 2.864 4.831 3.164 4.415C3.463 4 4.054 4 5.085 4L18.915 4C19.946 4 20.537 4 20.836 4.415C21.136 4.831 20.949 5.391 20.623 6.369L16.131 19.846C15.834 20.735 15.633 21.339 15.174 21.67C14.716 22 14.079 22 13.142 22L10.858 22C9.921 22 9.284 22 8.826 21.67C8.367 21.339 8.166 20.735 7.869 19.846Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M4.587 10L19.413 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M6.587 16L17.413 16", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "funnel", d = "M4.577 7.369C4.251 6.391 4.064 5.831 4.364 5.415C4.663 5 5.254 5 6.285 5L17.715 5C18.746 5 19.337 5 19.636 5.415C19.936 5.831 19.749 6.391 19.423 7.369L15.597 18.846C15.301 19.735 15.099 20.339 14.641 20.67C14.183 21 13.546 21 12.609 21L11.391 21C10.454 21 9.817 21 9.359 20.67C8.901 20.339 8.699 19.735 8.403 18.846Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M7.604 10L16.396 10", part = "#1", on = "funnel"),
-                        LineLayer(key = "d1", d = "M9.271 15L14.729 15", part = "#2", on = "funnel"),
+                        LineLayer(key = "funnel", d = "M3.377 6.369C3.051 5.391 2.864 4.831 3.164 4.415C3.463 4 4.054 4 5.085 4L18.915 4C19.946 4 20.537 4 20.836 4.415C21.136 4.831 20.949 5.391 20.623 6.369L16.131 19.846C15.834 20.735 15.633 21.339 15.174 21.67C14.716 22 14.079 22 13.142 22L10.858 22C9.921 22 9.284 22 8.826 21.67C8.367 21.339 8.166 20.735 7.869 19.846Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M6.737 10L17.263 10", part = "#1", on = "funnel"),
+                        LineLayer(key = "d1", d = "M8.737 16L15.263 16", part = "#2", on = "funnel"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "funnel", d = "M4.924 7.619C4.598 6.641 4.411 6.081 4.71 5.665C5.01 5.25 5.601 5.25 6.632 5.25L17.368 5.25C18.399 5.25 18.99 5.25 19.29 5.665C19.589 6.081 19.402 6.641 19.076 7.619L15.417 18.596C15.121 19.485 14.919 20.089 14.461 20.42C14.003 20.75 13.366 20.75 12.429 20.75L11.571 20.75C10.634 20.75 9.997 20.75 9.539 20.42C9.081 20.089 8.879 19.485 8.583 18.596Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "d0", d = "M5.718 10L18.282 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
-                        LineLayer(key = "d1", d = "M7.384 15L16.616 15", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "funnel", d = "M3.724 6.619C3.398 5.641 3.211 5.081 3.51 4.665C3.81 4.25 4.401 4.25 5.432 4.25L18.568 4.25C19.599 4.25 20.19 4.25 20.49 4.665C20.789 5.081 20.602 5.641 20.276 6.619L15.95 19.596C15.654 20.485 15.453 21.089 14.994 21.42C14.536 21.75 13.899 21.75 12.962 21.75L11.038 21.75C10.101 21.75 9.464 21.75 9.006 21.42C8.547 21.089 8.346 20.485 8.05 19.596Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "d0", d = "M4.851 10L19.149 10", part = "#1", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
+                        LineLayer(key = "d1", d = "M6.851 16L17.149 16", part = "#2", on = "funnel", lit = true, clip = listOf(LineClip(key = "funnel", kind = LineClipKind.IN))),
                     ),
                     f = listOf(
-                        LineLayer(key = "funnel", d = "M4.924 7.619C4.598 6.641 4.411 6.081 4.71 5.665C5.01 5.25 5.601 5.25 6.632 5.25L17.368 5.25C18.399 5.25 18.99 5.25 19.29 5.665C19.589 6.081 19.402 6.641 19.076 7.619L15.417 18.596C15.121 19.485 14.919 20.089 14.461 20.42C14.003 20.75 13.366 20.75 12.429 20.75L11.571 20.75C10.634 20.75 9.997 20.75 9.539 20.42C9.081 20.089 8.879 19.485 8.583 18.596Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "d0", d = "M8.368 10L15.632 10", part = "#1", on = "funnel"),
-                        LineLayer(key = "d1", d = "M10.034 15L13.966 15", part = "#2", on = "funnel"),
+                        LineLayer(key = "funnel", d = "M3.724 6.619C3.398 5.641 3.211 5.081 3.51 4.665C3.81 4.25 4.401 4.25 5.432 4.25L18.568 4.25C19.599 4.25 20.19 4.25 20.49 4.665C20.789 5.081 20.602 5.641 20.276 6.619L15.95 19.596C15.654 20.485 15.453 21.089 14.994 21.42C14.536 21.75 13.899 21.75 12.962 21.75L11.038 21.75C10.101 21.75 9.464 21.75 9.006 21.42C8.547 21.089 8.346 20.485 8.05 19.596Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "d0", d = "M7.501 10L16.499 10", part = "#1", on = "funnel"),
+                        LineLayer(key = "d1", d = "M9.501 16L14.499 16", part = "#2", on = "funnel"),
                     ),
                 ),
             ),

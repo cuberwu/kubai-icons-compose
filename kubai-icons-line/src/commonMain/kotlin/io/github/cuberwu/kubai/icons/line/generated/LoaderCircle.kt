@@ -23,26 +23,26 @@ val LoaderCircle: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M20.935 9.606A9.25 9.25 0 1 1 14.394 3.065", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.901 9.347A10.25 10.25 0 1 1 14.653 2.099", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M20.935 9.606A9.25 9.25 0 1 1 14.394 3.065", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.901 9.347A10.25 10.25 0 1 1 14.653 2.099", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M20.693 9.671A9 9 0 1 1 14.329 3.307", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.659 9.412A10 10 0 1 1 14.588 2.341", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M20.693 9.671A9 9 0 1 1 14.329 3.307", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.659 9.412A10 10 0 1 1 14.588 2.341", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arc", d = "M20.452 9.735A8.75 8.75 0 1 1 14.265 3.548", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.418 9.477A9.75 9.75 0 1 1 14.523 2.582", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arc", d = "M20.452 9.735A8.75 8.75 0 1 1 14.265 3.548", part = "#0"),
+                        LineLayer(key = "arc", d = "M21.418 9.477A9.75 9.75 0 1 1 14.523 2.582", part = "#0"),
                     ),
                 ),
             ),

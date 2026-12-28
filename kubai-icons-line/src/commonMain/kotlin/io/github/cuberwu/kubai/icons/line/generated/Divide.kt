@@ -24,38 +24,38 @@ val Divide: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M3.75 12L20.25 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M10.5 4.5A1.5 1.5 0 1 1 13.5 4.5A1.5 1.5 0 1 1 10.5 4.5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M10.5 19.5A1.5 1.5 0 1 1 13.5 19.5A1.5 1.5 0 1 1 10.5 19.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M1.75 12L22.25 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M10.5 2.5A1.5 1.5 0 1 1 13.5 2.5A1.5 1.5 0 1 1 10.5 2.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M10.5 21.5A1.5 1.5 0 1 1 13.5 21.5A1.5 1.5 0 1 1 10.5 21.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M3.75 12L20.25 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M10.5 4.5A1.5 1.5 0 1 1 13.5 4.5A1.5 1.5 0 1 1 10.5 4.5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M10.5 19.5A1.5 1.5 0 1 1 13.5 19.5A1.5 1.5 0 1 1 10.5 19.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M1.75 12L22.25 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M10.5 2.5A1.5 1.5 0 1 1 13.5 2.5A1.5 1.5 0 1 1 10.5 2.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M10.5 21.5A1.5 1.5 0 1 1 13.5 21.5A1.5 1.5 0 1 1 10.5 21.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M4 12L20 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M10 5A2 2 0 1 1 14 5A2 2 0 1 1 10 5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M2 12L22 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M10 3A2 2 0 1 1 14 3A2 2 0 1 1 10 3Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M10 21A2 2 0 1 1 14 21A2 2 0 1 1 10 21Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M4 12L20 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M10 5A2 2 0 1 1 14 5A2 2 0 1 1 10 5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M10 19A2 2 0 1 1 14 19A2 2 0 1 1 10 19Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M2 12L22 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M10 3A2 2 0 1 1 14 3A2 2 0 1 1 10 3Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M10 21A2 2 0 1 1 14 21A2 2 0 1 1 10 21Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "bar", d = "M4.25 12L19.75 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M9.5 5.5A2.5 2.5 0 1 1 14.5 5.5A2.5 2.5 0 1 1 9.5 5.5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M9.5 18.5A2.5 2.5 0 1 1 14.5 18.5A2.5 2.5 0 1 1 9.5 18.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M2.25 12L21.75 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M9.5 3.5A2.5 2.5 0 1 1 14.5 3.5A2.5 2.5 0 1 1 9.5 3.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M9.5 20.5A2.5 2.5 0 1 1 14.5 20.5A2.5 2.5 0 1 1 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "bar", d = "M4.25 12L19.75 12", part = "#0"),
-                        LineLayer(key = "d0", d = "M9.5 5.5A2.5 2.5 0 1 1 14.5 5.5A2.5 2.5 0 1 1 9.5 5.5Z", k = LineLayerKind.SOLID, part = "#1"),
-                        LineLayer(key = "d1", d = "M9.5 18.5A2.5 2.5 0 1 1 14.5 18.5A2.5 2.5 0 1 1 9.5 18.5Z", k = LineLayerKind.SOLID, part = "#2"),
+                        LineLayer(key = "bar", d = "M2.25 12L21.75 12", part = "#0"),
+                        LineLayer(key = "d0", d = "M9.5 3.5A2.5 2.5 0 1 1 14.5 3.5A2.5 2.5 0 1 1 9.5 3.5Z", k = LineLayerKind.SOLID, part = "#1"),
+                        LineLayer(key = "d1", d = "M9.5 20.5A2.5 2.5 0 1 1 14.5 20.5A2.5 2.5 0 1 1 9.5 20.5Z", k = LineLayerKind.SOLID, part = "#2"),
                     ),
                 ),
             ),

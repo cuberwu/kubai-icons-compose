@@ -24,32 +24,32 @@ val ChartPie: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pie", d = "M10.25 13.75L19.416 13.75A1.25 1.25 0 0 1 20.575 15.469A9.25 9.25 0 1 1 8.531 3.425A1.25 1.25 0 0 1 10.25 4.584Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slice", d = "M13.75 9.375L13.75 4.584A1.25 1.25 0 0 1 15.469 3.425A9.25 9.25 0 0 1 20.575 8.531A1.25 1.25 0 0 1 19.416 10.25L14.625 10.25A0.875 0.875 0 0 1 13.75 9.375Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "pie", d = "M10.25 13.75L20.485 13.75A1.25 1.25 0 0 1 21.664 15.417A10.25 10.25 0 1 1 8.583 2.336A1.25 1.25 0 0 1 10.25 3.515Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slice", d = "M13.75 9.375L13.75 3.515A1.25 1.25 0 0 1 15.417 2.336A10.25 10.25 0 0 1 21.664 8.583A1.25 1.25 0 0 1 20.485 10.25L14.625 10.25A0.875 0.875 0 0 1 13.75 9.375Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pie", d = "M10.25 13.75L19.416 13.75A1.25 1.25 0 0 1 20.575 15.469A9.25 9.25 0 1 1 8.531 3.425A1.25 1.25 0 0 1 10.25 4.584Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slice", d = "M13.75 9.375L13.75 4.584A1.25 1.25 0 0 1 15.469 3.425A9.25 9.25 0 0 1 20.575 8.531A1.25 1.25 0 0 1 19.416 10.25L14.625 10.25A0.875 0.875 0 0 1 13.75 9.375Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pie", d = "M10.25 13.75L20.485 13.75A1.25 1.25 0 0 1 21.664 15.417A10.25 10.25 0 1 1 8.583 2.336A1.25 1.25 0 0 1 10.25 3.515Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slice", d = "M13.75 9.375L13.75 3.515A1.25 1.25 0 0 1 15.417 2.336A10.25 10.25 0 0 1 21.664 8.583A1.25 1.25 0 0 1 20.485 10.25L14.625 10.25A0.875 0.875 0 0 1 13.75 9.375Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pie", d = "M10 14L19.416 14A1 1 0 0 1 20.343 15.375A9 9 0 1 1 8.625 3.657A1 1 0 0 1 10 4.584Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slice", d = "M14 9.25L14 4.584A1 1 0 0 1 15.375 3.657A9 9 0 0 1 20.343 8.625A1 1 0 0 1 19.416 10L14.75 10A0.75 0.75 0 0 1 14 9.25Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "pie", d = "M10 14L20.485 14A1 1 0 0 1 21.428 15.333A10 10 0 1 1 8.667 2.572A1 1 0 0 1 10 3.515Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slice", d = "M14 9.25L14 3.515A1 1 0 0 1 15.333 2.572A10 10 0 0 1 21.428 8.667A1 1 0 0 1 20.485 10L14.75 10A0.75 0.75 0 0 1 14 9.25Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pie", d = "M10 14L19.416 14A1 1 0 0 1 20.343 15.375A9 9 0 1 1 8.625 3.657A1 1 0 0 1 10 4.584Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slice", d = "M14 9.25L14 4.584A1 1 0 0 1 15.375 3.657A9 9 0 0 1 20.343 8.625A1 1 0 0 1 19.416 10L14.75 10A0.75 0.75 0 0 1 14 9.25Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pie", d = "M10 14L20.485 14A1 1 0 0 1 21.428 15.333A10 10 0 1 1 8.667 2.572A1 1 0 0 1 10 3.515Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slice", d = "M14 9.25L14 3.515A1 1 0 0 1 15.333 2.572A10 10 0 0 1 21.428 8.667A1 1 0 0 1 20.485 10L14.75 10A0.75 0.75 0 0 1 14 9.25Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "pie", d = "M9.75 14.25L19.416 14.25A0.75 0.75 0 0 1 20.111 15.281A8.75 8.75 0 1 1 8.719 3.889A0.75 0.75 0 0 1 9.75 4.584Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "slice", d = "M14.25 9.125L14.25 4.584A0.75 0.75 0 0 1 15.281 3.889A8.75 8.75 0 0 1 20.111 8.719A0.75 0.75 0 0 1 19.416 9.75L14.875 9.75A0.625 0.625 0 0 1 14.25 9.125Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
+                        LineLayer(key = "pie", d = "M9.75 14.25L20.485 14.25A0.75 0.75 0 0 1 21.192 15.25A9.75 9.75 0 1 1 8.75 2.808A0.75 0.75 0 0 1 9.75 3.515Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "slice", d = "M14.25 9.125L14.25 3.515A0.75 0.75 0 0 1 15.25 2.808A9.75 9.75 0 0 1 21.192 8.75A0.75 0.75 0 0 1 20.485 9.75L14.875 9.75A0.625 0.625 0 0 1 14.25 9.125Z", k = LineLayerKind.SHELL, part = "#1", lit = true, tint = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "pie", d = "M9.75 14.25L19.416 14.25A0.75 0.75 0 0 1 20.111 15.281A8.75 8.75 0 1 1 8.719 3.889A0.75 0.75 0 0 1 9.75 4.584Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "slice", d = "M14.25 9.125L14.25 4.584A0.75 0.75 0 0 1 15.281 3.889A8.75 8.75 0 0 1 20.111 8.719A0.75 0.75 0 0 1 19.416 9.75L14.875 9.75A0.625 0.625 0 0 1 14.25 9.125Z", k = LineLayerKind.SHELL, part = "#1"),
+                        LineLayer(key = "pie", d = "M9.75 14.25L20.485 14.25A0.75 0.75 0 0 1 21.192 15.25A9.75 9.75 0 1 1 8.75 2.808A0.75 0.75 0 0 1 9.75 3.515Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "slice", d = "M14.25 9.125L14.25 3.515A0.75 0.75 0 0 1 15.25 2.808A9.75 9.75 0 0 1 21.192 8.75A0.75 0.75 0 0 1 20.485 9.75L14.875 9.75A0.625 0.625 0 0 1 14.25 9.125Z", k = LineLayerKind.SHELL, part = "#1"),
                     ),
                 ),
             ),

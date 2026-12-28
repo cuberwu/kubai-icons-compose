@@ -5,8 +5,6 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 import io.github.cuberwu.kubai.icons.KubaiViewBox
 import io.github.cuberwu.kubai.icons.LineBody
-import io.github.cuberwu.kubai.icons.LineClip
-import io.github.cuberwu.kubai.icons.LineClipKind
 import io.github.cuberwu.kubai.icons.LineFx
 import io.github.cuberwu.kubai.icons.LineFxType
 import io.github.cuberwu.kubai.icons.LineLayer
@@ -26,55 +24,55 @@ val CloudMoonRain: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M7.283 2.972A5.079 5.079 0 1 0 13.028 8.717A4.64 4.64 0 0 1 7.283 2.972Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
-                        LineLayer(key = "cloud", d = "M12.462 15.25A2.412 2.412 0 0 1 12.351 10.429A3.528 3.528 0 1 1 19.222 11.31A1.978 1.978 0 0 1 18.972 15.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
-                        LineLayer(key = "r0", d = "M10.977 18.216L10.023 21.284", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.977 18.216L14.023 21.284", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.977 18.216L18.023 21.284", part = "#4"),
+                        LineLayer(key = "moon", d = "M16.269 1.816A5.235 5.235 0 1 0 22.184 7.731A4.765 4.765 0 0 1 16.269 1.816Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "cloud", d = "M10.697 16.25H6A4.25 4.25 0 1 1 10.062 10.75H10.697A2.75 2.75 0 0 1 10.697 16.25Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.25L3.067 22.25", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.25L7.067 22.25", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.25L11.067 22.25", part = "#4"),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M7.283 2.472A5.079 5.079 0 1 0 13.028 8.217A4.64 4.64 0 0 1 7.283 2.472Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cloud", d = "M12.462 15.25A2.412 2.412 0 0 1 12.351 10.429A3.528 3.528 0 1 1 19.222 11.31A1.978 1.978 0 0 1 18.972 15.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
-                        LineLayer(key = "r0", d = "M10.977 18.216L10.023 21.284", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.977 18.216L14.023 21.284", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.977 18.216L18.023 21.284", part = "#4"),
+                        LineLayer(key = "moon", d = "M16.269 1.816A5.235 5.235 0 1 0 22.184 7.731A4.765 4.765 0 0 1 16.269 1.816Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cloud", d = "M10.697 16.25H6A4.25 4.25 0 1 1 10.062 10.75H10.697A2.75 2.75 0 0 1 10.697 16.25Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.25L3.067 22.25", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.25L7.067 22.25", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.25L11.067 22.25", part = "#4"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M7.215 3.235A4.829 4.829 0 1 0 12.765 8.785A4.64 4.64 0 0 1 7.215 3.235Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "cloud", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloud", d = "M12.462 15A2.162 2.162 0 1 1 12.629 10.682A3.278 3.278 0 1 1 18.862 11.548A1.728 1.728 0 1 1 18.972 15Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
-                        LineLayer(key = "r0", d = "M10.903 18.455L10.097 21.045", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.903 18.455L14.097 21.045", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.903 18.455L18.097 21.045", part = "#4"),
+                        LineLayer(key = "moon", d = "M14.354 11.226A4.985 4.985 0 0 0 21.92 7.8A4.765 4.765 0 0 1 16.2 2.08A4.985 4.985 0 0 0 12.856 9.772", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "cloud", d = "M10.697 16H6A4 4 0 1 1 9.873 11H10.697A2.5 2.5 0 0 1 10.697 16Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.5L3.067 22", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.5L7.067 22", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.5L11.067 22", part = "#4"),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M7.215 2.735A4.829 4.829 0 1 0 12.765 8.285A4.64 4.64 0 0 1 7.215 2.735Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cloud", d = "M12.462 15A2.162 2.162 0 1 1 12.629 10.682A3.278 3.278 0 1 1 18.862 11.548A1.728 1.728 0 1 1 18.972 15Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
-                        LineLayer(key = "r0", d = "M10.903 18.455L10.097 21.045", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.903 18.455L14.097 21.045", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.903 18.455L18.097 21.045", part = "#4"),
+                        LineLayer(key = "moon", d = "M16.2 2.08A4.985 4.985 0 1 0 21.92 7.8A4.765 4.765 0 0 1 16.2 2.08Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cloud", d = "M10.697 16H6A4 4 0 1 1 9.873 11H10.697A2.5 2.5 0 0 1 10.697 16Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.5L3.067 22", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.5L7.067 22", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.5L11.067 22", part = "#4"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "moon", d = "M7.164 3.498A4.579 4.579 0 1 0 12.502 8.836A4.64 4.64 0 0 1 7.164 3.498Z", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true, clip = listOf(LineClip(key = "cloud", kind = LineClipKind.OUT))),
-                        LineLayer(key = "cloud", d = "M12.462 14.75A1.912 1.912 0 1 1 12.948 10.989A3.028 3.028 0 1 1 18.362 11.926A1.478 1.478 0 1 1 18.972 14.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
-                        LineLayer(key = "r0", d = "M10.829 18.694L10.171 20.806", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.829 18.694L14.171 20.806", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.829 18.694L18.171 20.806", part = "#4"),
+                        LineLayer(key = "moon", d = "M14.204 10.82A4.735 4.735 0 0 0 21.658 7.853A4.765 4.765 0 0 1 16.147 2.342A4.735 4.735 0 0 0 13.271 9.916", k = LineLayerKind.SHELL, part = "#0", lit = true, tint = true),
+                        LineLayer(key = "cloud", d = "M10.697 15.75H6A3.75 3.75 0 1 1 9.674 11.25H10.697A2.25 2.25 0 0 1 10.697 15.75Z", k = LineLayerKind.SHELL, part = "#1", tint = true, occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.75L3.067 21.75", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.75L7.067 21.75", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.75L11.067 21.75", part = "#4"),
                     ),
                     f = listOf(
-                        LineLayer(key = "moon", d = "M7.164 2.998A4.579 4.579 0 1 0 12.502 8.336A4.64 4.64 0 0 1 7.164 2.998Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "cloud", d = "M12.462 14.75A1.912 1.912 0 1 1 12.948 10.989A3.028 3.028 0 1 1 18.362 11.926A1.478 1.478 0 1 1 18.972 14.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
-                        LineLayer(key = "r0", d = "M10.829 18.694L10.171 20.806", part = "#2"),
-                        LineLayer(key = "r1", d = "M14.829 18.694L14.171 20.806", part = "#3"),
-                        LineLayer(key = "r2", d = "M18.829 18.694L18.171 20.806", part = "#4"),
+                        LineLayer(key = "moon", d = "M16.147 2.342A4.735 4.735 0 1 0 21.658 7.853A4.765 4.765 0 0 1 16.147 2.342Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "cloud", d = "M10.697 15.75H6A3.75 3.75 0 1 1 9.674 11.25H10.697A2.25 2.25 0 0 1 10.697 15.75Z", k = LineLayerKind.SHELL, part = "#1", occ = true),
+                        LineLayer(key = "r0", d = "M4.267 19.75L3.067 21.75", part = "#2"),
+                        LineLayer(key = "r1", d = "M8.267 19.75L7.067 21.75", part = "#3"),
+                        LineLayer(key = "r2", d = "M12.267 19.75L11.067 21.75", part = "#4"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("moon")), ox = 8f, oy = 8f, deg = 12f, hz = 2.2f),
+                LineFx(t = LineFxType.WIGGLE, on = listOf(listOf("moon")), ox = 17f, oy = 7f, deg = 12f, hz = 2.2f),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("r0"), listOf("r1"), listOf("r2")), by = true, stagger = 90f, y = listOf(1.2f, -0.84f, 0f), a = listOf(0f, 0f, 1f)),
             ),
         ),

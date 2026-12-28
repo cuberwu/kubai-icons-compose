@@ -23,32 +23,32 @@ val Baseline: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M5.75 20.25L18.25 20.25", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M3.75 21.25L20.25 21.25", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M5.75 20.25L18.25 20.25", part = "#1"),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M3.75 21.25L20.25 21.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M6 20L18 20", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M4 21L20 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M6 20L18 20", part = "#1"),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M4 21L20 21", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M6.25 19.75L17.75 19.75", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M4.25 20.75L19.75 20.75", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M6 16L12 4L18 16M10 12L14 12", part = "#0"),
-                        LineLayer(key = "rule", d = "M6.25 19.75L17.75 19.75", part = "#1"),
+                        LineLayer(key = "A", d = "M6 16L12 3L18 16M7.846 12L16.154 12", part = "#0"),
+                        LineLayer(key = "rule", d = "M4.25 20.75L19.75 20.75", part = "#1"),
                     ),
                 ),
             ),

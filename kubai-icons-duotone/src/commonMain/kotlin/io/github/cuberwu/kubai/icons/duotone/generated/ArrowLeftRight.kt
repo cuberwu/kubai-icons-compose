@@ -21,8 +21,8 @@ val ArrowLeftRight: KubaiIconData
             key = "circle",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M1 8A7 7 0 1 1 15 8A7 7 0 1 1 1 8Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M5 6H11M9.75 4.75L11 6L9.75 7.25", sw = 1.25f, part = "#1"),
-                DuotoneLayer(n = "2", d = "M11 10H5M6.25 8.75L5 10L6.25 11.25", sw = 1.25f, part = "#2"),
+                DuotoneLayer(n = "1", d = "M4.75 5.75H11.25M9.25 3.75L11.25 5.75L9.25 7.75", sw = 1.25f, part = "#1"),
+                DuotoneLayer(n = "2", d = "M11.25 10.25H4.75M6.75 8.25L4.75 10.25L6.75 12.25", sw = 1.25f, part = "#2"),
             ),
             moves = mapOf(
                 "1" to DuotoneMove(x = listOf(0.75f, 0f)),

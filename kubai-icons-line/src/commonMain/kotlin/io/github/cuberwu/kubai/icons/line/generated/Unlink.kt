@@ -24,57 +24,57 @@ val Unlink: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "left", d = "M8.5 7.75L7 7.75A4.25 4.25 0 0 0 7 16.25L8.5 16.25", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 7.75L17 7.75A4.25 4.25 0 0 1 17 16.25L15.5 16.25", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.25L12 5.25M12 18.75L12 20.75", part = "#2", lit = true),
+                        LineLayer(key = "left", d = "M9.5 5.75L8 5.75A6.25 6.25 0 0 0 8 18.25L9.5 18.25", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 5.75L16 5.75A6.25 6.25 0 0 1 16 18.25L14.5 18.25", part = "#1"),
+                        LineLayer(key = "break", d = "M12 1.75L12 3.75M12 20.25L12 22.25", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "left", d = "M8.5 7.75L7 7.75A4.25 4.25 0 0 0 7 16.25L8.5 16.25", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 7.75L17 7.75A4.25 4.25 0 0 1 17 16.25L15.5 16.25", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.25L12 5.25M12 18.75L12 20.75", part = "#2"),
+                        LineLayer(key = "left", d = "M9.5 5.75L8 5.75A6.25 6.25 0 0 0 8 18.25L9.5 18.25", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 5.75L16 5.75A6.25 6.25 0 0 1 16 18.25L14.5 18.25", part = "#1"),
+                        LineLayer(key = "break", d = "M12 1.75L12 3.75M12 20.25L12 22.25", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "left", d = "M2.75 12C2.75 9.653 4.653 7.75 7 7.75L8.5 7.75L8.5 16.25L7 16.25C4.653 16.25 2.75 14.347 2.75 12Z"),
-                        LineTintFill(key = "right", d = "M15.5 7.75L17 7.75C19.347 7.75 21.25 9.653 21.25 12L21.25 12C21.25 14.347 19.347 16.25 17 16.25L15.5 16.25Z"),
+                        LineTintFill(key = "left", d = "M1.75 12C1.75 8.548 4.548 5.75 8 5.75L9.5 5.75L9.5 18.25L8 18.25C4.548 18.25 1.75 15.452 1.75 12Z"),
+                        LineTintFill(key = "right", d = "M14.5 5.75L16 5.75C19.452 5.75 22.25 8.548 22.25 12L22.25 12C22.25 15.452 19.452 18.25 16 18.25L14.5 18.25Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "left", d = "M8.5 8L7 8A4 4 0 0 0 7 16L8.5 16", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 8L17 8A4 4 0 0 1 17 16L15.5 16", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.5L12 5M12 19L12 20.5", part = "#2", lit = true),
+                        LineLayer(key = "left", d = "M9.5 6L8 6A6 6 0 0 0 8 18L9.5 18", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 6L16 6A6 6 0 0 1 16 18L14.5 18", part = "#1"),
+                        LineLayer(key = "break", d = "M12 2L12 3.5M12 20.5L12 22", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "left", d = "M8.5 8L7 8A4 4 0 0 0 7 16L8.5 16", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 8L17 8A4 4 0 0 1 17 16L15.5 16", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.5L12 5M12 19L12 20.5", part = "#2"),
+                        LineLayer(key = "left", d = "M9.5 6L8 6A6 6 0 0 0 8 18L9.5 18", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 6L16 6A6 6 0 0 1 16 18L14.5 18", part = "#1"),
+                        LineLayer(key = "break", d = "M12 2L12 3.5M12 20.5L12 22", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "left", d = "M3 12C3 9.791 4.791 8 7 8L8.5 8L8.5 16L7 16C4.791 16 3 14.209 3 12Z"),
-                        LineTintFill(key = "right", d = "M15.5 8L17 8C19.209 8 21 9.791 21 12L21 12C21 14.209 19.209 16 17 16L15.5 16Z"),
+                        LineTintFill(key = "left", d = "M2 12C2 8.686 4.686 6 8 6L9.5 6L9.5 18L8 18C4.686 18 2 15.314 2 12Z"),
+                        LineTintFill(key = "right", d = "M14.5 6L16 6C19.314 6 22 8.686 22 12L22 12C22 15.314 19.314 18 16 18L14.5 18Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "left", d = "M8.5 8.25L7 8.25A3.75 3.75 0 0 0 7 15.75L8.5 15.75", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 8.25L17 8.25A3.75 3.75 0 0 1 17 15.75L15.5 15.75", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.75L12 4.75M12 19.25L12 20.25", part = "#2", lit = true),
+                        LineLayer(key = "left", d = "M9.5 6.25L8 6.25A5.75 5.75 0 0 0 8 17.75L9.5 17.75", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 6.25L16 6.25A5.75 5.75 0 0 1 16 17.75L14.5 17.75", part = "#1"),
+                        LineLayer(key = "break", d = "M12 2.25L12 3.25M12 20.75L12 21.75", part = "#2", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "left", d = "M8.5 8.25L7 8.25A3.75 3.75 0 0 0 7 15.75L8.5 15.75", part = "#0"),
-                        LineLayer(key = "right", d = "M15.5 8.25L17 8.25A3.75 3.75 0 0 1 17 15.75L15.5 15.75", part = "#1"),
-                        LineLayer(key = "break", d = "M12 3.75L12 4.75M12 19.25L12 20.25", part = "#2"),
+                        LineLayer(key = "left", d = "M9.5 6.25L8 6.25A5.75 5.75 0 0 0 8 17.75L9.5 17.75", part = "#0"),
+                        LineLayer(key = "right", d = "M14.5 6.25L16 6.25A5.75 5.75 0 0 1 16 17.75L14.5 17.75", part = "#1"),
+                        LineLayer(key = "break", d = "M12 2.25L12 3.25M12 20.75L12 21.75", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "left", d = "M3.25 12C3.25 9.929 4.929 8.25 7 8.25L8.5 8.25L8.5 15.75L7 15.75C4.929 15.75 3.25 14.071 3.25 12Z"),
-                        LineTintFill(key = "right", d = "M15.5 8.25L17 8.25C19.071 8.25 20.75 9.929 20.75 12L20.75 12C20.75 14.071 19.071 15.75 17 15.75L15.5 15.75Z"),
+                        LineTintFill(key = "left", d = "M2.25 12C2.25 8.824 4.824 6.25 8 6.25L9.5 6.25L9.5 17.75L8 17.75C4.824 17.75 2.25 15.176 2.25 12Z"),
+                        LineTintFill(key = "right", d = "M14.5 6.25L16 6.25C19.176 6.25 21.75 8.824 21.75 12L21.75 12C21.75 15.176 19.176 17.75 16 17.75L14.5 17.75Z"),
                     ),
                 ),
             ),
             fx = listOf(
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("left")), x = listOf(-0.9f, 0.2f)),
                 LineFx(t = LineFxType.KEYS, on = listOf(listOf("right")), x = listOf(0.9f, -0.2f)),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("break")), ox = 12f, oy = 12f, sy = listOf(1.15f, 1f)),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("break")), ox = 12f, oy = 12f, sy = listOf(1.08f, 1f)),
             ),
         ),
     ).also { _unlink = it }

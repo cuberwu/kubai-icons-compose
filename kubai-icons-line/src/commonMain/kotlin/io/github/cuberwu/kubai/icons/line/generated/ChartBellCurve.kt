@@ -23,32 +23,32 @@ val ChartBellCurve: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "line", d = "M4 17.25C8 17.25 9 4 12 4C15 4 16 17.25 20 17.25", part = "#1", lit = true),
+                        LineLayer(key = "axis", d = "M2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "line", d = "M3 18.25C7.5 18.25 8.5 3 12 3C15.5 3 16.5 18.25 21 18.25", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M3.75 20.25L20.25 20.25", part = "#0"),
-                        LineLayer(key = "line", d = "M4 17.25C8 17.25 9 4 12 4C15 4 16 17.25 20 17.25", part = "#1"),
+                        LineLayer(key = "axis", d = "M2.75 21.25L21.25 21.25", part = "#0"),
+                        LineLayer(key = "line", d = "M3 18.25C7.5 18.25 8.5 3 12 3C15.5 3 16.5 18.25 21 18.25", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M4 20L20 20", part = "#0"),
-                        LineLayer(key = "line", d = "M4 16.5C8 16.5 9 4 12 4C15 4 16 16.5 20 16.5", part = "#1", lit = true),
+                        LineLayer(key = "axis", d = "M3 21L21 21", part = "#0"),
+                        LineLayer(key = "line", d = "M3 17.5C7.5 17.5 8.5 3 12 3C15.5 3 16.5 17.5 21 17.5", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M4 20L20 20", part = "#0"),
-                        LineLayer(key = "line", d = "M4 16.5C8 16.5 9 4 12 4C15 4 16 16.5 20 16.5", part = "#1"),
+                        LineLayer(key = "axis", d = "M3 21L21 21", part = "#0"),
+                        LineLayer(key = "line", d = "M3 17.5C7.5 17.5 8.5 3 12 3C15.5 3 16.5 17.5 21 17.5", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "axis", d = "M4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "line", d = "M4 16C8 16 9 4 12 4C15 4 16 16 20 16", part = "#1", lit = true),
+                        LineLayer(key = "axis", d = "M3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "line", d = "M3 17C7.5 17 8.5 3 12 3C15.5 3 16.5 17 21 17", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "axis", d = "M4.25 19.75L19.75 19.75", part = "#0"),
-                        LineLayer(key = "line", d = "M4 16C8 16 9 4 12 4C15 4 16 16 20 16", part = "#1"),
+                        LineLayer(key = "axis", d = "M3.25 20.75L20.75 20.75", part = "#0"),
+                        LineLayer(key = "line", d = "M3 17C7.5 17 8.5 3 12 3C15.5 3 16.5 17 21 17", part = "#1"),
                     ),
                 ),
             ),

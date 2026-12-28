@@ -24,44 +24,44 @@ val Hourglass: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
-                        LineLayer(key = "bars", d = "M5.75 3L18.25 3M5.75 21L18.25 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 1.75L17 1.75L13.589 11.072C13.449 11.455 13.347 11.734 13.347 12C13.347 12.266 13.449 12.545 13.589 12.928L17 22.25L7 22.25L10.411 12.928C10.551 12.545 10.653 12.266 10.653 12C10.653 11.734 10.551 11.455 10.411 11.072Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sand", d = "M8.6 22.25L15.4 22.25L13.215 18.812C12.714 18.023 12.439 17.592 12 17.592C11.561 17.592 11.286 18.023 10.785 18.812Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
+                        LineLayer(key = "bars", d = "M4.75 1.75L19.25 1.75M4.75 22.25L19.25 22.25", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
-                        LineLayer(key = "bars", d = "M5.75 3L18.25 3M5.75 21L18.25 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 1.75L17 1.75L13.589 11.072C13.449 11.455 13.347 11.734 13.347 12C13.347 12.266 13.449 12.545 13.589 12.928L17 22.25L7 22.25L10.411 12.928C10.551 12.545 10.653 12.266 10.653 12C10.653 11.734 10.551 11.455 10.411 11.072Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sand", d = "M8.6 22.25L15.4 22.25L13.215 18.812C12.714 18.023 12.439 17.592 12 17.592C11.561 17.592 11.286 18.023 10.785 18.812Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
+                        LineLayer(key = "bars", d = "M4.75 1.75L19.25 1.75M4.75 22.25L19.25 22.25", part = "#2"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
-                        LineLayer(key = "bars", d = "M6 3L18 3M6 21L18 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 2L17 2L13.606 11.052C13.459 11.443 13.352 11.728 13.352 12C13.352 12.272 13.459 12.557 13.606 12.948L17 22L7 22L10.394 12.948C10.541 12.557 10.648 12.272 10.648 12C10.648 11.728 10.541 11.443 10.394 11.052Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sand", d = "M8.6 22L15.4 22L13.198 18.697C12.704 17.955 12.428 17.542 12 17.542C11.572 17.542 11.296 17.955 10.802 18.697Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
+                        LineLayer(key = "bars", d = "M5 2L19 2M5 22L19 22", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
-                        LineLayer(key = "bars", d = "M6 3L18 3M6 21L18 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 2L17 2L13.606 11.052C13.459 11.443 13.352 11.728 13.352 12C13.352 12.272 13.459 12.557 13.606 12.948L17 22L7 22L10.394 12.948C10.541 12.557 10.648 12.272 10.648 12C10.648 11.728 10.541 11.443 10.394 11.052Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sand", d = "M8.6 22L15.4 22L13.198 18.697C12.704 17.955 12.428 17.542 12 17.542C11.572 17.542 11.296 17.955 10.802 18.697Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
+                        LineLayer(key = "bars", d = "M5 2L19 2M5 22L19 22", part = "#2"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
-                        LineLayer(key = "bars", d = "M6.25 3L17.75 3M6.25 21L17.75 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 2.25L17 2.25L13.623 11.031C13.469 11.431 13.357 11.721 13.357 12C13.357 12.279 13.469 12.569 13.623 12.969L17 21.75L7 21.75L10.377 12.969C10.531 12.569 10.643 12.279 10.643 12C10.643 11.721 10.531 11.431 10.377 11.031Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "sand", d = "M8.6 21.75L15.4 21.75L13.179 18.582C12.692 17.888 12.416 17.494 12 17.494C11.584 17.494 11.308 17.888 10.821 18.582Z", k = LineLayerKind.SOLID, part = "#1", on = "glass", lit = true),
+                        LineLayer(key = "bars", d = "M5.25 2.25L18.75 2.25M5.25 21.75L18.75 21.75", part = "#2"),
                     ),
                     f = listOf(
-                        LineLayer(key = "glass", d = "M7.5 3L16.5 3L13.581 11.083C13.444 11.461 13.345 11.737 13.345 12C13.345 12.263 13.444 12.539 13.581 12.917L16.5 21L7.5 21L10.419 12.917C10.556 12.539 10.655 12.263 10.655 12C10.655 11.737 10.556 11.461 10.419 11.083Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "sand", d = "M9 21L15 21L13.198 18.297C12.704 17.555 12.428 17.142 12 17.142C11.572 17.142 11.296 17.555 10.802 18.297Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
-                        LineLayer(key = "bars", d = "M6.25 3L17.75 3M6.25 21L17.75 21", part = "#2"),
+                        LineLayer(key = "glass", d = "M7 2.25L17 2.25L13.623 11.031C13.469 11.431 13.357 11.721 13.357 12C13.357 12.279 13.469 12.569 13.623 12.969L17 21.75L7 21.75L10.377 12.969C10.531 12.569 10.643 12.279 10.643 12C10.643 11.721 10.531 11.431 10.377 11.031Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "sand", d = "M8.6 21.75L15.4 21.75L13.179 18.582C12.692 17.888 12.416 17.494 12 17.494C11.584 17.494 11.308 17.888 10.821 18.582Z", k = LineLayerKind.SOLID, part = "#1", on = "glass"),
+                        LineLayer(key = "bars", d = "M5.25 2.25L18.75 2.25M5.25 21.75L18.75 21.75", part = "#2"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("glass"), listOf("bars")), ox = 12f, oy = 12f, deg = 180f),
-                LineFx(t = LineFxType.KEYS, on = listOf(listOf("sand")), ox = 12f, oy = 20f, ms = 700f, sy = listOf(0.05f, 0.05f)),
+                LineFx(t = LineFxType.ROTATE, on = listOf(listOf("glass"), listOf("bars")), ox = 12f, oy = 12f, deg = 180f, dip = 0.2f),
+                LineFx(t = LineFxType.KEYS, on = listOf(listOf("sand")), ox = 12f, oy = 21f, ms = 700f, sy = listOf(0.05f, 0.05f)),
             ),
         ),
     ).also { _hourglass = it }

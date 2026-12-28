@@ -25,44 +25,44 @@ val PilcrowRight: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#1", lit = true),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "bowl", d = "M12 4H9A3 3 0 0 0 9 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#2"),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "bowl", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "mark", d = "M12 4H9A3 3 0 0 0 9 10H12Z"),
+                        LineTintFill(key = "mark", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#1", lit = true),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "bowl", d = "M12 4H9A3 3 0 0 0 9 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#2"),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "bowl", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "mark", d = "M12 4H9A3 3 0 0 0 9 10H12Z"),
+                        LineTintFill(key = "mark", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#1", lit = true),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "mark", d = "M16 4H9A3 3 0 0 0 9 10H12M12 4L12 13M16 4L16 13", part = "mark"),
-                        LineLayer(key = "bowl", d = "M12 4H9A3 3 0 0 0 9 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
-                        LineLayer(key = "arrow", d = "M4 18L20 18M18 16L20 18L18 20", part = "#2"),
+                        LineLayer(key = "mark", d = "M17 3H8.5A3.5 3.5 0 0 0 8.5 10H12M12 3L12 13.5M17 3L17 13.5", part = "mark"),
+                        LineLayer(key = "bowl", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z", k = LineLayerKind.SOLID, part = "mark"),
+                        LineLayer(key = "arrow", d = "M3 19L21 19M19 17L21 19L19 21", part = "#2"),
                     ),
                     a = listOf(
-                        LineTintFill(key = "mark", d = "M12 4H9A3 3 0 0 0 9 10H12Z"),
+                        LineTintFill(key = "mark", d = "M12 3H8.5A3.5 3.5 0 0 0 8.5 10H12Z"),
                     ),
                 ),
             ),

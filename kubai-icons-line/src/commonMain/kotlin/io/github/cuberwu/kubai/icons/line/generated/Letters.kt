@@ -23,37 +23,37 @@ val Letters: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M1.75 18L6.75 6L11.75 18M3.417 14L10.083 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L22.25 6L15 18L22.25 18", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M1.75 18L6.75 6L11.75 18M3.417 14L10.083 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L22.25 6L15 18L22.25 18", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M2 18L6.75 6L11.5 18M3.583 14L9.917 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L22 6L15 18L22 18", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M2 18L6.75 6L11.5 18M3.583 14L9.917 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L22 6L15 18L22 18", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M2.25 18L6.75 6L11.25 18M3.75 14L9.75 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L21.75 6L15 18L21.75 18", part = "#1"),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M4 19L7 5L10 19M6.143 15L7.857 15", part = "#0"),
-                        LineLayer(key = "Z", d = "M14 5L20 5L14 19L20 19", part = "#1"),
+                        LineLayer(key = "A", d = "M2.25 18L6.75 6L11.25 18M3.75 14L9.75 14", part = "#0"),
+                        LineLayer(key = "Z", d = "M15 6L21.75 6L15 18L21.75 18", part = "#1"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("A"), listOf("Z")), by = true, ox = 12f, oy = 20f, amp = 1f),
+                LineFx(t = LineFxType.BOUNCE, on = listOf(listOf("A"), listOf("Z")), by = true, ox = 12f, oy = 22f, amp = 0.8f),
             ),
         ),
     ).also { _letters = it }

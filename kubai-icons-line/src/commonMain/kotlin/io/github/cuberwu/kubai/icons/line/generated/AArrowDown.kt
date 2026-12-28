@@ -23,32 +23,32 @@ val AArrowDown: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 17.25M15 14.25L18 17.25L21 14.25", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M1.75 18L7.125 6L12.5 18M3.542 14L10.708 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 5.75L19 18.25M15.75 15L19 18.25L22.25 15", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 17.25M15 14.25L18 17.25L21 14.25", part = "#1"),
+                        LineLayer(key = "A", d = "M1.75 18L7.125 6L12.5 18M3.542 14L10.708 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 5.75L19 18.25M15.75 15L19 18.25L22.25 15", part = "#1"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 17M15 14L18 17L21 14", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M2 18L7.25 6L12.5 18M3.75 14L10.75 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 6L19 18M16 15L19 18L22 15", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 17M15 14L18 17L21 14", part = "#1"),
+                        LineLayer(key = "A", d = "M2 18L7.25 6L12.5 18M3.75 14L10.75 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 6L19 18M16 15L19 18L22 15", part = "#1"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 16.75M15 13.75L18 16.75L21 13.75", part = "#1", lit = true),
+                        LineLayer(key = "A", d = "M2.25 18L7.375 6L12.5 18M3.958 14L10.792 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 6.25L19 17.75M16.25 15L19 17.75L21.75 15", part = "#1", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "A", d = "M3 18L7.5 6L12 18M6 14L9 14", part = "#0"),
-                        LineLayer(key = "arrow", d = "M18 6L18 16.75M15 13.75L18 16.75L21 13.75", part = "#1"),
+                        LineLayer(key = "A", d = "M2.25 18L7.375 6L12.5 18M3.958 14L10.792 14", part = "#0"),
+                        LineLayer(key = "arrow", d = "M19 6.25L19 17.75M16.25 15L19 17.75L21.75 15", part = "#1"),
                     ),
                 ),
             ),

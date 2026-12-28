@@ -8,7 +8,7 @@ import io.github.cuberwu.kubai.icons.KubaiIconData
 import io.github.cuberwu.kubai.icons.KubaiIconStyle
 
 /**
- * Tree-shakeable full catalog of all 1450 line Kubai icons.
+ * Tree-shakeable full catalog of all 1663 line Kubai icons.
  *
  * Unused unless referenced explicitly under `@OptIn(KubaiFullCatalogApi::class)`.
  */
@@ -16,22 +16,23 @@ import io.github.cuberwu.kubai.icons.KubaiIconStyle
 object KubaiLineCatalog : KubaiIconCatalog {
     override val style: KubaiIconStyle = KubaiIconStyle.LINE
 
-    override val size: Int = 1450
+    override val size: Int = 1663
 
     override val entries: List<KubaiCatalogEntry> by lazy {
-        val list = ArrayList<KubaiCatalogEntry>(1450)
+        val list = ArrayList<KubaiCatalogEntry>(1663)
         addEntriesChunk0(list)
         addEntriesChunk1(list)
         addEntriesChunk2(list)
         addEntriesChunk3(list)
         addEntriesChunk4(list)
         addEntriesChunk5(list)
+        addEntriesChunk6(list)
         list
     }
 
     override operator fun get(index: Int): KubaiIconData {
-        if (index < 0 || index >= 1450) {
-            throw IndexOutOfBoundsException("Index $index out of bounds for size 1450")
+        if (index < 0 || index >= 1663) {
+            throw IndexOutOfBoundsException("Index $index out of bounds for size 1663")
         }
         return when (index ushr 8) {
             0 -> getChunk0(index)
@@ -40,7 +41,8 @@ object KubaiLineCatalog : KubaiIconCatalog {
             3 -> getChunk3(index)
             4 -> getChunk4(index)
             5 -> getChunk5(index)
-            else -> throw IndexOutOfBoundsException("Index $index out of bounds for size 1450")
+            6 -> getChunk6(index)
+            else -> throw IndexOutOfBoundsException("Index $index out of bounds for size 1663")
         }
     }
 
@@ -66,6 +68,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("accessibility", "Accessibility"))
         out.add(KubaiCatalogEntry("activity", "Activity"))
         out.add(KubaiCatalogEntry("ad", "Ad"))
+        out.add(KubaiCatalogEntry("adult-content", "AdultContent"))
         out.add(KubaiCatalogEntry("air-conditioner", "AirConditioner"))
         out.add(KubaiCatalogEntry("airplay", "Airplay"))
         out.add(KubaiCatalogEntry("airplay-audio", "AirplayAudio"))
@@ -85,6 +88,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("align-horizontal-space-between", "AlignHorizontalSpaceBetween"))
         out.add(KubaiCatalogEntry("align-justify", "AlignJustify"))
         out.add(KubaiCatalogEntry("align-left", "AlignLeft"))
+        out.add(KubaiCatalogEntry("align-left-ai", "AlignLeftAi", "align-left"))
         out.add(KubaiCatalogEntry("align-right", "AlignRight"))
         out.add(KubaiCatalogEntry("align-start-horizontal", "AlignStartHorizontal"))
         out.add(KubaiCatalogEntry("align-start-vertical", "AlignStartVertical"))
@@ -101,11 +105,14 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("anvil", "Anvil"))
         out.add(KubaiCatalogEntry("aperture", "Aperture"))
         out.add(KubaiCatalogEntry("app-window", "AppWindow"))
+        out.add(KubaiCatalogEntry("app-window-ai", "AppWindowAi", "app-window"))
         out.add(KubaiCatalogEntry("app-window-mac", "AppWindowMac"))
         out.add(KubaiCatalogEntry("app-windows", "AppWindows"))
         out.add(KubaiCatalogEntry("appearance", "Appearance"))
         out.add(KubaiCatalogEntry("apple", "Apple"))
+        out.add(KubaiCatalogEntry("apps", "Apps"))
         out.add(KubaiCatalogEntry("archive", "Archive"))
+        out.add(KubaiCatalogEntry("archive-ai", "ArchiveAi", "archive"))
         out.add(KubaiCatalogEntry("archive-x", "ArchiveX", "archive"))
         out.add(KubaiCatalogEntry("armchair", "Armchair"))
         out.add(KubaiCatalogEntry("arrow-big-down", "ArrowBigDown"))
@@ -139,17 +146,21 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("arrows-from-axis-horizontal", "ArrowsFromAxisHorizontal"))
         out.add(KubaiCatalogEntry("arrows-to-axis-horizontal", "ArrowsToAxisHorizontal"))
         out.add(KubaiCatalogEntry("arrows-up-from-line", "ArrowsUpFromLine"))
+        out.add(KubaiCatalogEntry("aspect-ratio", "AspectRatio"))
         out.add(KubaiCatalogEntry("asterisk", "Asterisk"))
         out.add(KubaiCatalogEntry("at-sign", "AtSign"))
         out.add(KubaiCatalogEntry("atm", "Atm"))
         out.add(KubaiCatalogEntry("atom", "Atom"))
+        out.add(KubaiCatalogEntry("atom-ai", "AtomAi", "atom"))
         out.add(KubaiCatalogEntry("audio-lines", "AudioLines"))
+        out.add(KubaiCatalogEntry("audio-lines-ai", "AudioLinesAi", "audio-lines"))
         out.add(KubaiCatalogEntry("audio-waveform", "AudioWaveform"))
         out.add(KubaiCatalogEntry("award", "Award"))
         out.add(KubaiCatalogEntry("axe", "Axe"))
         out.add(KubaiCatalogEntry("axis-3d", "Axis3d"))
         out.add(KubaiCatalogEntry("baby", "Baby"))
         out.add(KubaiCatalogEntry("backpack", "Backpack"))
+        out.add(KubaiCatalogEntry("backspace", "Backspace"))
         out.add(KubaiCatalogEntry("bacteria", "Bacteria"))
         out.add(KubaiCatalogEntry("badge", "Badge"))
         out.add(KubaiCatalogEntry("badge-alert", "BadgeAlert"))
@@ -185,6 +196,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("bee", "Bee"))
         out.add(KubaiCatalogEntry("beer", "Beer"))
         out.add(KubaiCatalogEntry("bell", "Bell"))
+        out.add(KubaiCatalogEntry("bell-ai", "BellAi", "bell"))
         out.add(KubaiCatalogEntry("bell-check", "BellCheck", "bell"))
         out.add(KubaiCatalogEntry("bell-circle", "BellCircle", "bell"))
         out.add(KubaiCatalogEntry("bell-dot", "BellDot", "bell"))
@@ -194,10 +206,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("bell-ring", "BellRing"))
         out.add(KubaiCatalogEntry("bicycle", "Bicycle"))
         out.add(KubaiCatalogEntry("binary", "Binary"))
+        out.add(KubaiCatalogEntry("binary-ai", "BinaryAi", "binary"))
         out.add(KubaiCatalogEntry("binoculars", "Binoculars"))
         out.add(KubaiCatalogEntry("bird", "Bird"))
         out.add(KubaiCatalogEntry("blend", "Blend"))
+        out.add(KubaiCatalogEntry("blend-ai", "BlendAi", "blend"))
         out.add(KubaiCatalogEntry("blocks", "Blocks"))
+        out.add(KubaiCatalogEntry("blocks-ai", "BlocksAi", "blocks"))
         out.add(KubaiCatalogEntry("blood-bag", "BloodBag"))
         out.add(KubaiCatalogEntry("blood-pressure", "BloodPressure"))
         out.add(KubaiCatalogEntry("bluetooth", "Bluetooth"))
@@ -209,16 +224,20 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("bone", "Bone"))
         out.add(KubaiCatalogEntry("book", "Book"))
         out.add(KubaiCatalogEntry("book-a", "BookA"))
+        out.add(KubaiCatalogEntry("book-ai", "BookAi", "book"))
         out.add(KubaiCatalogEntry("book-check", "BookCheck", "book"))
         out.add(KubaiCatalogEntry("book-marked", "BookMarked"))
         out.add(KubaiCatalogEntry("book-minus", "BookMinus", "book"))
         out.add(KubaiCatalogEntry("book-open", "BookOpen"))
+        out.add(KubaiCatalogEntry("book-open-ai", "BookOpenAi", "book-open"))
         out.add(KubaiCatalogEntry("book-open-text", "BookOpenText"))
         out.add(KubaiCatalogEntry("book-plus", "BookPlus", "book"))
+        out.add(KubaiCatalogEntry("book-spine", "BookSpine"))
         out.add(KubaiCatalogEntry("book-stack", "BookStack"))
         out.add(KubaiCatalogEntry("book-text", "BookText"))
         out.add(KubaiCatalogEntry("book-x", "BookX", "book"))
         out.add(KubaiCatalogEntry("bookmark", "Bookmark"))
+        out.add(KubaiCatalogEntry("bookmark-ai", "BookmarkAi", "bookmark"))
         out.add(KubaiCatalogEntry("bookmark-check", "BookmarkCheck"))
         out.add(KubaiCatalogEntry("bookmark-minus", "BookmarkMinus"))
         out.add(KubaiCatalogEntry("bookmark-off", "BookmarkOff", "bookmark"))
@@ -228,24 +247,31 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("bot", "Bot"))
         out.add(KubaiCatalogEntry("bot-message-square", "BotMessageSquare"))
         out.add(KubaiCatalogEntry("bot-off", "BotOff"))
+        out.add(KubaiCatalogEntry("bot-visor", "BotVisor"))
         out.add(KubaiCatalogEntry("bowling", "Bowling"))
         out.add(KubaiCatalogEntry("boxing-glove", "BoxingGlove"))
         out.add(KubaiCatalogEntry("braces", "Braces"))
+        out.add(KubaiCatalogEntry("braces-ai", "BracesAi", "braces"))
         out.add(KubaiCatalogEntry("brackets", "Brackets"))
         out.add(KubaiCatalogEntry("brain", "Brain"))
+        out.add(KubaiCatalogEntry("brain-ai", "BrainAi", "brain"))
         out.add(KubaiCatalogEntry("brick-wall", "BrickWall"))
         out.add(KubaiCatalogEntry("brick-wall-fire", "BrickWallFire", "brick-wall"))
         out.add(KubaiCatalogEntry("brick-wall-shield", "BrickWallShield", "brick-wall"))
         out.add(KubaiCatalogEntry("bridge", "Bridge"))
         out.add(KubaiCatalogEntry("briefcase", "Briefcase"))
+        out.add(KubaiCatalogEntry("briefcase-ai", "BriefcaseAi", "briefcase"))
         out.add(KubaiCatalogEntry("briefcase-business", "BriefcaseBusiness"))
         out.add(KubaiCatalogEntry("bring-to-front", "BringToFront"))
         out.add(KubaiCatalogEntry("broom-sparkles", "BroomSparkles"))
+        out.add(KubaiCatalogEntry("brush", "Brush"))
         out.add(KubaiCatalogEntry("brush-cleaning", "BrushCleaning"))
         out.add(KubaiCatalogEntry("bug", "Bug"))
+        out.add(KubaiCatalogEntry("bug-ai", "BugAi", "bug"))
         out.add(KubaiCatalogEntry("bug-off", "BugOff"))
         out.add(KubaiCatalogEntry("bug-play", "BugPlay", "bug"))
         out.add(KubaiCatalogEntry("building", "Building"))
+        out.add(KubaiCatalogEntry("building-ai", "BuildingAi", "building"))
         out.add(KubaiCatalogEntry("building-office", "BuildingOffice"))
         out.add(KubaiCatalogEntry("bunsen-burner", "BunsenBurner"))
         out.add(KubaiCatalogEntry("burger", "Burger"))
@@ -258,8 +284,10 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("cake", "Cake"))
         out.add(KubaiCatalogEntry("cake-slice", "CakeSlice"))
         out.add(KubaiCatalogEntry("calculator", "Calculator"))
+        out.add(KubaiCatalogEntry("calculator-ai", "CalculatorAi", "calculator"))
         out.add(KubaiCatalogEntry("calendar", "Calendar"))
         out.add(KubaiCatalogEntry("calendar-1", "Calendar1"))
+        out.add(KubaiCatalogEntry("calendar-ai", "CalendarAi", "calendar"))
         out.add(KubaiCatalogEntry("calendar-check", "CalendarCheck", "calendar"))
         out.add(KubaiCatalogEntry("calendar-clock", "CalendarClock"))
         out.add(KubaiCatalogEntry("calendar-days", "CalendarDays"))
@@ -274,7 +302,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("calendar-x", "CalendarX", "calendar"))
         out.add(KubaiCatalogEntry("calendars", "Calendars"))
         out.add(KubaiCatalogEntry("camera", "Camera"))
+        out.add(KubaiCatalogEntry("camera-ai", "CameraAi", "camera"))
         out.add(KubaiCatalogEntry("camera-off", "CameraOff", "camera"))
+        out.add(KubaiCatalogEntry("camera-rotate", "CameraRotate"))
         out.add(KubaiCatalogEntry("camper-van", "CamperVan"))
         out.add(KubaiCatalogEntry("campfire", "Campfire"))
         out.add(KubaiCatalogEntry("candle", "Candle"))
@@ -285,8 +315,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("car-front", "CarFront"))
         out.add(KubaiCatalogEntry("car-key", "CarKey"))
         out.add(KubaiCatalogEntry("car-taxi-front", "CarTaxiFront"))
+        out.add(KubaiCatalogEntry("carousel", "Carousel"))
+        out.add(KubaiCatalogEntry("carousel-vertical", "CarouselVertical"))
         out.add(KubaiCatalogEntry("carrot", "Carrot"))
         out.add(KubaiCatalogEntry("case-lower", "CaseLower"))
+    }
+
+    private fun addEntriesChunk1(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("case-sensitive", "CaseSensitive"))
         out.add(KubaiCatalogEntry("case-upper", "CaseUpper"))
         out.add(KubaiCatalogEntry("cast", "Cast"))
@@ -296,10 +331,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("cctv-off", "CctvOff"))
         out.add(KubaiCatalogEntry("certificate", "Certificate"))
         out.add(KubaiCatalogEntry("chair", "Chair"))
+        out.add(KubaiCatalogEntry("chaise-longue", "ChaiseLongue"))
         out.add(KubaiCatalogEntry("charger", "Charger"))
         out.add(KubaiCatalogEntry("chart-area", "ChartArea"))
+        out.add(KubaiCatalogEntry("chart-area-ai", "ChartAreaAi", "chart-area"))
         out.add(KubaiCatalogEntry("chart-average", "ChartAverage"))
         out.add(KubaiCatalogEntry("chart-bar", "ChartBar"))
+        out.add(KubaiCatalogEntry("chart-bar-ai", "ChartBarAi", "chart-bar"))
         out.add(KubaiCatalogEntry("chart-bar-decreasing", "ChartBarDecreasing"))
         out.add(KubaiCatalogEntry("chart-bar-horizontal", "ChartBarHorizontal"))
         out.add(KubaiCatalogEntry("chart-bar-increasing", "ChartBarIncreasing"))
@@ -317,14 +355,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("chart-gantt", "ChartGantt"))
         out.add(KubaiCatalogEntry("chart-histogram", "ChartHistogram"))
         out.add(KubaiCatalogEntry("chart-line", "ChartLine"))
-    }
-
-    private fun addEntriesChunk1(out: MutableList<KubaiCatalogEntry>) {
+        out.add(KubaiCatalogEntry("chart-line-ai", "ChartLineAi", "chart-line"))
         out.add(KubaiCatalogEntry("chart-line-dots", "ChartLineDots"))
         out.add(KubaiCatalogEntry("chart-line-down", "ChartLineDown"))
         out.add(KubaiCatalogEntry("chart-line-up", "ChartLineUp"))
         out.add(KubaiCatalogEntry("chart-network", "ChartNetwork"))
         out.add(KubaiCatalogEntry("chart-pie", "ChartPie"))
+        out.add(KubaiCatalogEntry("chart-pie-ai", "ChartPieAi", "chart-pie"))
         out.add(KubaiCatalogEntry("chart-pyramid", "ChartPyramid"))
         out.add(KubaiCatalogEntry("chart-quadrant", "ChartQuadrant"))
         out.add(KubaiCatalogEntry("chart-radar", "ChartRadar"))
@@ -336,6 +373,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("check-check", "CheckCheck"))
         out.add(KubaiCatalogEntry("checkbox", "Checkbox"))
         out.add(KubaiCatalogEntry("chef-hat", "ChefHat"))
+        out.add(KubaiCatalogEntry("chef-hat-ai", "ChefHatAi", "chef-hat"))
         out.add(KubaiCatalogEntry("cherry", "Cherry"))
         out.add(KubaiCatalogEntry("chevron-down", "ChevronDown"))
         out.add(KubaiCatalogEntry("chevron-first", "ChevronFirst"))
@@ -381,7 +419,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("circle-yuan", "CircleYuan"))
         out.add(KubaiCatalogEntry("circuit-board", "CircuitBoard"))
         out.add(KubaiCatalogEntry("clapperboard", "Clapperboard"))
+        out.add(KubaiCatalogEntry("clapperboard-ai", "ClapperboardAi", "clapperboard"))
         out.add(KubaiCatalogEntry("clipboard", "Clipboard"))
+        out.add(KubaiCatalogEntry("clipboard-ai", "ClipboardAi", "clipboard"))
         out.add(KubaiCatalogEntry("clipboard-check", "ClipboardCheck"))
         out.add(KubaiCatalogEntry("clipboard-copy", "ClipboardCopy"))
         out.add(KubaiCatalogEntry("clipboard-list", "ClipboardList"))
@@ -391,24 +431,31 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("clipboard-type", "ClipboardType"))
         out.add(KubaiCatalogEntry("clipboard-x", "ClipboardX"))
         out.add(KubaiCatalogEntry("clock", "Clock"))
+        out.add(KubaiCatalogEntry("clock-ai", "ClockAi", "clock"))
         out.add(KubaiCatalogEntry("clock-alert", "ClockAlert"))
         out.add(KubaiCatalogEntry("clock-arrow-down", "ClockArrowDown"))
         out.add(KubaiCatalogEntry("clock-arrow-up", "ClockArrowUp"))
         out.add(KubaiCatalogEntry("clock-check", "ClockCheck", "clock"))
+        out.add(KubaiCatalogEntry("clock-dot", "ClockDot"))
         out.add(KubaiCatalogEntry("clock-fading", "ClockFading"))
         out.add(KubaiCatalogEntry("clock-plus", "ClockPlus", "clock"))
         out.add(KubaiCatalogEntry("closed-caption", "ClosedCaption"))
         out.add(KubaiCatalogEntry("cloud", "Cloud"))
+        out.add(KubaiCatalogEntry("cloud-ai", "CloudAi", "cloud"))
+        out.add(KubaiCatalogEntry("cloud-alert", "CloudAlert"))
         out.add(KubaiCatalogEntry("cloud-backup", "CloudBackup"))
         out.add(KubaiCatalogEntry("cloud-check", "CloudCheck"))
+        out.add(KubaiCatalogEntry("cloud-cog", "CloudCog"))
         out.add(KubaiCatalogEntry("cloud-download", "CloudDownload"))
         out.add(KubaiCatalogEntry("cloud-drizzle", "CloudDrizzle"))
         out.add(KubaiCatalogEntry("cloud-fog", "CloudFog"))
         out.add(KubaiCatalogEntry("cloud-hail", "CloudHail"))
         out.add(KubaiCatalogEntry("cloud-lightning", "CloudLightning"))
         out.add(KubaiCatalogEntry("cloud-lightning-rain", "CloudLightningRain"))
+        out.add(KubaiCatalogEntry("cloud-lock", "CloudLock"))
         out.add(KubaiCatalogEntry("cloud-moon", "CloudMoon"))
         out.add(KubaiCatalogEntry("cloud-moon-rain", "CloudMoonRain"))
+        out.add(KubaiCatalogEntry("cloud-off", "CloudOff", "cloud"))
         out.add(KubaiCatalogEntry("cloud-rain", "CloudRain"))
         out.add(KubaiCatalogEntry("cloud-rain-heavy", "CloudRainHeavy"))
         out.add(KubaiCatalogEntry("cloud-rain-wind", "CloudRainWind"))
@@ -416,36 +463,45 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("cloud-snow", "CloudSnow"))
         out.add(KubaiCatalogEntry("cloud-sun", "CloudSun"))
         out.add(KubaiCatalogEntry("cloud-sun-rain", "CloudSunRain"))
+        out.add(KubaiCatalogEntry("cloud-sync", "CloudSync"))
         out.add(KubaiCatalogEntry("cloud-upload", "CloudUpload"))
+        out.add(KubaiCatalogEntry("cloud-x", "CloudX"))
         out.add(KubaiCatalogEntry("clouds", "Clouds"))
         out.add(KubaiCatalogEntry("clover", "Clover"))
         out.add(KubaiCatalogEntry("club", "Club"))
         out.add(KubaiCatalogEntry("cocktail", "Cocktail"))
         out.add(KubaiCatalogEntry("code", "Code"))
+        out.add(KubaiCatalogEntry("code-ai", "CodeAi", "code"))
         out.add(KubaiCatalogEntry("coffee", "Coffee"))
         out.add(KubaiCatalogEntry("coin", "Coin"))
         out.add(KubaiCatalogEntry("coins", "Coins"))
         out.add(KubaiCatalogEntry("columns", "Columns"))
         out.add(KubaiCatalogEntry("columns-2", "Columns2"))
+        out.add(KubaiCatalogEntry("columns-ai", "ColumnsAi", "columns"))
         out.add(KubaiCatalogEntry("comb", "Comb"))
         out.add(KubaiCatalogEntry("combination-lock", "CombinationLock"))
         out.add(KubaiCatalogEntry("command", "Command"))
         out.add(KubaiCatalogEntry("compass", "Compass"))
+        out.add(KubaiCatalogEntry("compass-3", "Compass3"))
         out.add(KubaiCatalogEntry("compass-drawing", "CompassDrawing"))
         out.add(KubaiCatalogEntry("component", "Component"))
         out.add(KubaiCatalogEntry("computer", "Computer"))
         out.add(KubaiCatalogEntry("concierge-bell", "ConciergeBell"))
         out.add(KubaiCatalogEntry("cone", "Cone"))
+        out.add(KubaiCatalogEntry("conference-camera", "ConferenceCamera"))
         out.add(KubaiCatalogEntry("construction", "Construction"))
         out.add(KubaiCatalogEntry("contact", "Contact"))
         out.add(KubaiCatalogEntry("contact-book", "ContactBook"))
         out.add(KubaiCatalogEntry("contact-round", "ContactRound"))
         out.add(KubaiCatalogEntry("container", "Container"))
         out.add(KubaiCatalogEntry("contract", "Contract"))
+        out.add(KubaiCatalogEntry("contract-ai", "ContractAi", "contract"))
         out.add(KubaiCatalogEntry("contrast", "Contrast"))
         out.add(KubaiCatalogEntry("cookie", "Cookie"))
         out.add(KubaiCatalogEntry("cooking-pot", "CookingPot"))
+        out.add(KubaiCatalogEntry("cooking-pot-ai", "CookingPotAi", "cooking-pot"))
         out.add(KubaiCatalogEntry("copy", "Copy"))
+        out.add(KubaiCatalogEntry("copy-ai", "CopyAi", "copy"))
         out.add(KubaiCatalogEntry("corner-down-left", "CornerDownLeft"))
         out.add(KubaiCatalogEntry("corner-down-right", "CornerDownRight"))
         out.add(KubaiCatalogEntry("corner-left-down", "CornerLeftDown"))
@@ -455,7 +511,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("corner-up-left", "CornerUpLeft"))
         out.add(KubaiCatalogEntry("corner-up-right", "CornerUpRight"))
         out.add(KubaiCatalogEntry("cpu", "Cpu"))
+        out.add(KubaiCatalogEntry("cpu-ai", "CpuAi", "cpu"))
         out.add(KubaiCatalogEntry("credit-card", "CreditCard"))
+        out.add(KubaiCatalogEntry("credit-card-ai", "CreditCardAi", "credit-card"))
         out.add(KubaiCatalogEntry("credit-card-check", "CreditCardCheck", "credit-card"))
         out.add(KubaiCatalogEntry("credit-card-off", "CreditCardOff"))
         out.add(KubaiCatalogEntry("credit-card-plus", "CreditCardPlus", "credit-card"))
@@ -463,11 +521,14 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("credit-cards", "CreditCards"))
         out.add(KubaiCatalogEntry("croissant", "Croissant"))
         out.add(KubaiCatalogEntry("crop", "Crop"))
+        out.add(KubaiCatalogEntry("crop-ai", "CropAi", "crop"))
         out.add(KubaiCatalogEntry("cross", "Cross"))
         out.add(KubaiCatalogEntry("crosshair", "Crosshair"))
         out.add(KubaiCatalogEntry("crown", "Crown"))
         out.add(KubaiCatalogEntry("crutch", "Crutch"))
         out.add(KubaiCatalogEntry("cube", "Cube"))
+        out.add(KubaiCatalogEntry("cube-2", "Cube2"))
+        out.add(KubaiCatalogEntry("cube-ai", "CubeAi", "cube"))
         out.add(KubaiCatalogEntry("cuboid", "Cuboid"))
         out.add(KubaiCatalogEntry("cup-soda", "CupSoda"))
         out.add(KubaiCatalogEntry("currency-bitcoin", "CurrencyBitcoin"))
@@ -482,10 +543,14 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("currency-won", "CurrencyWon"))
         out.add(KubaiCatalogEntry("currency-yuan", "CurrencyYuan"))
         out.add(KubaiCatalogEntry("cursor", "Cursor"))
+        out.add(KubaiCatalogEntry("cursor-ai", "CursorAi", "cursor"))
+        out.add(KubaiCatalogEntry("cursor-arrow", "CursorArrow"))
         out.add(KubaiCatalogEntry("curtains", "Curtains"))
         out.add(KubaiCatalogEntry("cylinder", "Cylinder"))
+        out.add(KubaiCatalogEntry("d-pad", "DPad"))
         out.add(KubaiCatalogEntry("dartboard", "Dartboard"))
         out.add(KubaiCatalogEntry("database", "Database"))
+        out.add(KubaiCatalogEntry("database-ai", "DatabaseAi", "database"))
         out.add(KubaiCatalogEntry("database-backup", "DatabaseBackup", "database"))
         out.add(KubaiCatalogEntry("database-check", "DatabaseCheck", "database"))
         out.add(KubaiCatalogEntry("database-minus", "DatabaseMinus", "database"))
@@ -513,6 +578,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("dna", "Dna"))
         out.add(KubaiCatalogEntry("dna-off", "DnaOff"))
         out.add(KubaiCatalogEntry("dock", "Dock"))
+    }
+
+    private fun addEntriesChunk2(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("dog", "Dog"))
         out.add(KubaiCatalogEntry("donut", "Donut"))
         out.add(KubaiCatalogEntry("door", "Door"))
@@ -520,6 +588,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("doorbell", "Doorbell"))
         out.add(KubaiCatalogEntry("dot", "Dot"))
         out.add(KubaiCatalogEntry("download", "Download"))
+        out.add(KubaiCatalogEntry("download-ai", "DownloadAi", "download"))
         out.add(KubaiCatalogEntry("drill", "Drill"))
         out.add(KubaiCatalogEntry("droplet", "Droplet"))
         out.add(KubaiCatalogEntry("droplet-off", "DropletOff", "droplet"))
@@ -536,20 +605,25 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("equal-not", "EqualNot"))
         out.add(KubaiCatalogEntry("equalizer", "Equalizer"))
         out.add(KubaiCatalogEntry("eraser", "Eraser"))
+        out.add(KubaiCatalogEntry("eraser-ai", "EraserAi", "eraser"))
         out.add(KubaiCatalogEntry("ethernet-port", "EthernetPort"))
         out.add(KubaiCatalogEntry("ev-charger", "EvCharger"))
         out.add(KubaiCatalogEntry("ev-charger-check", "EvChargerCheck", "ev-charger"))
         out.add(KubaiCatalogEntry("ev-charger-off", "EvChargerOff", "ev-charger"))
         out.add(KubaiCatalogEntry("exclamation-mark", "ExclamationMark"))
         out.add(KubaiCatalogEntry("expand", "Expand"))
+        out.add(KubaiCatalogEntry("expand-ai", "ExpandAi", "expand"))
         out.add(KubaiCatalogEntry("export", "Export"))
         out.add(KubaiCatalogEntry("external-link", "ExternalLink"))
+        out.add(KubaiCatalogEntry("external-link-circle", "ExternalLinkCircle"))
         out.add(KubaiCatalogEntry("eye", "Eye"))
+        out.add(KubaiCatalogEntry("eye-ai", "EyeAi", "eye"))
         out.add(KubaiCatalogEntry("eye-closed", "EyeClosed"))
         out.add(KubaiCatalogEntry("eye-drops", "EyeDrops"))
         out.add(KubaiCatalogEntry("eye-off", "EyeOff", "eye"))
         out.add(KubaiCatalogEntry("face-mask", "FaceMask"))
         out.add(KubaiCatalogEntry("factory", "Factory"))
+        out.add(KubaiCatalogEntry("factory-ai", "FactoryAi", "factory"))
         out.add(KubaiCatalogEntry("fan", "Fan"))
         out.add(KubaiCatalogEntry("fan-off", "FanOff", "fan"))
         out.add(KubaiCatalogEntry("fast-forward", "FastForward"))
@@ -576,9 +650,6 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("file-pie-chart", "FilePieChart"))
         out.add(KubaiCatalogEntry("file-plus", "FilePlus", "file-text"))
         out.add(KubaiCatalogEntry("file-scan", "FileScan"))
-    }
-
-    private fun addEntriesChunk2(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("file-search", "FileSearch"))
         out.add(KubaiCatalogEntry("file-sliders", "FileSliders"))
         out.add(KubaiCatalogEntry("file-spreadsheet", "FileSpreadsheet"))
@@ -586,6 +657,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("file-symlink", "FileSymlink"))
         out.add(KubaiCatalogEntry("file-terminal", "FileTerminal"))
         out.add(KubaiCatalogEntry("file-text", "FileText"))
+        out.add(KubaiCatalogEntry("file-text-ai", "FileTextAi", "file-text"))
         out.add(KubaiCatalogEntry("file-type", "FileType"))
         out.add(KubaiCatalogEntry("file-up", "FileUp"))
         out.add(KubaiCatalogEntry("file-user", "FileUser"))
@@ -595,8 +667,11 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("files", "Files"))
         out.add(KubaiCatalogEntry("filing-cabinet", "FilingCabinet"))
         out.add(KubaiCatalogEntry("film", "Film"))
+        out.add(KubaiCatalogEntry("film-ai", "FilmAi", "film"))
+        out.add(KubaiCatalogEntry("film-play", "FilmPlay"))
         out.add(KubaiCatalogEntry("filter", "Filter"))
         out.add(KubaiCatalogEntry("fingerprint", "Fingerprint"))
+        out.add(KubaiCatalogEntry("fingerprint-ai", "FingerprintAi", "fingerprint"))
         out.add(KubaiCatalogEntry("fire-truck", "FireTruck"))
         out.add(KubaiCatalogEntry("fireplace", "Fireplace"))
         out.add(KubaiCatalogEntry("first-aid", "FirstAid"))
@@ -616,9 +691,11 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("flower", "Flower"))
         out.add(KubaiCatalogEntry("flower-tulip", "FlowerTulip"))
         out.add(KubaiCatalogEntry("focus", "Focus"))
+        out.add(KubaiCatalogEntry("focus-ai", "FocusAi", "focus"))
         out.add(KubaiCatalogEntry("fold-horizontal", "FoldHorizontal"))
         out.add(KubaiCatalogEntry("fold-vertical", "FoldVertical"))
         out.add(KubaiCatalogEntry("folder", "Folder"))
+        out.add(KubaiCatalogEntry("folder-ai", "FolderAi", "folder"))
         out.add(KubaiCatalogEntry("folder-archive", "FolderArchive"))
         out.add(KubaiCatalogEntry("folder-bookmark", "FolderBookmark"))
         out.add(KubaiCatalogEntry("folder-check", "FolderCheck", "folder"))
@@ -642,15 +719,19 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("footprints", "Footprints"))
         out.add(KubaiCatalogEntry("forklift", "Forklift"))
         out.add(KubaiCatalogEntry("form", "Form"))
+        out.add(KubaiCatalogEntry("form-ai", "FormAi", "form"))
         out.add(KubaiCatalogEntry("forward", "Forward"))
         out.add(KubaiCatalogEntry("frame", "Frame"))
+        out.add(KubaiCatalogEntry("frame-ai", "FrameAi", "frame"))
         out.add(KubaiCatalogEntry("fridge", "Fridge"))
         out.add(KubaiCatalogEntry("frown", "Frown"))
         out.add(KubaiCatalogEntry("frying-pan", "FryingPan"))
         out.add(KubaiCatalogEntry("fuel", "Fuel"))
         out.add(KubaiCatalogEntry("fullscreen", "Fullscreen"))
         out.add(KubaiCatalogEntry("function", "Function"))
+        out.add(KubaiCatalogEntry("function-ai", "FunctionAi", "function"))
         out.add(KubaiCatalogEntry("funnel", "Funnel"))
+        out.add(KubaiCatalogEntry("funnel-ai", "FunnelAi", "funnel"))
         out.add(KubaiCatalogEntry("gallery-horizontal", "GalleryHorizontal"))
         out.add(KubaiCatalogEntry("gallery-horizontal-end", "GalleryHorizontalEnd"))
         out.add(KubaiCatalogEntry("gallery-thumbnails", "GalleryThumbnails"))
@@ -659,39 +740,48 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("gallery-view", "GalleryView"))
         out.add(KubaiCatalogEntry("game-console", "GameConsole"))
         out.add(KubaiCatalogEntry("gamepad", "Gamepad"))
+        out.add(KubaiCatalogEntry("gamepad-ai", "GamepadAi", "gamepad"))
         out.add(KubaiCatalogEntry("gamepad-directional", "GamepadDirectional"))
         out.add(KubaiCatalogEntry("gap-horizontal", "GapHorizontal"))
         out.add(KubaiCatalogEntry("gap-vertical", "GapVertical"))
         out.add(KubaiCatalogEntry("garage", "Garage"))
         out.add(KubaiCatalogEntry("gas-can", "GasCan"))
         out.add(KubaiCatalogEntry("gauge", "Gauge"))
+        out.add(KubaiCatalogEntry("gauge-ai", "GaugeAi", "gauge"))
         out.add(KubaiCatalogEntry("gem", "Gem"))
+        out.add(KubaiCatalogEntry("gem-emerald", "GemEmerald"))
         out.add(KubaiCatalogEntry("ghost", "Ghost"))
         out.add(KubaiCatalogEntry("gift", "Gift"))
+        out.add(KubaiCatalogEntry("gift-ai", "GiftAi", "gift"))
         out.add(KubaiCatalogEntry("gift-bag", "GiftBag"))
         out.add(KubaiCatalogEntry("gift-card", "GiftCard"))
         out.add(KubaiCatalogEntry("git-branch", "GitBranch"))
+        out.add(KubaiCatalogEntry("git-branch-ai", "GitBranchAi", "git-branch"))
         out.add(KubaiCatalogEntry("git-branch-minus", "GitBranchMinus"))
         out.add(KubaiCatalogEntry("git-branch-plus", "GitBranchPlus"))
         out.add(KubaiCatalogEntry("git-commit", "GitCommit"))
         out.add(KubaiCatalogEntry("git-commit-vertical", "GitCommitVertical"))
         out.add(KubaiCatalogEntry("git-compare", "GitCompare"))
         out.add(KubaiCatalogEntry("git-compare-arrows", "GitCompareArrows"))
+        out.add(KubaiCatalogEntry("git-conflict", "GitConflict"))
         out.add(KubaiCatalogEntry("git-fork", "GitFork"))
         out.add(KubaiCatalogEntry("git-graph", "GitGraph"))
         out.add(KubaiCatalogEntry("git-merge", "GitMerge"))
         out.add(KubaiCatalogEntry("git-merge-conflict", "GitMergeConflict"))
         out.add(KubaiCatalogEntry("git-pull-request", "GitPullRequest"))
+        out.add(KubaiCatalogEntry("git-pull-request-ai", "GitPullRequestAi", "git-pull-request"))
         out.add(KubaiCatalogEntry("git-pull-request-closed", "GitPullRequestClosed"))
         out.add(KubaiCatalogEntry("git-pull-request-create", "GitPullRequestCreate"))
         out.add(KubaiCatalogEntry("git-pull-request-draft", "GitPullRequestDraft"))
         out.add(KubaiCatalogEntry("glass-water", "GlassWater"))
         out.add(KubaiCatalogEntry("glasses", "Glasses"))
         out.add(KubaiCatalogEntry("globe", "Globe"))
+        out.add(KubaiCatalogEntry("globe-ai", "GlobeAi", "globe"))
         out.add(KubaiCatalogEntry("globe-code", "GlobeCode", "globe"))
         out.add(KubaiCatalogEntry("globe-stand", "GlobeStand"))
         out.add(KubaiCatalogEntry("golf-flag", "GolfFlag"))
         out.add(KubaiCatalogEntry("graduation-cap", "GraduationCap"))
+        out.add(KubaiCatalogEntry("graduation-cap-ai", "GraduationCapAi", "graduation-cap"))
         out.add(KubaiCatalogEntry("graph-hub", "GraphHub"))
         out.add(KubaiCatalogEntry("grid", "Grid"))
         out.add(KubaiCatalogEntry("grid-3x3", "Grid3x3"))
@@ -701,11 +791,14 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("group", "Group"))
         out.add(KubaiCatalogEntry("hair-dryer", "HairDryer"))
         out.add(KubaiCatalogEntry("hammer", "Hammer"))
+        out.add(KubaiCatalogEntry("hammer-ai", "HammerAi", "hammer"))
         out.add(KubaiCatalogEntry("hand", "Hand"))
         out.add(KubaiCatalogEntry("hand-grab", "HandGrab"))
         out.add(KubaiCatalogEntry("hand-tap", "HandTap"))
+        out.add(KubaiCatalogEntry("hang-tag", "HangTag"))
         out.add(KubaiCatalogEntry("hanger", "Hanger"))
         out.add(KubaiCatalogEntry("hard-drive", "HardDrive"))
+        out.add(KubaiCatalogEntry("hard-drive-ai", "HardDriveAi", "hard-drive"))
         out.add(KubaiCatalogEntry("hard-drive-download", "HardDriveDownload"))
         out.add(KubaiCatalogEntry("hard-drive-upload", "HardDriveUpload"))
         out.add(KubaiCatalogEntry("hard-hat", "HardHat"))
@@ -725,7 +818,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("headphones", "Headphones"))
         out.add(KubaiCatalogEntry("headphones-off", "HeadphonesOff", "headphones"))
         out.add(KubaiCatalogEntry("headset", "Headset"))
+        out.add(KubaiCatalogEntry("headset-ai", "HeadsetAi", "headset"))
         out.add(KubaiCatalogEntry("heart", "Heart"))
+        out.add(KubaiCatalogEntry("heart-ai", "HeartAi", "heart"))
         out.add(KubaiCatalogEntry("heart-circle", "HeartCircle", "heart"))
         out.add(KubaiCatalogEntry("heart-pulse", "HeartPulse"))
         out.add(KubaiCatalogEntry("heater", "Heater"))
@@ -733,12 +828,18 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("helicopter", "Helicopter"))
         out.add(KubaiCatalogEntry("hexagon", "Hexagon"))
         out.add(KubaiCatalogEntry("highlighter", "Highlighter"))
+        out.add(KubaiCatalogEntry("highlighter-ai", "HighlighterAi", "highlighter"))
         out.add(KubaiCatalogEntry("history", "History"))
+        out.add(KubaiCatalogEntry("history-ai", "HistoryAi", "history"))
         out.add(KubaiCatalogEntry("home", "Home"))
+        out.add(KubaiCatalogEntry("home-ai", "HomeAi", "home"))
         out.add(KubaiCatalogEntry("hook", "Hook"))
         out.add(KubaiCatalogEntry("hospital", "Hospital"))
         out.add(KubaiCatalogEntry("hospital-bed", "HospitalBed"))
         out.add(KubaiCatalogEntry("hospital-cross", "HospitalCross"))
+    }
+
+    private fun addEntriesChunk3(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("hospital-cross-circle", "HospitalCrossCircle", "hospital-cross"))
         out.add(KubaiCatalogEntry("hospital-cross-square", "HospitalCrossSquare", "hospital-cross"))
         out.add(KubaiCatalogEntry("hot-air-balloon", "HotAirBalloon"))
@@ -749,7 +850,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("ice-cream-bowl", "IceCreamBowl"))
         out.add(KubaiCatalogEntry("ice-pop", "IcePop"))
         out.add(KubaiCatalogEntry("id-badge", "IdBadge"))
+        out.add(KubaiCatalogEntry("id-photo", "IdPhoto"))
         out.add(KubaiCatalogEntry("image", "Image"))
+        out.add(KubaiCatalogEntry("image-ai", "ImageAi", "image"))
         out.add(KubaiCatalogEntry("image-check", "ImageCheck", "image"))
         out.add(KubaiCatalogEntry("image-down", "ImageDown", "image"))
         out.add(KubaiCatalogEntry("image-minus", "ImageMinus", "image"))
@@ -762,6 +865,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("images", "Images"))
         out.add(KubaiCatalogEntry("import", "Import"))
         out.add(KubaiCatalogEntry("inbox", "Inbox"))
+        out.add(KubaiCatalogEntry("inbox-ai", "InboxAi", "inbox"))
         out.add(KubaiCatalogEntry("inbox-arrow-down", "InboxArrowDown"))
         out.add(KubaiCatalogEntry("inbox-arrow-up", "InboxArrowUp"))
         out.add(KubaiCatalogEntry("indent", "Indent"))
@@ -780,6 +884,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("joystick", "Joystick"))
         out.add(KubaiCatalogEntry("jump-rope", "JumpRope"))
         out.add(KubaiCatalogEntry("kanban", "Kanban"))
+        out.add(KubaiCatalogEntry("kanban-ai", "KanbanAi", "kanban"))
         out.add(KubaiCatalogEntry("kettle", "Kettle"))
         out.add(KubaiCatalogEntry("kettlebell", "Kettlebell"))
         out.add(KubaiCatalogEntry("key", "Key"))
@@ -788,27 +893,40 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("key-skeleton", "KeySkeleton"))
         out.add(KubaiCatalogEntry("key-square", "KeySquare"))
         out.add(KubaiCatalogEntry("keyboard", "Keyboard"))
+        out.add(KubaiCatalogEntry("keyboard-ai", "KeyboardAi", "keyboard"))
         out.add(KubaiCatalogEntry("ladder", "Ladder"))
         out.add(KubaiCatalogEntry("ladybug", "Ladybug"))
         out.add(KubaiCatalogEntry("lambda", "Lambda"))
         out.add(KubaiCatalogEntry("lamp", "Lamp"))
         out.add(KubaiCatalogEntry("lamp-ceiling", "LampCeiling"))
         out.add(KubaiCatalogEntry("landmark", "Landmark"))
+        out.add(KubaiCatalogEntry("landmark-ai", "LandmarkAi", "landmark"))
         out.add(KubaiCatalogEntry("languages", "Languages"))
+        out.add(KubaiCatalogEntry("languages-ai", "LanguagesAi", "languages"))
         out.add(KubaiCatalogEntry("laptop", "Laptop"))
+        out.add(KubaiCatalogEntry("laptop-ai", "LaptopAi", "laptop"))
         out.add(KubaiCatalogEntry("lasso", "Lasso"))
+        out.add(KubaiCatalogEntry("lasso-ai", "LassoAi", "lasso"))
         out.add(KubaiCatalogEntry("lasso-select", "LassoSelect"))
         out.add(KubaiCatalogEntry("laugh", "Laugh"))
         out.add(KubaiCatalogEntry("layers", "Layers"))
+        out.add(KubaiCatalogEntry("layers-ai", "LayersAi", "layers"))
         out.add(KubaiCatalogEntry("layers-minus", "LayersMinus", "layers"))
         out.add(KubaiCatalogEntry("layers-plus", "LayersPlus", "layers"))
         out.add(KubaiCatalogEntry("layout-dashboard", "LayoutDashboard"))
+        out.add(KubaiCatalogEntry("layout-dashboard-ai", "LayoutDashboardAi", "layout-dashboard"))
         out.add(KubaiCatalogEntry("layout-grid", "LayoutGrid"))
+        out.add(KubaiCatalogEntry("layout-grid-ai", "LayoutGridAi", "layout-grid"))
+        out.add(KubaiCatalogEntry("layout-header", "LayoutHeader"))
         out.add(KubaiCatalogEntry("layout-list", "LayoutList"))
+        out.add(KubaiCatalogEntry("layout-masonry", "LayoutMasonry"))
         out.add(KubaiCatalogEntry("layout-panel-left", "LayoutPanelLeft"))
         out.add(KubaiCatalogEntry("layout-panel-top", "LayoutPanelTop"))
+        out.add(KubaiCatalogEntry("layout-sidebar", "LayoutSidebar"))
         out.add(KubaiCatalogEntry("layout-template", "LayoutTemplate"))
+        out.add(KubaiCatalogEntry("layout-template-ai", "LayoutTemplateAi", "layout-template"))
         out.add(KubaiCatalogEntry("leaf", "Leaf"))
+        out.add(KubaiCatalogEntry("leaf-ai", "LeafAi", "leaf"))
         out.add(KubaiCatalogEntry("letter-spacing", "LetterSpacing"))
         out.add(KubaiCatalogEntry("letters", "Letters"))
         out.add(KubaiCatalogEntry("library", "Library"))
@@ -816,6 +934,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("ligature", "Ligature"))
         out.add(KubaiCatalogEntry("light-switch", "LightSwitch"))
         out.add(KubaiCatalogEntry("lightbulb", "Lightbulb"))
+        out.add(KubaiCatalogEntry("lightbulb-ai", "LightbulbAi", "lightbulb"))
         out.add(KubaiCatalogEntry("lightbulb-off", "LightbulbOff", "lightbulb"))
         out.add(KubaiCatalogEntry("lighthouse", "Lighthouse"))
         out.add(KubaiCatalogEntry("line-height", "LineHeight"))
@@ -823,10 +942,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("line-style", "LineStyle"))
         out.add(KubaiCatalogEntry("link", "Link"))
         out.add(KubaiCatalogEntry("link-2", "Link2"))
+        out.add(KubaiCatalogEntry("link-ai", "LinkAi", "link"))
         out.add(KubaiCatalogEntry("lipstick", "Lipstick"))
         out.add(KubaiCatalogEntry("list", "List"))
+        out.add(KubaiCatalogEntry("list-ai", "ListAi", "list"))
         out.add(KubaiCatalogEntry("list-check", "ListCheck"))
         out.add(KubaiCatalogEntry("list-checks", "ListChecks"))
+        out.add(KubaiCatalogEntry("list-checks-ai", "ListChecksAi", "list-checks"))
         out.add(KubaiCatalogEntry("list-minus", "ListMinus"))
         out.add(KubaiCatalogEntry("list-ordered", "ListOrdered"))
         out.add(KubaiCatalogEntry("list-plus", "ListPlus"))
@@ -835,19 +957,18 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("list-video", "ListVideo"))
         out.add(KubaiCatalogEntry("list-view", "ListView"))
         out.add(KubaiCatalogEntry("list-x", "ListX"))
-    }
-
-    private fun addEntriesChunk3(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("live", "Live"))
         out.add(KubaiCatalogEntry("live-photo", "LivePhoto"))
         out.add(KubaiCatalogEntry("loader", "Loader"))
         out.add(KubaiCatalogEntry("loader-circle", "LoaderCircle"))
         out.add(KubaiCatalogEntry("loader-pinwheel", "LoaderPinwheel"))
         out.add(KubaiCatalogEntry("locate", "Locate"))
+        out.add(KubaiCatalogEntry("locate-2", "Locate2"))
         out.add(KubaiCatalogEntry("locate-fixed", "LocateFixed"))
         out.add(KubaiCatalogEntry("locate-off", "LocateOff", "locate"))
         out.add(KubaiCatalogEntry("location-arrow", "LocationArrow"))
         out.add(KubaiCatalogEntry("lock", "Lock"))
+        out.add(KubaiCatalogEntry("lock-ai", "LockAi", "lock"))
         out.add(KubaiCatalogEntry("lock-keyhole", "LockKeyhole"))
         out.add(KubaiCatalogEntry("lock-keyhole-open", "LockKeyholeOpen"))
         out.add(KubaiCatalogEntry("lock-off", "LockOff"))
@@ -857,9 +978,11 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("log-out", "LogOut"))
         out.add(KubaiCatalogEntry("logs", "Logs"))
         out.add(KubaiCatalogEntry("luggage", "Luggage"))
+        out.add(KubaiCatalogEntry("luggage-ai", "LuggageAi", "luggage"))
         out.add(KubaiCatalogEntry("lungs", "Lungs"))
         out.add(KubaiCatalogEntry("magnet", "Magnet"))
         out.add(KubaiCatalogEntry("mail", "Mail"))
+        out.add(KubaiCatalogEntry("mail-ai", "MailAi", "mail"))
         out.add(KubaiCatalogEntry("mail-check", "MailCheck", "mail"))
         out.add(KubaiCatalogEntry("mail-lock", "MailLock", "mail"))
         out.add(KubaiCatalogEntry("mail-minus", "MailMinus", "mail"))
@@ -873,8 +996,10 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("mailbox", "Mailbox"))
         out.add(KubaiCatalogEntry("mails", "Mails"))
         out.add(KubaiCatalogEntry("map", "Map"))
+        out.add(KubaiCatalogEntry("map-ai", "MapAi", "map"))
         out.add(KubaiCatalogEntry("map-minus", "MapMinus", "map"))
         out.add(KubaiCatalogEntry("map-pin", "MapPin"))
+        out.add(KubaiCatalogEntry("map-pin-ai", "MapPinAi", "map-pin"))
         out.add(KubaiCatalogEntry("map-pin-check", "MapPinCheck", "map-pin"))
         out.add(KubaiCatalogEntry("map-pin-house", "MapPinHouse"))
         out.add(KubaiCatalogEntry("map-pin-minus", "MapPinMinus", "map-pin"))
@@ -888,13 +1013,16 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("maximize", "Maximize"))
         out.add(KubaiCatalogEntry("medal", "Medal"))
         out.add(KubaiCatalogEntry("megaphone", "Megaphone"))
+        out.add(KubaiCatalogEntry("megaphone-ai", "MegaphoneAi", "megaphone"))
         out.add(KubaiCatalogEntry("megaphone-off", "MegaphoneOff"))
         out.add(KubaiCatalogEntry("meh", "Meh"))
         out.add(KubaiCatalogEntry("memory-card", "MemoryCard"))
         out.add(KubaiCatalogEntry("memory-stick", "MemoryStick"))
+        out.add(KubaiCatalogEntry("memory-stick-ai", "MemoryStickAi", "memory-stick"))
         out.add(KubaiCatalogEntry("menu", "Menu"))
         out.add(KubaiCatalogEntry("merge", "Merge"))
         out.add(KubaiCatalogEntry("message-circle", "MessageCircle"))
+        out.add(KubaiCatalogEntry("message-circle-ai", "MessageCircleAi", "message-circle"))
         out.add(KubaiCatalogEntry("message-circle-heart", "MessageCircleHeart"))
         out.add(KubaiCatalogEntry("message-circle-off", "MessageCircleOff"))
         out.add(KubaiCatalogEntry("message-circle-plus", "MessageCirclePlus"))
@@ -902,6 +1030,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("message-circle-reply", "MessageCircleReply"))
         out.add(KubaiCatalogEntry("message-circle-x", "MessageCircleX"))
         out.add(KubaiCatalogEntry("message-square", "MessageSquare"))
+        out.add(KubaiCatalogEntry("message-square-ai", "MessageSquareAi", "message-square"))
         out.add(KubaiCatalogEntry("message-square-code", "MessageSquareCode"))
         out.add(KubaiCatalogEntry("message-square-diff", "MessageSquareDiff"))
         out.add(KubaiCatalogEntry("message-square-dot", "MessageSquareDot", "message-square"))
@@ -913,12 +1042,14 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("message-square-reply", "MessageSquareReply"))
         out.add(KubaiCatalogEntry("message-square-share", "MessageSquareShare", "message-square"))
         out.add(KubaiCatalogEntry("message-square-text", "MessageSquareText"))
+        out.add(KubaiCatalogEntry("message-square-text-ai", "MessageSquareTextAi", "message-square-text"))
         out.add(KubaiCatalogEntry("message-square-warning", "MessageSquareWarning"))
         out.add(KubaiCatalogEntry("message-square-x", "MessageSquareX"))
         out.add(KubaiCatalogEntry("messages", "Messages"))
         out.add(KubaiCatalogEntry("messages-square", "MessagesSquare"))
         out.add(KubaiCatalogEntry("metronome", "Metronome"))
         out.add(KubaiCatalogEntry("mic", "Mic"))
+        out.add(KubaiCatalogEntry("mic-ai", "MicAi", "mic"))
         out.add(KubaiCatalogEntry("mic-off", "MicOff", "mic"))
         out.add(KubaiCatalogEntry("microscope", "Microscope"))
         out.add(KubaiCatalogEntry("microwave", "Microwave"))
@@ -929,6 +1060,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("modem", "Modem"))
         out.add(KubaiCatalogEntry("molecule", "Molecule"))
         out.add(KubaiCatalogEntry("monitor", "Monitor"))
+        out.add(KubaiCatalogEntry("monitor-ai", "MonitorAi", "monitor"))
         out.add(KubaiCatalogEntry("monitor-check", "MonitorCheck"))
         out.add(KubaiCatalogEntry("monitor-cloud", "MonitorCloud"))
         out.add(KubaiCatalogEntry("monitor-off", "MonitorOff", "monitor"))
@@ -949,6 +1081,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("mouse-off", "MouseOff", "mouse"))
         out.add(KubaiCatalogEntry("mouse-pointer-ban", "MousePointerBan"))
         out.add(KubaiCatalogEntry("mouse-pointer-click", "MousePointerClick"))
+        out.add(KubaiCatalogEntry("mouse-wired", "MouseWired"))
         out.add(KubaiCatalogEntry("move", "Move"))
         out.add(KubaiCatalogEntry("move-diagonal", "MoveDiagonal"))
         out.add(KubaiCatalogEntry("move-diagonal-2", "MoveDiagonal2"))
@@ -958,19 +1091,26 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("mushroom", "Mushroom"))
         out.add(KubaiCatalogEntry("music", "Music"))
         out.add(KubaiCatalogEntry("music-2", "Music2"))
+        out.add(KubaiCatalogEntry("music-ai", "MusicAi", "music"))
         out.add(KubaiCatalogEntry("music-off", "MusicOff", "music"))
         out.add(KubaiCatalogEntry("music-player", "MusicPlayer"))
         out.add(KubaiCatalogEntry("nail", "Nail"))
         out.add(KubaiCatalogEntry("nail-polish", "NailPolish"))
+    }
+
+    private fun addEntriesChunk4(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("navigation", "Navigation"))
         out.add(KubaiCatalogEntry("navigation-off", "NavigationOff", "navigation"))
         out.add(KubaiCatalogEntry("network", "Network"))
+        out.add(KubaiCatalogEntry("network-ai", "NetworkAi", "network"))
         out.add(KubaiCatalogEntry("newspaper", "Newspaper"))
+        out.add(KubaiCatalogEntry("newspaper-ai", "NewspaperAi", "newspaper"))
         out.add(KubaiCatalogEntry("nfc", "Nfc"))
         out.add(KubaiCatalogEntry("notebook", "Notebook"))
         out.add(KubaiCatalogEntry("notebook-pen", "NotebookPen"))
         out.add(KubaiCatalogEntry("notebook-tabs", "NotebookTabs"))
         out.add(KubaiCatalogEntry("notebook-text", "NotebookText"))
+        out.add(KubaiCatalogEntry("notebook-text-ai", "NotebookTextAi", "notebook-text"))
         out.add(KubaiCatalogEntry("notepad", "Notepad"))
         out.add(KubaiCatalogEntry("nut-bolt", "NutBolt"))
         out.add(KubaiCatalogEntry("octagon", "Octagon"))
@@ -989,9 +1129,12 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("owl", "Owl"))
         out.add(KubaiCatalogEntry("package", "Package"))
         out.add(KubaiCatalogEntry("paint-bucket", "PaintBucket"))
+        out.add(KubaiCatalogEntry("paint-bucket-ai", "PaintBucketAi", "paint-bucket"))
         out.add(KubaiCatalogEntry("paint-roller", "PaintRoller"))
         out.add(KubaiCatalogEntry("paintbrush", "Paintbrush"))
+        out.add(KubaiCatalogEntry("paintbrush-ai", "PaintbrushAi", "paintbrush"))
         out.add(KubaiCatalogEntry("palette", "Palette"))
+        out.add(KubaiCatalogEntry("palette-ai", "PaletteAi", "palette"))
         out.add(KubaiCatalogEntry("panel-bottom", "PanelBottom"))
         out.add(KubaiCatalogEntry("panel-bottom-close", "PanelBottomClose"))
         out.add(KubaiCatalogEntry("panel-bottom-open", "PanelBottomOpen"))
@@ -1023,14 +1166,17 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("pen", "Pen"))
         out.add(KubaiCatalogEntry("pen-off", "PenOff", "pen"))
         out.add(KubaiCatalogEntry("pen-tool", "PenTool"))
+        out.add(KubaiCatalogEntry("pen-tool-ai", "PenToolAi", "pen-tool"))
         out.add(KubaiCatalogEntry("pencil", "Pencil"))
         out.add(KubaiCatalogEntry("pencil-case", "PencilCase"))
         out.add(KubaiCatalogEntry("pencil-cup", "PencilCup"))
         out.add(KubaiCatalogEntry("pencil-line", "PencilLine"))
         out.add(KubaiCatalogEntry("pencil-ruler", "PencilRuler"))
+        out.add(KubaiCatalogEntry("pencil-scribble", "PencilScribble"))
         out.add(KubaiCatalogEntry("pencil-sparkles", "PencilSparkles"))
         out.add(KubaiCatalogEntry("pentagon", "Pentagon"))
         out.add(KubaiCatalogEntry("percent", "Percent"))
+        out.add(KubaiCatalogEntry("percent-ai", "PercentAi", "percent"))
         out.add(KubaiCatalogEntry("perfume", "Perfume"))
         out.add(KubaiCatalogEntry("person-running", "PersonRunning"))
         out.add(KubaiCatalogEntry("person-standing", "PersonStanding"))
@@ -1038,6 +1184,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("person-waving", "PersonWaving"))
         out.add(KubaiCatalogEntry("petri-dish", "PetriDish"))
         out.add(KubaiCatalogEntry("phone", "Phone"))
+        out.add(KubaiCatalogEntry("phone-ai", "PhoneAi", "phone"))
         out.add(KubaiCatalogEntry("phone-call", "PhoneCall"))
         out.add(KubaiCatalogEntry("phone-forwarded", "PhoneForwarded"))
         out.add(KubaiCatalogEntry("phone-hang-up", "PhoneHangUp"))
@@ -1059,10 +1206,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("pills", "Pills"))
         out.add(KubaiCatalogEntry("pin", "Pin"))
         out.add(KubaiCatalogEntry("pin-off", "PinOff"))
+        out.add(KubaiCatalogEntry("pin-tilt", "PinTilt"))
         out.add(KubaiCatalogEntry("ping-pong", "PingPong"))
         out.add(KubaiCatalogEntry("pipette", "Pipette"))
+        out.add(KubaiCatalogEntry("pipette-ai", "PipetteAi", "pipette"))
         out.add(KubaiCatalogEntry("pizza", "Pizza"))
         out.add(KubaiCatalogEntry("plane", "Plane"))
+        out.add(KubaiCatalogEntry("plane-ai", "PlaneAi", "plane"))
         out.add(KubaiCatalogEntry("plane-landing", "PlaneLanding"))
         out.add(KubaiCatalogEntry("plane-takeoff", "PlaneTakeoff"))
         out.add(KubaiCatalogEntry("planet", "Planet"))
@@ -1071,32 +1221,37 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("play-circle", "PlayCircle", "play"))
         out.add(KubaiCatalogEntry("play-pause", "PlayPause"))
         out.add(KubaiCatalogEntry("playlist", "Playlist"))
+        out.add(KubaiCatalogEntry("playlist-ai", "PlaylistAi", "playlist"))
         out.add(KubaiCatalogEntry("plug", "Plug"))
+        out.add(KubaiCatalogEntry("plug-ai", "PlugAi", "plug"))
         out.add(KubaiCatalogEntry("plug-zap", "PlugZap", "plug"))
         out.add(KubaiCatalogEntry("plus", "Plus"))
+        out.add(KubaiCatalogEntry("plus-small", "PlusSmall"))
         out.add(KubaiCatalogEntry("plus-square", "PlusSquare"))
+        out.add(KubaiCatalogEntry("pocket-compass", "PocketCompass"))
         out.add(KubaiCatalogEntry("podcast", "Podcast"))
+        out.add(KubaiCatalogEntry("podcast-ai", "PodcastAi", "podcast"))
         out.add(KubaiCatalogEntry("podium", "Podium"))
         out.add(KubaiCatalogEntry("pointer", "Pointer"))
         out.add(KubaiCatalogEntry("police-car", "PoliceCar"))
         out.add(KubaiCatalogEntry("pos-terminal", "PosTerminal"))
         out.add(KubaiCatalogEntry("power", "Power"))
         out.add(KubaiCatalogEntry("presentation", "Presentation"))
+        out.add(KubaiCatalogEntry("presentation-ai", "PresentationAi", "presentation"))
         out.add(KubaiCatalogEntry("printer", "Printer"))
+        out.add(KubaiCatalogEntry("printer-ai", "PrinterAi", "printer"))
         out.add(KubaiCatalogEntry("printer-check", "PrinterCheck", "printer"))
         out.add(KubaiCatalogEntry("printer-x", "PrinterX", "printer"))
         out.add(KubaiCatalogEntry("projector", "Projector"))
         out.add(KubaiCatalogEntry("projector-screen", "ProjectorScreen"))
         out.add(KubaiCatalogEntry("protractor", "Protractor"))
         out.add(KubaiCatalogEntry("puzzle", "Puzzle"))
+        out.add(KubaiCatalogEntry("puzzle-ai", "PuzzleAi", "puzzle"))
         out.add(KubaiCatalogEntry("pyramid", "Pyramid"))
         out.add(KubaiCatalogEntry("qr-code", "QrCode"))
         out.add(KubaiCatalogEntry("question-mark", "QuestionMark"))
         out.add(KubaiCatalogEntry("quote", "Quote"))
         out.add(KubaiCatalogEntry("rabbit", "Rabbit"))
-    }
-
-    private fun addEntriesChunk4(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("radar", "Radar"))
         out.add(KubaiCatalogEntry("radiation", "Radiation"))
         out.add(KubaiCatalogEntry("radio", "Radio"))
@@ -1105,6 +1260,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("rake", "Rake"))
         out.add(KubaiCatalogEntry("ratio", "Ratio"))
         out.add(KubaiCatalogEntry("receipt", "Receipt"))
+        out.add(KubaiCatalogEntry("receipt-ai", "ReceiptAi", "receipt"))
         out.add(KubaiCatalogEntry("record", "Record"))
         out.add(KubaiCatalogEntry("rectangle-ellipsis", "RectangleEllipsis"))
         out.add(KubaiCatalogEntry("rectangle-horizontal", "RectangleHorizontal"))
@@ -1120,19 +1276,23 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("replace", "Replace"))
         out.add(KubaiCatalogEntry("replace-all", "ReplaceAll"))
         out.add(KubaiCatalogEntry("reply", "Reply"))
+        out.add(KubaiCatalogEntry("reply-ai", "ReplyAi", "reply"))
         out.add(KubaiCatalogEntry("reply-all", "ReplyAll"))
         out.add(KubaiCatalogEntry("rewind", "Rewind"))
         out.add(KubaiCatalogEntry("ring-light", "RingLight"))
         out.add(KubaiCatalogEntry("road", "Road"))
         out.add(KubaiCatalogEntry("robot-vacuum", "RobotVacuum"))
         out.add(KubaiCatalogEntry("rocket", "Rocket"))
+        out.add(KubaiCatalogEntry("rocket-ai", "RocketAi", "rocket"))
         out.add(KubaiCatalogEntry("rotate-3d", "Rotate3d"))
         out.add(KubaiCatalogEntry("rotate-ccw", "RotateCcw"))
         out.add(KubaiCatalogEntry("rotate-cw", "RotateCw"))
         out.add(KubaiCatalogEntry("route", "Route"))
+        out.add(KubaiCatalogEntry("route-ai", "RouteAi", "route"))
         out.add(KubaiCatalogEntry("router", "Router"))
         out.add(KubaiCatalogEntry("rows", "Rows"))
         out.add(KubaiCatalogEntry("rss", "Rss"))
+        out.add(KubaiCatalogEntry("rubber-stamp", "RubberStamp"))
         out.add(KubaiCatalogEntry("ruler", "Ruler"))
         out.add(KubaiCatalogEntry("running-shoe", "RunningShoe"))
         out.add(KubaiCatalogEntry("safe", "Safe"))
@@ -1145,21 +1305,26 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("scale", "Scale"))
         out.add(KubaiCatalogEntry("scale-3d", "Scale3d"))
         out.add(KubaiCatalogEntry("scaling", "Scaling"))
+        out.add(KubaiCatalogEntry("scaling-ai", "ScalingAi", "scaling"))
         out.add(KubaiCatalogEntry("scalpel", "Scalpel"))
         out.add(KubaiCatalogEntry("scan", "Scan"))
         out.add(KubaiCatalogEntry("scan-barcode", "ScanBarcode"))
+        out.add(KubaiCatalogEntry("scan-barcode-ai", "ScanBarcodeAi", "scan-barcode"))
         out.add(KubaiCatalogEntry("scan-eye", "ScanEye"))
         out.add(KubaiCatalogEntry("scan-face", "ScanFace"))
+        out.add(KubaiCatalogEntry("scan-face-ai", "ScanFaceAi", "scan-face"))
         out.add(KubaiCatalogEntry("scan-fingerprint", "ScanFingerprint"))
         out.add(KubaiCatalogEntry("scan-line", "ScanLine"))
         out.add(KubaiCatalogEntry("scan-qr", "ScanQr"))
         out.add(KubaiCatalogEntry("scan-search", "ScanSearch"))
         out.add(KubaiCatalogEntry("scan-text", "ScanText"))
+        out.add(KubaiCatalogEntry("scan-text-ai", "ScanTextAi", "scan-text"))
         out.add(KubaiCatalogEntry("scan-user", "ScanUser"))
         out.add(KubaiCatalogEntry("scanner", "Scanner"))
         out.add(KubaiCatalogEntry("school", "School"))
         out.add(KubaiCatalogEntry("school-bell", "SchoolBell"))
         out.add(KubaiCatalogEntry("scissors", "Scissors"))
+        out.add(KubaiCatalogEntry("scissors-ai", "ScissorsAi", "scissors"))
         out.add(KubaiCatalogEntry("scooter", "Scooter"))
         out.add(KubaiCatalogEntry("screen-share", "ScreenShare"))
         out.add(KubaiCatalogEntry("screen-share-off", "ScreenShareOff"))
@@ -1167,6 +1332,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("scroll", "Scroll"))
         out.add(KubaiCatalogEntry("sd-card", "SdCard"))
         out.add(KubaiCatalogEntry("search", "Search"))
+        out.add(KubaiCatalogEntry("search-ai", "SearchAi"))
         out.add(KubaiCatalogEntry("search-check", "SearchCheck"))
         out.add(KubaiCatalogEntry("search-code", "SearchCode"))
         out.add(KubaiCatalogEntry("search-slash", "SearchSlash"))
@@ -1175,20 +1341,29 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("security-key", "SecurityKey"))
         out.add(KubaiCatalogEntry("semicircle", "Semicircle"))
         out.add(KubaiCatalogEntry("send", "Send"))
+        out.add(KubaiCatalogEntry("send-ai", "SendAi", "send"))
         out.add(KubaiCatalogEntry("send-horizontal", "SendHorizontal"))
         out.add(KubaiCatalogEntry("send-to-back", "SendToBack"))
         out.add(KubaiCatalogEntry("separator-horizontal", "SeparatorHorizontal"))
         out.add(KubaiCatalogEntry("separator-vertical", "SeparatorVertical"))
         out.add(KubaiCatalogEntry("server", "Server"))
+        out.add(KubaiCatalogEntry("server-ai", "ServerAi", "server"))
         out.add(KubaiCatalogEntry("server-crash", "ServerCrash", "server"))
         out.add(KubaiCatalogEntry("server-nas", "ServerNas"))
         out.add(KubaiCatalogEntry("server-rack", "ServerRack"))
         out.add(KubaiCatalogEntry("settings", "Settings"))
+        out.add(KubaiCatalogEntry("settings-ai", "SettingsAi", "settings"))
+        out.add(KubaiCatalogEntry("settings-hexagon", "SettingsHexagon"))
         out.add(KubaiCatalogEntry("shapes", "Shapes"))
+    }
+
+    private fun addEntriesChunk5(out: MutableList<KubaiCatalogEntry>) {
+        out.add(KubaiCatalogEntry("shapes-ai", "ShapesAi", "shapes"))
         out.add(KubaiCatalogEntry("share", "Share"))
         out.add(KubaiCatalogEntry("share-2", "Share2"))
         out.add(KubaiCatalogEntry("sheet", "Sheet"))
         out.add(KubaiCatalogEntry("shield", "Shield"))
+        out.add(KubaiCatalogEntry("shield-ai", "ShieldAi", "shield"))
         out.add(KubaiCatalogEntry("shield-alert", "ShieldAlert"))
         out.add(KubaiCatalogEntry("shield-ban", "ShieldBan"))
         out.add(KubaiCatalogEntry("shield-check", "ShieldCheck"))
@@ -1207,10 +1382,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("ship-wheel", "ShipWheel"))
         out.add(KubaiCatalogEntry("shipping-container", "ShippingContainer"))
         out.add(KubaiCatalogEntry("shirt", "Shirt"))
+        out.add(KubaiCatalogEntry("shirt-ai", "ShirtAi", "shirt"))
         out.add(KubaiCatalogEntry("shopping-bag", "ShoppingBag"))
+        out.add(KubaiCatalogEntry("shopping-bag-ai", "ShoppingBagAi", "shopping-bag"))
         out.add(KubaiCatalogEntry("shopping-bag-check", "ShoppingBagCheck", "shopping-bag"))
         out.add(KubaiCatalogEntry("shopping-bag-plus", "ShoppingBagPlus", "shopping-bag"))
         out.add(KubaiCatalogEntry("shopping-cart", "ShoppingCart"))
+        out.add(KubaiCatalogEntry("shopping-cart-ai", "ShoppingCartAi", "shopping-cart"))
         out.add(KubaiCatalogEntry("shopping-cart-check", "ShoppingCartCheck", "shopping-cart"))
         out.add(KubaiCatalogEntry("shopping-cart-minus", "ShoppingCartMinus", "shopping-cart"))
         out.add(KubaiCatalogEntry("shopping-cart-plus", "ShoppingCartPlus", "shopping-cart"))
@@ -1219,7 +1397,9 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("shower", "Shower"))
         out.add(KubaiCatalogEntry("shrink", "Shrink"))
         out.add(KubaiCatalogEntry("shuffle", "Shuffle"))
+        out.add(KubaiCatalogEntry("shutter", "Shutter"))
         out.add(KubaiCatalogEntry("sidebar", "Sidebar"))
+        out.add(KubaiCatalogEntry("sidebar-ai", "SidebarAi", "sidebar"))
         out.add(KubaiCatalogEntry("sigma", "Sigma"))
         out.add(KubaiCatalogEntry("signal", "Signal"))
         out.add(KubaiCatalogEntry("signal-high", "SignalHigh"))
@@ -1227,6 +1407,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("signal-medium", "SignalMedium"))
         out.add(KubaiCatalogEntry("signal-zero", "SignalZero"))
         out.add(KubaiCatalogEntry("signature", "Signature"))
+        out.add(KubaiCatalogEntry("signature-ai", "SignatureAi", "signature"))
         out.add(KubaiCatalogEntry("signpost", "Signpost"))
         out.add(KubaiCatalogEntry("signpost-big", "SignpostBig"))
         out.add(KubaiCatalogEntry("sim-card", "SimCard"))
@@ -1237,11 +1418,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("skip-forward", "SkipForward"))
         out.add(KubaiCatalogEntry("sleep", "Sleep"))
         out.add(KubaiCatalogEntry("sliders", "Sliders"))
+        out.add(KubaiCatalogEntry("sliders-ai", "SlidersAi", "sliders"))
         out.add(KubaiCatalogEntry("sliders-vertical", "SlidersVertical"))
         out.add(KubaiCatalogEntry("slideshow", "Slideshow"))
         out.add(KubaiCatalogEntry("smart-lock", "SmartLock"))
         out.add(KubaiCatalogEntry("smart-speaker", "SmartSpeaker"))
         out.add(KubaiCatalogEntry("smartphone", "Smartphone"))
+        out.add(KubaiCatalogEntry("smartphone-ai", "SmartphoneAi", "smartphone"))
         out.add(KubaiCatalogEntry("smartphone-charging", "SmartphoneCharging"))
         out.add(KubaiCatalogEntry("smartphone-nfc", "SmartphoneNfc"))
         out.add(KubaiCatalogEntry("smile", "Smile"))
@@ -1258,11 +1441,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("space", "Space"))
         out.add(KubaiCatalogEntry("spade", "Spade"))
         out.add(KubaiCatalogEntry("sparkle", "Sparkle"))
+        out.add(KubaiCatalogEntry("sparkle-rays", "SparkleRays"))
         out.add(KubaiCatalogEntry("sparkles", "Sparkles"))
         out.add(KubaiCatalogEntry("speaker", "Speaker"))
         out.add(KubaiCatalogEntry("speaker-off", "SpeakerOff", "speaker"))
         out.add(KubaiCatalogEntry("speech", "Speech"))
         out.add(KubaiCatalogEntry("spell-check", "SpellCheck"))
+        out.add(KubaiCatalogEntry("spell-check-ai", "SpellCheckAi", "spell-check"))
         out.add(KubaiCatalogEntry("spirit-level", "SpiritLevel"))
         out.add(KubaiCatalogEntry("spline", "Spline"))
         out.add(KubaiCatalogEntry("spline-pointer", "SplinePointer"))
@@ -1287,6 +1472,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("square-minus", "SquareMinus"))
         out.add(KubaiCatalogEntry("square-pause", "SquarePause", "pause"))
         out.add(KubaiCatalogEntry("square-pen", "SquarePen"))
+        out.add(KubaiCatalogEntry("square-pen-ai", "SquarePenAi", "square-pen"))
         out.add(KubaiCatalogEntry("square-play", "SquarePlay", "play"))
         out.add(KubaiCatalogEntry("square-root", "SquareRoot"))
         out.add(KubaiCatalogEntry("square-slash", "SquareSlash"))
@@ -1300,21 +1486,28 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("squares-unite", "SquaresUnite"))
         out.add(KubaiCatalogEntry("squircle", "Squircle"))
         out.add(KubaiCatalogEntry("stamp", "Stamp"))
+        out.add(KubaiCatalogEntry("stamp-ai", "StampAi", "stamp"))
         out.add(KubaiCatalogEntry("star", "Star"))
+        out.add(KubaiCatalogEntry("star-ai", "StarAi", "star"))
         out.add(KubaiCatalogEntry("star-circle", "StarCircle", "star"))
         out.add(KubaiCatalogEntry("star-half", "StarHalf"))
         out.add(KubaiCatalogEntry("star-off", "StarOff", "star"))
         out.add(KubaiCatalogEntry("star-square", "StarSquare", "star"))
+        out.add(KubaiCatalogEntry("star-tilt", "StarTilt"))
         out.add(KubaiCatalogEntry("steering-wheel", "SteeringWheel"))
+        out.add(KubaiCatalogEntry("steering-wheel-2", "SteeringWheel2"))
         out.add(KubaiCatalogEntry("step-back", "StepBack"))
         out.add(KubaiCatalogEntry("step-forward", "StepForward"))
         out.add(KubaiCatalogEntry("stethoscope", "Stethoscope"))
+        out.add(KubaiCatalogEntry("stethoscope-ai", "StethoscopeAi", "stethoscope"))
         out.add(KubaiCatalogEntry("sticker", "Sticker"))
         out.add(KubaiCatalogEntry("sticky-note", "StickyNote"))
+        out.add(KubaiCatalogEntry("sticky-note-ai", "StickyNoteAi", "sticky-note"))
         out.add(KubaiCatalogEntry("sticky-notes", "StickyNotes"))
         out.add(KubaiCatalogEntry("stop", "Stop"))
         out.add(KubaiCatalogEntry("stopwatch", "Stopwatch"))
         out.add(KubaiCatalogEntry("store", "Store"))
+        out.add(KubaiCatalogEntry("store-ai", "StoreAi", "store"))
         out.add(KubaiCatalogEntry("street-lamp", "StreetLamp"))
         out.add(KubaiCatalogEntry("stretch-horizontal", "StretchHorizontal"))
         out.add(KubaiCatalogEntry("stretch-vertical", "StretchVertical"))
@@ -1324,9 +1517,11 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("submarine", "Submarine"))
         out.add(KubaiCatalogEntry("subscript", "Subscript"))
         out.add(KubaiCatalogEntry("subtitles", "Subtitles"))
+        out.add(KubaiCatalogEntry("subtitles-ai", "SubtitlesAi", "subtitles"))
         out.add(KubaiCatalogEntry("subway", "Subway"))
         out.add(KubaiCatalogEntry("suitcase-rolling", "SuitcaseRolling"))
         out.add(KubaiCatalogEntry("sun", "Sun"))
+        out.add(KubaiCatalogEntry("sun-ai", "SunAi", "sun"))
         out.add(KubaiCatalogEntry("sun-dim", "SunDim"))
         out.add(KubaiCatalogEntry("sun-horizon", "SunHorizon"))
         out.add(KubaiCatalogEntry("sun-medium", "SunMedium"))
@@ -1341,29 +1536,33 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("syringe", "Syringe"))
         out.add(KubaiCatalogEntry("tab-group", "TabGroup"))
         out.add(KubaiCatalogEntry("table", "Table"))
+        out.add(KubaiCatalogEntry("table-ai", "TableAi", "table"))
         out.add(KubaiCatalogEntry("table-of-contents", "TableOfContents"))
         out.add(KubaiCatalogEntry("tablet", "Tablet"))
+        out.add(KubaiCatalogEntry("tablet-ai", "TabletAi", "tablet"))
         out.add(KubaiCatalogEntry("tablet-smartphone", "TabletSmartphone"))
         out.add(KubaiCatalogEntry("tag", "Tag"))
+        out.add(KubaiCatalogEntry("tag-ai", "TagAi", "tag"))
         out.add(KubaiCatalogEntry("tags", "Tags"))
         out.add(KubaiCatalogEntry("tape-measure", "TapeMeasure"))
         out.add(KubaiCatalogEntry("tape-roll", "TapeRoll"))
         out.add(KubaiCatalogEntry("target", "Target"))
+        out.add(KubaiCatalogEntry("target-ai", "TargetAi", "target"))
         out.add(KubaiCatalogEntry("target-arrow", "TargetArrow"))
         out.add(KubaiCatalogEntry("taxi", "Taxi"))
         out.add(KubaiCatalogEntry("teapot", "Teapot"))
         out.add(KubaiCatalogEntry("telescope", "Telescope"))
-    }
-
-    private fun addEntriesChunk5(out: MutableList<KubaiCatalogEntry>) {
+        out.add(KubaiCatalogEntry("telescope-ai", "TelescopeAi", "telescope"))
         out.add(KubaiCatalogEntry("tennis-ball", "TennisBall"))
         out.add(KubaiCatalogEntry("tent", "Tent"))
         out.add(KubaiCatalogEntry("terminal", "Terminal"))
+        out.add(KubaiCatalogEntry("terminal-ai", "TerminalAi", "terminal"))
         out.add(KubaiCatalogEntry("test-tube", "TestTube"))
         out.add(KubaiCatalogEntry("test-tube-diagonal", "TestTubeDiagonal"))
         out.add(KubaiCatalogEntry("test-tubes", "TestTubes"))
         out.add(KubaiCatalogEntry("text-cursor", "TextCursor"))
         out.add(KubaiCatalogEntry("text-cursor-input", "TextCursorInput"))
+        out.add(KubaiCatalogEntry("text-cursor-input-ai", "TextCursorInputAi", "text-cursor-input"))
         out.add(KubaiCatalogEntry("text-initial", "TextInitial"))
         out.add(KubaiCatalogEntry("text-quote", "TextQuote"))
         out.add(KubaiCatalogEntry("text-search", "TextSearch"))
@@ -1376,10 +1575,12 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("thermostat", "Thermostat"))
         out.add(KubaiCatalogEntry("thumbs-down", "ThumbsDown"))
         out.add(KubaiCatalogEntry("thumbs-up", "ThumbsUp"))
+        out.add(KubaiCatalogEntry("thumbs-up-ai", "ThumbsUpAi", "thumbs-up"))
         out.add(KubaiCatalogEntry("ticket", "Ticket"))
         out.add(KubaiCatalogEntry("tickets", "Tickets"))
         out.add(KubaiCatalogEntry("timeline", "Timeline"))
         out.add(KubaiCatalogEntry("timer", "Timer"))
+        out.add(KubaiCatalogEntry("timer-ai", "TimerAi", "timer"))
         out.add(KubaiCatalogEntry("timer-off", "TimerOff"))
         out.add(KubaiCatalogEntry("timer-reset", "TimerReset"))
         out.add(KubaiCatalogEntry("toaster", "Toaster"))
@@ -1387,6 +1588,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("toggle-left", "ToggleLeft"))
         out.add(KubaiCatalogEntry("toilet", "Toilet"))
         out.add(KubaiCatalogEntry("toolbox", "Toolbox"))
+        out.add(KubaiCatalogEntry("toolbox-ai", "ToolboxAi", "toolbox"))
         out.add(KubaiCatalogEntry("tooth", "Tooth"))
         out.add(KubaiCatalogEntry("tornado", "Tornado"))
         out.add(KubaiCatalogEntry("trackpad", "Trackpad"))
@@ -1406,11 +1608,15 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("trees", "Trees"))
         out.add(KubaiCatalogEntry("trending-down", "TrendingDown"))
         out.add(KubaiCatalogEntry("trending-up", "TrendingUp"))
+        out.add(KubaiCatalogEntry("trending-up-ai", "TrendingUpAi", "trending-up"))
         out.add(KubaiCatalogEntry("trending-up-down", "TrendingUpDown"))
         out.add(KubaiCatalogEntry("triangle", "Triangle"))
         out.add(KubaiCatalogEntry("triangle-alert", "TriangleAlert"))
         out.add(KubaiCatalogEntry("triangle-right", "TriangleRight"))
         out.add(KubaiCatalogEntry("triangle-ruler", "TriangleRuler"))
+    }
+
+    private fun addEntriesChunk6(out: MutableList<KubaiCatalogEntry>) {
         out.add(KubaiCatalogEntry("trophy", "Trophy"))
         out.add(KubaiCatalogEntry("trowel", "Trowel"))
         out.add(KubaiCatalogEntry("truck", "Truck"))
@@ -1431,6 +1637,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("unfold-horizontal", "UnfoldHorizontal"))
         out.add(KubaiCatalogEntry("unfold-vertical", "UnfoldVertical"))
         out.add(KubaiCatalogEntry("ungroup", "Ungroup"))
+        out.add(KubaiCatalogEntry("ungroup-shapes", "UngroupShapes"))
         out.add(KubaiCatalogEntry("unlink", "Unlink"))
         out.add(KubaiCatalogEntry("unplug", "Unplug", "plug"))
         out.add(KubaiCatalogEntry("upload", "Upload"))
@@ -1438,6 +1645,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("usb-c-port", "UsbCPort"))
         out.add(KubaiCatalogEntry("usb-port", "UsbPort"))
         out.add(KubaiCatalogEntry("user", "User"))
+        out.add(KubaiCatalogEntry("user-ai", "UserAi", "user"))
         out.add(KubaiCatalogEntry("user-check", "UserCheck", "user"))
         out.add(KubaiCatalogEntry("user-cog", "UserCog", "user"))
         out.add(KubaiCatalogEntry("user-group", "UserGroup"))
@@ -1460,16 +1668,19 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("user-star", "UserStar", "user"))
         out.add(KubaiCatalogEntry("user-x", "UserX", "user"))
         out.add(KubaiCatalogEntry("users", "Users"))
+        out.add(KubaiCatalogEntry("users-ai", "UsersAi", "users"))
         out.add(KubaiCatalogEntry("users-round", "UsersRound"))
         out.add(KubaiCatalogEntry("utensils", "Utensils"))
         out.add(KubaiCatalogEntry("utensils-crossed", "UtensilsCrossed"))
         out.add(KubaiCatalogEntry("van", "Van"))
         out.add(KubaiCatalogEntry("variable", "Variable"))
+        out.add(KubaiCatalogEntry("variable-ai", "VariableAi", "variable"))
         out.add(KubaiCatalogEntry("vault", "Vault"))
         out.add(KubaiCatalogEntry("vector-polygon", "VectorPolygon"))
         out.add(KubaiCatalogEntry("vector-square", "VectorSquare"))
         out.add(KubaiCatalogEntry("venus", "Venus"))
         out.add(KubaiCatalogEntry("video", "Video"))
+        out.add(KubaiCatalogEntry("video-ai", "VideoAi", "video"))
         out.add(KubaiCatalogEntry("video-call", "VideoCall"))
         out.add(KubaiCatalogEntry("video-library", "VideoLibrary"))
         out.add(KubaiCatalogEntry("video-off", "VideoOff", "video"))
@@ -1480,6 +1691,7 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("volume", "Volume"))
         out.add(KubaiCatalogEntry("volume-1", "Volume1"))
         out.add(KubaiCatalogEntry("volume-2", "Volume2"))
+        out.add(KubaiCatalogEntry("volume-ai", "VolumeAi", "volume"))
         out.add(KubaiCatalogEntry("volume-minus", "VolumeMinus"))
         out.add(KubaiCatalogEntry("volume-plus", "VolumePlus"))
         out.add(KubaiCatalogEntry("volume-x", "VolumeX"))
@@ -1494,11 +1706,13 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("warehouse", "Warehouse"))
         out.add(KubaiCatalogEntry("washing-machine", "WashingMachine"))
         out.add(KubaiCatalogEntry("watch", "Watch"))
+        out.add(KubaiCatalogEntry("watch-ai", "WatchAi", "watch"))
         out.add(KubaiCatalogEntry("waves", "Waves"))
         out.add(KubaiCatalogEntry("waypoints", "Waypoints"))
         out.add(KubaiCatalogEntry("webcam", "Webcam"))
         out.add(KubaiCatalogEntry("webcam-off", "WebcamOff", "webcam"))
         out.add(KubaiCatalogEntry("webhook", "Webhook"))
+        out.add(KubaiCatalogEntry("webhook-ai", "WebhookAi", "webhook"))
         out.add(KubaiCatalogEntry("webhook-off", "WebhookOff"))
         out.add(KubaiCatalogEntry("weight-scale", "WeightScale"))
         out.add(KubaiCatalogEntry("wheelchair", "Wheelchair"))
@@ -1517,11 +1731,15 @@ object KubaiLineCatalog : KubaiIconCatalog {
         out.add(KubaiCatalogEntry("wink", "Wink"))
         out.add(KubaiCatalogEntry("wireless-charger", "WirelessCharger"))
         out.add(KubaiCatalogEntry("workflow", "Workflow"))
+        out.add(KubaiCatalogEntry("workflow-ai", "WorkflowAi", "workflow"))
+        out.add(KubaiCatalogEntry("workflow-steps", "WorkflowSteps"))
         out.add(KubaiCatalogEntry("wrap-text", "WrapText"))
         out.add(KubaiCatalogEntry("wrench", "Wrench"))
+        out.add(KubaiCatalogEntry("wrench-ai", "WrenchAi", "wrench"))
         out.add(KubaiCatalogEntry("wristwatch", "Wristwatch"))
         out.add(KubaiCatalogEntry("x", "X"))
         out.add(KubaiCatalogEntry("x-ray", "XRay"))
+        out.add(KubaiCatalogEntry("x-small", "XSmall"))
         out.add(KubaiCatalogEntry("zap", "Zap"))
         out.add(KubaiCatalogEntry("zap-off", "ZapOff", "zap"))
         out.add(KubaiCatalogEntry("zoom-in", "ZoomIn"))
@@ -1534,1471 +1752,1688 @@ object KubaiLineCatalog : KubaiIconCatalog {
         2 -> Accessibility
         3 -> Activity
         4 -> Ad
-        5 -> AirConditioner
-        6 -> Airplay
-        7 -> AirplayAudio
-        8 -> AlarmClock
-        9 -> AlarmClockCheck
-        10 -> AlarmClockMinus
-        11 -> AlarmClockOff
-        12 -> AlarmClockPlus
-        13 -> Album
-        14 -> AlignCenter
-        15 -> AlignCenterHorizontal
-        16 -> AlignCenterVertical
-        17 -> AlignEndHorizontal
-        18 -> AlignEndVertical
-        19 -> AlignHorizontalDistributeCenter
-        20 -> AlignHorizontalJustifyCenter
-        21 -> AlignHorizontalSpaceBetween
-        22 -> AlignJustify
-        23 -> AlignLeft
-        24 -> AlignRight
-        25 -> AlignStartHorizontal
-        26 -> AlignStartVertical
-        27 -> AlignVerticalDistributeCenter
-        28 -> AlignVerticalJustifyCenter
-        29 -> AlignVerticalSpaceBetween
-        30 -> Ambulance
-        31 -> AmericanFootball
-        32 -> Ampersand
-        33 -> Anchor
-        34 -> Angry
-        35 -> Annoyed
-        36 -> Antenna
-        37 -> Anvil
-        38 -> Aperture
-        39 -> AppWindow
-        40 -> AppWindowMac
-        41 -> AppWindows
-        42 -> Appearance
-        43 -> Apple
-        44 -> Archive
-        45 -> ArchiveX
-        46 -> Armchair
-        47 -> ArrowBigDown
-        48 -> ArrowBigDownDash
-        49 -> ArrowBigLeft
-        50 -> ArrowBigRight
-        51 -> ArrowBigUp
-        52 -> ArrowBigUpDash
-        53 -> ArrowDown
-        54 -> ArrowDownAZ
-        55 -> ArrowDownFromLine
-        56 -> ArrowDownLeft
-        57 -> ArrowDownRight
-        58 -> ArrowDownToDot
-        59 -> ArrowDownToLine
-        60 -> ArrowDownZA
-        61 -> ArrowLeft
-        62 -> ArrowLeftFromLine
-        63 -> ArrowLeftRight
-        64 -> ArrowLeftToLine
-        65 -> ArrowRight
-        66 -> ArrowRightFromLine
-        67 -> ArrowRightToLine
-        68 -> ArrowUp
-        69 -> ArrowUpDown
-        70 -> ArrowUpFromDot
-        71 -> ArrowUpFromLine
-        72 -> ArrowUpLeft
-        73 -> ArrowUpRight
-        74 -> ArrowUpToLine
-        75 -> ArrowsFromAxisHorizontal
-        76 -> ArrowsToAxisHorizontal
-        77 -> ArrowsUpFromLine
-        78 -> Asterisk
-        79 -> AtSign
-        80 -> Atm
-        81 -> Atom
-        82 -> AudioLines
-        83 -> AudioWaveform
-        84 -> Award
-        85 -> Axe
-        86 -> Axis3d
-        87 -> Baby
-        88 -> Backpack
-        89 -> Bacteria
-        90 -> Badge
-        91 -> BadgeAlert
-        92 -> BadgeInfo
-        93 -> BadgeMinus
-        94 -> BadgePercent
-        95 -> BadgePlus
-        96 -> BadgeVerified
-        97 -> BadgeX
-        98 -> Badminton
-        99 -> Balloon
-        100 -> Ban
-        101 -> Bandage
-        102 -> Banknote
-        103 -> Banknotes
-        104 -> Barcode
-        105 -> Baseball
-        106 -> Baseline
-        107 -> Basket
-        108 -> Basketball
-        109 -> Bath
-        110 -> Battery
-        111 -> BatteryCharging
-        112 -> BatteryEmpty
-        113 -> BatteryLow
-        114 -> BatteryMedium
-        115 -> BatteryPlus
-        116 -> BeachUmbrella
-        117 -> Beaker
-        118 -> Bed
-        119 -> BedDouble
-        120 -> BedSingle
-        121 -> Bee
-        122 -> Beer
-        123 -> Bell
-        124 -> BellCheck
-        125 -> BellCircle
-        126 -> BellDot
-        127 -> BellMinus
-        128 -> BellOff
-        129 -> BellPlus
-        130 -> BellRing
-        131 -> Bicycle
-        132 -> Binary
-        133 -> Binoculars
-        134 -> Bird
-        135 -> Blend
-        136 -> Blocks
-        137 -> BloodBag
-        138 -> BloodPressure
-        139 -> Bluetooth
-        140 -> BluetoothConnected
-        141 -> BluetoothOff
-        142 -> BluetoothSearching
-        143 -> BoardingPass
-        144 -> Bold
-        145 -> Bone
-        146 -> Book
-        147 -> BookA
-        148 -> BookCheck
-        149 -> BookMarked
-        150 -> BookMinus
-        151 -> BookOpen
-        152 -> BookOpenText
-        153 -> BookPlus
-        154 -> BookStack
-        155 -> BookText
-        156 -> BookX
-        157 -> Bookmark
-        158 -> BookmarkCheck
-        159 -> BookmarkMinus
-        160 -> BookmarkOff
-        161 -> BookmarkPlus
-        162 -> BookmarkX
-        163 -> Bookshelf
-        164 -> Bot
-        165 -> BotMessageSquare
-        166 -> BotOff
-        167 -> Bowling
-        168 -> BoxingGlove
-        169 -> Braces
-        170 -> Brackets
-        171 -> Brain
-        172 -> BrickWall
-        173 -> BrickWallFire
-        174 -> BrickWallShield
-        175 -> Bridge
-        176 -> Briefcase
-        177 -> BriefcaseBusiness
-        178 -> BringToFront
-        179 -> BroomSparkles
-        180 -> BrushCleaning
-        181 -> Bug
-        182 -> BugOff
-        183 -> BugPlay
-        184 -> Building
-        185 -> BuildingOffice
-        186 -> BunsenBurner
-        187 -> Burger
-        188 -> Bus
-        189 -> BusFront
-        190 -> Butterfly
-        191 -> Cable
-        192 -> CableCar
-        193 -> Cactus
-        194 -> Cake
-        195 -> CakeSlice
-        196 -> Calculator
-        197 -> Calendar
-        198 -> Calendar1
-        199 -> CalendarCheck
-        200 -> CalendarClock
-        201 -> CalendarDays
-        202 -> CalendarFold
-        203 -> CalendarHeart
-        204 -> CalendarMinus
-        205 -> CalendarOff
-        206 -> CalendarPlus
-        207 -> CalendarRange
-        208 -> CalendarSearch
-        209 -> CalendarWeek
-        210 -> CalendarX
-        211 -> Calendars
-        212 -> Camera
-        213 -> CameraOff
-        214 -> CamperVan
-        215 -> Campfire
-        216 -> Candle
-        217 -> Canoe
-        218 -> CaptionsOff
-        219 -> Car
-        220 -> CarBattery
-        221 -> CarFront
-        222 -> CarKey
-        223 -> CarTaxiFront
-        224 -> Carrot
-        225 -> CaseLower
-        226 -> CaseSensitive
-        227 -> CaseUpper
-        228 -> Cast
-        229 -> Castle
-        230 -> Cat
-        231 -> Cctv
-        232 -> CctvOff
-        233 -> Certificate
-        234 -> Chair
-        235 -> Charger
-        236 -> ChartArea
-        237 -> ChartAverage
-        238 -> ChartBar
-        239 -> ChartBarDecreasing
-        240 -> ChartBarHorizontal
-        241 -> ChartBarIncreasing
-        242 -> ChartBarStacked
-        243 -> ChartBellCurve
-        244 -> ChartBoxplot
-        245 -> ChartBubble
-        246 -> ChartCandlestick
-        247 -> ChartColumnDecreasing
-        248 -> ChartColumnIncreasing
-        249 -> ChartColumnStacked
-        250 -> ChartCombined
-        251 -> ChartDonut
-        252 -> ChartFunnel
-        253 -> ChartGantt
-        254 -> ChartHistogram
-        255 -> ChartLine
+        5 -> AdultContent
+        6 -> AirConditioner
+        7 -> Airplay
+        8 -> AirplayAudio
+        9 -> AlarmClock
+        10 -> AlarmClockCheck
+        11 -> AlarmClockMinus
+        12 -> AlarmClockOff
+        13 -> AlarmClockPlus
+        14 -> Album
+        15 -> AlignCenter
+        16 -> AlignCenterHorizontal
+        17 -> AlignCenterVertical
+        18 -> AlignEndHorizontal
+        19 -> AlignEndVertical
+        20 -> AlignHorizontalDistributeCenter
+        21 -> AlignHorizontalJustifyCenter
+        22 -> AlignHorizontalSpaceBetween
+        23 -> AlignJustify
+        24 -> AlignLeft
+        25 -> AlignLeftAi
+        26 -> AlignRight
+        27 -> AlignStartHorizontal
+        28 -> AlignStartVertical
+        29 -> AlignVerticalDistributeCenter
+        30 -> AlignVerticalJustifyCenter
+        31 -> AlignVerticalSpaceBetween
+        32 -> Ambulance
+        33 -> AmericanFootball
+        34 -> Ampersand
+        35 -> Anchor
+        36 -> Angry
+        37 -> Annoyed
+        38 -> Antenna
+        39 -> Anvil
+        40 -> Aperture
+        41 -> AppWindow
+        42 -> AppWindowAi
+        43 -> AppWindowMac
+        44 -> AppWindows
+        45 -> Appearance
+        46 -> Apple
+        47 -> Apps
+        48 -> Archive
+        49 -> ArchiveAi
+        50 -> ArchiveX
+        51 -> Armchair
+        52 -> ArrowBigDown
+        53 -> ArrowBigDownDash
+        54 -> ArrowBigLeft
+        55 -> ArrowBigRight
+        56 -> ArrowBigUp
+        57 -> ArrowBigUpDash
+        58 -> ArrowDown
+        59 -> ArrowDownAZ
+        60 -> ArrowDownFromLine
+        61 -> ArrowDownLeft
+        62 -> ArrowDownRight
+        63 -> ArrowDownToDot
+        64 -> ArrowDownToLine
+        65 -> ArrowDownZA
+        66 -> ArrowLeft
+        67 -> ArrowLeftFromLine
+        68 -> ArrowLeftRight
+        69 -> ArrowLeftToLine
+        70 -> ArrowRight
+        71 -> ArrowRightFromLine
+        72 -> ArrowRightToLine
+        73 -> ArrowUp
+        74 -> ArrowUpDown
+        75 -> ArrowUpFromDot
+        76 -> ArrowUpFromLine
+        77 -> ArrowUpLeft
+        78 -> ArrowUpRight
+        79 -> ArrowUpToLine
+        80 -> ArrowsFromAxisHorizontal
+        81 -> ArrowsToAxisHorizontal
+        82 -> ArrowsUpFromLine
+        83 -> AspectRatio
+        84 -> Asterisk
+        85 -> AtSign
+        86 -> Atm
+        87 -> Atom
+        88 -> AtomAi
+        89 -> AudioLines
+        90 -> AudioLinesAi
+        91 -> AudioWaveform
+        92 -> Award
+        93 -> Axe
+        94 -> Axis3d
+        95 -> Baby
+        96 -> Backpack
+        97 -> Backspace
+        98 -> Bacteria
+        99 -> Badge
+        100 -> BadgeAlert
+        101 -> BadgeInfo
+        102 -> BadgeMinus
+        103 -> BadgePercent
+        104 -> BadgePlus
+        105 -> BadgeVerified
+        106 -> BadgeX
+        107 -> Badminton
+        108 -> Balloon
+        109 -> Ban
+        110 -> Bandage
+        111 -> Banknote
+        112 -> Banknotes
+        113 -> Barcode
+        114 -> Baseball
+        115 -> Baseline
+        116 -> Basket
+        117 -> Basketball
+        118 -> Bath
+        119 -> Battery
+        120 -> BatteryCharging
+        121 -> BatteryEmpty
+        122 -> BatteryLow
+        123 -> BatteryMedium
+        124 -> BatteryPlus
+        125 -> BeachUmbrella
+        126 -> Beaker
+        127 -> Bed
+        128 -> BedDouble
+        129 -> BedSingle
+        130 -> Bee
+        131 -> Beer
+        132 -> Bell
+        133 -> BellAi
+        134 -> BellCheck
+        135 -> BellCircle
+        136 -> BellDot
+        137 -> BellMinus
+        138 -> BellOff
+        139 -> BellPlus
+        140 -> BellRing
+        141 -> Bicycle
+        142 -> Binary
+        143 -> BinaryAi
+        144 -> Binoculars
+        145 -> Bird
+        146 -> Blend
+        147 -> BlendAi
+        148 -> Blocks
+        149 -> BlocksAi
+        150 -> BloodBag
+        151 -> BloodPressure
+        152 -> Bluetooth
+        153 -> BluetoothConnected
+        154 -> BluetoothOff
+        155 -> BluetoothSearching
+        156 -> BoardingPass
+        157 -> Bold
+        158 -> Bone
+        159 -> Book
+        160 -> BookA
+        161 -> BookAi
+        162 -> BookCheck
+        163 -> BookMarked
+        164 -> BookMinus
+        165 -> BookOpen
+        166 -> BookOpenAi
+        167 -> BookOpenText
+        168 -> BookPlus
+        169 -> BookSpine
+        170 -> BookStack
+        171 -> BookText
+        172 -> BookX
+        173 -> Bookmark
+        174 -> BookmarkAi
+        175 -> BookmarkCheck
+        176 -> BookmarkMinus
+        177 -> BookmarkOff
+        178 -> BookmarkPlus
+        179 -> BookmarkX
+        180 -> Bookshelf
+        181 -> Bot
+        182 -> BotMessageSquare
+        183 -> BotOff
+        184 -> BotVisor
+        185 -> Bowling
+        186 -> BoxingGlove
+        187 -> Braces
+        188 -> BracesAi
+        189 -> Brackets
+        190 -> Brain
+        191 -> BrainAi
+        192 -> BrickWall
+        193 -> BrickWallFire
+        194 -> BrickWallShield
+        195 -> Bridge
+        196 -> Briefcase
+        197 -> BriefcaseAi
+        198 -> BriefcaseBusiness
+        199 -> BringToFront
+        200 -> BroomSparkles
+        201 -> Brush
+        202 -> BrushCleaning
+        203 -> Bug
+        204 -> BugAi
+        205 -> BugOff
+        206 -> BugPlay
+        207 -> Building
+        208 -> BuildingAi
+        209 -> BuildingOffice
+        210 -> BunsenBurner
+        211 -> Burger
+        212 -> Bus
+        213 -> BusFront
+        214 -> Butterfly
+        215 -> Cable
+        216 -> CableCar
+        217 -> Cactus
+        218 -> Cake
+        219 -> CakeSlice
+        220 -> Calculator
+        221 -> CalculatorAi
+        222 -> Calendar
+        223 -> Calendar1
+        224 -> CalendarAi
+        225 -> CalendarCheck
+        226 -> CalendarClock
+        227 -> CalendarDays
+        228 -> CalendarFold
+        229 -> CalendarHeart
+        230 -> CalendarMinus
+        231 -> CalendarOff
+        232 -> CalendarPlus
+        233 -> CalendarRange
+        234 -> CalendarSearch
+        235 -> CalendarWeek
+        236 -> CalendarX
+        237 -> Calendars
+        238 -> Camera
+        239 -> CameraAi
+        240 -> CameraOff
+        241 -> CameraRotate
+        242 -> CamperVan
+        243 -> Campfire
+        244 -> Candle
+        245 -> Canoe
+        246 -> CaptionsOff
+        247 -> Car
+        248 -> CarBattery
+        249 -> CarFront
+        250 -> CarKey
+        251 -> CarTaxiFront
+        252 -> Carousel
+        253 -> CarouselVertical
+        254 -> Carrot
+        255 -> CaseLower
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk1(index: Int): KubaiIconData = when (index) {
-        256 -> ChartLineDots
-        257 -> ChartLineDown
-        258 -> ChartLineUp
-        259 -> ChartNetwork
-        260 -> ChartPie
-        261 -> ChartPyramid
-        262 -> ChartQuadrant
-        263 -> ChartRadar
-        264 -> ChartScatter
-        265 -> ChartSpline
-        266 -> ChartStep
-        267 -> ChartWaterfall
-        268 -> Check
-        269 -> CheckCheck
-        270 -> Checkbox
-        271 -> ChefHat
-        272 -> Cherry
-        273 -> ChevronDown
-        274 -> ChevronFirst
-        275 -> ChevronLast
-        276 -> ChevronLeft
-        277 -> ChevronRight
-        278 -> ChevronUp
-        279 -> ChevronsDown
-        280 -> ChevronsDownUp
-        281 -> ChevronsLeft
-        282 -> ChevronsLeftRight
-        283 -> ChevronsRight
-        284 -> ChevronsRightLeft
-        285 -> ChevronsUp
-        286 -> ChevronsUpDown
-        287 -> Circle
-        288 -> CircleAlert
-        289 -> CircleArrowDown
-        290 -> CircleArrowLeft
-        291 -> CircleArrowRight
-        292 -> CircleArrowUp
-        293 -> CircleArrowUpRight
-        294 -> CircleCheck
-        295 -> CircleChevronDown
-        296 -> CircleChevronLeft
-        297 -> CircleChevronRight
-        298 -> CircleChevronUp
-        299 -> CircleDashed
-        300 -> CircleDot
-        301 -> CircleDotDashed
-        302 -> CircleEllipsis
-        303 -> CircleFastForward
-        304 -> CircleGauge
-        305 -> CircleHelp
-        306 -> CircleMinus
-        307 -> CircleOff
-        308 -> CirclePause
-        309 -> CirclePlus
-        310 -> CircleRewind
-        311 -> CircleSlash
-        312 -> CircleStop
-        313 -> CircleX
-        314 -> CircleYuan
-        315 -> CircuitBoard
-        316 -> Clapperboard
-        317 -> Clipboard
-        318 -> ClipboardCheck
-        319 -> ClipboardCopy
-        320 -> ClipboardList
-        321 -> ClipboardMinus
-        322 -> ClipboardPaste
-        323 -> ClipboardPlus
-        324 -> ClipboardType
-        325 -> ClipboardX
-        326 -> Clock
-        327 -> ClockAlert
-        328 -> ClockArrowDown
-        329 -> ClockArrowUp
-        330 -> ClockCheck
-        331 -> ClockFading
-        332 -> ClockPlus
-        333 -> ClosedCaption
-        334 -> Cloud
-        335 -> CloudBackup
-        336 -> CloudCheck
-        337 -> CloudDownload
-        338 -> CloudDrizzle
-        339 -> CloudFog
-        340 -> CloudHail
-        341 -> CloudLightning
-        342 -> CloudLightningRain
-        343 -> CloudMoon
-        344 -> CloudMoonRain
-        345 -> CloudRain
-        346 -> CloudRainHeavy
-        347 -> CloudRainWind
-        348 -> CloudSleet
-        349 -> CloudSnow
-        350 -> CloudSun
-        351 -> CloudSunRain
-        352 -> CloudUpload
-        353 -> Clouds
-        354 -> Clover
-        355 -> Club
-        356 -> Cocktail
-        357 -> Code
-        358 -> Coffee
-        359 -> Coin
-        360 -> Coins
-        361 -> Columns
-        362 -> Columns2
-        363 -> Comb
-        364 -> CombinationLock
-        365 -> Command
-        366 -> Compass
-        367 -> CompassDrawing
-        368 -> Component
-        369 -> Computer
-        370 -> ConciergeBell
-        371 -> Cone
-        372 -> Construction
-        373 -> Contact
-        374 -> ContactBook
-        375 -> ContactRound
-        376 -> Container
-        377 -> Contract
-        378 -> Contrast
-        379 -> Cookie
-        380 -> CookingPot
-        381 -> Copy
-        382 -> CornerDownLeft
-        383 -> CornerDownRight
-        384 -> CornerLeftDown
-        385 -> CornerLeftUp
-        386 -> CornerRightDown
-        387 -> CornerRightUp
-        388 -> CornerUpLeft
-        389 -> CornerUpRight
-        390 -> Cpu
-        391 -> CreditCard
-        392 -> CreditCardCheck
-        393 -> CreditCardOff
-        394 -> CreditCardPlus
-        395 -> CreditCardX
-        396 -> CreditCards
-        397 -> Croissant
-        398 -> Crop
-        399 -> Cross
-        400 -> Crosshair
-        401 -> Crown
-        402 -> Crutch
-        403 -> Cube
-        404 -> Cuboid
-        405 -> CupSoda
-        406 -> CurrencyBitcoin
-        407 -> CurrencyCent
-        408 -> CurrencyDollar
-        409 -> CurrencyEuro
-        410 -> CurrencyFranc
-        411 -> CurrencyLira
-        412 -> CurrencyPound
-        413 -> CurrencyRuble
-        414 -> CurrencyRupee
-        415 -> CurrencyWon
-        416 -> CurrencyYuan
-        417 -> Cursor
-        418 -> Curtains
-        419 -> Cylinder
-        420 -> Dartboard
-        421 -> Database
-        422 -> DatabaseBackup
-        423 -> DatabaseCheck
-        424 -> DatabaseMinus
-        425 -> DatabasePlus
-        426 -> DatabaseX
-        427 -> DatabaseZap
-        428 -> Delete
-        429 -> DeskLamp
-        430 -> Desktop
-        431 -> Detective
-        432 -> DiagramFlowHorizontal
-        433 -> DiagramFlowVertical
-        434 -> DiagramSankey
-        435 -> DialPad
-        436 -> Diamond
-        437 -> DiamondAlert
-        438 -> DiamondMinus
-        439 -> DiamondPlus
-        440 -> Dice
-        441 -> Diff
-        442 -> Directions
-        443 -> Disc
-        444 -> Dishwasher
-        445 -> Divide
-        446 -> Dna
-        447 -> DnaOff
-        448 -> Dock
-        449 -> Dog
-        450 -> Donut
-        451 -> Door
-        452 -> DoorOpen
-        453 -> Doorbell
-        454 -> Dot
-        455 -> Download
-        456 -> Drill
-        457 -> Droplet
-        458 -> DropletOff
-        459 -> Droplets
-        460 -> Dumbbell
-        461 -> EReader
-        462 -> Ear
-        463 -> EarOff
-        464 -> Earbuds
-        465 -> Eclipse
-        466 -> Egg
-        467 -> Eject
-        468 -> Equal
-        469 -> EqualNot
-        470 -> Equalizer
-        471 -> Eraser
-        472 -> EthernetPort
-        473 -> EvCharger
-        474 -> EvChargerCheck
-        475 -> EvChargerOff
-        476 -> ExclamationMark
-        477 -> Expand
-        478 -> Export
-        479 -> ExternalLink
-        480 -> Eye
-        481 -> EyeClosed
-        482 -> EyeDrops
-        483 -> EyeOff
-        484 -> FaceMask
-        485 -> Factory
-        486 -> Fan
-        487 -> FanOff
-        488 -> FastForward
-        489 -> Faucet
-        490 -> Feather
-        491 -> FerrisWheel
-        492 -> File
-        493 -> FileArchive
-        494 -> FileAudio
-        495 -> FileBox
-        496 -> FileChart
-        497 -> FileCheck
-        498 -> FileCode
-        499 -> FileDatabase
-        500 -> FileDiff
-        501 -> FileDown
-        502 -> FileHeart
-        503 -> FileImage
-        504 -> FileInput
-        505 -> FileLock
-        506 -> FileMinus
-        507 -> FileMusic
-        508 -> FileOutput
-        509 -> FilePieChart
-        510 -> FilePlus
-        511 -> FileScan
+        256 -> CaseSensitive
+        257 -> CaseUpper
+        258 -> Cast
+        259 -> Castle
+        260 -> Cat
+        261 -> Cctv
+        262 -> CctvOff
+        263 -> Certificate
+        264 -> Chair
+        265 -> ChaiseLongue
+        266 -> Charger
+        267 -> ChartArea
+        268 -> ChartAreaAi
+        269 -> ChartAverage
+        270 -> ChartBar
+        271 -> ChartBarAi
+        272 -> ChartBarDecreasing
+        273 -> ChartBarHorizontal
+        274 -> ChartBarIncreasing
+        275 -> ChartBarStacked
+        276 -> ChartBellCurve
+        277 -> ChartBoxplot
+        278 -> ChartBubble
+        279 -> ChartCandlestick
+        280 -> ChartColumnDecreasing
+        281 -> ChartColumnIncreasing
+        282 -> ChartColumnStacked
+        283 -> ChartCombined
+        284 -> ChartDonut
+        285 -> ChartFunnel
+        286 -> ChartGantt
+        287 -> ChartHistogram
+        288 -> ChartLine
+        289 -> ChartLineAi
+        290 -> ChartLineDots
+        291 -> ChartLineDown
+        292 -> ChartLineUp
+        293 -> ChartNetwork
+        294 -> ChartPie
+        295 -> ChartPieAi
+        296 -> ChartPyramid
+        297 -> ChartQuadrant
+        298 -> ChartRadar
+        299 -> ChartScatter
+        300 -> ChartSpline
+        301 -> ChartStep
+        302 -> ChartWaterfall
+        303 -> Check
+        304 -> CheckCheck
+        305 -> Checkbox
+        306 -> ChefHat
+        307 -> ChefHatAi
+        308 -> Cherry
+        309 -> ChevronDown
+        310 -> ChevronFirst
+        311 -> ChevronLast
+        312 -> ChevronLeft
+        313 -> ChevronRight
+        314 -> ChevronUp
+        315 -> ChevronsDown
+        316 -> ChevronsDownUp
+        317 -> ChevronsLeft
+        318 -> ChevronsLeftRight
+        319 -> ChevronsRight
+        320 -> ChevronsRightLeft
+        321 -> ChevronsUp
+        322 -> ChevronsUpDown
+        323 -> Circle
+        324 -> CircleAlert
+        325 -> CircleArrowDown
+        326 -> CircleArrowLeft
+        327 -> CircleArrowRight
+        328 -> CircleArrowUp
+        329 -> CircleArrowUpRight
+        330 -> CircleCheck
+        331 -> CircleChevronDown
+        332 -> CircleChevronLeft
+        333 -> CircleChevronRight
+        334 -> CircleChevronUp
+        335 -> CircleDashed
+        336 -> CircleDot
+        337 -> CircleDotDashed
+        338 -> CircleEllipsis
+        339 -> CircleFastForward
+        340 -> CircleGauge
+        341 -> CircleHelp
+        342 -> CircleMinus
+        343 -> CircleOff
+        344 -> CirclePause
+        345 -> CirclePlus
+        346 -> CircleRewind
+        347 -> CircleSlash
+        348 -> CircleStop
+        349 -> CircleX
+        350 -> CircleYuan
+        351 -> CircuitBoard
+        352 -> Clapperboard
+        353 -> ClapperboardAi
+        354 -> Clipboard
+        355 -> ClipboardAi
+        356 -> ClipboardCheck
+        357 -> ClipboardCopy
+        358 -> ClipboardList
+        359 -> ClipboardMinus
+        360 -> ClipboardPaste
+        361 -> ClipboardPlus
+        362 -> ClipboardType
+        363 -> ClipboardX
+        364 -> Clock
+        365 -> ClockAi
+        366 -> ClockAlert
+        367 -> ClockArrowDown
+        368 -> ClockArrowUp
+        369 -> ClockCheck
+        370 -> ClockDot
+        371 -> ClockFading
+        372 -> ClockPlus
+        373 -> ClosedCaption
+        374 -> Cloud
+        375 -> CloudAi
+        376 -> CloudAlert
+        377 -> CloudBackup
+        378 -> CloudCheck
+        379 -> CloudCog
+        380 -> CloudDownload
+        381 -> CloudDrizzle
+        382 -> CloudFog
+        383 -> CloudHail
+        384 -> CloudLightning
+        385 -> CloudLightningRain
+        386 -> CloudLock
+        387 -> CloudMoon
+        388 -> CloudMoonRain
+        389 -> CloudOff
+        390 -> CloudRain
+        391 -> CloudRainHeavy
+        392 -> CloudRainWind
+        393 -> CloudSleet
+        394 -> CloudSnow
+        395 -> CloudSun
+        396 -> CloudSunRain
+        397 -> CloudSync
+        398 -> CloudUpload
+        399 -> CloudX
+        400 -> Clouds
+        401 -> Clover
+        402 -> Club
+        403 -> Cocktail
+        404 -> Code
+        405 -> CodeAi
+        406 -> Coffee
+        407 -> Coin
+        408 -> Coins
+        409 -> Columns
+        410 -> Columns2
+        411 -> ColumnsAi
+        412 -> Comb
+        413 -> CombinationLock
+        414 -> Command
+        415 -> Compass
+        416 -> Compass3
+        417 -> CompassDrawing
+        418 -> Component
+        419 -> Computer
+        420 -> ConciergeBell
+        421 -> Cone
+        422 -> ConferenceCamera
+        423 -> Construction
+        424 -> Contact
+        425 -> ContactBook
+        426 -> ContactRound
+        427 -> Container
+        428 -> Contract
+        429 -> ContractAi
+        430 -> Contrast
+        431 -> Cookie
+        432 -> CookingPot
+        433 -> CookingPotAi
+        434 -> Copy
+        435 -> CopyAi
+        436 -> CornerDownLeft
+        437 -> CornerDownRight
+        438 -> CornerLeftDown
+        439 -> CornerLeftUp
+        440 -> CornerRightDown
+        441 -> CornerRightUp
+        442 -> CornerUpLeft
+        443 -> CornerUpRight
+        444 -> Cpu
+        445 -> CpuAi
+        446 -> CreditCard
+        447 -> CreditCardAi
+        448 -> CreditCardCheck
+        449 -> CreditCardOff
+        450 -> CreditCardPlus
+        451 -> CreditCardX
+        452 -> CreditCards
+        453 -> Croissant
+        454 -> Crop
+        455 -> CropAi
+        456 -> Cross
+        457 -> Crosshair
+        458 -> Crown
+        459 -> Crutch
+        460 -> Cube
+        461 -> Cube2
+        462 -> CubeAi
+        463 -> Cuboid
+        464 -> CupSoda
+        465 -> CurrencyBitcoin
+        466 -> CurrencyCent
+        467 -> CurrencyDollar
+        468 -> CurrencyEuro
+        469 -> CurrencyFranc
+        470 -> CurrencyLira
+        471 -> CurrencyPound
+        472 -> CurrencyRuble
+        473 -> CurrencyRupee
+        474 -> CurrencyWon
+        475 -> CurrencyYuan
+        476 -> Cursor
+        477 -> CursorAi
+        478 -> CursorArrow
+        479 -> Curtains
+        480 -> Cylinder
+        481 -> DPad
+        482 -> Dartboard
+        483 -> Database
+        484 -> DatabaseAi
+        485 -> DatabaseBackup
+        486 -> DatabaseCheck
+        487 -> DatabaseMinus
+        488 -> DatabasePlus
+        489 -> DatabaseX
+        490 -> DatabaseZap
+        491 -> Delete
+        492 -> DeskLamp
+        493 -> Desktop
+        494 -> Detective
+        495 -> DiagramFlowHorizontal
+        496 -> DiagramFlowVertical
+        497 -> DiagramSankey
+        498 -> DialPad
+        499 -> Diamond
+        500 -> DiamondAlert
+        501 -> DiamondMinus
+        502 -> DiamondPlus
+        503 -> Dice
+        504 -> Diff
+        505 -> Directions
+        506 -> Disc
+        507 -> Dishwasher
+        508 -> Divide
+        509 -> Dna
+        510 -> DnaOff
+        511 -> Dock
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk2(index: Int): KubaiIconData = when (index) {
-        512 -> FileSearch
-        513 -> FileSliders
-        514 -> FileSpreadsheet
-        515 -> FileStack
-        516 -> FileSymlink
-        517 -> FileTerminal
-        518 -> FileText
-        519 -> FileType
-        520 -> FileUp
-        521 -> FileUser
-        522 -> FileVideo
-        523 -> FileWarning
-        524 -> FileX
-        525 -> Files
-        526 -> FilingCabinet
-        527 -> Film
-        528 -> Filter
-        529 -> Fingerprint
-        530 -> FireTruck
-        531 -> Fireplace
-        532 -> FirstAid
-        533 -> Fish
-        534 -> FitnessBand
-        535 -> Flag
-        536 -> FlagOff
-        537 -> FlagTriangle
-        538 -> FlagTriangleRight
-        539 -> Flame
-        540 -> Flashlight
-        541 -> FlashlightOff
-        542 -> Flask
-        543 -> FlaskOff
-        544 -> FlaskRound
-        545 -> FloorLamp
-        546 -> Flower
-        547 -> FlowerTulip
-        548 -> Focus
-        549 -> FoldHorizontal
-        550 -> FoldVertical
-        551 -> Folder
-        552 -> FolderArchive
-        553 -> FolderBookmark
-        554 -> FolderCheck
-        555 -> FolderCode
-        556 -> FolderDown
-        557 -> FolderGit
-        558 -> FolderInput
-        559 -> FolderKanban
-        560 -> FolderLock
-        561 -> FolderMinus
-        562 -> FolderNetwork
-        563 -> FolderOpen
-        564 -> FolderOutput
-        565 -> FolderPlus
-        566 -> FolderSearch
-        567 -> FolderSymlink
-        568 -> FolderUp
-        569 -> FolderUser
-        570 -> FolderX
-        571 -> Folders
-        572 -> Footprints
-        573 -> Forklift
-        574 -> Form
-        575 -> Forward
-        576 -> Frame
-        577 -> Fridge
-        578 -> Frown
-        579 -> FryingPan
-        580 -> Fuel
-        581 -> Fullscreen
-        582 -> Function
-        583 -> Funnel
-        584 -> GalleryHorizontal
-        585 -> GalleryHorizontalEnd
-        586 -> GalleryThumbnails
-        587 -> GalleryVertical
-        588 -> GalleryVerticalEnd
-        589 -> GalleryView
-        590 -> GameConsole
-        591 -> Gamepad
-        592 -> GamepadDirectional
-        593 -> GapHorizontal
-        594 -> GapVertical
-        595 -> Garage
-        596 -> GasCan
-        597 -> Gauge
-        598 -> Gem
-        599 -> Ghost
-        600 -> Gift
-        601 -> GiftBag
-        602 -> GiftCard
-        603 -> GitBranch
-        604 -> GitBranchMinus
-        605 -> GitBranchPlus
-        606 -> GitCommit
-        607 -> GitCommitVertical
-        608 -> GitCompare
-        609 -> GitCompareArrows
-        610 -> GitFork
-        611 -> GitGraph
-        612 -> GitMerge
-        613 -> GitMergeConflict
-        614 -> GitPullRequest
-        615 -> GitPullRequestClosed
-        616 -> GitPullRequestCreate
-        617 -> GitPullRequestDraft
-        618 -> GlassWater
-        619 -> Glasses
-        620 -> Globe
-        621 -> GlobeCode
-        622 -> GlobeStand
-        623 -> GolfFlag
-        624 -> GraduationCap
-        625 -> GraphHub
-        626 -> Grid
-        627 -> Grid3x3
-        628 -> Grip
-        629 -> GripHorizontal
-        630 -> GripVertical
-        631 -> Group
-        632 -> HairDryer
-        633 -> Hammer
-        634 -> Hand
-        635 -> HandGrab
-        636 -> HandTap
-        637 -> Hanger
-        638 -> HardDrive
-        639 -> HardDriveDownload
-        640 -> HardDriveUpload
-        641 -> HardHat
-        642 -> Hash
-        643 -> HatGlasses
-        644 -> Haze
-        645 -> Hd
-        646 -> HdmiPort
-        647 -> Heading
-        648 -> Heading1
-        649 -> Heading2
-        650 -> Heading3
-        651 -> Heading4
-        652 -> Heading5
-        653 -> Heading6
-        654 -> Headlights
-        655 -> Headphones
-        656 -> HeadphonesOff
-        657 -> Headset
-        658 -> Heart
-        659 -> HeartCircle
-        660 -> HeartPulse
-        661 -> Heater
-        662 -> Heatmap
-        663 -> Helicopter
-        664 -> Hexagon
-        665 -> Highlighter
-        666 -> History
-        667 -> Home
-        668 -> Hook
-        669 -> Hospital
-        670 -> HospitalBed
-        671 -> HospitalCross
-        672 -> HospitalCrossCircle
-        673 -> HospitalCrossSquare
-        674 -> HotAirBalloon
-        675 -> Hotel
-        676 -> Hourglass
-        677 -> Hurricane
-        678 -> IceCream
-        679 -> IceCreamBowl
-        680 -> IcePop
-        681 -> IdBadge
-        682 -> Image
-        683 -> ImageCheck
-        684 -> ImageDown
-        685 -> ImageMinus
-        686 -> ImageOff
-        687 -> ImagePlay
-        688 -> ImagePlus
-        689 -> ImageSparkles
-        690 -> ImageUp
-        691 -> ImageUpscale
-        692 -> Images
-        693 -> Import
-        694 -> Inbox
-        695 -> InboxArrowDown
-        696 -> InboxArrowUp
-        697 -> Indent
-        698 -> Infinity
-        699 -> Info
-        700 -> Inhaler
-        701 -> Inspect
-        702 -> Invoice
-        703 -> InvoiceCheck
-        704 -> InvoiceX
-        705 -> Iron
-        706 -> Italic
-        707 -> ItemTracker
-        708 -> IterationCcw
-        709 -> IterationCw
-        710 -> Joystick
-        711 -> JumpRope
-        712 -> Kanban
-        713 -> Kettle
-        714 -> Kettlebell
-        715 -> Key
-        716 -> KeyCard
-        717 -> KeyRound
-        718 -> KeySkeleton
-        719 -> KeySquare
-        720 -> Keyboard
-        721 -> Ladder
-        722 -> Ladybug
-        723 -> Lambda
-        724 -> Lamp
-        725 -> LampCeiling
-        726 -> Landmark
-        727 -> Languages
-        728 -> Laptop
-        729 -> Lasso
-        730 -> LassoSelect
-        731 -> Laugh
-        732 -> Layers
-        733 -> LayersMinus
-        734 -> LayersPlus
-        735 -> LayoutDashboard
-        736 -> LayoutGrid
-        737 -> LayoutList
-        738 -> LayoutPanelLeft
-        739 -> LayoutPanelTop
-        740 -> LayoutTemplate
-        741 -> Leaf
-        742 -> LetterSpacing
-        743 -> Letters
-        744 -> Library
-        745 -> Lifebuoy
-        746 -> Ligature
-        747 -> LightSwitch
-        748 -> Lightbulb
-        749 -> LightbulbOff
-        750 -> Lighthouse
-        751 -> LineHeight
-        752 -> LineSquiggle
-        753 -> LineStyle
-        754 -> Link
-        755 -> Link2
-        756 -> Lipstick
-        757 -> List
-        758 -> ListCheck
-        759 -> ListChecks
-        760 -> ListMinus
-        761 -> ListOrdered
-        762 -> ListPlus
-        763 -> ListTodo
-        764 -> ListTree
-        765 -> ListVideo
-        766 -> ListView
-        767 -> ListX
+        512 -> Dog
+        513 -> Donut
+        514 -> Door
+        515 -> DoorOpen
+        516 -> Doorbell
+        517 -> Dot
+        518 -> Download
+        519 -> DownloadAi
+        520 -> Drill
+        521 -> Droplet
+        522 -> DropletOff
+        523 -> Droplets
+        524 -> Dumbbell
+        525 -> EReader
+        526 -> Ear
+        527 -> EarOff
+        528 -> Earbuds
+        529 -> Eclipse
+        530 -> Egg
+        531 -> Eject
+        532 -> Equal
+        533 -> EqualNot
+        534 -> Equalizer
+        535 -> Eraser
+        536 -> EraserAi
+        537 -> EthernetPort
+        538 -> EvCharger
+        539 -> EvChargerCheck
+        540 -> EvChargerOff
+        541 -> ExclamationMark
+        542 -> Expand
+        543 -> ExpandAi
+        544 -> Export
+        545 -> ExternalLink
+        546 -> ExternalLinkCircle
+        547 -> Eye
+        548 -> EyeAi
+        549 -> EyeClosed
+        550 -> EyeDrops
+        551 -> EyeOff
+        552 -> FaceMask
+        553 -> Factory
+        554 -> FactoryAi
+        555 -> Fan
+        556 -> FanOff
+        557 -> FastForward
+        558 -> Faucet
+        559 -> Feather
+        560 -> FerrisWheel
+        561 -> File
+        562 -> FileArchive
+        563 -> FileAudio
+        564 -> FileBox
+        565 -> FileChart
+        566 -> FileCheck
+        567 -> FileCode
+        568 -> FileDatabase
+        569 -> FileDiff
+        570 -> FileDown
+        571 -> FileHeart
+        572 -> FileImage
+        573 -> FileInput
+        574 -> FileLock
+        575 -> FileMinus
+        576 -> FileMusic
+        577 -> FileOutput
+        578 -> FilePieChart
+        579 -> FilePlus
+        580 -> FileScan
+        581 -> FileSearch
+        582 -> FileSliders
+        583 -> FileSpreadsheet
+        584 -> FileStack
+        585 -> FileSymlink
+        586 -> FileTerminal
+        587 -> FileText
+        588 -> FileTextAi
+        589 -> FileType
+        590 -> FileUp
+        591 -> FileUser
+        592 -> FileVideo
+        593 -> FileWarning
+        594 -> FileX
+        595 -> Files
+        596 -> FilingCabinet
+        597 -> Film
+        598 -> FilmAi
+        599 -> FilmPlay
+        600 -> Filter
+        601 -> Fingerprint
+        602 -> FingerprintAi
+        603 -> FireTruck
+        604 -> Fireplace
+        605 -> FirstAid
+        606 -> Fish
+        607 -> FitnessBand
+        608 -> Flag
+        609 -> FlagOff
+        610 -> FlagTriangle
+        611 -> FlagTriangleRight
+        612 -> Flame
+        613 -> Flashlight
+        614 -> FlashlightOff
+        615 -> Flask
+        616 -> FlaskOff
+        617 -> FlaskRound
+        618 -> FloorLamp
+        619 -> Flower
+        620 -> FlowerTulip
+        621 -> Focus
+        622 -> FocusAi
+        623 -> FoldHorizontal
+        624 -> FoldVertical
+        625 -> Folder
+        626 -> FolderAi
+        627 -> FolderArchive
+        628 -> FolderBookmark
+        629 -> FolderCheck
+        630 -> FolderCode
+        631 -> FolderDown
+        632 -> FolderGit
+        633 -> FolderInput
+        634 -> FolderKanban
+        635 -> FolderLock
+        636 -> FolderMinus
+        637 -> FolderNetwork
+        638 -> FolderOpen
+        639 -> FolderOutput
+        640 -> FolderPlus
+        641 -> FolderSearch
+        642 -> FolderSymlink
+        643 -> FolderUp
+        644 -> FolderUser
+        645 -> FolderX
+        646 -> Folders
+        647 -> Footprints
+        648 -> Forklift
+        649 -> Form
+        650 -> FormAi
+        651 -> Forward
+        652 -> Frame
+        653 -> FrameAi
+        654 -> Fridge
+        655 -> Frown
+        656 -> FryingPan
+        657 -> Fuel
+        658 -> Fullscreen
+        659 -> Function
+        660 -> FunctionAi
+        661 -> Funnel
+        662 -> FunnelAi
+        663 -> GalleryHorizontal
+        664 -> GalleryHorizontalEnd
+        665 -> GalleryThumbnails
+        666 -> GalleryVertical
+        667 -> GalleryVerticalEnd
+        668 -> GalleryView
+        669 -> GameConsole
+        670 -> Gamepad
+        671 -> GamepadAi
+        672 -> GamepadDirectional
+        673 -> GapHorizontal
+        674 -> GapVertical
+        675 -> Garage
+        676 -> GasCan
+        677 -> Gauge
+        678 -> GaugeAi
+        679 -> Gem
+        680 -> GemEmerald
+        681 -> Ghost
+        682 -> Gift
+        683 -> GiftAi
+        684 -> GiftBag
+        685 -> GiftCard
+        686 -> GitBranch
+        687 -> GitBranchAi
+        688 -> GitBranchMinus
+        689 -> GitBranchPlus
+        690 -> GitCommit
+        691 -> GitCommitVertical
+        692 -> GitCompare
+        693 -> GitCompareArrows
+        694 -> GitConflict
+        695 -> GitFork
+        696 -> GitGraph
+        697 -> GitMerge
+        698 -> GitMergeConflict
+        699 -> GitPullRequest
+        700 -> GitPullRequestAi
+        701 -> GitPullRequestClosed
+        702 -> GitPullRequestCreate
+        703 -> GitPullRequestDraft
+        704 -> GlassWater
+        705 -> Glasses
+        706 -> Globe
+        707 -> GlobeAi
+        708 -> GlobeCode
+        709 -> GlobeStand
+        710 -> GolfFlag
+        711 -> GraduationCap
+        712 -> GraduationCapAi
+        713 -> GraphHub
+        714 -> Grid
+        715 -> Grid3x3
+        716 -> Grip
+        717 -> GripHorizontal
+        718 -> GripVertical
+        719 -> Group
+        720 -> HairDryer
+        721 -> Hammer
+        722 -> HammerAi
+        723 -> Hand
+        724 -> HandGrab
+        725 -> HandTap
+        726 -> HangTag
+        727 -> Hanger
+        728 -> HardDrive
+        729 -> HardDriveAi
+        730 -> HardDriveDownload
+        731 -> HardDriveUpload
+        732 -> HardHat
+        733 -> Hash
+        734 -> HatGlasses
+        735 -> Haze
+        736 -> Hd
+        737 -> HdmiPort
+        738 -> Heading
+        739 -> Heading1
+        740 -> Heading2
+        741 -> Heading3
+        742 -> Heading4
+        743 -> Heading5
+        744 -> Heading6
+        745 -> Headlights
+        746 -> Headphones
+        747 -> HeadphonesOff
+        748 -> Headset
+        749 -> HeadsetAi
+        750 -> Heart
+        751 -> HeartAi
+        752 -> HeartCircle
+        753 -> HeartPulse
+        754 -> Heater
+        755 -> Heatmap
+        756 -> Helicopter
+        757 -> Hexagon
+        758 -> Highlighter
+        759 -> HighlighterAi
+        760 -> History
+        761 -> HistoryAi
+        762 -> Home
+        763 -> HomeAi
+        764 -> Hook
+        765 -> Hospital
+        766 -> HospitalBed
+        767 -> HospitalCross
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk3(index: Int): KubaiIconData = when (index) {
-        768 -> Live
-        769 -> LivePhoto
-        770 -> Loader
-        771 -> LoaderCircle
-        772 -> LoaderPinwheel
-        773 -> Locate
-        774 -> LocateFixed
-        775 -> LocateOff
-        776 -> LocationArrow
-        777 -> Lock
-        778 -> LockKeyhole
-        779 -> LockKeyholeOpen
-        780 -> LockOff
-        781 -> LockOpen
-        782 -> Locker
-        783 -> LogIn
-        784 -> LogOut
-        785 -> Logs
-        786 -> Luggage
-        787 -> Lungs
-        788 -> Magnet
-        789 -> Mail
-        790 -> MailCheck
-        791 -> MailLock
-        792 -> MailMinus
-        793 -> MailOpen
-        794 -> MailPlus
-        795 -> MailQuestionMark
-        796 -> MailSearch
-        797 -> MailUnread
-        798 -> MailWarning
-        799 -> MailX
-        800 -> Mailbox
-        801 -> Mails
-        802 -> Map
-        803 -> MapMinus
-        804 -> MapPin
-        805 -> MapPinCheck
-        806 -> MapPinHouse
-        807 -> MapPinMinus
-        808 -> MapPinOff
-        809 -> MapPinPlus
-        810 -> MapPinX
-        811 -> MapPinned
-        812 -> MapPlus
-        813 -> Margin
-        814 -> Mars
-        815 -> Maximize
-        816 -> Medal
-        817 -> Megaphone
-        818 -> MegaphoneOff
-        819 -> Meh
-        820 -> MemoryCard
-        821 -> MemoryStick
-        822 -> Menu
-        823 -> Merge
-        824 -> MessageCircle
-        825 -> MessageCircleHeart
-        826 -> MessageCircleOff
-        827 -> MessageCirclePlus
-        828 -> MessageCircleQuestion
-        829 -> MessageCircleReply
-        830 -> MessageCircleX
-        831 -> MessageSquare
-        832 -> MessageSquareCode
-        833 -> MessageSquareDiff
-        834 -> MessageSquareDot
-        835 -> MessageSquareHeart
-        836 -> MessageSquareLock
-        837 -> MessageSquareOff
-        838 -> MessageSquarePlus
-        839 -> MessageSquareQuote
-        840 -> MessageSquareReply
-        841 -> MessageSquareShare
-        842 -> MessageSquareText
-        843 -> MessageSquareWarning
-        844 -> MessageSquareX
-        845 -> Messages
-        846 -> MessagesSquare
-        847 -> Metronome
-        848 -> Mic
-        849 -> MicOff
-        850 -> Microscope
-        851 -> Microwave
-        852 -> Milk
-        853 -> Minimize
-        854 -> Minus
-        855 -> Mirror
-        856 -> Modem
-        857 -> Molecule
-        858 -> Monitor
-        859 -> MonitorCheck
-        860 -> MonitorCloud
-        861 -> MonitorOff
-        862 -> MonitorPause
-        863 -> MonitorPlay
-        864 -> MonitorSmartphone
-        865 -> MonitorStop
-        866 -> MonitorX
-        867 -> Moon
-        868 -> MoonStar
-        869 -> MoreHorizontal
-        870 -> MoreVertical
-        871 -> MortarPestle
-        872 -> Motorcycle
-        873 -> Mountain
-        874 -> MountainSnow
-        875 -> Mouse
-        876 -> MouseOff
-        877 -> MousePointerBan
-        878 -> MousePointerClick
-        879 -> Move
-        880 -> MoveDiagonal
-        881 -> MoveDiagonal2
-        882 -> MoveHorizontal
-        883 -> MoveVertical
-        884 -> Mug
-        885 -> Mushroom
-        886 -> Music
-        887 -> Music2
-        888 -> MusicOff
-        889 -> MusicPlayer
-        890 -> Nail
-        891 -> NailPolish
-        892 -> Navigation
-        893 -> NavigationOff
-        894 -> Network
-        895 -> Newspaper
-        896 -> Nfc
-        897 -> Notebook
-        898 -> NotebookPen
-        899 -> NotebookTabs
-        900 -> NotebookText
-        901 -> Notepad
-        902 -> NutBolt
-        903 -> Octagon
-        904 -> OctagonAlert
-        905 -> OctagonMinus
-        906 -> OctagonPause
-        907 -> OctagonX
-        908 -> OilCan
-        909 -> Ointment
-        910 -> Option
-        911 -> Orbit
-        912 -> Outdent
-        913 -> Oval
-        914 -> Oven
-        915 -> Overline
-        916 -> Owl
-        917 -> Package
-        918 -> PaintBucket
-        919 -> PaintRoller
-        920 -> Paintbrush
-        921 -> Palette
-        922 -> PanelBottom
-        923 -> PanelBottomClose
-        924 -> PanelBottomOpen
-        925 -> PanelLeftClose
-        926 -> PanelLeftOpen
-        927 -> PanelRight
-        928 -> PanelRightClose
-        929 -> PanelRightOpen
-        930 -> PanelTopClose
-        931 -> PanelTopOpen
-        932 -> PanelsLeftBottom
-        933 -> PanelsRightBottom
-        934 -> PanelsTopLeft
-        935 -> Panorama
-        936 -> PaperShredder
-        937 -> Paperclip
-        938 -> Parachute
-        939 -> Parallelogram
-        940 -> Parentheses
-        941 -> Parking
-        942 -> ParkingOff
-        943 -> Passkey
-        944 -> Passport
-        945 -> Password
-        946 -> PasswordCheck
-        947 -> Pause
-        948 -> Paw
-        949 -> PcCase
-        950 -> Pen
-        951 -> PenOff
-        952 -> PenTool
-        953 -> Pencil
-        954 -> PencilCase
-        955 -> PencilCup
-        956 -> PencilLine
-        957 -> PencilRuler
-        958 -> PencilSparkles
-        959 -> Pentagon
-        960 -> Percent
-        961 -> Perfume
-        962 -> PersonRunning
-        963 -> PersonStanding
-        964 -> PersonWalking
-        965 -> PersonWaving
-        966 -> PetriDish
-        967 -> Phone
-        968 -> PhoneCall
-        969 -> PhoneForwarded
-        970 -> PhoneHangUp
-        971 -> PhoneIncoming
-        972 -> PhoneLog
-        973 -> PhoneMissed
-        974 -> PhoneOff
-        975 -> PhoneOutgoing
-        976 -> PhoneVibrate
-        977 -> Pi
-        978 -> Pickaxe
-        979 -> PictureInPicture
-        980 -> PiggyBank
-        981 -> Pilcrow
-        982 -> PilcrowLeft
-        983 -> PilcrowRight
-        984 -> Pill
-        985 -> PillBottle
-        986 -> Pills
-        987 -> Pin
-        988 -> PinOff
-        989 -> PingPong
-        990 -> Pipette
-        991 -> Pizza
-        992 -> Plane
-        993 -> PlaneLanding
-        994 -> PlaneTakeoff
-        995 -> Planet
-        996 -> Plant
-        997 -> Play
-        998 -> PlayCircle
-        999 -> PlayPause
-        1000 -> Playlist
-        1001 -> Plug
-        1002 -> PlugZap
-        1003 -> Plus
-        1004 -> PlusSquare
-        1005 -> Podcast
-        1006 -> Podium
-        1007 -> Pointer
-        1008 -> PoliceCar
-        1009 -> PosTerminal
-        1010 -> Power
-        1011 -> Presentation
-        1012 -> Printer
-        1013 -> PrinterCheck
-        1014 -> PrinterX
-        1015 -> Projector
-        1016 -> ProjectorScreen
-        1017 -> Protractor
-        1018 -> Puzzle
-        1019 -> Pyramid
-        1020 -> QrCode
-        1021 -> QuestionMark
-        1022 -> Quote
-        1023 -> Rabbit
+        768 -> HospitalCrossCircle
+        769 -> HospitalCrossSquare
+        770 -> HotAirBalloon
+        771 -> Hotel
+        772 -> Hourglass
+        773 -> Hurricane
+        774 -> IceCream
+        775 -> IceCreamBowl
+        776 -> IcePop
+        777 -> IdBadge
+        778 -> IdPhoto
+        779 -> Image
+        780 -> ImageAi
+        781 -> ImageCheck
+        782 -> ImageDown
+        783 -> ImageMinus
+        784 -> ImageOff
+        785 -> ImagePlay
+        786 -> ImagePlus
+        787 -> ImageSparkles
+        788 -> ImageUp
+        789 -> ImageUpscale
+        790 -> Images
+        791 -> Import
+        792 -> Inbox
+        793 -> InboxAi
+        794 -> InboxArrowDown
+        795 -> InboxArrowUp
+        796 -> Indent
+        797 -> Infinity
+        798 -> Info
+        799 -> Inhaler
+        800 -> Inspect
+        801 -> Invoice
+        802 -> InvoiceCheck
+        803 -> InvoiceX
+        804 -> Iron
+        805 -> Italic
+        806 -> ItemTracker
+        807 -> IterationCcw
+        808 -> IterationCw
+        809 -> Joystick
+        810 -> JumpRope
+        811 -> Kanban
+        812 -> KanbanAi
+        813 -> Kettle
+        814 -> Kettlebell
+        815 -> Key
+        816 -> KeyCard
+        817 -> KeyRound
+        818 -> KeySkeleton
+        819 -> KeySquare
+        820 -> Keyboard
+        821 -> KeyboardAi
+        822 -> Ladder
+        823 -> Ladybug
+        824 -> Lambda
+        825 -> Lamp
+        826 -> LampCeiling
+        827 -> Landmark
+        828 -> LandmarkAi
+        829 -> Languages
+        830 -> LanguagesAi
+        831 -> Laptop
+        832 -> LaptopAi
+        833 -> Lasso
+        834 -> LassoAi
+        835 -> LassoSelect
+        836 -> Laugh
+        837 -> Layers
+        838 -> LayersAi
+        839 -> LayersMinus
+        840 -> LayersPlus
+        841 -> LayoutDashboard
+        842 -> LayoutDashboardAi
+        843 -> LayoutGrid
+        844 -> LayoutGridAi
+        845 -> LayoutHeader
+        846 -> LayoutList
+        847 -> LayoutMasonry
+        848 -> LayoutPanelLeft
+        849 -> LayoutPanelTop
+        850 -> LayoutSidebar
+        851 -> LayoutTemplate
+        852 -> LayoutTemplateAi
+        853 -> Leaf
+        854 -> LeafAi
+        855 -> LetterSpacing
+        856 -> Letters
+        857 -> Library
+        858 -> Lifebuoy
+        859 -> Ligature
+        860 -> LightSwitch
+        861 -> Lightbulb
+        862 -> LightbulbAi
+        863 -> LightbulbOff
+        864 -> Lighthouse
+        865 -> LineHeight
+        866 -> LineSquiggle
+        867 -> LineStyle
+        868 -> Link
+        869 -> Link2
+        870 -> LinkAi
+        871 -> Lipstick
+        872 -> List
+        873 -> ListAi
+        874 -> ListCheck
+        875 -> ListChecks
+        876 -> ListChecksAi
+        877 -> ListMinus
+        878 -> ListOrdered
+        879 -> ListPlus
+        880 -> ListTodo
+        881 -> ListTree
+        882 -> ListVideo
+        883 -> ListView
+        884 -> ListX
+        885 -> Live
+        886 -> LivePhoto
+        887 -> Loader
+        888 -> LoaderCircle
+        889 -> LoaderPinwheel
+        890 -> Locate
+        891 -> Locate2
+        892 -> LocateFixed
+        893 -> LocateOff
+        894 -> LocationArrow
+        895 -> Lock
+        896 -> LockAi
+        897 -> LockKeyhole
+        898 -> LockKeyholeOpen
+        899 -> LockOff
+        900 -> LockOpen
+        901 -> Locker
+        902 -> LogIn
+        903 -> LogOut
+        904 -> Logs
+        905 -> Luggage
+        906 -> LuggageAi
+        907 -> Lungs
+        908 -> Magnet
+        909 -> Mail
+        910 -> MailAi
+        911 -> MailCheck
+        912 -> MailLock
+        913 -> MailMinus
+        914 -> MailOpen
+        915 -> MailPlus
+        916 -> MailQuestionMark
+        917 -> MailSearch
+        918 -> MailUnread
+        919 -> MailWarning
+        920 -> MailX
+        921 -> Mailbox
+        922 -> Mails
+        923 -> Map
+        924 -> MapAi
+        925 -> MapMinus
+        926 -> MapPin
+        927 -> MapPinAi
+        928 -> MapPinCheck
+        929 -> MapPinHouse
+        930 -> MapPinMinus
+        931 -> MapPinOff
+        932 -> MapPinPlus
+        933 -> MapPinX
+        934 -> MapPinned
+        935 -> MapPlus
+        936 -> Margin
+        937 -> Mars
+        938 -> Maximize
+        939 -> Medal
+        940 -> Megaphone
+        941 -> MegaphoneAi
+        942 -> MegaphoneOff
+        943 -> Meh
+        944 -> MemoryCard
+        945 -> MemoryStick
+        946 -> MemoryStickAi
+        947 -> Menu
+        948 -> Merge
+        949 -> MessageCircle
+        950 -> MessageCircleAi
+        951 -> MessageCircleHeart
+        952 -> MessageCircleOff
+        953 -> MessageCirclePlus
+        954 -> MessageCircleQuestion
+        955 -> MessageCircleReply
+        956 -> MessageCircleX
+        957 -> MessageSquare
+        958 -> MessageSquareAi
+        959 -> MessageSquareCode
+        960 -> MessageSquareDiff
+        961 -> MessageSquareDot
+        962 -> MessageSquareHeart
+        963 -> MessageSquareLock
+        964 -> MessageSquareOff
+        965 -> MessageSquarePlus
+        966 -> MessageSquareQuote
+        967 -> MessageSquareReply
+        968 -> MessageSquareShare
+        969 -> MessageSquareText
+        970 -> MessageSquareTextAi
+        971 -> MessageSquareWarning
+        972 -> MessageSquareX
+        973 -> Messages
+        974 -> MessagesSquare
+        975 -> Metronome
+        976 -> Mic
+        977 -> MicAi
+        978 -> MicOff
+        979 -> Microscope
+        980 -> Microwave
+        981 -> Milk
+        982 -> Minimize
+        983 -> Minus
+        984 -> Mirror
+        985 -> Modem
+        986 -> Molecule
+        987 -> Monitor
+        988 -> MonitorAi
+        989 -> MonitorCheck
+        990 -> MonitorCloud
+        991 -> MonitorOff
+        992 -> MonitorPause
+        993 -> MonitorPlay
+        994 -> MonitorSmartphone
+        995 -> MonitorStop
+        996 -> MonitorX
+        997 -> Moon
+        998 -> MoonStar
+        999 -> MoreHorizontal
+        1000 -> MoreVertical
+        1001 -> MortarPestle
+        1002 -> Motorcycle
+        1003 -> Mountain
+        1004 -> MountainSnow
+        1005 -> Mouse
+        1006 -> MouseOff
+        1007 -> MousePointerBan
+        1008 -> MousePointerClick
+        1009 -> MouseWired
+        1010 -> Move
+        1011 -> MoveDiagonal
+        1012 -> MoveDiagonal2
+        1013 -> MoveHorizontal
+        1014 -> MoveVertical
+        1015 -> Mug
+        1016 -> Mushroom
+        1017 -> Music
+        1018 -> Music2
+        1019 -> MusicAi
+        1020 -> MusicOff
+        1021 -> MusicPlayer
+        1022 -> Nail
+        1023 -> NailPolish
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk4(index: Int): KubaiIconData = when (index) {
-        1024 -> Radar
-        1025 -> Radiation
-        1026 -> Radio
-        1027 -> RadioTower
-        1028 -> Rainbow
-        1029 -> Rake
-        1030 -> Ratio
-        1031 -> Receipt
-        1032 -> Record
-        1033 -> RectangleEllipsis
-        1034 -> RectangleHorizontal
-        1035 -> RectangleHorizontalPlay
-        1036 -> RectangleVertical
-        1037 -> Redo
-        1038 -> Redo2
-        1039 -> Regex
-        1040 -> Remote
-        1041 -> RemoveFormatting
-        1042 -> Repeat
-        1043 -> Repeat1
-        1044 -> Replace
-        1045 -> ReplaceAll
-        1046 -> Reply
-        1047 -> ReplyAll
-        1048 -> Rewind
-        1049 -> RingLight
-        1050 -> Road
-        1051 -> RobotVacuum
-        1052 -> Rocket
-        1053 -> Rotate3d
-        1054 -> RotateCcw
-        1055 -> RotateCw
-        1056 -> Route
-        1057 -> Router
-        1058 -> Rows
-        1059 -> Rss
-        1060 -> Ruler
-        1061 -> RunningShoe
-        1062 -> Safe
-        1063 -> Sailboat
-        1064 -> Salad
-        1065 -> Satellite
-        1066 -> SatelliteDish
-        1067 -> Save
-        1068 -> SaveAll
-        1069 -> Scale
-        1070 -> Scale3d
-        1071 -> Scaling
-        1072 -> Scalpel
-        1073 -> Scan
-        1074 -> ScanBarcode
-        1075 -> ScanEye
-        1076 -> ScanFace
-        1077 -> ScanFingerprint
-        1078 -> ScanLine
-        1079 -> ScanQr
-        1080 -> ScanSearch
-        1081 -> ScanText
-        1082 -> ScanUser
-        1083 -> Scanner
-        1084 -> School
-        1085 -> SchoolBell
-        1086 -> Scissors
-        1087 -> Scooter
-        1088 -> ScreenShare
-        1089 -> ScreenShareOff
-        1090 -> Screwdriver
-        1091 -> Scroll
-        1092 -> SdCard
-        1093 -> Search
-        1094 -> SearchCheck
-        1095 -> SearchCode
-        1096 -> SearchSlash
-        1097 -> SearchX
-        1098 -> Section
-        1099 -> SecurityKey
-        1100 -> Semicircle
-        1101 -> Send
-        1102 -> SendHorizontal
-        1103 -> SendToBack
-        1104 -> SeparatorHorizontal
-        1105 -> SeparatorVertical
-        1106 -> Server
-        1107 -> ServerCrash
-        1108 -> ServerNas
-        1109 -> ServerRack
-        1110 -> Settings
-        1111 -> Shapes
-        1112 -> Share
-        1113 -> Share2
-        1114 -> Sheet
-        1115 -> Shield
-        1116 -> ShieldAlert
-        1117 -> ShieldBan
-        1118 -> ShieldCheck
-        1119 -> ShieldHalf
-        1120 -> ShieldHeart
-        1121 -> ShieldKeyhole
-        1122 -> ShieldLock
-        1123 -> ShieldMinus
-        1124 -> ShieldOff
-        1125 -> ShieldPlus
-        1126 -> ShieldQuestionMark
-        1127 -> ShieldSearch
-        1128 -> ShieldUser
-        1129 -> ShieldX
-        1130 -> Ship
-        1131 -> ShipWheel
-        1132 -> ShippingContainer
-        1133 -> Shirt
-        1134 -> ShoppingBag
-        1135 -> ShoppingBagCheck
-        1136 -> ShoppingBagPlus
-        1137 -> ShoppingCart
-        1138 -> ShoppingCartCheck
-        1139 -> ShoppingCartMinus
-        1140 -> ShoppingCartPlus
-        1141 -> Shortcut
-        1142 -> Shovel
-        1143 -> Shower
-        1144 -> Shrink
-        1145 -> Shuffle
-        1146 -> Sidebar
-        1147 -> Sigma
-        1148 -> Signal
-        1149 -> SignalHigh
-        1150 -> SignalLow
-        1151 -> SignalMedium
-        1152 -> SignalZero
-        1153 -> Signature
-        1154 -> Signpost
-        1155 -> SignpostBig
-        1156 -> SimCard
-        1157 -> Siren
-        1158 -> Sitemap
-        1159 -> Skateboard
-        1160 -> SkipBack
-        1161 -> SkipForward
-        1162 -> Sleep
-        1163 -> Sliders
-        1164 -> SlidersVertical
-        1165 -> Slideshow
-        1166 -> SmartLock
-        1167 -> SmartSpeaker
-        1168 -> Smartphone
-        1169 -> SmartphoneCharging
-        1170 -> SmartphoneNfc
-        1171 -> Smile
-        1172 -> SmokeDetector
-        1173 -> Snail
-        1174 -> Snowflake
-        1175 -> Snowman
-        1176 -> SoccerBall
-        1177 -> Socket
-        1178 -> Sofa
-        1179 -> SolarPanel
-        1180 -> Sort
-        1181 -> Soup
-        1182 -> Space
-        1183 -> Spade
-        1184 -> Sparkle
-        1185 -> Sparkles
-        1186 -> Speaker
-        1187 -> SpeakerOff
-        1188 -> Speech
-        1189 -> SpellCheck
-        1190 -> SpiritLevel
-        1191 -> Spline
-        1192 -> SplinePointer
-        1193 -> Split
-        1194 -> SplitView
-        1195 -> SprayCan
-        1196 -> Sprout
-        1197 -> Square
-        1198 -> SquareActivity
-        1199 -> SquareArrowDown
-        1200 -> SquareArrowLeft
-        1201 -> SquareArrowRight
-        1202 -> SquareArrowUp
-        1203 -> SquareArrowUpRight
-        1204 -> SquareChevronDown
-        1205 -> SquareChevronLeft
-        1206 -> SquareChevronRight
-        1207 -> SquareChevronUp
-        1208 -> SquareCode
-        1209 -> SquareDashed
-        1210 -> SquareDot
-        1211 -> SquareMinus
-        1212 -> SquarePause
-        1213 -> SquarePen
-        1214 -> SquarePlay
-        1215 -> SquareRoot
-        1216 -> SquareSlash
-        1217 -> SquareSplitHorizontal
-        1218 -> SquareSplitVertical
-        1219 -> SquareTerminal
-        1220 -> SquareX
-        1221 -> SquaresExclude
-        1222 -> SquaresIntersect
-        1223 -> SquaresSubtract
-        1224 -> SquaresUnite
-        1225 -> Squircle
-        1226 -> Stamp
-        1227 -> Star
-        1228 -> StarCircle
-        1229 -> StarHalf
-        1230 -> StarOff
-        1231 -> StarSquare
-        1232 -> SteeringWheel
-        1233 -> StepBack
-        1234 -> StepForward
-        1235 -> Stethoscope
-        1236 -> Sticker
-        1237 -> StickyNote
-        1238 -> StickyNotes
-        1239 -> Stop
-        1240 -> Stopwatch
-        1241 -> Store
-        1242 -> StreetLamp
-        1243 -> StretchHorizontal
-        1244 -> StretchVertical
-        1245 -> Strikethrough
-        1246 -> StrokeWidth
-        1247 -> Stylus
-        1248 -> Submarine
-        1249 -> Subscript
-        1250 -> Subtitles
-        1251 -> Subway
-        1252 -> SuitcaseRolling
-        1253 -> Sun
-        1254 -> SunDim
-        1255 -> SunHorizon
-        1256 -> SunMedium
-        1257 -> SunMoon
-        1258 -> Sunflower
-        1259 -> Sunrise
-        1260 -> Sunset
-        1261 -> Superscript
-        1262 -> SwatchBook
-        1263 -> SwitchCamera
-        1264 -> Sync
-        1265 -> Syringe
-        1266 -> TabGroup
-        1267 -> Table
-        1268 -> TableOfContents
-        1269 -> Tablet
-        1270 -> TabletSmartphone
-        1271 -> Tag
-        1272 -> Tags
-        1273 -> TapeMeasure
-        1274 -> TapeRoll
-        1275 -> Target
-        1276 -> TargetArrow
-        1277 -> Taxi
-        1278 -> Teapot
-        1279 -> Telescope
+        1024 -> Navigation
+        1025 -> NavigationOff
+        1026 -> Network
+        1027 -> NetworkAi
+        1028 -> Newspaper
+        1029 -> NewspaperAi
+        1030 -> Nfc
+        1031 -> Notebook
+        1032 -> NotebookPen
+        1033 -> NotebookTabs
+        1034 -> NotebookText
+        1035 -> NotebookTextAi
+        1036 -> Notepad
+        1037 -> NutBolt
+        1038 -> Octagon
+        1039 -> OctagonAlert
+        1040 -> OctagonMinus
+        1041 -> OctagonPause
+        1042 -> OctagonX
+        1043 -> OilCan
+        1044 -> Ointment
+        1045 -> Option
+        1046 -> Orbit
+        1047 -> Outdent
+        1048 -> Oval
+        1049 -> Oven
+        1050 -> Overline
+        1051 -> Owl
+        1052 -> Package
+        1053 -> PaintBucket
+        1054 -> PaintBucketAi
+        1055 -> PaintRoller
+        1056 -> Paintbrush
+        1057 -> PaintbrushAi
+        1058 -> Palette
+        1059 -> PaletteAi
+        1060 -> PanelBottom
+        1061 -> PanelBottomClose
+        1062 -> PanelBottomOpen
+        1063 -> PanelLeftClose
+        1064 -> PanelLeftOpen
+        1065 -> PanelRight
+        1066 -> PanelRightClose
+        1067 -> PanelRightOpen
+        1068 -> PanelTopClose
+        1069 -> PanelTopOpen
+        1070 -> PanelsLeftBottom
+        1071 -> PanelsRightBottom
+        1072 -> PanelsTopLeft
+        1073 -> Panorama
+        1074 -> PaperShredder
+        1075 -> Paperclip
+        1076 -> Parachute
+        1077 -> Parallelogram
+        1078 -> Parentheses
+        1079 -> Parking
+        1080 -> ParkingOff
+        1081 -> Passkey
+        1082 -> Passport
+        1083 -> Password
+        1084 -> PasswordCheck
+        1085 -> Pause
+        1086 -> Paw
+        1087 -> PcCase
+        1088 -> Pen
+        1089 -> PenOff
+        1090 -> PenTool
+        1091 -> PenToolAi
+        1092 -> Pencil
+        1093 -> PencilCase
+        1094 -> PencilCup
+        1095 -> PencilLine
+        1096 -> PencilRuler
+        1097 -> PencilScribble
+        1098 -> PencilSparkles
+        1099 -> Pentagon
+        1100 -> Percent
+        1101 -> PercentAi
+        1102 -> Perfume
+        1103 -> PersonRunning
+        1104 -> PersonStanding
+        1105 -> PersonWalking
+        1106 -> PersonWaving
+        1107 -> PetriDish
+        1108 -> Phone
+        1109 -> PhoneAi
+        1110 -> PhoneCall
+        1111 -> PhoneForwarded
+        1112 -> PhoneHangUp
+        1113 -> PhoneIncoming
+        1114 -> PhoneLog
+        1115 -> PhoneMissed
+        1116 -> PhoneOff
+        1117 -> PhoneOutgoing
+        1118 -> PhoneVibrate
+        1119 -> Pi
+        1120 -> Pickaxe
+        1121 -> PictureInPicture
+        1122 -> PiggyBank
+        1123 -> Pilcrow
+        1124 -> PilcrowLeft
+        1125 -> PilcrowRight
+        1126 -> Pill
+        1127 -> PillBottle
+        1128 -> Pills
+        1129 -> Pin
+        1130 -> PinOff
+        1131 -> PinTilt
+        1132 -> PingPong
+        1133 -> Pipette
+        1134 -> PipetteAi
+        1135 -> Pizza
+        1136 -> Plane
+        1137 -> PlaneAi
+        1138 -> PlaneLanding
+        1139 -> PlaneTakeoff
+        1140 -> Planet
+        1141 -> Plant
+        1142 -> Play
+        1143 -> PlayCircle
+        1144 -> PlayPause
+        1145 -> Playlist
+        1146 -> PlaylistAi
+        1147 -> Plug
+        1148 -> PlugAi
+        1149 -> PlugZap
+        1150 -> Plus
+        1151 -> PlusSmall
+        1152 -> PlusSquare
+        1153 -> PocketCompass
+        1154 -> Podcast
+        1155 -> PodcastAi
+        1156 -> Podium
+        1157 -> Pointer
+        1158 -> PoliceCar
+        1159 -> PosTerminal
+        1160 -> Power
+        1161 -> Presentation
+        1162 -> PresentationAi
+        1163 -> Printer
+        1164 -> PrinterAi
+        1165 -> PrinterCheck
+        1166 -> PrinterX
+        1167 -> Projector
+        1168 -> ProjectorScreen
+        1169 -> Protractor
+        1170 -> Puzzle
+        1171 -> PuzzleAi
+        1172 -> Pyramid
+        1173 -> QrCode
+        1174 -> QuestionMark
+        1175 -> Quote
+        1176 -> Rabbit
+        1177 -> Radar
+        1178 -> Radiation
+        1179 -> Radio
+        1180 -> RadioTower
+        1181 -> Rainbow
+        1182 -> Rake
+        1183 -> Ratio
+        1184 -> Receipt
+        1185 -> ReceiptAi
+        1186 -> Record
+        1187 -> RectangleEllipsis
+        1188 -> RectangleHorizontal
+        1189 -> RectangleHorizontalPlay
+        1190 -> RectangleVertical
+        1191 -> Redo
+        1192 -> Redo2
+        1193 -> Regex
+        1194 -> Remote
+        1195 -> RemoveFormatting
+        1196 -> Repeat
+        1197 -> Repeat1
+        1198 -> Replace
+        1199 -> ReplaceAll
+        1200 -> Reply
+        1201 -> ReplyAi
+        1202 -> ReplyAll
+        1203 -> Rewind
+        1204 -> RingLight
+        1205 -> Road
+        1206 -> RobotVacuum
+        1207 -> Rocket
+        1208 -> RocketAi
+        1209 -> Rotate3d
+        1210 -> RotateCcw
+        1211 -> RotateCw
+        1212 -> Route
+        1213 -> RouteAi
+        1214 -> Router
+        1215 -> Rows
+        1216 -> Rss
+        1217 -> RubberStamp
+        1218 -> Ruler
+        1219 -> RunningShoe
+        1220 -> Safe
+        1221 -> Sailboat
+        1222 -> Salad
+        1223 -> Satellite
+        1224 -> SatelliteDish
+        1225 -> Save
+        1226 -> SaveAll
+        1227 -> Scale
+        1228 -> Scale3d
+        1229 -> Scaling
+        1230 -> ScalingAi
+        1231 -> Scalpel
+        1232 -> Scan
+        1233 -> ScanBarcode
+        1234 -> ScanBarcodeAi
+        1235 -> ScanEye
+        1236 -> ScanFace
+        1237 -> ScanFaceAi
+        1238 -> ScanFingerprint
+        1239 -> ScanLine
+        1240 -> ScanQr
+        1241 -> ScanSearch
+        1242 -> ScanText
+        1243 -> ScanTextAi
+        1244 -> ScanUser
+        1245 -> Scanner
+        1246 -> School
+        1247 -> SchoolBell
+        1248 -> Scissors
+        1249 -> ScissorsAi
+        1250 -> Scooter
+        1251 -> ScreenShare
+        1252 -> ScreenShareOff
+        1253 -> Screwdriver
+        1254 -> Scroll
+        1255 -> SdCard
+        1256 -> Search
+        1257 -> SearchAi
+        1258 -> SearchCheck
+        1259 -> SearchCode
+        1260 -> SearchSlash
+        1261 -> SearchX
+        1262 -> Section
+        1263 -> SecurityKey
+        1264 -> Semicircle
+        1265 -> Send
+        1266 -> SendAi
+        1267 -> SendHorizontal
+        1268 -> SendToBack
+        1269 -> SeparatorHorizontal
+        1270 -> SeparatorVertical
+        1271 -> Server
+        1272 -> ServerAi
+        1273 -> ServerCrash
+        1274 -> ServerNas
+        1275 -> ServerRack
+        1276 -> Settings
+        1277 -> SettingsAi
+        1278 -> SettingsHexagon
+        1279 -> Shapes
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 
     private fun getChunk5(index: Int): KubaiIconData = when (index) {
-        1280 -> TennisBall
-        1281 -> Tent
-        1282 -> Terminal
-        1283 -> TestTube
-        1284 -> TestTubeDiagonal
-        1285 -> TestTubes
-        1286 -> TextCursor
-        1287 -> TextCursorInput
-        1288 -> TextInitial
-        1289 -> TextQuote
-        1290 -> TextSearch
-        1291 -> TextSelect
-        1292 -> TextSize
-        1293 -> Thermometer
-        1294 -> ThermometerMedical
-        1295 -> ThermometerSnowflake
-        1296 -> ThermometerSun
-        1297 -> Thermostat
-        1298 -> ThumbsDown
-        1299 -> ThumbsUp
-        1300 -> Ticket
-        1301 -> Tickets
-        1302 -> Timeline
-        1303 -> Timer
-        1304 -> TimerOff
-        1305 -> TimerReset
-        1306 -> Toaster
-        1307 -> Toggle
-        1308 -> ToggleLeft
-        1309 -> Toilet
-        1310 -> Toolbox
-        1311 -> Tooth
-        1312 -> Tornado
-        1313 -> Trackpad
-        1314 -> Tractor
-        1315 -> TrafficCone
-        1316 -> TrafficLight
-        1317 -> Trailer
-        1318 -> Train
-        1319 -> TrainTrack
-        1320 -> Tram
-        1321 -> Trapezoid
-        1322 -> Trash
-        1323 -> Tree
-        1324 -> TreePalm
-        1325 -> TreePine
-        1326 -> Treemap
-        1327 -> Trees
-        1328 -> TrendingDown
-        1329 -> TrendingUp
-        1330 -> TrendingUpDown
-        1331 -> Triangle
-        1332 -> TriangleAlert
-        1333 -> TriangleRight
-        1334 -> TriangleRuler
-        1335 -> Trophy
-        1336 -> Trowel
-        1337 -> Truck
-        1338 -> TruckFront
-        1339 -> Turtle
-        1340 -> Tv
-        1341 -> TvOff
-        1342 -> Tweezers
-        1343 -> TwoFactor
-        1344 -> Type
-        1345 -> TypeOutline
-        1346 -> TypeSquare
-        1347 -> Umbrella
-        1348 -> UmbrellaOff
-        1349 -> Underline
-        1350 -> Undo
-        1351 -> Undo2
-        1352 -> UnfoldHorizontal
-        1353 -> UnfoldVertical
-        1354 -> Ungroup
-        1355 -> Unlink
-        1356 -> Unplug
-        1357 -> Upload
-        1358 -> Usb
-        1359 -> UsbCPort
-        1360 -> UsbPort
-        1361 -> User
-        1362 -> UserCheck
-        1363 -> UserCog
-        1364 -> UserGroup
-        1365 -> UserLock
-        1366 -> UserMinus
-        1367 -> UserPen
-        1368 -> UserPlus
-        1369 -> UserRound
-        1370 -> UserRoundCheck
-        1371 -> UserRoundCog
-        1372 -> UserRoundLock
-        1373 -> UserRoundMinus
-        1374 -> UserRoundPen
-        1375 -> UserRoundPlus
-        1376 -> UserRoundSearch
-        1377 -> UserRoundX
-        1378 -> UserSearch
-        1379 -> UserShield
-        1380 -> UserSquare
-        1381 -> UserStar
-        1382 -> UserX
-        1383 -> Users
-        1384 -> UsersRound
-        1385 -> Utensils
-        1386 -> UtensilsCrossed
-        1387 -> Van
-        1388 -> Variable
-        1389 -> Vault
-        1390 -> VectorPolygon
-        1391 -> VectorSquare
-        1392 -> Venus
-        1393 -> Video
-        1394 -> VideoCall
-        1395 -> VideoLibrary
-        1396 -> VideoOff
-        1397 -> Virus
-        1398 -> Voicemail
-        1399 -> Volcano
-        1400 -> Volleyball
-        1401 -> Volume
-        1402 -> Volume1
-        1403 -> Volume2
-        1404 -> VolumeMinus
-        1405 -> VolumePlus
-        1406 -> VolumeX
-        1407 -> Vote
-        1408 -> Walker
-        1409 -> WalkieTalkie
-        1410 -> Wallet
-        1411 -> WalletCards
-        1412 -> Wand
-        1413 -> WandSparkles
-        1414 -> Wardrobe
-        1415 -> Warehouse
-        1416 -> WashingMachine
-        1417 -> Watch
-        1418 -> Waves
-        1419 -> Waypoints
-        1420 -> Webcam
-        1421 -> WebcamOff
-        1422 -> Webhook
-        1423 -> WebhookOff
-        1424 -> WeightScale
-        1425 -> Wheelchair
-        1426 -> Whistle
-        1427 -> Whiteboard
-        1428 -> WholeWord
-        1429 -> Wifi
-        1430 -> WifiHigh
-        1431 -> WifiLow
-        1432 -> WifiOff
-        1433 -> Wind
-        1434 -> WindSnow
-        1435 -> WindowFrame
-        1436 -> Wine
-        1437 -> WineOff
-        1438 -> Wink
-        1439 -> WirelessCharger
-        1440 -> Workflow
-        1441 -> WrapText
-        1442 -> Wrench
-        1443 -> Wristwatch
-        1444 -> X
-        1445 -> XRay
-        1446 -> Zap
-        1447 -> ZapOff
-        1448 -> ZoomIn
-        1449 -> ZoomOut
+        1280 -> ShapesAi
+        1281 -> Share
+        1282 -> Share2
+        1283 -> Sheet
+        1284 -> Shield
+        1285 -> ShieldAi
+        1286 -> ShieldAlert
+        1287 -> ShieldBan
+        1288 -> ShieldCheck
+        1289 -> ShieldHalf
+        1290 -> ShieldHeart
+        1291 -> ShieldKeyhole
+        1292 -> ShieldLock
+        1293 -> ShieldMinus
+        1294 -> ShieldOff
+        1295 -> ShieldPlus
+        1296 -> ShieldQuestionMark
+        1297 -> ShieldSearch
+        1298 -> ShieldUser
+        1299 -> ShieldX
+        1300 -> Ship
+        1301 -> ShipWheel
+        1302 -> ShippingContainer
+        1303 -> Shirt
+        1304 -> ShirtAi
+        1305 -> ShoppingBag
+        1306 -> ShoppingBagAi
+        1307 -> ShoppingBagCheck
+        1308 -> ShoppingBagPlus
+        1309 -> ShoppingCart
+        1310 -> ShoppingCartAi
+        1311 -> ShoppingCartCheck
+        1312 -> ShoppingCartMinus
+        1313 -> ShoppingCartPlus
+        1314 -> Shortcut
+        1315 -> Shovel
+        1316 -> Shower
+        1317 -> Shrink
+        1318 -> Shuffle
+        1319 -> Shutter
+        1320 -> Sidebar
+        1321 -> SidebarAi
+        1322 -> Sigma
+        1323 -> Signal
+        1324 -> SignalHigh
+        1325 -> SignalLow
+        1326 -> SignalMedium
+        1327 -> SignalZero
+        1328 -> Signature
+        1329 -> SignatureAi
+        1330 -> Signpost
+        1331 -> SignpostBig
+        1332 -> SimCard
+        1333 -> Siren
+        1334 -> Sitemap
+        1335 -> Skateboard
+        1336 -> SkipBack
+        1337 -> SkipForward
+        1338 -> Sleep
+        1339 -> Sliders
+        1340 -> SlidersAi
+        1341 -> SlidersVertical
+        1342 -> Slideshow
+        1343 -> SmartLock
+        1344 -> SmartSpeaker
+        1345 -> Smartphone
+        1346 -> SmartphoneAi
+        1347 -> SmartphoneCharging
+        1348 -> SmartphoneNfc
+        1349 -> Smile
+        1350 -> SmokeDetector
+        1351 -> Snail
+        1352 -> Snowflake
+        1353 -> Snowman
+        1354 -> SoccerBall
+        1355 -> Socket
+        1356 -> Sofa
+        1357 -> SolarPanel
+        1358 -> Sort
+        1359 -> Soup
+        1360 -> Space
+        1361 -> Spade
+        1362 -> Sparkle
+        1363 -> SparkleRays
+        1364 -> Sparkles
+        1365 -> Speaker
+        1366 -> SpeakerOff
+        1367 -> Speech
+        1368 -> SpellCheck
+        1369 -> SpellCheckAi
+        1370 -> SpiritLevel
+        1371 -> Spline
+        1372 -> SplinePointer
+        1373 -> Split
+        1374 -> SplitView
+        1375 -> SprayCan
+        1376 -> Sprout
+        1377 -> Square
+        1378 -> SquareActivity
+        1379 -> SquareArrowDown
+        1380 -> SquareArrowLeft
+        1381 -> SquareArrowRight
+        1382 -> SquareArrowUp
+        1383 -> SquareArrowUpRight
+        1384 -> SquareChevronDown
+        1385 -> SquareChevronLeft
+        1386 -> SquareChevronRight
+        1387 -> SquareChevronUp
+        1388 -> SquareCode
+        1389 -> SquareDashed
+        1390 -> SquareDot
+        1391 -> SquareMinus
+        1392 -> SquarePause
+        1393 -> SquarePen
+        1394 -> SquarePenAi
+        1395 -> SquarePlay
+        1396 -> SquareRoot
+        1397 -> SquareSlash
+        1398 -> SquareSplitHorizontal
+        1399 -> SquareSplitVertical
+        1400 -> SquareTerminal
+        1401 -> SquareX
+        1402 -> SquaresExclude
+        1403 -> SquaresIntersect
+        1404 -> SquaresSubtract
+        1405 -> SquaresUnite
+        1406 -> Squircle
+        1407 -> Stamp
+        1408 -> StampAi
+        1409 -> Star
+        1410 -> StarAi
+        1411 -> StarCircle
+        1412 -> StarHalf
+        1413 -> StarOff
+        1414 -> StarSquare
+        1415 -> StarTilt
+        1416 -> SteeringWheel
+        1417 -> SteeringWheel2
+        1418 -> StepBack
+        1419 -> StepForward
+        1420 -> Stethoscope
+        1421 -> StethoscopeAi
+        1422 -> Sticker
+        1423 -> StickyNote
+        1424 -> StickyNoteAi
+        1425 -> StickyNotes
+        1426 -> Stop
+        1427 -> Stopwatch
+        1428 -> Store
+        1429 -> StoreAi
+        1430 -> StreetLamp
+        1431 -> StretchHorizontal
+        1432 -> StretchVertical
+        1433 -> Strikethrough
+        1434 -> StrokeWidth
+        1435 -> Stylus
+        1436 -> Submarine
+        1437 -> Subscript
+        1438 -> Subtitles
+        1439 -> SubtitlesAi
+        1440 -> Subway
+        1441 -> SuitcaseRolling
+        1442 -> Sun
+        1443 -> SunAi
+        1444 -> SunDim
+        1445 -> SunHorizon
+        1446 -> SunMedium
+        1447 -> SunMoon
+        1448 -> Sunflower
+        1449 -> Sunrise
+        1450 -> Sunset
+        1451 -> Superscript
+        1452 -> SwatchBook
+        1453 -> SwitchCamera
+        1454 -> Sync
+        1455 -> Syringe
+        1456 -> TabGroup
+        1457 -> Table
+        1458 -> TableAi
+        1459 -> TableOfContents
+        1460 -> Tablet
+        1461 -> TabletAi
+        1462 -> TabletSmartphone
+        1463 -> Tag
+        1464 -> TagAi
+        1465 -> Tags
+        1466 -> TapeMeasure
+        1467 -> TapeRoll
+        1468 -> Target
+        1469 -> TargetAi
+        1470 -> TargetArrow
+        1471 -> Taxi
+        1472 -> Teapot
+        1473 -> Telescope
+        1474 -> TelescopeAi
+        1475 -> TennisBall
+        1476 -> Tent
+        1477 -> Terminal
+        1478 -> TerminalAi
+        1479 -> TestTube
+        1480 -> TestTubeDiagonal
+        1481 -> TestTubes
+        1482 -> TextCursor
+        1483 -> TextCursorInput
+        1484 -> TextCursorInputAi
+        1485 -> TextInitial
+        1486 -> TextQuote
+        1487 -> TextSearch
+        1488 -> TextSelect
+        1489 -> TextSize
+        1490 -> Thermometer
+        1491 -> ThermometerMedical
+        1492 -> ThermometerSnowflake
+        1493 -> ThermometerSun
+        1494 -> Thermostat
+        1495 -> ThumbsDown
+        1496 -> ThumbsUp
+        1497 -> ThumbsUpAi
+        1498 -> Ticket
+        1499 -> Tickets
+        1500 -> Timeline
+        1501 -> Timer
+        1502 -> TimerAi
+        1503 -> TimerOff
+        1504 -> TimerReset
+        1505 -> Toaster
+        1506 -> Toggle
+        1507 -> ToggleLeft
+        1508 -> Toilet
+        1509 -> Toolbox
+        1510 -> ToolboxAi
+        1511 -> Tooth
+        1512 -> Tornado
+        1513 -> Trackpad
+        1514 -> Tractor
+        1515 -> TrafficCone
+        1516 -> TrafficLight
+        1517 -> Trailer
+        1518 -> Train
+        1519 -> TrainTrack
+        1520 -> Tram
+        1521 -> Trapezoid
+        1522 -> Trash
+        1523 -> Tree
+        1524 -> TreePalm
+        1525 -> TreePine
+        1526 -> Treemap
+        1527 -> Trees
+        1528 -> TrendingDown
+        1529 -> TrendingUp
+        1530 -> TrendingUpAi
+        1531 -> TrendingUpDown
+        1532 -> Triangle
+        1533 -> TriangleAlert
+        1534 -> TriangleRight
+        1535 -> TriangleRuler
+        else -> throw IndexOutOfBoundsException("Index $index out of bounds")
+    }
+
+    private fun getChunk6(index: Int): KubaiIconData = when (index) {
+        1536 -> Trophy
+        1537 -> Trowel
+        1538 -> Truck
+        1539 -> TruckFront
+        1540 -> Turtle
+        1541 -> Tv
+        1542 -> TvOff
+        1543 -> Tweezers
+        1544 -> TwoFactor
+        1545 -> Type
+        1546 -> TypeOutline
+        1547 -> TypeSquare
+        1548 -> Umbrella
+        1549 -> UmbrellaOff
+        1550 -> Underline
+        1551 -> Undo
+        1552 -> Undo2
+        1553 -> UnfoldHorizontal
+        1554 -> UnfoldVertical
+        1555 -> Ungroup
+        1556 -> UngroupShapes
+        1557 -> Unlink
+        1558 -> Unplug
+        1559 -> Upload
+        1560 -> Usb
+        1561 -> UsbCPort
+        1562 -> UsbPort
+        1563 -> User
+        1564 -> UserAi
+        1565 -> UserCheck
+        1566 -> UserCog
+        1567 -> UserGroup
+        1568 -> UserLock
+        1569 -> UserMinus
+        1570 -> UserPen
+        1571 -> UserPlus
+        1572 -> UserRound
+        1573 -> UserRoundCheck
+        1574 -> UserRoundCog
+        1575 -> UserRoundLock
+        1576 -> UserRoundMinus
+        1577 -> UserRoundPen
+        1578 -> UserRoundPlus
+        1579 -> UserRoundSearch
+        1580 -> UserRoundX
+        1581 -> UserSearch
+        1582 -> UserShield
+        1583 -> UserSquare
+        1584 -> UserStar
+        1585 -> UserX
+        1586 -> Users
+        1587 -> UsersAi
+        1588 -> UsersRound
+        1589 -> Utensils
+        1590 -> UtensilsCrossed
+        1591 -> Van
+        1592 -> Variable
+        1593 -> VariableAi
+        1594 -> Vault
+        1595 -> VectorPolygon
+        1596 -> VectorSquare
+        1597 -> Venus
+        1598 -> Video
+        1599 -> VideoAi
+        1600 -> VideoCall
+        1601 -> VideoLibrary
+        1602 -> VideoOff
+        1603 -> Virus
+        1604 -> Voicemail
+        1605 -> Volcano
+        1606 -> Volleyball
+        1607 -> Volume
+        1608 -> Volume1
+        1609 -> Volume2
+        1610 -> VolumeAi
+        1611 -> VolumeMinus
+        1612 -> VolumePlus
+        1613 -> VolumeX
+        1614 -> Vote
+        1615 -> Walker
+        1616 -> WalkieTalkie
+        1617 -> Wallet
+        1618 -> WalletCards
+        1619 -> Wand
+        1620 -> WandSparkles
+        1621 -> Wardrobe
+        1622 -> Warehouse
+        1623 -> WashingMachine
+        1624 -> Watch
+        1625 -> WatchAi
+        1626 -> Waves
+        1627 -> Waypoints
+        1628 -> Webcam
+        1629 -> WebcamOff
+        1630 -> Webhook
+        1631 -> WebhookAi
+        1632 -> WebhookOff
+        1633 -> WeightScale
+        1634 -> Wheelchair
+        1635 -> Whistle
+        1636 -> Whiteboard
+        1637 -> WholeWord
+        1638 -> Wifi
+        1639 -> WifiHigh
+        1640 -> WifiLow
+        1641 -> WifiOff
+        1642 -> Wind
+        1643 -> WindSnow
+        1644 -> WindowFrame
+        1645 -> Wine
+        1646 -> WineOff
+        1647 -> Wink
+        1648 -> WirelessCharger
+        1649 -> Workflow
+        1650 -> WorkflowAi
+        1651 -> WorkflowSteps
+        1652 -> WrapText
+        1653 -> Wrench
+        1654 -> WrenchAi
+        1655 -> Wristwatch
+        1656 -> X
+        1657 -> XRay
+        1658 -> XSmall
+        1659 -> Zap
+        1660 -> ZapOff
+        1661 -> ZoomIn
+        1662 -> ZoomOut
         else -> throw IndexOutOfBoundsException("Index $index out of bounds")
     }
 }

@@ -24,31 +24,31 @@ val Eye: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M2.75 12A9.97 9.97 0 0 1 21.25 12A9.97 9.97 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "eye", d = "M1.75 12A10.754 10.754 0 0 1 22.25 12A10.754 10.754 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
                         LineLayer(key = "iris", d = "M9 12A3 3 0 1 1 15 12A3 3 0 1 1 9 12Z", part = "#1", on = "eye", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M2.75 12A9.97 9.97 0 0 1 21.25 12A9.97 9.97 0 0 1 2.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "eye", d = "M1.75 12A10.754 10.754 0 0 1 22.25 12A10.754 10.754 0 0 1 1.75 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "iris", d = "M9 12A3 3 0 1 1 15 12A3 3 0 1 1 9 12Z", part = "#1", on = "eye"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M3 12A9.75 9.75 0 0 1 21 12A9.75 9.75 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "iris", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", part = "#1", on = "eye", lit = true),
+                        LineLayer(key = "eye", d = "M2 12A10.522 10.522 0 0 1 22 12A10.522 10.522 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "iris", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", part = "#1", on = "eye", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M3 12A9.75 9.75 0 0 1 21 12A9.75 9.75 0 0 1 3 12Z", k = LineLayerKind.SHELL, part = "#0"),
-                        LineLayer(key = "iris", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", part = "#1", on = "eye"),
+                        LineLayer(key = "eye", d = "M2 12A10.522 10.522 0 0 1 22 12A10.522 10.522 0 0 1 2 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "iris", d = "M9.75 12A2.25 2.25 0 1 1 14.25 12A2.25 2.25 0 1 1 9.75 12Z", part = "#1", on = "eye"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "eye", d = "M3.25 12A9.533 9.533 0 0 1 20.75 12A9.533 9.533 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
-                        LineLayer(key = "iris", d = "M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z", part = "#1", on = "eye", lit = true),
+                        LineLayer(key = "eye", d = "M2.25 12A10.29 10.29 0 0 1 21.75 12A10.29 10.29 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0", tint = true),
+                        LineLayer(key = "iris", d = "M10.5 12A1.5 1.5 0 1 1 13.5 12A1.5 1.5 0 1 1 10.5 12Z", part = "#1", on = "eye", lit = true),
                     ),
                     f = listOf(
-                        LineLayer(key = "eye", d = "M3.25 12A9.533 9.533 0 0 1 20.75 12A9.533 9.533 0 0 1 3.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
+                        LineLayer(key = "eye", d = "M2.25 12A10.29 10.29 0 0 1 21.75 12A10.29 10.29 0 0 1 2.25 12Z", k = LineLayerKind.SHELL, part = "#0"),
                         LineLayer(key = "iris", d = "M9.5 12A2.5 2.5 0 1 1 14.5 12A2.5 2.5 0 1 1 9.5 12Z", part = "#1", on = "eye"),
                     ),
                 ),

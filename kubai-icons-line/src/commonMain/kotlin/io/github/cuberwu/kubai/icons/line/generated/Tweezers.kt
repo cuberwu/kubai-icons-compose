@@ -23,31 +23,31 @@ val Tweezers: KubaiIconData
             w = LineWeights(
                 w15 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arms", d = "M10 21.25L6.5 16L10 4.75A2 2 0 0 1 14 4.75L17.5 16L14 21.25", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 22.25L4.25 16.5L10 3.75A2 2 0 0 1 14 3.75L19.75 16.5L14.25 22.25", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arms", d = "M10 21.25L6.5 16L10 4.75A2 2 0 0 1 14 4.75L17.5 16L14 21.25", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 22.25L4.25 16.5L10 3.75A2 2 0 0 1 14 3.75L19.75 16.5L14.25 22.25", part = "#0"),
                     ),
                 ),
                 w20 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arms", d = "M10 21L6.5 16L10 5A2 2 0 0 1 14 5L17.5 16L14 21", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 22L4.25 16.5L10 4A2 2 0 0 1 14 4L19.75 16.5L14.25 22", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arms", d = "M10 21L6.5 16L10 5A2 2 0 0 1 14 5L17.5 16L14 21", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 22L4.25 16.5L10 4A2 2 0 0 1 14 4L19.75 16.5L14.25 22", part = "#0"),
                     ),
                 ),
                 w25 = LineSnapshot(
                     o = listOf(
-                        LineLayer(key = "arms", d = "M10 20.75L6.5 16L10 5.25A2 2 0 0 1 14 5.25L17.5 16L14 20.75", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 21.75L4.25 16.5L10 4.25A2 2 0 0 1 14 4.25L19.75 16.5L14.25 21.75", part = "#0"),
                     ),
                     f = listOf(
-                        LineLayer(key = "arms", d = "M10 20.75L6.5 16L10 5.25A2 2 0 0 1 14 5.25L17.5 16L14 20.75", part = "#0"),
+                        LineLayer(key = "arms", d = "M9.75 21.75L4.25 16.5L10 4.25A2 2 0 0 1 14 4.25L19.75 16.5L14.25 21.75", part = "#0"),
                     ),
                 ),
             ),
             fx = listOf(
-                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 2f, ms = 300f, sx = listOf(0.8f, 1.04f)),
+                LineFx(t = LineFxType.KEYS, ox = 12f, oy = 1f, ms = 300f, sx = listOf(0.8f, 1.04f)),
             ),
         ),
     ).also { _tweezers = it }

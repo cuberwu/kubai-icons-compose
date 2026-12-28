@@ -21,11 +21,11 @@ val Move: KubaiIconData
             key = "circle",
             layers = listOf(
                 DuotoneLayer(n = "0", d = "M1 8A7 7 0 1 1 15 8A7 7 0 1 1 1 8Z", tone = DuotoneTone.LIGHT, part = "#0"),
-                DuotoneLayer(n = "1", d = "M8 4.25V11.75M4.25 8H11.75", sw = 1.25f, part = "#1"),
-                DuotoneLayer(n = "2", d = "M7 5.25L8 4.25L9 5.25", sw = 1.25f, part = "#2"),
-                DuotoneLayer(n = "3", d = "M10.75 7L11.75 8L10.75 9", sw = 1.25f, part = "#3"),
-                DuotoneLayer(n = "4", d = "M9 10.75L8 11.75L7 10.75", sw = 1.25f, part = "#4"),
-                DuotoneLayer(n = "5", d = "M5.25 9L4.25 8L5.25 7", sw = 1.25f, part = "#5"),
+                DuotoneLayer(n = "1", d = "M8 3.375V12.625M3.375 8H12.625", sw = 1.25f, part = "#1"),
+                DuotoneLayer(n = "2", d = "M6.5 4.875L8 3.375L9.5 4.875", sw = 1.25f, part = "#2"),
+                DuotoneLayer(n = "3", d = "M11.125 6.5L12.625 8L11.125 9.5", sw = 1.25f, part = "#3"),
+                DuotoneLayer(n = "4", d = "M9.5 11.125L8 12.625L6.5 11.125", sw = 1.25f, part = "#4"),
+                DuotoneLayer(n = "5", d = "M4.875 9.5L3.375 8L4.875 6.5", sw = 1.25f, part = "#5"),
             ),
             moves = mapOf(
                 "2" to DuotoneMove(y = listOf(-0.75f, 0f)),
